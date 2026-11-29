@@ -1,0 +1,17 @@
+{
+  "overview": "该研究针对智能体与机器人策略在协作执行任务时因交接边界不明确而失效的问题，提出了一种边界感知策略学习（Boundary-Aware Policy Learning）方法。通过明确塑造并扩展视觉运动策略的交接边界，系统优化了智能体对策略的可调用范围，从而提升了任务执行的可靠性与协作效率。在模拟环境测试中，该方法显著提升了成功率，并降低了API调用成本及执行时间。",
+  "highlights": [
+    {
+      "text": "提出边界感知策略学习方法，通过优化接触段训练与自我迭代扩展，明确并扩大了视觉运动策略的交接边界。",
+      "evidence": "We propose Boundary-Aware Policy Learning, which explicitly shapes and then expands the handoff boundary of a visuomotor policy."
+    },
+    {
+      "text": "实验结果显示该系统在RoboTwin 2.0中达到98.4%的成功率，且相比基准方法显著降低了计算成本与时间开销。",
+      "evidence": "Across RoboTwin 2.0 and RoboDojo, our system outperforms the strongest baseline by over 26 percentage points, reaching 98.4% success in randomized RoboTwin 2.0 scenes, while further reducing its API cost and execution time by 41.3% and 37.5%, respectively."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "视觉语言动作"
+  ]
+}
