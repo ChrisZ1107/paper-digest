@@ -6274,6 +6274,32 @@
           "abstract_zh": "循环语言模型（Looped language models）可以通过调整循环次数来适配计算，从而在不按比例增加模型唯一参数的情况下预测Token。这一特性已被应用于自推测解码（Self-speculative decoding），即利用浅层循环作为快速草稿模型，深层循环作为验证模型。由于草稿阶段仍使用了全部参数，这种方法非常有效。在本文中，我们展示了浅层循环同样可以预测多个未来Token，并利用这一点大幅加速循环语言模型的推理。为此，我们提出了Floodgates，一种简单的自推测解码方法，通过在后缀中添加一组掩码Token，并利用低秩适配（Low-rank adaptation）来并行生成这些Token。在七个模型、五个基准测试、多种批次大小以及贪婪和采样解码设置下，Floodgates在大多数情况下都是最快的无损解码方法，最高可实现7.5倍的加速。通过分析，我们证明这种加速得益于循环模型的全深度训练，即浅层草稿模型能够通过以验证阶段计算出的深度前缀缓存为条件，充分利用全深度计算的能力。"
         }
       ]
+    },
+    "XcZ8kqRVeJs": {
+      "video_id": "XcZ8kqRVeJs",
+      "video_title": "Architecture Without Architects: How AI Coding Agents Shape Software Architecture (Apr 2026)",
+      "published": "2026-11-29",
+      "video_url": "https://www.youtube.com/watch?v=XcZ8kqRVeJs",
+      "papers": [
+        {
+          "id": "2604.04990",
+          "title": "Architecture Without Architects: How AI Coding Agents Shape Software Architecture (Apr 2026)",
+          "url": "https://arxiv.org/abs/2604.04990"
+        }
+      ]
+    },
+    "lmwW2ZlIKPk": {
+      "video_id": "lmwW2ZlIKPk",
+      "video_title": "Frontier models need only one text to unmask its human or AI author (Nov 2026)",
+      "published": "2026-11-29",
+      "video_url": "https://www.youtube.com/watch?v=lmwW2ZlIKPk",
+      "papers": [
+        {
+          "id": "2611.26216",
+          "title": "Frontier models need only one text to unmask its human or AI author (Nov 2026)",
+          "url": "https://arxiv.org/abs/2611.26216"
+        }
+      ]
     }
   }
 }
