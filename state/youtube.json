@@ -6314,7 +6314,9 @@
         {
           "id": "2609.37693",
           "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have (Sep 2026)",
-          "url": "https://arxiv.org/abs/2609.37693"
+          "url": "https://arxiv.org/abs/2609.37693",
+          "abstract": "Ozaki scheme II emulates FP64 matrix products with INT8 ones through residues modulo pairwise coprime moduli, and variants for FP8 and FP4 have followed. We treat these schemes as one family and pose the choice of a scheme as a combinatorial program that minimizes the number of low-precision GEMMs. Given, for each modulus, a finite set of ways to compute products modulo it from low-precision GEMMs, we find the choice of moduli and ways with the fewest GEMMs, for any format, accumulator and inner dimension, and derive lower bounds on the GEMM count over the whole family. Applied to the formats of current GPUs, the method gives the first FP6 schemes, an FP8 scheme with fewer GEMMs than any previous one, and an FP4 scheme that the bounds show needs the fewest GEMMs of any scheme in the family whose moduli lie in a stated range. Implemented on three Blackwell GPUs, the INT8, FP8 and FP4 schemes run faster than native FP64, up to 83x on B300.",
+          "abstract_zh": "Ozaki scheme II 通过两两互素的模数残差，利用 INT8 矩阵乘法来模拟 FP64 矩阵乘法，随后出现了针对 FP8 和 FP4 的变体。我们将这些方案视为一个系列，并将方案的选择建模为一个组合规划问题，旨在最小化低精度 GEMM 的数量。对于每个模数，给定一组通过低精度 GEMM 计算模乘积的有限方法，我们针对任意格式、累加器和内部维度，找出了 GEMM 数量最少的模数选择和计算方法，并推导出了该系列方案中 GEMM 计数的下界。应用于当前 GPU 的格式时，该方法给出了首个 FP6 方案，一个比以往任何方案 GEMM 数量更少的 FP8 方案，以及一个 FP4 方案。边界分析表明，在模数位于指定范围内的方案中，该 FP4 方案所需的 GEMM 数量最少。在三款 Blackwell GPU 上实现后，INT8、FP8 和 FP4 方案的运行速度均超过了原生 FP64，在 B300 上最高可提速 83 倍。"
         }
       ]
     },
@@ -6327,7 +6329,9 @@
         {
           "id": "2611.00301",
           "title": "The Rise of Low Precision Floating Point (Nov 2026)",
-          "url": "https://arxiv.org/abs/2611.00301"
+          "url": "https://arxiv.org/abs/2611.00301",
+          "abstract": "Floating point computing has dominated scientific computations since the 1950s because of its versatile ability to approximate real numbers with both sufficiently high precision and sufficiently great range. Since 1985, two specific formats have become standard across the industry, one with 32 bits which is adequate for many purposes and one with 64 bits which allows numbers with both much higher precision and much greater range for applications where these are needed. However, during the past decade, deep learning has come to dominate computation, and narrower floating point formats with lower precision and reduced range have steadily become more common. In this article we discuss this phenomenon, why it is happening, how various 16-bit, 8-bit and even 4-bit floating point formats have been developed, and efforts to standardize these formats.",
+          "abstract_zh": "自20世纪50年代以来，浮点计算凭借其能够以足够高的精度和足够大的范围逼近实数的通用能力，一直主导着科学计算领域。自1985年起，两种特定格式成为了行业标准：一种是32位格式，足以满足许多用途；另一种是64位格式，为有此需要的应用提供了更高精度和更大范围的数值支持。然而，在过去十年中，深度学习逐渐主导了计算领域，精度较低且范围较窄的浮点格式变得越来越普遍。在本文中，我们探讨了这一现象及其背后的原因，阐述了各种16位、8位甚至4位浮点格式是如何发展起来的，并讨论了为这些格式制定标准所做的努力。"
         }
       ]
     }
