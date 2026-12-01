@@ -1,0 +1,436 @@
+{
+  "date": "2026-12-02",
+  "timestamp": "2026-12-02T01:14:06.183814+08:00",
+  "title": "2026-12-02 热门论文 Top 10｜机器人·强化学习·AI",
+  "slug": "2026-12-02",
+  "papers": [
+    {
+      "id": "2611.31098",
+      "title": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
+      "abstract": "Scaling robot manipulation learning remains challenging due to the high cost of collecting real-world interaction data. Real-to-Sim-to-Real (Real2Sim2Real) offers a promising route by enabling policy learning in simulation grounded in real-world observations, yet scaling this paradigm across diverse tasks and physical interactions remains difficult. We introduce Real2Worlds2Real, a self-improving agentic framework that integrates scalable simulation-world construction with policy development. Given limited visual observations and task descriptions, its tool-orchestration harness constructs faithful digital twins and expands them into diverse, physically executable digital cousins. The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback to refine geometry and physical behavior. Building on these worlds, the agent orchestrates policy development by coordinating data generation, policy learning, and refinement based on task requirements and simulation rollout feedback. Across both stages, the agent distills validated procedures into reusable skills that guide subsequent tasks. Experiments demonstrate improved world fidelity and successful real-world policy transfer, with performance gains from increasing world diversity and interaction-data volume. Skill reuse further improves world-building efficiency and long-horizon task success.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-11-23",
+      "age_days": 8.718127127476851,
+      "upvotes": 18,
+      "comments": 1,
+      "stars": 156,
+      "repo": "https://github.com/real2worlds2real/real2worlds2real",
+      "trending_rank": 56,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.51233,
+      "growth": {
+        "days": 0.65,
+        "upvotes": 7,
+        "comments": 1,
+        "stars": 29
+      },
+      "score": 5.808,
+      "rule_tags": [
+        "Sim-to-Real"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对机器人操作学习中真实世界数据采集成本高的问题，作者提出了Real2Worlds2Real框架。该框架结合了可扩展的仿真环境构建与策略开发，利用代理通过视觉观测和任务描述构建数字孪生及多样的物理场景。代理基于反馈迭代优化构建决策并指导策略训练，最终将验证的流程提炼为可重用技能。实验表明该方法提升了环境保真度，有效支持了策略的真实世界迁移，并增强了长程任务表现。",
+        "highlights": [
+          {
+            "text": "该框架利用代理技术自动构建高保真数字孪生环境，并根据反馈迭代改进几何与物理特性，从而支持策略的有效学习。",
+            "evidence": "The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback to refine geometry and physical behavior."
+          },
+          {
+            "text": "通过引入技能重用机制，该框架能够有效提升环境构建效率并提高长程任务的执行成功率。",
+            "evidence": "Skill reuse further improves world-building efficiency and long-horizon task success."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2611.32016",
+      "title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+      "abstract": "Agentic harnesses enable frontier vision-language models (VLMs) to manipulate robots through perception, planning, and control tools, yet achieving comparable performance with compact open-weight VLMs remains challenging. We present RoboHarness-RL, an agentic reinforcement learning framework for improving VLM-based robot manipulation through tool calls. Starting from supervised fine-tuning on successful teacher demonstrations, the VLM further improves through multi-turn reinforcement learning with task-outcome rewards, without relying on vision-language-action models or world action models. To support efficient multi-turn training, we develop LiteHarness, which uses hierarchical memory to keep interaction contexts compact while preserving task performance. With Qwen3.5-9B, RL raises success from 31.2% to 44.0% on RoboTwin 2.0 and from 57.8% to 73.3% on LIBERO-Pro; these gains extend to randomized RoboTwin scenes unseen during training (26.4% to 38.0%). Behavioral analysis further shows that RL reduces repetitive-call rates by up to 4times, shortens successful executions, and improves recovery from negative feedback. Project page: https://aim-uofa.github.io/RoboHarness-RL/",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-11-24",
+      "age_days": 7.718127127476852,
+      "upvotes": 16,
+      "comments": 2,
+      "stars": 21,
+      "repo": "https://github.com/aim-uofa/RoboHarness-RL",
+      "trending_rank": 90,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.53391,
+      "growth": {
+        "days": 0.65,
+        "upvotes": 4,
+        "comments": 0,
+        "stars": 6
+      },
+      "score": 5.794,
+      "rule_tags": [
+        "强化学习",
+        "视觉语言动作"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文提出了RoboHarness-RL，这是一个旨在提升视觉语言模型（VLM）在机器人操作任务中表现的智能体强化学习框架。该方法首先通过监督微调进行初始化，随后通过任务结果奖励进行多轮强化学习，并引入了LiteHarness机制以实现高效的交互上下文管理。实验表明，该方法显著提升了模型在多个仿真数据集上的任务成功率，并减少了不必要的重复操作与执行时间。",
+        "highlights": [
+          {
+            "text": "提出RoboHarness-RL框架，通过多轮强化学习优化基于工具调用的VLM机器人操作，无需依赖视觉语言动作模型或世界动作模型。",
+            "evidence": "We present RoboHarness-RL, an agentic reinforcement learning framework for improving VLM-based robot manipulation through tool calls. Starting from supervised fine-tuning on successful teacher demonstrations, the VLM further improves through multi-turn reinforcement learning with task-outcome rewards, without relying on vision-language-action models or world action models."
+          },
+          {
+            "text": "开发LiteHarness机制，利用分层记忆在保持任务性能的同时压缩交互上下文，从而支持高效的多轮训练。",
+            "evidence": "To support efficient multi-turn training, we develop LiteHarness, which uses hierarchical memory to keep interaction contexts compact while preserving task performance."
+          },
+          {
+            "text": "实验结果显示，该方法在RoboTwin 2.0和LIBERO-Pro数据集上显著提高了任务成功率，并改善了执行效率与纠错能力。",
+            "evidence": "With Qwen3.5-9B, RL raises success from 31.2% to 44.0% on RoboTwin 2.0 and from 57.8% to 73.3% on LIBERO-Pro; these gains extend to randomized RoboTwin scenes unseen during training (26.4% to 38.0%)."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "强化学习"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2611.37943",
+      "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+      "abstract": "Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception, coding, and verification. Existing methods typically train agents through supervised fine-tuning (SFT) on trajectories selected by final task outcomes, or reinforcement learning (RL) with trajectory-level rewards. However, even successful trajectories can contain redundant actions, regressions, or inadequate verification. Outcome-level supervision provides limited feedback on which intermediate steps to reinforce and which to correct. In this paper, we propose Bowerbird, a framework that combines step-level evaluation, feedback-guided strategy evolution, and strategy internalization. Specifically, step-level evaluation provides dense progress feedback by rewarding newly passed functional and visual checks, penalizing regressions, and accounting for turn and token costs. Using this feedback, strategy evolution develops a self-evolving behavioral playbook without updating model parameters, retaining only revisions that improve validation performance. Strategy internalization supplies the evolved playbook as privileged input during SFT, followed by RL with dense step rewards and no playbook. At inference, the agent requires no additional strategy guidance. Across challenging visual coding tasks, Bowerbird improves the overall score over outcome-based training by 18.8%, while reducing token usage and interaction turns by 31.8% and 32.2%, respectively. It also achieves state-of-the-art results among models below 500B parameters and even matches closed-source models.",
+      "topics": [
+        "强化学习"
+      ],
+      "published": "2026-11-27",
+      "age_days": 4.718127127476852,
+      "upvotes": 31,
+      "comments": 1,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.44949,
+      "growth": {
+        "days": 0.65,
+        "upvotes": 31,
+        "comments": 1
+      },
+      "score": 5.575,
+      "rule_tags": [
+        "强化学习"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对多模态代理在长跨度视觉编程任务中因依赖结果导向监督而导致反馈稀疏的问题，本文提出了Bowerbird框架。该方法结合了步骤级评估、基于反馈的策略演化和策略内化机制。通过在训练过程中引入密集奖励并利用演化出的行为手册辅助监督微调，该框架在保持推理阶段无额外辅助的情况下，显著提升了视觉编程的任务成功率，同时降低了计算成本。",
+        "highlights": [
+          {
+            "text": "Bowerbird通过引入步骤级评估和策略演化机制，为长跨度视觉编程任务提供了更精细的反馈与训练指导。",
+            "evidence": "In this paper, we propose Bowerbird, a framework that combines step-level evaluation, feedback-guided strategy evolution, and strategy internalization."
+          },
+          {
+            "text": "与传统的基于结果的训练相比，该方法在显著提升任务得分的同时，大幅降低了计算开销。",
+            "evidence": "Across challenging visual coding tasks, Bowerbird improves the overall score over outcome-based training by 18.8%, while reducing token usage and interaction turns by 31.8% and 32.2%, respectively."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2611.36517",
+      "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+      "abstract": "Frontier AAA games provide a challenging testbed for artificial general intelligence (AGI), requiring agents to master diverse skills, interact with dynamic environments in real time, and pursue complex objectives over extended temporal horizons. While recent game agents have demonstrated promising capabilities in small-scale games and isolated segments of AAA titles, sustained gameplay remains challenging due to highly state-dependent action semantics and the tension between real-time responsiveness and long-horizon reasoning. To address these challenges, we introduce ZETA (Zeroth Embodied Task Agent), a generalist embodied agent powered by our trained vision-language model, MOSS-ZETA-preview. ZETA adopts a dual-system architecture that decouples fast, reactive control (System 1) from long-horizon reasoning and memory management (System 2), allowing the agent to respond to immediate environmental changes while maintaining persistent task awareness. Furthermore, we introduce a dual-path inference infrastructure that addresses KV cache inconsistency arising from history compression, enabling efficient inference over prolonged interactions. ZETA successfully completes 20 hours of main-story gameplay in Grand Theft Auto V (GTA V) and demonstrates promising cross-game generalization to Grand Theft Auto VI (GTA VI) in live-streamed gameplay. We release our dual-system agent framework and inference infrastructure, with the model weights to follow upon the official model release. As a bonus, we release gameplay trajectories collected by ZETA in GTA VI to facilitate future research on world models.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-11-26",
+      "age_days": 5.718127127476852,
+      "upvotes": 30,
+      "comments": 1,
+      "stars": 96,
+      "repo": "https://github.com/OpenMOSS/MOSS-ZETA",
+      "trending_rank": 32,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.44455,
+      "growth": {
+        "days": 0.65,
+        "upvotes": 30,
+        "comments": 1
+      },
+      "score": 5.544,
+      "rule_tags": [
+        "世界模型",
+        "推理"
+      ],
+      "summary_status": "Gemini 暂不可用，显示规则标签与原文摘要。"
+    },
+    {
+      "id": "2611.36464",
+      "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+      "abstract": "Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information acquisition, and subsequent decisions through a common execution interface. We introduce EmbodiedExploreGym, a configurable 3D interactive environment built on UnrealZoo for constructing and evaluating embodied tasks. The Gym provides first-person observations and a unified tool interface that handles spatial computation and path execution, so evaluation can focus on task planning. Within this environment, we construct EmbodiedExploreBench, comprising 307 validated tasks covering 12 task types in 11 indoor and outdoor scenes. Evaluation of 12 MLLMs on this benchmark measures sustained task execution, with the strongest model, Gemini-4-Argon, completing 67.43% of tasks. Long-term memory distinguishes model performance, and the rankings by subtask completion and overall task success reveal the importance of coordinating execution across task stages. These findings identify priorities for developing embodied agents powered by MLLMs that can reliably plan and complete these tasks.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-11-26",
+      "age_days": 5.718127127476852,
+      "upvotes": 76,
+      "comments": 2,
+      "stars": 3,
+      "repo": "https://github.com/NJU-LINK/EmbodiedExploreGym",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.40915,
+      "growth": {
+        "days": 0.65,
+        "upvotes": 76,
+        "comments": 2
+      },
+      "score": 5.426,
+      "rule_tags": [],
+      "summary_status": "Gemini 暂不可用，显示规则标签与原文摘要。"
+    },
+    {
+      "id": "2611.36564",
+      "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+      "abstract": "A manipulation task such as picking up a mug admits many valid actions: the mug can be grasped by its handle or its rim and lifted along countless paths. Yet vision-language-action models, Code-as-Policies and human teleoperation each generate a single action whose validity is found only by running it on the robot. We argue for the opposite order: first define all valid actions, then choose one. We introduce LEAP (Lean-as-Policy), in which a language-model agent writes the feasible set of a task as a Lean 4 action family over a shared library of physical laws, separating goal, physics and embodiment constraints from user preferences. An objective selects one member of the set, which is checked against the same specification before the robot moves, using exact interval arithmetic and, optionally, the Lean kernel; the check covers only what the family states. Lean thus serves as a unified representation of actions. We instantiate it in LEAP-Harness, which writes feasible actions in Lean from observations and an instruction, then samples verified joint commands. We validate its effectiveness on RoboDojo, RoboCasa365, and LIBERO-Pro.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-11-26",
+      "age_days": 5.718127127476852,
+      "upvotes": 27,
+      "comments": 3,
+      "stars": 27,
+      "repo": "https://github.com/WeichenFan/LEAP",
+      "trending_rank": 76,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.45179,
+      "growth": {
+        "days": 0.65,
+        "upvotes": 2,
+        "comments": 0,
+        "stars": 15
+      },
+      "score": 5.334,
+      "rule_tags": [
+        "视觉语言动作"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对现有视觉语言动作模型生成的单一动作难以保证有效性的问题，研究提出LEAP（Lean-as-Policy）框架。该方法先通过语言模型代理定义任务的合法动作集，将其表达为符合物理定律的Lean 4动作族，再从中筛选并利用区间算术进行执行前的可验证性检查，从而实现机器人受控与安全执行。实验在RoboDojo、RoboCasa365及LIBERO-Pro上验证了其有效性。",
+        "highlights": [
+          {
+            "text": "提出LEAP框架，利用Lean 4作为统一动作表示，将任务目标、物理约束与用户偏好解耦，并在机器人执行前对动作进行严格的数学验证。",
+            "evidence": "We introduce LEAP (Lean-as-Policy), in which a language-model agent writes the feasible set of a task as a Lean 4 action family over a shared library of physical laws, separating goal, physics and embodiment constraints from user preferences."
+          },
+          {
+            "text": "通过集成区间算术与Lean内核，该方法能在动作执行前精确校验机器人指令是否符合预设的物理规范。",
+            "evidence": "An objective selects one member of the set, which is checked against the same specification before the robot moves, using exact interval arithmetic and, optionally, the Lean kernel; the check covers only what the family states."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2611.18397",
+      "title": "Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent",
+      "abstract": "We introduce Gamer, a generalist agent framework built for long-horizon tasks in complex interactive environments. Its end-to-end architecture combines perception, memory management, and multi-step reasoning. A shared training and deployment pipeline supports interaction with both conventional 2D graphical interfaces and complex 3D simulated worlds. We first continue pre-training on a dataset constructed from tens of thousands of hours of device-level keyboard and mouse interaction. These trajectories span simulated games and embodied environments, allowing the model to learn environmental dynamics across both physical and virtual domains. Sparse-thinking instruction tuning then substantially reduces redundant computation while preserving the reasoning needed for complex decisions. We train the policy for long-horizon interaction with a stable multi-turn reinforcement learning method that addresses finite context windows, accumulated rollout errors, and sparse rewards. For real-time interaction, a cloud-edge inference engine serves numerous simulated game environments concurrently, supports unbounded-context execution, and keeps online inference latency low. Across multiple challenging 3D open-world games, Gamer demonstrates solid generalization and operational efficiency comparable to skilled players. It also achieves competitive results on a range of conventional 2D game benchmarks. These results suggest that even repetitive keyboard and mouse trajectories can support substantial gains from scaling data and learning algorithms. Training on these trajectories helps Gamer learn complex skills more steadily in environments with both physical and digital properties. This approach offers a path toward generalist agents that can interact across digital and physical worlds.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-11-13",
+      "age_days": 18.718127127476855,
+      "upvotes": 173,
+      "comments": 4,
+      "stars": 1735,
+      "repo": "https://github.com/RainBowLuoCS/Gamer",
+      "trending_rank": 24,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.4912,
+      "growth": {
+        "days": 0.65,
+        "upvotes": 0,
+        "comments": 0,
+        "stars": 16
+      },
+      "score": 5.121,
+      "rule_tags": [
+        "强化学习",
+        "视觉语言动作",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文介绍了一种名为Gamer的通用智能体框架，旨在处理复杂交互环境下的长程任务。该框架结合了感知、记忆管理和多步推理的端到端架构，支持在2D图形界面和3D模拟世界中交互。作者通过大规模键盘和鼠标交互数据进行预训练，并利用稀疏思维指令微调和多轮强化学习方法，提升了模型的长程决策能力与运行效率。实验结果表明，Gamer在多个3D开放世界游戏和2D基准测试中展现出良好的泛化能力和操作水平。",
+        "highlights": [
+          {
+            "text": "Gamer通过在大规模键盘与鼠标交互数据上进行预训练，有效学习了跨物理与虚拟域的环境动态。",
+            "evidence": "We first continue pre-training on a dataset constructed from tens of thousands of hours of device-level keyboard and mouse interaction. These trajectories span simulated games and embodied environments, allowing the model to learn environmental dynamics across both physical and virtual domains."
+          },
+          {
+            "text": "采用稀疏思维指令微调和多轮强化学习方法，在减少计算冗余的同时增强了长程决策的稳定性。",
+            "evidence": "Sparse-thinking instruction tuning then substantially reduces redundant computation while preserving the reasoning needed for complex decisions. We train the policy for long-horizon interaction with a stable multi-turn reinforcement learning method that addresses finite context windows, accumulated rollout errors, and sparse rewards."
+          }
+        ],
+        "tags": [
+          "视觉语言动作",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2611.37211",
+      "title": "Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation",
+      "abstract": "Vision-language-action (VLA) policies have greatly expanded the range of robotic manipulation behaviors learned from large-scale imitation data. However, adapting them to new long-horizon tasks remains challenging, as a single policy must identify, sequence, and execute multiple skills within a novel task composition. We introduce SPELL, a Skill-level Parameter Encoding framework for Long-horizon Learning that addresses this problem by composing task-specific adaptations directly in weight space. SPELL starts from LoRA experts trained on individual skills and learns a meta-network that, given a language instruction and visual demonstration, generates the adapters required for the skills composing a new task. During execution, SPELL dynamically activates the appropriate skill adapter as the task progresses, enabling adaptation to unseen compositions without target-task action labels or test-time gradient updates. We evaluate SPELL on held-out task compositions in CALVIN and LIBERO-10, on state-dependent compositions in Isaac Sim, and on a real-world Franka Emika Panda setup. Across these settings, SPELL improves long-horizon execution over monolithic policies and non-compositional adapter generation, showing that skill-level weight-space composition provides an effective mechanism for reusing learned expertise in novel task sequences.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-11-27",
+      "age_days": 4.718127127476852,
+      "upvotes": 4,
+      "comments": 1,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.44643,
+      "growth": {
+        "days": 0.65,
+        "upvotes": 4,
+        "comments": 1
+      },
+      "score": 5.112,
+      "rule_tags": [
+        "机器人操作",
+        "视觉语言动作"
+      ],
+      "summary_status": "Gemini 暂不可用，显示规则标签与原文摘要。"
+    },
+    {
+      "id": "2611.37375",
+      "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+      "abstract": "A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets. Thus, we introduce LightDecision-1, a family of 4B and 27B open-vocabulary multimodal System-1 decision models that produce a probability distribution over a variable set of natural-language options in a single forward pass. These options can describe actions or answers. Specifically, the backbone encodes each option in a separate branch that shares the same multimodal state and query. A permutation-equivariant attention head compares options jointly so that reordering the options preserves the probability assigned to each one. During the post-training phase, we first apply supervised fine-tuning on hard and soft labels to establish the decision format. Then, we apply reinforcement learning for calibrated decisions with unbiased gradient estimates, sampling multiple options in parallel to improve calibration and training efficiency. Extensive experiments show strong results at both scales. Notably, the 27B model achieves 41.33% progress on GameWorld and 48.67% success on EmbodiedBench-Habitat, exceeding the strongest baselines by 5.3 and 1.3 points. Further analyses confirm sub-second latency, superior calibration, order invariance, action-set scaling, and inference speedup.",
+      "topics": [
+        "强化学习"
+      ],
+      "published": "2026-11-27",
+      "age_days": 4.718127127476852,
+      "upvotes": 50,
+      "comments": 4,
+      "stars": 27,
+      "repo": "https://github.com/LightDecision/lightdecision-1",
+      "trending_rank": 49,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.37955,
+      "growth": {
+        "days": 0.65,
+        "upvotes": 4,
+        "comments": 1,
+        "stars": 7
+      },
+      "score": 5.073,
+      "rule_tags": [
+        "强化学习",
+        "大模型后训练"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对现有视觉决策模型在语义表征、选项交互及扩展性方面的局限，作者提出了LightDecision-1。这是一系列4B和27B参数规模的开放词汇多模态决策模型，通过独立的选项编码分支和排列等变注意力机制，实现了单次前向传递下对多项自然语言选项的概率分布预测。实验表明，该模型在GameWorld和EmbodiedBench-Habitat等基准测试中优于现有最优基准，并具备低延迟、高校准度及良好的动作集合扩展能力。",
+        "highlights": [
+          {
+            "text": "该模型通过排列等变注意力机制对选项进行联合比较，确保在选项顺序改变时，每个选项的概率分配保持不变。",
+            "evidence": "A permutation-equivariant attention head compares options jointly so that reordering the options preserves the probability assigned to each one."
+          },
+          {
+            "text": "在训练过程中采用并行采样多选项的强化学习方法，提升了决策的校准度和训练效率。",
+            "evidence": "Then, we apply reinforcement learning for calibrated decisions with unbiased gradient estimates, sampling multiple options in parallel to improve calibration and training efficiency."
+          },
+          {
+            "text": "实验结果显示，27B模型在GameWorld和EmbodiedBench-Habitat任务上表现优于现有基准，并具有显著的推理速度优势。",
+            "evidence": "Notably, the 27B model achieves 41.33% progress on GameWorld and 48.67% success on EmbodiedBench-Habitat, exceeding the strongest baselines by 5.3 and 1.3 points."
+          }
+        ],
+        "tags": [
+          "视觉语言动作",
+          "强化学习"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2611.36327",
+      "title": "EnRealWorld: 4D World Creation as Agentic Engineering",
+      "abstract": "Interactive 4D worlds provide controllable environments for Physical AI, but visual realism and successful demonstration replay do not ensure reliable behavior under sustained interaction or external intervention. Creating executable worlds from heterogeneous inputs requires clarifying requirements, coordinating geometry and dynamics, and obtaining diagnostic feedback. We introduce EnRealWorld, which formalizes 4D world creation as agentic engineering. It is a sequential decision process that couples specification refinement, world construction, proactive investigation, and cross-task experience accumulation. The Manager maintains a testable, implementation-independent specification, and the Engineer builds and revises candidate worlds. The Researcher independently selects observations and interventions to uncover hidden failures. Cross-verification and deliberation guide revision and delivery, while construction tools, probe cases, and decision rules support subsequent tasks. We evaluate EnRealWorld on benchmark and open-ended world creation tasks and examine how experience transfers across tasks. Across models and tasks, EnRealWorld improves task completion, input fidelity, and physical responses to interventions, while accumulated experience transfers across tasks and agents, indicating its potential for scalable 4D world creation. The project page is available at https://zihanguo1024.github.io/EnRealWorld/.",
+      "topics": [
+        "通用 AI"
+      ],
+      "published": "2026-11-26",
+      "age_days": 5.718127127476852,
+      "upvotes": 9,
+      "comments": 1,
+      "stars": 13,
+      "repo": "https://github.com/ZihanGuo1024/EnRealWorld",
+      "trending_rank": 69,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.39575,
+      "growth": {
+        "days": 0.65,
+        "upvotes": 9,
+        "comments": 1
+      },
+      "score": 5.009,
+      "rule_tags": [],
+      "summary_status": "Gemini 暂不可用，显示规则标签与原文摘要。"
+    }
+  ],
+  "candidate_count": 1578,
+  "personalization_note": "已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。",
+  "html": "<h1>2026-12-02 热门论文 Top 10</h1>\n<p>机器人 · 强化学习 · 通用 AI</p>\n<p>生成时间：2026-12-02 01:14 CST。从 1578 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>\n<p>候选来源：<a href=\"https://huggingface.co/papers\">Hugging Face Papers</a> 和启用个性化时的 arXiv 新论文。热度分结合热榜位置、点赞、讨论、时间衰减及已观测到的增长；不代表学术质量，也不覆盖全部 arXiv 论文。</p>\n<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>\n<h2>1. Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation</h2>\n<p><strong>机器人</strong> · 发表 2026-11-23 · 综合分 5.81</p>\n<p>Zotero 摘要相关性：0.512（相似度分数，不是概率）。</p>\n<p>HF 点赞 18 · 讨论 1 · 本次 HF 热榜第 56 位 · 仓库累计 Star 156（仓库可能包含多篇论文）</p>\n<p>较上次观测（0.65 天前）：点赞 +7 · 讨论 +1 · Star +29。</p>\n<p><strong>规则标签：</strong>Sim-to-Real</p>\n<p><strong>中文概述：</strong>针对机器人操作学习中真实世界数据采集成本高的问题，作者提出了Real2Worlds2Real框架。该框架结合了可扩展的仿真环境构建与策略开发，利用代理通过视觉观测和任务描述构建数字孪生及多样的物理场景。代理基于反馈迭代优化构建决策并指导策略训练，最终将验证的流程提炼为可重用技能。实验表明该方法提升了环境保真度，有效支持了策略的真实世界迁移，并增强了长程任务表现。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>该框架利用代理技术自动构建高保真数字孪生环境，并根据反馈迭代改进几何与物理特性，从而支持策略的有效学习。<br><small>摘要依据：The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback to refine geometry and physical behavior.</small></li>\n<li>通过引入技能重用机制，该框架能够有效提升环境构建效率并提高长程任务的执行成功率。<br><small>摘要依据：Skill reuse further improves world-building efficiency and long-horizon task success.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>Scaling robot manipulation learning remains challenging due to the high cost of collecting real-world interaction data. Real-to-Sim-to-Real (Real2Sim2Real) offers a promising route by enabling policy learning in simulation grounded in real-world observations, yet scaling this paradigm across diverse tasks and physical interactions remains difficult. We introduce Real2Worlds2Real, a self-improving agentic framework that integrates scalable simulation-world construction with policy development. Given limited visual observations and task descriptions, its tool-orchestration harness constructs faithful digital twins and expands them into diverse, physically executable digital cousins. The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback…</p>\n<p><a href=\"https://arxiv.org/abs/2611.31098\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2611.31098\">PDF</a> · <a href=\"https://huggingface.co/papers/2611.31098\">讨论与热度</a> · <a href=\"https://github.com/real2worlds2real/real2worlds2real\">代码</a></p><hr>\n<h2>2. RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-11-24 · 综合分 5.79</p>\n<p>Zotero 摘要相关性：0.534（相似度分数，不是概率）。</p>\n<p>HF 点赞 16 · 讨论 2 · 本次 HF 热榜第 90 位 · 仓库累计 Star 21（仓库可能包含多篇论文）</p>\n<p>较上次观测（0.65 天前）：点赞 +4 · 讨论 +0 · Star +6。</p>\n<p><strong>规则标签：</strong>强化学习 · 视觉语言动作</p>\n<p><strong>中文概述：</strong>本文提出了RoboHarness-RL，这是一个旨在提升视觉语言模型（VLM）在机器人操作任务中表现的智能体强化学习框架。该方法首先通过监督微调进行初始化，随后通过任务结果奖励进行多轮强化学习，并引入了LiteHarness机制以实现高效的交互上下文管理。实验表明，该方法显著提升了模型在多个仿真数据集上的任务成功率，并减少了不必要的重复操作与执行时间。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出RoboHarness-RL框架，通过多轮强化学习优化基于工具调用的VLM机器人操作，无需依赖视觉语言动作模型或世界动作模型。<br><small>摘要依据：We present RoboHarness-RL, an agentic reinforcement learning framework for improving VLM-based robot manipulation through tool calls. Starting from supervised fine-tuning on successful teacher demonstrations, the VLM further improves through multi-turn reinforcement learning with task-outcome rewards, without relying on vision-language-action models or world action models.</small></li>\n<li>开发LiteHarness机制，利用分层记忆在保持任务性能的同时压缩交互上下文，从而支持高效的多轮训练。<br><small>摘要依据：To support efficient multi-turn training, we develop LiteHarness, which uses hierarchical memory to keep interaction contexts compact while preserving task performance.</small></li>\n<li>实验结果显示，该方法在RoboTwin 2.0和LIBERO-Pro数据集上显著提高了任务成功率，并改善了执行效率与纠错能力。<br><small>摘要依据：With Qwen3.5-9B, RL raises success from 31.2% to 44.0% on RoboTwin 2.0 and from 57.8% to 73.3% on LIBERO-Pro; these gains extend to randomized RoboTwin scenes unseen during training (26.4% to 38.0%).</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 强化学习</p>\n<p><strong>原文摘要节选：</strong>Agentic harnesses enable frontier vision-language models (VLMs) to manipulate robots through perception, planning, and control tools, yet achieving comparable performance with compact open-weight VLMs remains challenging. We present RoboHarness-RL, an agentic reinforcement learning framework for improving VLM-based robot manipulation through tool calls. Starting from supervised fine-tuning on successful teacher demonstrations, the VLM further improves through multi-turn reinforcement learning with task-outcome rewards, without relying on vision-language-action models or world action models. To support efficient multi-turn training, we develop LiteHarness, which uses hierarchical memory to keep interaction contexts compact while preserving task performance. With Qwen3.5-9B, RL raises…</p>\n<p><a href=\"https://arxiv.org/abs/2611.32016\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2611.32016\">PDF</a> · <a href=\"https://huggingface.co/papers/2611.32016\">讨论与热度</a> · <a href=\"https://github.com/aim-uofa/RoboHarness-RL\">代码</a></p><hr>\n<h2>3. Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding</h2>\n<p><strong>强化学习</strong> · 发表 2026-11-27 · 综合分 5.58</p>\n<p>Zotero 摘要相关性：0.449（相似度分数，不是概率）。</p>\n<p>HF 点赞 31 · 讨论 1</p>\n<p>较上次观测（0.65 天前）：点赞 +31 · 讨论 +1。</p>\n<p><strong>规则标签：</strong>强化学习</p>\n<p><strong>中文概述：</strong>针对多模态代理在长跨度视觉编程任务中因依赖结果导向监督而导致反馈稀疏的问题，本文提出了Bowerbird框架。该方法结合了步骤级评估、基于反馈的策略演化和策略内化机制。通过在训练过程中引入密集奖励并利用演化出的行为手册辅助监督微调，该框架在保持推理阶段无额外辅助的情况下，显著提升了视觉编程的任务成功率，同时降低了计算成本。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>Bowerbird通过引入步骤级评估和策略演化机制，为长跨度视觉编程任务提供了更精细的反馈与训练指导。<br><small>摘要依据：In this paper, we propose Bowerbird, a framework that combines step-level evaluation, feedback-guided strategy evolution, and strategy internalization.</small></li>\n<li>与传统的基于结果的训练相比，该方法在显著提升任务得分的同时，大幅降低了计算开销。<br><small>摘要依据：Across challenging visual coding tasks, Bowerbird improves the overall score over outcome-based training by 18.8%, while reducing token usage and interaction turns by 31.8% and 32.2%, respectively.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 推理</p>\n<p><strong>原文摘要节选：</strong>Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception, coding, and verification. Existing methods typically train agents through supervised fine-tuning (SFT) on trajectories selected by final task outcomes, or reinforcement learning (RL) with trajectory-level rewards. However, even successful trajectories can contain redundant actions, regressions, or inadequate verification. Outcome-level supervision provides limited feedback on which intermediate steps to reinforce and which to correct. In this paper, we propose Bowerbird, a framework that combines step-level evaluation, feedback-guided strategy evolution, and strategy internalization. Specifically, step-level evaluation provides dense progress feedback by rewarding newly…</p>\n<p><a href=\"https://arxiv.org/abs/2611.37943\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2611.37943\">PDF</a> · <a href=\"https://huggingface.co/papers/2611.37943\">讨论与热度</a></p><hr>\n<h2>4. ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent</h2>\n<p><strong>机器人</strong> · 发表 2026-11-26 · 综合分 5.54</p>\n<p>Zotero 摘要相关性：0.445（相似度分数，不是概率）。</p>\n<p>HF 点赞 30 · 讨论 1 · 本次 HF 热榜第 32 位 · 仓库累计 Star 96（仓库可能包含多篇论文）</p>\n<p>较上次观测（0.65 天前）：点赞 +30 · 讨论 +1。</p>\n<p><strong>规则标签：</strong>世界模型 · 推理</p>\n<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>\n<p><strong>原文摘要节选：</strong>Frontier AAA games provide a challenging testbed for artificial general intelligence (AGI), requiring agents to master diverse skills, interact with dynamic environments in real time, and pursue complex objectives over extended temporal horizons. While recent game agents have demonstrated promising capabilities in small-scale games and isolated segments of AAA titles, sustained gameplay remains challenging due to highly state-dependent action semantics and the tension between real-time responsiveness and long-horizon reasoning. To address these challenges, we introduce ZETA (Zeroth Embodied Task Agent), a generalist embodied agent powered by our trained vision-language model, MOSS-ZETA-preview. ZETA adopts a dual-system architecture that decouples fast, reactive control (System 1) from…</p>\n<p><a href=\"https://arxiv.org/abs/2611.36517\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2611.36517\">PDF</a> · <a href=\"https://huggingface.co/papers/2611.36517\">讨论与热度</a> · <a href=\"https://github.com/OpenMOSS/MOSS-ZETA\">代码</a></p><hr>\n<h2>5. EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory</h2>\n<p><strong>机器人</strong> · 发表 2026-11-26 · 综合分 5.43</p>\n<p>Zotero 摘要相关性：0.409（相似度分数，不是概率）。</p>\n<p>HF 点赞 76 · 讨论 2 · 仓库累计 Star 3（仓库可能包含多篇论文）</p>\n<p>较上次观测（0.65 天前）：点赞 +76 · 讨论 +2。</p>\n<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>\n<p><strong>原文摘要节选：</strong>Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information acquisition, and subsequent decisions through a common execution interface. We introduce EmbodiedExploreGym, a configurable 3D interactive environment built on UnrealZoo for constructing and evaluating embodied tasks. The Gym provides first-person observations and a unified tool interface that handles spatial computation and path execution, so evaluation can focus on task planning. Within this environment, we construct EmbodiedExploreBench, comprising 307 validated tasks covering 12 task types in 11 indoor and outdoor scenes. Evaluation of 12 MLLMs on this benchmark…</p>\n<p><a href=\"https://arxiv.org/abs/2611.36464\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2611.36464\">PDF</a> · <a href=\"https://huggingface.co/papers/2611.36464\">讨论与热度</a> · <a href=\"https://github.com/NJU-LINK/EmbodiedExploreGym\">代码</a></p><hr>\n<h2>6. LEAP: Lean as Policy for Verifiable Robot Control</h2>\n<p><strong>机器人</strong> · 发表 2026-11-26 · 综合分 5.33</p>\n<p>Zotero 摘要相关性：0.452（相似度分数，不是概率）。</p>\n<p>HF 点赞 27 · 讨论 3 · 本次 HF 热榜第 76 位 · 仓库累计 Star 27（仓库可能包含多篇论文）</p>\n<p>较上次观测（0.65 天前）：点赞 +2 · 讨论 +0 · Star +15。</p>\n<p><strong>规则标签：</strong>视觉语言动作</p>\n<p><strong>中文概述：</strong>针对现有视觉语言动作模型生成的单一动作难以保证有效性的问题，研究提出LEAP（Lean-as-Policy）框架。该方法先通过语言模型代理定义任务的合法动作集，将其表达为符合物理定律的Lean 4动作族，再从中筛选并利用区间算术进行执行前的可验证性检查，从而实现机器人受控与安全执行。实验在RoboDojo、RoboCasa365及LIBERO-Pro上验证了其有效性。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出LEAP框架，利用Lean 4作为统一动作表示，将任务目标、物理约束与用户偏好解耦，并在机器人执行前对动作进行严格的数学验证。<br><small>摘要依据：We introduce LEAP (Lean-as-Policy), in which a language-model agent writes the feasible set of a task as a Lean 4 action family over a shared library of physical laws, separating goal, physics and embodiment constraints from user preferences.</small></li>\n<li>通过集成区间算术与Lean内核，该方法能在动作执行前精确校验机器人指令是否符合预设的物理规范。<br><small>摘要依据：An objective selects one member of the set, which is checked against the same specification before the robot moves, using exact interval arithmetic and, optionally, the Lean kernel; the check covers only what the family states.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 推理</p>\n<p><strong>原文摘要节选：</strong>A manipulation task such as picking up a mug admits many valid actions: the mug can be grasped by its handle or its rim and lifted along countless paths. Yet vision-language-action models, Code-as-Policies and human teleoperation each generate a single action whose validity is found only by running it on the robot. We argue for the opposite order: first define all valid actions, then choose one. We introduce LEAP (Lean-as-Policy), in which a language-model agent writes the feasible set of a task as a Lean 4 action family over a shared library of physical laws, separating goal, physics and embodiment constraints from user preferences. An objective selects one member of the set, which is checked against the same specification before the robot moves, using exact interval arithmetic and,…</p>\n<p><a href=\"https://arxiv.org/abs/2611.36564\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2611.36564\">PDF</a> · <a href=\"https://huggingface.co/papers/2611.36564\">讨论与热度</a> · <a href=\"https://github.com/WeichenFan/LEAP\">代码</a></p><hr>\n<h2>7. Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-11-13 · 综合分 5.12</p>\n<p>Zotero 摘要相关性：0.491（相似度分数，不是概率）。</p>\n<p>HF 点赞 173 · 讨论 4 · 本次 HF 热榜第 24 位 · 仓库累计 Star 1735（仓库可能包含多篇论文）</p>\n<p>较上次观测（0.65 天前）：点赞 +0 · 讨论 +0 · Star +16。</p>\n<p><strong>规则标签：</strong>强化学习 · 视觉语言动作 · 推理</p>\n<p><strong>中文概述：</strong>本文介绍了一种名为Gamer的通用智能体框架，旨在处理复杂交互环境下的长程任务。该框架结合了感知、记忆管理和多步推理的端到端架构，支持在2D图形界面和3D模拟世界中交互。作者通过大规模键盘和鼠标交互数据进行预训练，并利用稀疏思维指令微调和多轮强化学习方法，提升了模型的长程决策能力与运行效率。实验结果表明，Gamer在多个3D开放世界游戏和2D基准测试中展现出良好的泛化能力和操作水平。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>Gamer通过在大规模键盘与鼠标交互数据上进行预训练，有效学习了跨物理与虚拟域的环境动态。<br><small>摘要依据：We first continue pre-training on a dataset constructed from tens of thousands of hours of device-level keyboard and mouse interaction. These trajectories span simulated games and embodied environments, allowing the model to learn environmental dynamics across both physical and virtual domains.</small></li>\n<li>采用稀疏思维指令微调和多轮强化学习方法，在减少计算冗余的同时增强了长程决策的稳定性。<br><small>摘要依据：Sparse-thinking instruction tuning then substantially reduces redundant computation while preserving the reasoning needed for complex decisions. We train the policy for long-horizon interaction with a stable multi-turn reinforcement learning method that addresses finite context windows, accumulated rollout errors, and sparse rewards.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>视觉语言动作 · 推理</p>\n<p><strong>原文摘要节选：</strong>We introduce Gamer, a generalist agent framework built for long-horizon tasks in complex interactive environments. Its end-to-end architecture combines perception, memory management, and multi-step reasoning. A shared training and deployment pipeline supports interaction with both conventional 2D graphical interfaces and complex 3D simulated worlds. We first continue pre-training on a dataset constructed from tens of thousands of hours of device-level keyboard and mouse interaction. These trajectories span simulated games and embodied environments, allowing the model to learn environmental dynamics across both physical and virtual domains. Sparse-thinking instruction tuning then substantially reduces redundant computation while preserving the reasoning needed for complex decisions. We…</p>\n<p><a href=\"https://arxiv.org/abs/2611.18397\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2611.18397\">PDF</a> · <a href=\"https://huggingface.co/papers/2611.18397\">讨论与热度</a> · <a href=\"https://github.com/RainBowLuoCS/Gamer\">代码</a></p><hr>\n<h2>8. Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation</h2>\n<p><strong>机器人</strong> · 发表 2026-11-27 · 综合分 5.11</p>\n<p>Zotero 摘要相关性：0.446（相似度分数，不是概率）。</p>\n<p>HF 点赞 4 · 讨论 1</p>\n<p>较上次观测（0.65 天前）：点赞 +4 · 讨论 +1。</p>\n<p><strong>规则标签：</strong>机器人操作 · 视觉语言动作</p>\n<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>\n<p><strong>原文摘要节选：</strong>Vision-language-action (VLA) policies have greatly expanded the range of robotic manipulation behaviors learned from large-scale imitation data. However, adapting them to new long-horizon tasks remains challenging, as a single policy must identify, sequence, and execute multiple skills within a novel task composition. We introduce SPELL, a Skill-level Parameter Encoding framework for Long-horizon Learning that addresses this problem by composing task-specific adaptations directly in weight space. SPELL starts from LoRA experts trained on individual skills and learns a meta-network that, given a language instruction and visual demonstration, generates the adapters required for the skills composing a new task. During execution, SPELL dynamically activates the appropriate skill adapter as…</p>\n<p><a href=\"https://arxiv.org/abs/2611.37211\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2611.37211\">PDF</a> · <a href=\"https://huggingface.co/papers/2611.37211\">讨论与热度</a></p><hr>\n<h2>9. LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model</h2>\n<p><strong>强化学习</strong> · 发表 2026-11-27 · 综合分 5.07</p>\n<p>Zotero 摘要相关性：0.380（相似度分数，不是概率）。</p>\n<p>HF 点赞 50 · 讨论 4 · 本次 HF 热榜第 49 位 · 仓库累计 Star 27（仓库可能包含多篇论文）</p>\n<p>较上次观测（0.65 天前）：点赞 +4 · 讨论 +1 · Star +7。</p>\n<p><strong>规则标签：</strong>强化学习 · 大模型后训练</p>\n<p><strong>中文概述：</strong>针对现有视觉决策模型在语义表征、选项交互及扩展性方面的局限，作者提出了LightDecision-1。这是一系列4B和27B参数规模的开放词汇多模态决策模型，通过独立的选项编码分支和排列等变注意力机制，实现了单次前向传递下对多项自然语言选项的概率分布预测。实验表明，该模型在GameWorld和EmbodiedBench-Habitat等基准测试中优于现有最优基准，并具备低延迟、高校准度及良好的动作集合扩展能力。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>该模型通过排列等变注意力机制对选项进行联合比较，确保在选项顺序改变时，每个选项的概率分配保持不变。<br><small>摘要依据：A permutation-equivariant attention head compares options jointly so that reordering the options preserves the probability assigned to each one.</small></li>\n<li>在训练过程中采用并行采样多选项的强化学习方法，提升了决策的校准度和训练效率。<br><small>摘要依据：Then, we apply reinforcement learning for calibrated decisions with unbiased gradient estimates, sampling multiple options in parallel to improve calibration and training efficiency.</small></li>\n<li>实验结果显示，27B模型在GameWorld和EmbodiedBench-Habitat任务上表现优于现有基准，并具有显著的推理速度优势。<br><small>摘要依据：Notably, the 27B model achieves 41.33% progress on GameWorld and 48.67% success on EmbodiedBench-Habitat, exceeding the strongest baselines by 5.3 and 1.3 points.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>视觉语言动作 · 强化学习</p>\n<p><strong>原文摘要节选：</strong>A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets. Thus, we introduce LightDecision-1, a family of 4B and 27B open-vocabulary multimodal System-1 decision models that produce a probability distribution over a variable set of natural-language options in a single forward pass. These options can describe actions or answers. Specifically, the backbone encodes each option in a separate branch that shares the same multimodal state and query. A permutation-equivariant attention head compares options jointly…</p>\n<p><a href=\"https://arxiv.org/abs/2611.37375\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2611.37375\">PDF</a> · <a href=\"https://huggingface.co/papers/2611.37375\">讨论与热度</a> · <a href=\"https://github.com/LightDecision/lightdecision-1\">代码</a></p><hr>\n<h2>10. EnRealWorld: 4D World Creation as Agentic Engineering</h2>\n<p><strong>通用 AI</strong> · 发表 2026-11-26 · 综合分 5.01</p>\n<p>Zotero 摘要相关性：0.396（相似度分数，不是概率）。</p>\n<p>HF 点赞 9 · 讨论 1 · 本次 HF 热榜第 69 位 · 仓库累计 Star 13（仓库可能包含多篇论文）</p>\n<p>较上次观测（0.65 天前）：点赞 +9 · 讨论 +1。</p>\n<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>\n<p><strong>原文摘要节选：</strong>Interactive 4D worlds provide controllable environments for Physical AI, but visual realism and successful demonstration replay do not ensure reliable behavior under sustained interaction or external intervention. Creating executable worlds from heterogeneous inputs requires clarifying requirements, coordinating geometry and dynamics, and obtaining diagnostic feedback. We introduce EnRealWorld, which formalizes 4D world creation as agentic engineering. It is a sequential decision process that couples specification refinement, world construction, proactive investigation, and cross-task experience accumulation. The Manager maintains a testable, implementation-independent specification, and the Engineer builds and revises candidate worlds. The Researcher independently selects observations…</p>\n<p><a href=\"https://arxiv.org/abs/2611.36327\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2611.36327\">PDF</a> · <a href=\"https://huggingface.co/papers/2611.36327\">讨论与热度</a> · <a href=\"https://github.com/ZihanGuo1024/EnRealWorld\">代码</a></p><hr>"
+}

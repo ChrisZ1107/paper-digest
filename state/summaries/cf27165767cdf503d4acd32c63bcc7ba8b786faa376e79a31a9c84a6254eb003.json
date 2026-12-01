@@ -1,0 +1,17 @@
+{
+  "overview": "针对多模态代理在长跨度视觉编程任务中因依赖结果导向监督而导致反馈稀疏的问题，本文提出了Bowerbird框架。该方法结合了步骤级评估、基于反馈的策略演化和策略内化机制。通过在训练过程中引入密集奖励并利用演化出的行为手册辅助监督微调，该框架在保持推理阶段无额外辅助的情况下，显著提升了视觉编程的任务成功率，同时降低了计算成本。",
+  "highlights": [
+    {
+      "text": "Bowerbird通过引入步骤级评估和策略演化机制，为长跨度视觉编程任务提供了更精细的反馈与训练指导。",
+      "evidence": "In this paper, we propose Bowerbird, a framework that combines step-level evaluation, feedback-guided strategy evolution, and strategy internalization."
+    },
+    {
+      "text": "与传统的基于结果的训练相比，该方法在显著提升任务得分的同时，大幅降低了计算开销。",
+      "evidence": "Across challenging visual coding tasks, Bowerbird improves the overall score over outcome-based training by 18.8%, while reducing token usage and interaction turns by 31.8% and 32.2%, respectively."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "推理"
+  ]
+}
