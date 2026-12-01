@@ -1,0 +1,78 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>2026-12-01 每日新论文 5</title><body><h1>2026-12-01 每日新论文 5</h1>
+<p>机器人 · 强化学习 · 通用 AI</p>
+<p>生成时间：2026-12-01 09:31 CST。从 1175 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>
+<p>本栏优先收录最近发布且未出现在近期日报的 arXiv 论文，不按热度排序；相关性分用于结合你的 Zotero 收藏偏好。</p>
+<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>
+<p>本次合格候选不足 10 篇，实际收录 5 篇。</p>
+<h2>1. PDM: Improved Adversarial Imitation Learning for Legged Robots via Parallel-Policy Distribution Matching</h2>
+<p><strong>机器人 / 强化学习</strong> · 公告 2026-11-30 · 综合分 3.42</p>
+<p>Zotero 摘要相关性：0.527（相似度分数，不是概率）。</p>
+<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>强化学习 · 足式运动 · 模仿学习</p>
+<p><strong>中文概述：</strong>针对对抗性模仿学习中判别器易饱和导致奖励信息缺失的问题，本文提出并行策略分布匹配（PDM）框架。该方法通过引入独立的轨迹跟踪和下游任务策略，在训练中实现协同优化。跟踪策略生成物理可行轨迹，双策略的随机采样有效缓解了判别器饱和，提升了任务执行的效果。模拟与真实机器人实验验证了该方法在轨迹跟踪精度、运动风格保持及复杂环境应对方面的能力。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>提出并行策略分布匹配（PDM）框架，利用独立的跟踪和下游策略并行训练，并通过占用测度匹配减轻判别器过早饱和现象。<br><small>摘要依据：Stochastic rollouts from both policies provide samples for discriminator training. We couple the policies through occupancy-measure matching and derive discriminator-based matching rewards for both.</small></li>
+<li>仿真实验表明，该方法生成的轨迹提升了下游跟踪精度，并有效缓解了对抗性学习中的早期饱和问题。<br><small>摘要依据：Simulation experiments show that the generated trajectories improve downstream tracking accuracy and that stochastic training samples help mitigate early discriminator saturation.</small></li>
+<li>真实机器人实验证明了该策略在保持运动风格的同时，具备抗干扰、障碍物穿越以及指令动作执行能力。<br><small>摘要依据：In real-world experiments, the downstream policy preserved the desired motion style during locomotion, recovered from disturbances, climbed obstacles of varying heights, and executed a flip on command.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>足式运动 · 模仿学习 · Sim-to-Real</p>
+<p><strong>原文摘要节选：</strong>Adversarial imitation learning enables agents to acquire skills from expert demonstrations, but early discriminator saturation can leave policies with uninformative rewards. We introduce Parallel-Policy Distribution Matching (PDM), a multi-task reinforcement learning framework with separate tracking and downstream policies. Both policies are trained concurrently from scratch with distinct tracking and task objectives. The tracking policy follows reference motions and generates physically feasible trajectories online. Stochastic rollouts from both policies provide samples for discriminator training. We couple the policies through occupancy-measure matching and derive discriminator-based matching rewards for both. Simulation experiments show that the generated trajectories improve…</p>
+<p><a href="https://arxiv.org/abs/2611.37622">论文原文</a> · <a href="https://arxiv.org/pdf/2611.37622">PDF</a></p><hr>
+<h2>2. Seeing Through the Feet: Vision-Supervised Proprioceptive Terrain Physics Under Occlusion</h2>
+<p><strong>机器人</strong> · 公告 2026-11-30 · 综合分 3.40</p>
+<p>Zotero 摘要相关性：0.522（相似度分数，不是概率）。</p>
+<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>四足机器人 · 导航</p>
+<p><strong>中文概述：</strong>针对外感知传感器难以识别遮挡地形的问题，本文提出VisPro-Phys框架，利用视觉语言模型生成的伪标签引导本体感觉数据的学习。该方法通过训练神经网络预测地形的摩擦力、刚度和几何粗糙度等级，辅助四足机器人进行户外导航。实验表明，该方法能有效识别高风险地形并降低运动过程中的振动和能耗。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>提出一种利用视觉语言模型生成伪标签的方法，在无需大规模实地测量的情况下实现对地形物理属性范围的分类预测。<br><small>摘要依据：Rather than estimating precise physical property values, which would require costly ground-truth measurements across large-scale outdoor environments, we employ a vision-language model (VLM) to generate pseudo-ground-truth labels for physical property ranges.</small></li>
+<li>在Ghost Robotics Vision 60四足机器人上的实验证明，该方法能识别外感知传感器失效区域并优化运动表现。<br><small>摘要依据：Real-world experiments on a Ghost Robotics Vision 60 quadruped demonstrate an application of the proposed method in avoiding high-risk terrain that exteroceptive sensors fail to identify.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>四足机器人 · 足式运动 · 导航</p>
+<p><strong>原文摘要节选：</strong>We present VisPro-Phys, a vision-supervised learning-based framework for estimating terrain physical properties from proprioceptive data to support outdoor navigation. This is motivated by the limitations of exteroceptive sensors to identify occluded terrain. We consider three terrain properties: static friction, stiffness, and geometric roughness. Rather than estimating precise physical property values, which would require costly ground-truth measurements across large-scale outdoor environments, we employ a vision-language model (VLM) to generate pseudo-ground-truth labels for physical property ranges. Given noisy VLM outputs, we formulate the problem as classification of properties into ranges with resolutions feasible for navigation decisions. To support this approach, we collect a…</p>
+<p><a href="https://arxiv.org/abs/2611.36777">论文原文</a> · <a href="https://arxiv.org/pdf/2611.36777">PDF</a></p><hr>
+<h2>3. Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots</h2>
+<p><strong>机器人</strong> · 公告 2026-11-30 · 综合分 3.38</p>
+<p>Zotero 摘要相关性：0.520（相似度分数，不是概率）。</p>
+<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>四足机器人 · 人形机器人 · 足式运动 · 导航 · 视觉语言动作 · 推理</p>
+<p><strong>中文概述：</strong>针对人形机器人导航系统传统上与操纵解耦的问题，本文提出了HumiAct框架。该方法将高层推理规划器、视觉语言动作策略与全身控制器集成，实现导航、运动和物理交互的协调。通过引入潜空间动作指导，提升了模型在不同场景下的鲁棒性，并在仿真与真实机器人实验中验证了其相比解耦方案的性能优势。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>HumiAct提出了一种将高层推理规划与共享视觉语言动作策略及全身控制器相结合的统一框架，以协调机器人的规划、运动和操作。<br><small>摘要依据：In this work, we revisit whole-body humanoid navigation and present HumiAct, a unified framework that couples a high-level reasoning planner with a shared vision-language-action policy and whole-body controller for coordinated planning, locomotion, and manipulation.</small></li>
+<li>通过引入潜空间动作指导，该框架有效地降低了模型对场景视觉特征的过度依赖，从而提升了导航性能并减少了对外观变化的敏感度。<br><small>摘要依据：We introduce latent action guidance to distill action-conditioned motion priors from cross-embodiment navigation and manipulation trajectories into the shared policy, reducing appearance sensitivity without inference overhead.</small></li>
+<li>在导航与物理交互任务的测试中，HumiAct的统一策略表现优于微调后的基准模型和专门训练的专家模型。<br><small>摘要依据：Built on GR00T, HumiAct&#x27;s single shared policy outperforms fine-tuned baselines and separately trained specialists on direct navigation, planner-guided navigation, manipulation, and tasks that combine navigation with physical interaction.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>人形机器人 · 机器人操作 · 导航 · 视觉语言动作</p>
+<p><strong>原文摘要节选：</strong>Humanoid robots hold promise for general-purpose embodied intelligence, yet their navigation systems largely inherit decoupled paradigms from wheeled and quadrupedal platforms. While such modular designs enable scalable optimization, they underexploit a key advantage of humanoids: the tight coupling of perception, locomotion, and physical interaction. Realizing this potential requires rethinking the conventional separation between navigation and manipulation. In this work, we revisit whole-body humanoid navigation and present HumiAct, a unified framework that couples a high-level reasoning planner with a shared vision-language-action policy and whole-body controller for coordinated planning, locomotion, and manipulation. We establish a training and evaluation ecosystem spanning…</p>
+<p><a href="https://arxiv.org/abs/2611.37799">论文原文</a> · <a href="https://arxiv.org/pdf/2611.37799">PDF</a></p><hr>
+<h2>4. RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation</h2>
+<p><strong>机器人</strong> · 公告 2026-11-30 · 综合分 3.33</p>
+<p>Zotero 摘要相关性：0.513（相似度分数，不是概率）。</p>
+<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>Sim-to-Real</p>
+<p><strong>中文概述：</strong>针对真实机器人数据采集昂贵及Sim-to-Real迁移中物理和视觉差异的问题，RoboExpand提出了一种代理式Real2Sim2Real数据引擎。该方法通过重构代理修正场景物理与几何属性，利用轨迹泛化代理适应新布局，并结合多视图视频生成模型扩增视觉条件。实验表明，该方法显著提升了策略训练的成功率，实现了接近真实演示的学习效果。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>RoboExpand利用重构和泛化代理将单条真实演示扩展为多样的动作轨迹和视觉观测，有效缓解了Sim-to-Real迁移中的几何与动态差异。<br><small>摘要依据：We introduce RoboExpand, an agentic Real2Sim2Real data engine that expands a single real-robot demonstration into diverse action trajectories and visual observations for policy learning.</small></li>
+<li>在三个机器人平台上的四项任务中，基于该引擎生成的训练数据使策略成功率达到72.5%，相比原始模拟渲染方案有显著提升。<br><small>摘要依据：Across four tasks on three real robot platforms, with 80 demonstrations per task, policies trained on RoboExpand-generated data achieved an average success rate of 72.5%, up from 40.0% with raw simulator renderings and close to the 75.0% achieved with real demonstrations.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>Sim-to-Real · 机器人操作</p>
+<p><strong>原文摘要节选：</strong>Collecting real-robot demonstrations across varied layouts and visual conditions is costly. Simulation can broaden this coverage, but discrepancies in geometry, contact dynamics, and appearance often hinder sim-to-real policy transfer.We introduce RoboExpand, an agentic Real2Sim2Real data engine that expands a single real-robot demonstration into diverse action trajectories and visual observations for policy learning. A reconstruction agent first replays the recorded actions and uses discrepancies in contact and object motion to refine the scene&#x27;s geometry and physics. A trajectory generalization agent then adapts the demonstrated motion to new object layouts by planning paths that account for the new object positions. For each successful trajectory, the engine&#x27;s learned multi-view…</p>
+<p><a href="https://arxiv.org/abs/2611.36418">论文原文</a> · <a href="https://arxiv.org/pdf/2611.36418">PDF</a></p><hr>
+<h2>5. Looped-WAM: Efficient Robotic Manipulation via Looped World Action Modeling</h2>
+<p><strong>机器人</strong> · 公告 2026-11-30 · 综合分 3.30</p>
+<p>Zotero 摘要相关性：0.507（相似度分数，不是概率）。</p>
+<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>机器人操作</p>
+<p><strong>中文概述：</strong>针对世界动作模型（WAM）计算与内存需求高的问题，本文提出了Looped-WAM。该模型基于循环Transformer架构，通过在迭代中共享块参数，在保持操作性能的同时实现了参数高效性。作者引入了自适应计算机制，允许在推理过程中根据任务需求调整循环深度，从而在减少机器人执行步数的同时维持成功率，实验验证了其在模拟与真实环境下的效率与性能平衡。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>Looped-WAM采用循环Transformer架构共享参数，实现了较小参数量与内存占用下的高性能表现。<br><small>摘要依据：Looped-WAM matches the performance of larger models with fewer parameters and a smaller memory footprint, while allowing test-time computation to be adjusted through recurrent depth.</small></li>
+<li>通过引入自适应计算机制，该模型能够动态调整循环深度，在降低计算开销的同时减少了机器人完成任务所需的执行步数。<br><small>摘要依据：We introduce an adaptive computation mechanism that varies recurrent depth during inference to further reduce execution steps while maintaining task success rates.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · 世界模型</p>
+<p><strong>原文摘要节选：</strong>World Action Models (WAMs) have attracted increasing attention for their ability to jointly model robot actions and their visual consequences. However, their substantial computational and memory demands hinder efficient deployment. Existing acceleration strategies primarily focus on step distillation, feature reuse, and token pruning, with less attention to the parameter efficiency of the underlying architecture. In this paper, we propose Looped-WAM, a parameter-efficient WAM built on a looped Transformer architecture that shares block parameters across recurrent iterations. Looped-WAM matches the performance of larger models with fewer parameters and a smaller memory footprint, while allowing test-time computation to be adjusted through recurrent depth. We further observe that recurrent…</p>
+<p><a href="https://arxiv.org/abs/2611.36219">论文原文</a> · <a href="https://arxiv.org/pdf/2611.36219">PDF</a></p><hr></body></html>

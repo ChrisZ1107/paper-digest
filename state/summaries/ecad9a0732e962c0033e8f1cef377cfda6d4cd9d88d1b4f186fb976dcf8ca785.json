@@ -1,0 +1,18 @@
+{
+  "overview": "针对外感知传感器难以识别遮挡地形的问题，本文提出VisPro-Phys框架，利用视觉语言模型生成的伪标签引导本体感觉数据的学习。该方法通过训练神经网络预测地形的摩擦力、刚度和几何粗糙度等级，辅助四足机器人进行户外导航。实验表明，该方法能有效识别高风险地形并降低运动过程中的振动和能耗。",
+  "highlights": [
+    {
+      "text": "提出一种利用视觉语言模型生成伪标签的方法，在无需大规模实地测量的情况下实现对地形物理属性范围的分类预测。",
+      "evidence": "Rather than estimating precise physical property values, which would require costly ground-truth measurements across large-scale outdoor environments, we employ a vision-language model (VLM) to generate pseudo-ground-truth labels for physical property ranges."
+    },
+    {
+      "text": "在Ghost Robotics Vision 60四足机器人上的实验证明，该方法能识别外感知传感器失效区域并优化运动表现。",
+      "evidence": "Real-world experiments on a Ghost Robotics Vision 60 quadruped demonstrate an application of the proposed method in avoiding high-risk terrain that exteroceptive sensors fail to identify."
+    }
+  ],
+  "tags": [
+    "四足机器人",
+    "足式运动",
+    "导航"
+  ]
+}

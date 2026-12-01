@@ -1,0 +1,17 @@
+{
+  "overview": "针对人形机器人全身控制中高质量示范数据稀缺及平衡稳定性难题，本文提出了ALV框架。该方法遵循从动作到语言再到视觉的循序渐进路径，首先通过验证动作构建执行基础，随后训练语言条件流策略生成全身运动，最后结合视觉条件进行微调。实验表明，该方法增强了运动执行的鲁棒性，提升了指令切换效率，并为后续视觉语言动作模型训练提供了有效的运动先验。",
+  "highlights": [
+    {
+      "text": "ALV采用从动作、语言到视觉的渐进式框架，通过先构建可靠的运动基础，有效提升了人形机器人的全身智能水平。",
+      "evidence": "We present ALV, a progressive framework that learns Action, Language, and Vision in this order."
+    },
+    {
+      "text": "所提方法不仅增强了运动执行的鲁棒性，还改善了交互式控制中在线切换指令的表现。",
+      "evidence": "Experiments show that ALV generates realistic motions with strong execution robustness across trackers, perturbations, and long horizons, while significantly improving online instruction switching."
+    }
+  ],
+  "tags": [
+    "人形机器人",
+    "视觉语言动作"
+  ]
+}

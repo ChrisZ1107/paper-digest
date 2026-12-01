@@ -1,0 +1,17 @@
+{
+  "overview": "针对现有视觉语言动作模型生成的单一动作难以保证有效性的问题，研究提出LEAP（Lean-as-Policy）框架。该方法先通过语言模型代理定义任务的合法动作集，将其表达为符合物理定律的Lean 4动作族，再从中筛选并利用区间算术进行执行前的可验证性检查，从而实现机器人受控与安全执行。实验在RoboDojo、RoboCasa365及LIBERO-Pro上验证了其有效性。",
+  "highlights": [
+    {
+      "text": "提出LEAP框架，利用Lean 4作为统一动作表示，将任务目标、物理约束与用户偏好解耦，并在机器人执行前对动作进行严格的数学验证。",
+      "evidence": "We introduce LEAP (Lean-as-Policy), in which a language-model agent writes the feasible set of a task as a Lean 4 action family over a shared library of physical laws, separating goal, physics and embodiment constraints from user preferences."
+    },
+    {
+      "text": "通过集成区间算术与Lean内核，该方法能在动作执行前精确校验机器人指令是否符合预设的物理规范。",
+      "evidence": "An objective selects one member of the set, which is checked against the same specification before the robot moves, using exact interval arithmetic and, optionally, the Lean kernel; the check covers only what the family states."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "推理"
+  ]
+}

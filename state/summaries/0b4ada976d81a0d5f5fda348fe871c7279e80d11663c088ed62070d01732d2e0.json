@@ -1,0 +1,22 @@
+{
+  "overview": "针对对抗性模仿学习中判别器易饱和导致奖励信息缺失的问题，本文提出并行策略分布匹配（PDM）框架。该方法通过引入独立的轨迹跟踪和下游任务策略，在训练中实现协同优化。跟踪策略生成物理可行轨迹，双策略的随机采样有效缓解了判别器饱和，提升了任务执行的效果。模拟与真实机器人实验验证了该方法在轨迹跟踪精度、运动风格保持及复杂环境应对方面的能力。",
+  "highlights": [
+    {
+      "text": "提出并行策略分布匹配（PDM）框架，利用独立的跟踪和下游策略并行训练，并通过占用测度匹配减轻判别器过早饱和现象。",
+      "evidence": "Stochastic rollouts from both policies provide samples for discriminator training. We couple the policies through occupancy-measure matching and derive discriminator-based matching rewards for both."
+    },
+    {
+      "text": "仿真实验表明，该方法生成的轨迹提升了下游跟踪精度，并有效缓解了对抗性学习中的早期饱和问题。",
+      "evidence": "Simulation experiments show that the generated trajectories improve downstream tracking accuracy and that stochastic training samples help mitigate early discriminator saturation."
+    },
+    {
+      "text": "真实机器人实验证明了该策略在保持运动风格的同时，具备抗干扰、障碍物穿越以及指令动作执行能力。",
+      "evidence": "In real-world experiments, the downstream policy preserved the desired motion style during locomotion, recovered from disturbances, climbed obstacles of varying heights, and executed a flip on command."
+    }
+  ],
+  "tags": [
+    "足式运动",
+    "模仿学习",
+    "Sim-to-Real"
+  ]
+}

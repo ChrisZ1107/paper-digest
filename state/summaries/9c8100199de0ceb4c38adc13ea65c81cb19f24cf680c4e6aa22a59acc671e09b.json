@@ -1,0 +1,23 @@
+{
+  "overview": "针对人形机器人导航系统传统上与操纵解耦的问题，本文提出了HumiAct框架。该方法将高层推理规划器、视觉语言动作策略与全身控制器集成，实现导航、运动和物理交互的协调。通过引入潜空间动作指导，提升了模型在不同场景下的鲁棒性，并在仿真与真实机器人实验中验证了其相比解耦方案的性能优势。",
+  "highlights": [
+    {
+      "text": "HumiAct提出了一种将高层推理规划与共享视觉语言动作策略及全身控制器相结合的统一框架，以协调机器人的规划、运动和操作。",
+      "evidence": "In this work, we revisit whole-body humanoid navigation and present HumiAct, a unified framework that couples a high-level reasoning planner with a shared vision-language-action policy and whole-body controller for coordinated planning, locomotion, and manipulation."
+    },
+    {
+      "text": "通过引入潜空间动作指导，该框架有效地降低了模型对场景视觉特征的过度依赖，从而提升了导航性能并减少了对外观变化的敏感度。",
+      "evidence": "We introduce latent action guidance to distill action-conditioned motion priors from cross-embodiment navigation and manipulation trajectories into the shared policy, reducing appearance sensitivity without inference overhead."
+    },
+    {
+      "text": "在导航与物理交互任务的测试中，HumiAct的统一策略表现优于微调后的基准模型和专门训练的专家模型。",
+      "evidence": "Built on GR00T, HumiAct's single shared policy outperforms fine-tuned baselines and separately trained specialists on direct navigation, planner-guided navigation, manipulation, and tasks that combine navigation with physical interaction."
+    }
+  ],
+  "tags": [
+    "人形机器人",
+    "机器人操作",
+    "导航",
+    "视觉语言动作"
+  ]
+}

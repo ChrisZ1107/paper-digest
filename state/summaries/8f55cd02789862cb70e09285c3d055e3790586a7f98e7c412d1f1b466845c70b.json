@@ -1,0 +1,21 @@
+{
+  "overview": "本文提出了RoboHarness-RL，这是一个旨在提升视觉语言模型（VLM）在机器人操作任务中表现的智能体强化学习框架。该方法首先通过监督微调进行初始化，随后通过任务结果奖励进行多轮强化学习，并引入了LiteHarness机制以实现高效的交互上下文管理。实验表明，该方法显著提升了模型在多个仿真数据集上的任务成功率，并减少了不必要的重复操作与执行时间。",
+  "highlights": [
+    {
+      "text": "提出RoboHarness-RL框架，通过多轮强化学习优化基于工具调用的VLM机器人操作，无需依赖视觉语言动作模型或世界动作模型。",
+      "evidence": "We present RoboHarness-RL, an agentic reinforcement learning framework for improving VLM-based robot manipulation through tool calls. Starting from supervised fine-tuning on successful teacher demonstrations, the VLM further improves through multi-turn reinforcement learning with task-outcome rewards, without relying on vision-language-action models or world action models."
+    },
+    {
+      "text": "开发LiteHarness机制，利用分层记忆在保持任务性能的同时压缩交互上下文，从而支持高效的多轮训练。",
+      "evidence": "To support efficient multi-turn training, we develop LiteHarness, which uses hierarchical memory to keep interaction contexts compact while preserving task performance."
+    },
+    {
+      "text": "实验结果显示，该方法在RoboTwin 2.0和LIBERO-Pro数据集上显著提高了任务成功率，并改善了执行效率与纠错能力。",
+      "evidence": "With Qwen3.5-9B, RL raises success from 31.2% to 44.0% on RoboTwin 2.0 and from 57.8% to 73.3% on LIBERO-Pro; these gains extend to randomized RoboTwin scenes unseen during training (26.4% to 38.0%)."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "强化学习"
+  ]
+}

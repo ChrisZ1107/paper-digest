@@ -1,0 +1,17 @@
+{
+  "overview": "EponaX旨在解决自动驾驶中世界-动作模型（world-action models）的实时部署难题，通过重新设计驾驶证据的表示与转换方式，在有限的车载计算预算内实现多相机背景处理和长程动力学建模。该方法通过联合建模视觉特征与结构化导航，并引入TrajLoop机制更新轨迹假设，实现了高效的动作生成。作者声称该模型在多项基准测试中表现优异，并在实车部署中展现了长距离运行的稳定性。",
+  "highlights": [
+    {
+      "text": "EponaX通过压缩校准的环视观测并联合建模视觉特征与结构化导航，在维持长程场景动态感知的同时实现了高效的轨迹生成。",
+      "evidence": "Our approach preserves fine-grained visual evidence, compresses calibrated surround observations into a compact multi-view representation, and jointly models these visual features with semantically aligned structured navigation."
+    },
+    {
+      "text": "TrajLoop机制能够随着轨迹假设的演变实时更新局部条件，支持模型在车载计算限制下以10 Hz的频率运行。",
+      "evidence": "For action generation, EponaX couples a compact trajectory latent with the complete backbone hierarchy, while TrajLoop updates block-local conditions as the trajectory hypothesis evolves."
+    }
+  ],
+  "tags": [
+    "世界模型",
+    "推理"
+  ]
+}

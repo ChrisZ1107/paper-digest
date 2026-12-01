@@ -1,0 +1,140 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>2026-12-01 热门论文 Top 10｜机器人·强化学习·AI</title><body><h1>2026-12-01 热门论文 Top 10</h1>
+<p>机器人 · 强化学习 · 通用 AI</p>
+<p>生成时间：2026-12-01 09:31 CST。从 1175 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>
+<p>候选来源：<a href="https://huggingface.co/papers">Hugging Face Papers</a> 和启用个性化时的 arXiv 新论文。热度分结合热榜位置、点赞、讨论、时间衰减及已观测到的增长；不代表学术质量，也不覆盖全部 arXiv 论文。</p>
+<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>
+<h2>1. Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent</h2>
+<p><strong>机器人 / 强化学习</strong> · 发表 2026-11-13 · 综合分 5.34</p>
+<p>Zotero 摘要相关性：0.491（相似度分数，不是概率）。</p>
+<p>HF 点赞 173 · 讨论 4 · 本次 HF 热榜第 24 位 · 仓库累计 Star 1719（仓库可能包含多篇论文）</p>
+<p>较上次观测（1.02 天前）：点赞 +2 · 讨论 +0 · Star +29。</p>
+<p><strong>规则标签：</strong>强化学习 · 视觉语言动作 · 推理</p>
+<p><strong>中文概述：</strong>本文介绍了一种名为Gamer的通用智能体框架，旨在处理复杂交互环境下的长程任务。该框架结合了感知、记忆管理和多步推理的端到端架构，支持在2D图形界面和3D模拟世界中交互。作者通过大规模键盘和鼠标交互数据进行预训练，并利用稀疏思维指令微调和多轮强化学习方法，提升了模型的长程决策能力与运行效率。实验结果表明，Gamer在多个3D开放世界游戏和2D基准测试中展现出良好的泛化能力和操作水平。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>Gamer通过在大规模键盘与鼠标交互数据上进行预训练，有效学习了跨物理与虚拟域的环境动态。<br><small>摘要依据：We first continue pre-training on a dataset constructed from tens of thousands of hours of device-level keyboard and mouse interaction. These trajectories span simulated games and embodied environments, allowing the model to learn environmental dynamics across both physical and virtual domains.</small></li>
+<li>采用稀疏思维指令微调和多轮强化学习方法，在减少计算冗余的同时增强了长程决策的稳定性。<br><small>摘要依据：Sparse-thinking instruction tuning then substantially reduces redundant computation while preserving the reasoning needed for complex decisions. We train the policy for long-horizon interaction with a stable multi-turn reinforcement learning method that addresses finite context windows, accumulated rollout errors, and sparse rewards.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>视觉语言动作 · 推理</p>
+<p><strong>原文摘要节选：</strong>We introduce Gamer, a generalist agent framework built for long-horizon tasks in complex interactive environments. Its end-to-end architecture combines perception, memory management, and multi-step reasoning. A shared training and deployment pipeline supports interaction with both conventional 2D graphical interfaces and complex 3D simulated worlds. We first continue pre-training on a dataset constructed from tens of thousands of hours of device-level keyboard and mouse interaction. These trajectories span simulated games and embodied environments, allowing the model to learn environmental dynamics across both physical and virtual domains. Sparse-thinking instruction tuning then substantially reduces redundant computation while preserving the reasoning needed for complex decisions. We…</p>
+<p><a href="https://arxiv.org/abs/2611.18397">论文原文</a> · <a href="https://arxiv.org/pdf/2611.18397">PDF</a> · <a href="https://huggingface.co/papers/2611.18397">讨论与热度</a> · <a href="https://github.com/RainBowLuoCS/Gamer">代码</a></p><hr>
+<h2>2. Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation</h2>
+<p><strong>机器人</strong> · 发表 2026-11-23 · 综合分 5.11</p>
+<p>Zotero 摘要相关性：0.512（相似度分数，不是概率）。</p>
+<p>HF 点赞 11 · 讨论 0 · 本次 HF 热榜第 67 位 · 仓库累计 Star 127（仓库可能包含多篇论文）</p>
+<p>较上次观测（1.02 天前）：点赞 +0 · 讨论 +0 · Star +32。</p>
+<p><strong>规则标签：</strong>Sim-to-Real</p>
+<p><strong>中文概述：</strong>针对机器人操作学习中真实世界数据采集成本高的问题，作者提出了Real2Worlds2Real框架。该框架结合了可扩展的仿真环境构建与策略开发，利用代理通过视觉观测和任务描述构建数字孪生及多样的物理场景。代理基于反馈迭代优化构建决策并指导策略训练，最终将验证的流程提炼为可重用技能。实验表明该方法提升了环境保真度，有效支持了策略的真实世界迁移，并增强了长程任务表现。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>该框架利用代理技术自动构建高保真数字孪生环境，并根据反馈迭代改进几何与物理特性，从而支持策略的有效学习。<br><small>摘要依据：The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback to refine geometry and physical behavior.</small></li>
+<li>通过引入技能重用机制，该框架能够有效提升环境构建效率并提高长程任务的执行成功率。<br><small>摘要依据：Skill reuse further improves world-building efficiency and long-horizon task success.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real</p>
+<p><strong>原文摘要节选：</strong>Scaling robot manipulation learning remains challenging due to the high cost of collecting real-world interaction data. Real-to-Sim-to-Real (Real2Sim2Real) offers a promising route by enabling policy learning in simulation grounded in real-world observations, yet scaling this paradigm across diverse tasks and physical interactions remains difficult. We introduce Real2Worlds2Real, a self-improving agentic framework that integrates scalable simulation-world construction with policy development. Given limited visual observations and task descriptions, its tool-orchestration harness constructs faithful digital twins and expands them into diverse, physically executable digital cousins. The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback…</p>
+<p><a href="https://arxiv.org/abs/2611.31098">论文原文</a> · <a href="https://arxiv.org/pdf/2611.31098">PDF</a> · <a href="https://huggingface.co/papers/2611.31098">讨论与热度</a> · <a href="https://github.com/real2worlds2real/real2worlds2real">代码</a></p><hr>
+<h2>3. RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation</h2>
+<p><strong>机器人 / 强化学习</strong> · 发表 2026-11-24 · 综合分 5.09</p>
+<p>Zotero 摘要相关性：0.534（相似度分数，不是概率）。</p>
+<p>HF 点赞 12 · 讨论 2 · 本次 HF 热榜第 72 位 · 仓库累计 Star 15（仓库可能包含多篇论文）</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>强化学习 · 视觉语言动作</p>
+<p><strong>中文概述：</strong>本文提出了RoboHarness-RL，这是一个旨在提升视觉语言模型（VLM）在机器人操作任务中表现的智能体强化学习框架。该方法首先通过监督微调进行初始化，随后通过任务结果奖励进行多轮强化学习，并引入了LiteHarness机制以实现高效的交互上下文管理。实验表明，该方法显著提升了模型在多个仿真数据集上的任务成功率，并减少了不必要的重复操作与执行时间。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>提出RoboHarness-RL框架，通过多轮强化学习优化基于工具调用的VLM机器人操作，无需依赖视觉语言动作模型或世界动作模型。<br><small>摘要依据：We present RoboHarness-RL, an agentic reinforcement learning framework for improving VLM-based robot manipulation through tool calls. Starting from supervised fine-tuning on successful teacher demonstrations, the VLM further improves through multi-turn reinforcement learning with task-outcome rewards, without relying on vision-language-action models or world action models.</small></li>
+<li>开发LiteHarness机制，利用分层记忆在保持任务性能的同时压缩交互上下文，从而支持高效的多轮训练。<br><small>摘要依据：To support efficient multi-turn training, we develop LiteHarness, which uses hierarchical memory to keep interaction contexts compact while preserving task performance.</small></li>
+<li>实验结果显示，该方法在RoboTwin 2.0和LIBERO-Pro数据集上显著提高了任务成功率，并改善了执行效率与纠错能力。<br><small>摘要依据：With Qwen3.5-9B, RL raises success from 31.2% to 44.0% on RoboTwin 2.0 and from 57.8% to 73.3% on LIBERO-Pro; these gains extend to randomized RoboTwin scenes unseen during training (26.4% to 38.0%).</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · 强化学习</p>
+<p><strong>原文摘要节选：</strong>Agentic harnesses enable frontier vision-language models (VLMs) to manipulate robots through perception, planning, and control tools, yet achieving comparable performance with compact open-weight VLMs remains challenging. We present RoboHarness-RL, an agentic reinforcement learning framework for improving VLM-based robot manipulation through tool calls. Starting from supervised fine-tuning on successful teacher demonstrations, the VLM further improves through multi-turn reinforcement learning with task-outcome rewards, without relying on vision-language-action models or world action models. To support efficient multi-turn training, we develop LiteHarness, which uses hierarchical memory to keep interaction contexts compact while preserving task performance. With Qwen3.5-9B, RL raises…</p>
+<p><a href="https://arxiv.org/abs/2611.32016">论文原文</a> · <a href="https://arxiv.org/pdf/2611.32016">PDF</a> · <a href="https://huggingface.co/papers/2611.32016">讨论与热度</a> · <a href="https://github.com/aim-uofa/RoboHarness-RL">代码</a></p><hr>
+<h2>4. Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness</h2>
+<p><strong>机器人</strong> · 发表 2026-11-23 · 综合分 5.05</p>
+<p>Zotero 摘要相关性：0.461（相似度分数，不是概率）。</p>
+<p>HF 点赞 108 · 讨论 2 · 本次 HF 热榜第 76 位 · 仓库累计 Star 80（仓库可能包含多篇论文）</p>
+<p>较上次观测（1.02 天前）：点赞 +0 · 讨论 +0 · Star +3。</p>
+<p><strong>规则标签：</strong>推理</p>
+<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>
+<p><strong>原文摘要节选：</strong>Frontier multimodal models exhibit extraordinary generalization in generating robot actions from observations and instructions, enabling a new paradigm in which they serve directly as policies within closed-loop robotic harnesses. However, the design principles of such harnesses, and the capabilities underlying their strong performance, remain unclear. We present Embo-Harness, a framework for systematically studying frontier-model-as-policy harnesses. We investigate four components of the robotic agentic loop, namely, prompting, planning, action execution, and tool use, and distill six empirical findings into a practical recipe. This recipe prioritizes interfaces that exploit the model&#x27;s native visual reasoning and tool-use capabilities over handcrafted plans, skills, or action priors,…</p>
+<p><a href="https://arxiv.org/abs/2611.31201">论文原文</a> · <a href="https://arxiv.org/pdf/2611.31201">PDF</a> · <a href="https://huggingface.co/papers/2611.31201">讨论与热度</a> · <a href="https://github.com/DravenALG/Embo-Harness">代码</a></p><hr>
+<h2>5. ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision</h2>
+<p><strong>机器人</strong> · 发表 2026-11-27 · 综合分 4.94</p>
+<p>Zotero 摘要相关性：0.498（相似度分数，不是概率）。</p>
+<p>HF 点赞 16 · 讨论 3 · 仓库累计 Star 11（仓库可能包含多篇论文）</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>人形机器人 · 机器人操作 · 视觉语言动作</p>
+<p><strong>中文概述：</strong>针对人形机器人全身控制中高质量示范数据稀缺及平衡稳定性难题，本文提出了ALV框架。该方法遵循从动作到语言再到视觉的循序渐进路径，首先通过验证动作构建执行基础，随后训练语言条件流策略生成全身运动，最后结合视觉条件进行微调。实验表明，该方法增强了运动执行的鲁棒性，提升了指令切换效率，并为后续视觉语言动作模型训练提供了有效的运动先验。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>ALV采用从动作、语言到视觉的渐进式框架，通过先构建可靠的运动基础，有效提升了人形机器人的全身智能水平。<br><small>摘要依据：We present ALV, a progressive framework that learns Action, Language, and Vision in this order.</small></li>
+<li>所提方法不仅增强了运动执行的鲁棒性，还改善了交互式控制中在线切换指令的表现。<br><small>摘要依据：Experiments show that ALV generates realistic motions with strong execution robustness across trackers, perturbations, and long horizons, while significantly improving online instruction switching.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>人形机器人 · 视觉语言动作</p>
+<p><strong>原文摘要节选：</strong>Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scale demonstrations. Yet extending this recipe to humanoids is challenging: whole-body demonstrations are scarce, and imperfect motion can compromise balance. We argue that whole-body intelligence should instead be built from the body up, establishing reliable motor capabilities before introducing language and vision. We present ALV, a progressive framework that learns Action, Language, and Vision in this order. First, we construct an execution-grounded action space from tracker-verified motion. We then train a language-conditioned flow policy that generates and continually reconditions whole-body motion from instructions and proprioception, enabling interactive control as intent…</p>
+<p><a href="https://arxiv.org/abs/2611.37854">论文原文</a> · <a href="https://arxiv.org/pdf/2611.37854">PDF</a> · <a href="https://huggingface.co/papers/2611.37854">讨论与热度</a> · <a href="https://github.com/GalaxyGeneralRobotics/ALV">代码</a></p><hr>
+<h2>6. LEAP: Lean as Policy for Verifiable Robot Control</h2>
+<p><strong>机器人</strong> · 发表 2026-11-26 · 综合分 4.82</p>
+<p>Zotero 摘要相关性：0.452（相似度分数，不是概率）。</p>
+<p>HF 点赞 25 · 讨论 3 · 本次 HF 热榜第 63 位 · 仓库累计 Star 12（仓库可能包含多篇论文）</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>视觉语言动作</p>
+<p><strong>中文概述：</strong>针对现有视觉语言动作模型生成的单一动作难以保证有效性的问题，研究提出LEAP（Lean-as-Policy）框架。该方法先通过语言模型代理定义任务的合法动作集，将其表达为符合物理定律的Lean 4动作族，再从中筛选并利用区间算术进行执行前的可验证性检查，从而实现机器人受控与安全执行。实验在RoboDojo、RoboCasa365及LIBERO-Pro上验证了其有效性。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>提出LEAP框架，利用Lean 4作为统一动作表示，将任务目标、物理约束与用户偏好解耦，并在机器人执行前对动作进行严格的数学验证。<br><small>摘要依据：We introduce LEAP (Lean-as-Policy), in which a language-model agent writes the feasible set of a task as a Lean 4 action family over a shared library of physical laws, separating goal, physics and embodiment constraints from user preferences.</small></li>
+<li>通过集成区间算术与Lean内核，该方法能在动作执行前精确校验机器人指令是否符合预设的物理规范。<br><small>摘要依据：An objective selects one member of the set, which is checked against the same specification before the robot moves, using exact interval arithmetic and, optionally, the Lean kernel; the check covers only what the family states.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · 推理</p>
+<p><strong>原文摘要节选：</strong>A manipulation task such as picking up a mug admits many valid actions: the mug can be grasped by its handle or its rim and lifted along countless paths. Yet vision-language-action models, Code-as-Policies and human teleoperation each generate a single action whose validity is found only by running it on the robot. We argue for the opposite order: first define all valid actions, then choose one. We introduce LEAP (Lean-as-Policy), in which a language-model agent writes the feasible set of a task as a Lean 4 action family over a shared library of physical laws, separating goal, physics and embodiment constraints from user preferences. An objective selects one member of the set, which is checked against the same specification before the robot moves, using exact interval arithmetic and,…</p>
+<p><a href="https://arxiv.org/abs/2611.36564">论文原文</a> · <a href="https://arxiv.org/pdf/2611.36564">PDF</a> · <a href="https://huggingface.co/papers/2611.36564">讨论与热度</a> · <a href="https://github.com/WeichenFan/LEAP">代码</a></p><hr>
+<h2>7. 3AGameFactory-Motion: Agentic Rigging and Reliable Complex Motion Generation for Diverse 3D Assets</h2>
+<p><strong>通用 AI</strong> · 发表 2026-11-23 · 综合分 4.78</p>
+<p>Zotero 摘要相关性：0.405（相似度分数，不是概率）。</p>
+<p>HF 点赞 62 · 讨论 3 · 本次 HF 热榜第 48 位 · 仓库累计 Star 1479（仓库可能包含多篇论文）</p>
+<p>较上次观测（1.02 天前）：点赞 +0 · 讨论 +0 · Star +40。</p>
+<p><strong>中文概述：</strong>针对现有3D资产动画化任务中结构推断与动作控制的需求，本文提出了包含六类形态的评估基准DivDynBench。作者比较了三种主流动作生成范式，并据此提出一种代理动作框架。该框架利用大模型编写参数化骨架与动作程序，并通过确定性执行器进行装配、运动学求解及几何校正，旨在提升生成效率、装配可靠性及动作控制精度。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>提出了包含六种形态类别的DivDynBench基准，用以评估涉及多阶段协调、时序、角度及轨迹约束的复杂运动生成能力。<br><small>摘要依据：We introduce DivDynBench, which evaluates rigging and motion generation across six morphology categories, with instructions requiring multi-phase part coordination and explicit timing, angle, repetition, and trajectory constraints.</small></li>
+<li>设计了一种代理动作框架，通过执行器处理骨架装配与运动求解，实现了对参数化程序的确定性控制，降低了生成开销并提升了精度。<br><small>摘要依据：Guided by this comparison, we propose an Agentic Motion Framework in which an agent writes compact parametric skeleton and motion programs, and a deterministic executor performs rigging, kinematic solving, and geometric correction.</small></li>
+</ul>
+<p><strong>原文摘要节选：</strong>Animating arbitrary 3D assets from instructions requires both structural inference and motion control, yet existing motion benchmarks mostly cover conventional human or animal skeletons with simple instructions. We introduce DivDynBench, which evaluates rigging and motion generation across six morphology categories, with instructions requiring multi-phase part coordination and explicit timing, angle, repetition, and trajectory constraints. With large language models, we systematically compare three common paradigms: specialized motion generation, video generation followed by motion recovery, and direct agent-driven generation. We analyze their control capabilities, cross-morphology adaptability, and generation costs. Guided by this comparison, we propose an Agentic Motion Framework in…</p>
+<p><a href="https://arxiv.org/abs/2611.30013">论文原文</a> · <a href="https://arxiv.org/pdf/2611.30013">PDF</a> · <a href="https://huggingface.co/papers/2611.30013">讨论与热度</a> · <a href="https://github.com/OpenDCAI/GameFactory-3A">代码</a></p><hr>
+<h2>8. WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration</h2>
+<p><strong>机器人 / 强化学习</strong> · 发表 2026-11-25 · 综合分 4.75</p>
+<p>Zotero 摘要相关性：0.470（相似度分数，不是概率）。</p>
+<p>HF 点赞 29 · 讨论 2</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>强化学习 · PPO</p>
+<p><strong>中文概述：</strong>本文提出了一种名为WISER-RL的强化学习框架，旨在解决机器人通过单次人类演示学习时奖励反馈不足的问题。该方法结合了基于扩散策略的唤醒期干预机制和睡眠期经验重加权策略，通过模仿重加权成功轨迹并利用离线优势导向学习优化策略。作者声称该方法在六项LIBERO任务及两项真实机器人任务中均达到了100%的成功率。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>WISER-RL框架能够通过唤醒期的干预机制和睡眠期的经验重加权，将辅助练习转化为机器人的自主控制能力。<br><small>摘要依据：We introduce WISER-RL ({W}ake--sleep policy improvement loop, {I}mitation, and {S}elective {E}xperience {R}eplay), a composite reinforcement learning framework that turns assisted practice into autonomous control.</small></li>
+<li>该方法在多项模拟任务和真实机器人实验中实现了100%的成功率。<br><small>摘要依据：After final online PPO refinement, the autonomous policy succeeded in 100% evaluations on each of six LIBERO tasks and 100% trials on each of two real-robot tasks.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>强化学习 · PPO · 机器人操作 · Sim-to-Real · 模仿学习</p>
+<p><strong>原文摘要节选：</strong>A robot learning from one human demonstration may rarely succeed on its own, leaving reinforcement learning (RL) with little reward feedback. We introduce WISER-RL ({W}ake--sleep policy improvement loop, {I}mitation, and {S}elective {E}xperience {R}eplay), a composite reinforcement learning framework that turns assisted practice into autonomous control. During wake, GPTDAgger monitors disagreement among actions sampled by a diffusion policy. When disagreement crosses a threshold, a frozen GPT controller uses retrieved experience to continue the episode. During sleep, Conflict-Aware Experience Reweighting (CAER) compares visually matched successful trajectories and downweights conflicting action windows with more steps remaining to success. The policy imitates the reweighted successes and…</p>
+<p><a href="https://arxiv.org/abs/2611.34043">论文原文</a> · <a href="https://arxiv.org/pdf/2611.34043">PDF</a> · <a href="https://huggingface.co/papers/2611.34043">讨论与热度</a></p><hr>
+<h2>9. LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model</h2>
+<p><strong>强化学习</strong> · 发表 2026-11-27 · 综合分 4.51</p>
+<p>Zotero 摘要相关性：0.380（相似度分数，不是概率）。</p>
+<p>HF 点赞 46 · 讨论 3 · 本次 HF 热榜第 36 位 · 仓库累计 Star 20（仓库可能包含多篇论文）</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>强化学习 · 大模型后训练</p>
+<p><strong>中文概述：</strong>针对现有视觉决策模型在语义表征、选项交互及扩展性方面的局限，作者提出了LightDecision-1。这是一系列4B和27B参数规模的开放词汇多模态决策模型，通过独立的选项编码分支和排列等变注意力机制，实现了单次前向传递下对多项自然语言选项的概率分布预测。实验表明，该模型在GameWorld和EmbodiedBench-Habitat等基准测试中优于现有最优基准，并具备低延迟、高校准度及良好的动作集合扩展能力。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>该模型通过排列等变注意力机制对选项进行联合比较，确保在选项顺序改变时，每个选项的概率分配保持不变。<br><small>摘要依据：A permutation-equivariant attention head compares options jointly so that reordering the options preserves the probability assigned to each one.</small></li>
+<li>在训练过程中采用并行采样多选项的强化学习方法，提升了决策的校准度和训练效率。<br><small>摘要依据：Then, we apply reinforcement learning for calibrated decisions with unbiased gradient estimates, sampling multiple options in parallel to improve calibration and training efficiency.</small></li>
+<li>实验结果显示，27B模型在GameWorld和EmbodiedBench-Habitat任务上表现优于现有基准，并具有显著的推理速度优势。<br><small>摘要依据：Notably, the 27B model achieves 41.33% progress on GameWorld and 48.67% success on EmbodiedBench-Habitat, exceeding the strongest baselines by 5.3 and 1.3 points.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>视觉语言动作 · 强化学习</p>
+<p><strong>原文摘要节选：</strong>A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets. Thus, we introduce LightDecision-1, a family of 4B and 27B open-vocabulary multimodal System-1 decision models that produce a probability distribution over a variable set of natural-language options in a single forward pass. These options can describe actions or answers. Specifically, the backbone encodes each option in a separate branch that shares the same multimodal state and query. A permutation-equivariant attention head compares options jointly…</p>
+<p><a href="https://arxiv.org/abs/2611.37375">论文原文</a> · <a href="https://arxiv.org/pdf/2611.37375">PDF</a> · <a href="https://huggingface.co/papers/2611.37375">讨论与热度</a> · <a href="https://github.com/LightDecision/lightdecision-1">代码</a></p><hr>
+<h2>10. EponaX: Recipes for Training and Deploying World-Action Models in the Real World</h2>
+<p><strong>强化学习</strong> · 发表 2026-11-25 · 综合分 4.42</p>
+<p>Zotero 摘要相关性：0.378（相似度分数，不是概率）。</p>
+<p>HF 点赞 106 · 讨论 3 · 仓库累计 Star 8（仓库可能包含多篇论文）</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>强化学习 · 导航 · 大模型后训练</p>
+<p><strong>中文概述：</strong>EponaX旨在解决自动驾驶中世界-动作模型（world-action models）的实时部署难题，通过重新设计驾驶证据的表示与转换方式，在有限的车载计算预算内实现多相机背景处理和长程动力学建模。该方法通过联合建模视觉特征与结构化导航，并引入TrajLoop机制更新轨迹假设，实现了高效的动作生成。作者声称该模型在多项基准测试中表现优异，并在实车部署中展现了长距离运行的稳定性。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>EponaX通过压缩校准的环视观测并联合建模视觉特征与结构化导航，在维持长程场景动态感知的同时实现了高效的轨迹生成。<br><small>摘要依据：Our approach preserves fine-grained visual evidence, compresses calibrated surround observations into a compact multi-view representation, and jointly models these visual features with semantically aligned structured navigation.</small></li>
+<li>TrajLoop机制能够随着轨迹假设的演变实时更新局部条件，支持模型在车载计算限制下以10 Hz的频率运行。<br><small>摘要依据：For action generation, EponaX couples a compact trajectory latent with the complete backbone hierarchy, while TrajLoop updates block-local conditions as the trajectory hypothesis evolves.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>世界模型 · 推理</p>
+<p><strong>原文摘要节选：</strong>World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget. The planner must also retrieve the right evidence as its trajectory hypothesis evolves. We introduce EponaX, which scales world-action modeling by rethinking how driving evidence is represented and converted into action. Our approach preserves fine-grained visual evidence, compresses calibrated surround observations into a compact multi-view representation, and jointly models these visual features with semantically aligned structured navigation. Predicting future appearance, geometry, and semantics during training encourages the shared backbone…</p>
+<p><a href="https://arxiv.org/abs/2611.35081">论文原文</a> · <a href="https://arxiv.org/pdf/2611.35081">PDF</a> · <a href="https://huggingface.co/papers/2611.35081">讨论与热度</a> · <a href="https://github.com/GarlicBa/EponaX">代码</a></p><hr></body></html>

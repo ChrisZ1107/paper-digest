@@ -1,0 +1,17 @@
+{
+  "overview": "针对世界动作模型（WAM）计算与内存需求高的问题，本文提出了Looped-WAM。该模型基于循环Transformer架构，通过在迭代中共享块参数，在保持操作性能的同时实现了参数高效性。作者引入了自适应计算机制，允许在推理过程中根据任务需求调整循环深度，从而在减少机器人执行步数的同时维持成功率，实验验证了其在模拟与真实环境下的效率与性能平衡。",
+  "highlights": [
+    {
+      "text": "Looped-WAM采用循环Transformer架构共享参数，实现了较小参数量与内存占用下的高性能表现。",
+      "evidence": "Looped-WAM matches the performance of larger models with fewer parameters and a smaller memory footprint, while allowing test-time computation to be adjusted through recurrent depth."
+    },
+    {
+      "text": "通过引入自适应计算机制，该模型能够动态调整循环深度，在降低计算开销的同时减少了机器人完成任务所需的执行步数。",
+      "evidence": "We introduce an adaptive computation mechanism that varies recurrent depth during inference to further reduce execution steps while maintaining task success rates."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "世界模型"
+  ]
+}

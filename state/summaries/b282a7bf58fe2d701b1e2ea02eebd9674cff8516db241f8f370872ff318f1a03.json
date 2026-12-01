@@ -1,0 +1,20 @@
+{
+  "overview": "本文提出了一种名为WISER-RL的强化学习框架，旨在解决机器人通过单次人类演示学习时奖励反馈不足的问题。该方法结合了基于扩散策略的唤醒期干预机制和睡眠期经验重加权策略，通过模仿重加权成功轨迹并利用离线优势导向学习优化策略。作者声称该方法在六项LIBERO任务及两项真实机器人任务中均达到了100%的成功率。",
+  "highlights": [
+    {
+      "text": "WISER-RL框架能够通过唤醒期的干预机制和睡眠期的经验重加权，将辅助练习转化为机器人的自主控制能力。",
+      "evidence": "We introduce WISER-RL ({W}ake--sleep policy improvement loop, {I}mitation, and {S}elective {E}xperience {R}eplay), a composite reinforcement learning framework that turns assisted practice into autonomous control."
+    },
+    {
+      "text": "该方法在多项模拟任务和真实机器人实验中实现了100%的成功率。",
+      "evidence": "After final online PPO refinement, the autonomous policy succeeded in 100% evaluations on each of six LIBERO tasks and 100% trials on each of two real-robot tasks."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "PPO",
+    "机器人操作",
+    "Sim-to-Real",
+    "模仿学习"
+  ]
+}

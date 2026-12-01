@@ -1,0 +1,17 @@
+{
+  "overview": "针对真实机器人数据采集昂贵及Sim-to-Real迁移中物理和视觉差异的问题，RoboExpand提出了一种代理式Real2Sim2Real数据引擎。该方法通过重构代理修正场景物理与几何属性，利用轨迹泛化代理适应新布局，并结合多视图视频生成模型扩增视觉条件。实验表明，该方法显著提升了策略训练的成功率，实现了接近真实演示的学习效果。",
+  "highlights": [
+    {
+      "text": "RoboExpand利用重构和泛化代理将单条真实演示扩展为多样的动作轨迹和视觉观测，有效缓解了Sim-to-Real迁移中的几何与动态差异。",
+      "evidence": "We introduce RoboExpand, an agentic Real2Sim2Real data engine that expands a single real-robot demonstration into diverse action trajectories and visual observations for policy learning."
+    },
+    {
+      "text": "在三个机器人平台上的四项任务中，基于该引擎生成的训练数据使策略成功率达到72.5%，相比原始模拟渲染方案有显著提升。",
+      "evidence": "Across four tasks on three real robot platforms, with 80 demonstrations per task, policies trained on RoboExpand-generated data achieved an average success rate of 72.5%, up from 40.0% with raw simulator renderings and close to the 75.0% achieved with real demonstrations."
+    }
+  ],
+  "tags": [
+    "Sim-to-Real",
+    "机器人操作"
+  ]
+}
