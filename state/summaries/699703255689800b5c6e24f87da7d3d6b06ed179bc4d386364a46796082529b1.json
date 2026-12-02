@@ -1,0 +1,16 @@
+{
+  "overview": "针对具身世界模型评估中任务生成受限、接口适配困难及动作轨迹评估不精准的问题，本文提出WorldOlympiad 2.0框架。该框架结合了自演进评估工具与连续动作评估（CAE）技术，通过合成物理一致的参考轨迹并将其适配至不同模拟环境，实现对模型执行表现的系统性评估。作者声称该框架能通过自动化诊断与更新提高评估鲁棒性，并通过视觉数据直接提取动作轨迹，有效揭示了现有模型在路径与时间维度上的真实误差。",
+  "highlights": [
+    {
+      "text": "提出自演进评估工具，通过将故障诊断转化为工具和技能的更新，实现评估过程的持续改进与物理验证。",
+      "evidence": "it synthesizes physics-checked canonical references, adapts them to native rollout interfaces, scores the resulting rollouts, and evolves by turning diagnosed failures into regression-tested updates to its tools, skills, and persistent records under frozen scoring rules."
+    },
+    {
+      "text": "引入连续动作评估（CAE）方法，直接从视频数据中恢复动作轨迹，从而实现对路径保真度和速度矢量保真度的无依赖评估。",
+      "evidence": "CAE recovers continuous action trajectories directly from RGB videos without action heads or aligned frame rates to score speed-invariant path fidelity and time-aligned velocity-vector fidelity."
+    }
+  ],
+  "tags": [
+    "世界模型"
+  ]
+}

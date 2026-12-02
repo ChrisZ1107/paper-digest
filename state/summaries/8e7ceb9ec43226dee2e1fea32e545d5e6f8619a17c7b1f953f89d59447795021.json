@@ -1,0 +1,17 @@
+{
+  "overview": "针对3A游戏复杂环境下的AGI任务，研究者提出了ZETA（Zeroth Embodied Task Agent）。该智能体采用基于MOSS-ZETA-preview视觉语言模型的双系统架构，将快速响应控制与长时推理及记忆管理分离。此外，通过双路径推理基础设施解决了长序列交互中的KV缓存不一致问题。实验表明，ZETA可在《侠盗猎车手5》中完成20小时主线任务，并展现出对《侠盗猎车手6》的跨游戏泛化能力。",
+  "highlights": [
+    {
+      "text": "ZETA采用双系统架构，实现了快速环境反应与长时任务规划的解耦，以应对3A游戏中的复杂动态挑战。",
+      "evidence": "ZETA adopts a dual-system architecture that decouples fast, reactive control (System 1) from long-horizon reasoning and memory management (System 2), allowing the agent to respond to immediate environmental changes while maintaining persistent task awareness."
+    },
+    {
+      "text": "提出的双路径推理基础设施有效解决了历史压缩带来的KV缓存不一致问题，提升了长交互场景下的推理效率。",
+      "evidence": "Furthermore, we introduce a dual-path inference infrastructure that addresses KV cache inconsistency arising from history compression, enabling efficient inference over prolonged interactions."
+    }
+  ],
+  "tags": [
+    "推理",
+    "视觉语言动作"
+  ]
+}

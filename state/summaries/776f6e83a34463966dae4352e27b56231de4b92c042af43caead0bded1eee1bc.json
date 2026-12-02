@@ -1,0 +1,23 @@
+{
+  "overview": "针对足式机器人难以评估地形可靠性的问题，本文提出了一种名为SOLE的方法。该方法通过在仿真环境中模拟机器人足部在不同地形上的受力与支撑情况，估计并生成“落脚点可供性”标签。利用这些标签监督一个循环编码器处理传感器数据，并指导强化学习训练。实验表明，该方法在多种复杂地形下显著提升了人形机器人的运动成功率，并实现了硬件上的零样本迁移。",
+  "highlights": [
+    {
+      "text": "提出SOLE方法通过仿真模拟评估落脚点可靠性，并利用生成的标签监督编码器以改进对地形的认知。",
+      "evidence": "We present SOLE, where we drop the robot's foot and ankle across simulated terrain under random loads and pushes, and estimate, for every part of a terrain, the probability that the foot holds there, the foothold affordance."
+    },
+    {
+      "text": "在复杂地形评估中，使用SOLE训练的策略在成功率方面优于传统高度图方法及现有先进基线模型。",
+      "evidence": "Across 34 terrain types, our Unitree G1 policy achieves a 95% success rate, compared to 89% with height maps alone and 84% for the current state-of-the-art baseline."
+    },
+    {
+      "text": "该方法能够在仅依赖板载传感器的情况下，在移动扶梯等动态复杂环境中实现零样本硬件部署。",
+      "evidence": "SOLE runs zero-shot on hardware in challenging and dynamic terrains, including walking up a moving escalator, using only onboard sensing."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "人形机器人",
+    "足式运动",
+    "Sim-to-Real"
+  ]
+}

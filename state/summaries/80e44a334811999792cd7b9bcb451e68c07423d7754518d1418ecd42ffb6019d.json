@@ -1,0 +1,21 @@
+{
+  "overview": "针对具有可验证奖励的强化学习（RLVR）中存在的训练与推理不匹配问题，本文提出了一种名为Sampler Replay的方法。作者不再仅关注训练器本身的优化，而是将训练过程重新定义为对采样器的优化，通过在训练器的前向传播中重放采样器的隐藏状态、逻辑值和路由决策，以获得更准确的梯度近似。实验表明，该方法在量化、权重扰动和滞后等严重不匹配场景下能够稳定训练并优于现有基线。",
+  "highlights": [
+    {
+      "text": "提出Sampler Replay方法，通过重放采样器的中间信息来近似其梯度，从而实现对采样器而非训练器的直接优化。",
+      "evidence": "We propose Sampler Replay, an algorithm that replays the sampler's hidden states, logits, and routing decisions in the trainer's forward pass to better approximate the sampler's gradient."
+    },
+    {
+      "text": "该方法在量化、权重扰动等导致严重训练-推理不匹配的条件下展现出良好的训练稳定性，并优于强基线模型。",
+      "evidence": "Across tasks and model scales, we show that Sampler Replay stabilizes training under severe train-inference mismatch induced by quantization (weights, activations, KV cache), weight perturbation, and staleness, outperforming strong baselines."
+    },
+    {
+      "text": "从理论上证明了现有技术如Score Centering是Sampler Replay在仅重放逻辑值时的特例。",
+      "evidence": "Notably, we mathematically prove that Score Centering is a special case of Sampler Replay, where only the logits are replayed."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "推理"
+  ]
+}

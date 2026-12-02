@@ -1,0 +1,16 @@
+{
+  "overview": "针对扩散模型对齐中直接奖励梯度方法存在代理路径与多步推理偏差的问题，本文提出了VaRL（Value-assisted Reinforcement Learning）。该框架通过学习一个可微的学生速度模型来近似当前策略的剩余去噪轨迹，从而实现终点蒸馏。作者声称该方法通过缩短反向传播路径并锚定完整推理结果，提升了优化效率与稳定性，在FLUX.1-dev和Wanx-T2V-14B模型上的实验结果显示其在奖励指标与生成质量上均优于基线方法。",
+  "highlights": [
+    {
+      "text": "VaRL通过学习一个近似剩余去噪轨迹的学生速度模型，实现了将策略更新锚定在完整推理回放上，从而解决了直接奖励梯度方法中的偏差问题。",
+      "evidence": "In each round, a frozen snapshot of the current policy generates complete trajectories, from which a student velocity model learns scheduler-consistent endpoint predictions at intermediate states."
+    },
+    {
+      "text": "在FLUX.1-dev和Wanx-T2V-14B模型上的测试表明，VaRL在保持长期稳定奖励增长的同时，显著提升了图像与视频的生成评估指标。",
+      "evidence": "On FLUX.1-dev, VaRL achieves 0.4229 on HPSv2.1 and 78.58 on GenEval while maintaining stable reward growth over more than 10,000 updates."
+    }
+  ],
+  "tags": [
+    "大模型后训练"
+  ]
+}

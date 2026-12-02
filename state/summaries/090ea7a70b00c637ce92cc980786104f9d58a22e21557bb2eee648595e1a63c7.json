@@ -1,0 +1,22 @@
+{
+  "overview": "针对通用人形机器人全身运动与操作（Loco-Manipulation）领域缺乏系统评估标准的问题，本文提出了LocoMan数据集与基准。该基准涵盖6大类121项任务，包含1.45万条人类演示轨迹，并结合3D高斯喷洒渲染技术提供多样化视觉观察。作者通过该基准评估了策略能力、软硬件集成及Sim-to-Real迁移效果，旨在为全身技能学习及机器人泛化能力评估提供统一资源。",
+  "highlights": [
+    {
+      "text": "构建了包含121项任务的大规模数据集与基准，涵盖了活跃的下肢运动、协调操作及长跨度执行能力。",
+      "evidence": "We introduce LocoMan, a large-scale dataset and benchmark comprising 121 tasks across six capability categories, emphasizing active lower-body engagement, coordinated manipulation, and long-horizon execution."
+    },
+    {
+      "text": "通过沉浸式全身远程操作收集了超过42小时的演示数据，并结合3D高斯喷洒技术增强了环境视觉多样性。",
+      "evidence": "With immersive whole-body teleoperation, we collect 14,510 human demonstration trajectories involving 301 objects and totaling 42.37 hours of motion. LocoMan is further enriched with diverse visual observations through hybrid rendering across 384 3D Gaussian Splatting scenes and domain randomization."
+    },
+    {
+      "text": "实物实验验证了该基准在Sim-to-Real零样本迁移及对未知物体与目标组合的泛化潜力。",
+      "evidence": "Real-world evaluation on established corresponding simulated and physical tasks demonstrates zero-shot sim-to-real transfer. The evaluated policies also achieve modest success on unseen tasks involving novel objects and goal combinations."
+    }
+  ],
+  "tags": [
+    "人形机器人",
+    "机器人操作",
+    "Sim-to-Real"
+  ]
+}

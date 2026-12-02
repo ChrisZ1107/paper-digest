@@ -1,0 +1,20 @@
+{
+  "overview": "本文提出了一种名为Terrain-Grounded Imagination (TGI) 的模型学习方法，旨在解决感知足式运动中模型自由强化学习模拟器查询次数过多的问题。通过利用预生成地形的几何信息，TGI世界模型仅需学习机器人对地形的反应，并结合可微查询计算奖励和感知输入。实验表明，该方法在保持或超过PPO成功率的同时，显著缩短了人形机器人及四足机器人的训练时间。",
+  "highlights": [
+    {
+      "text": "TGI通过利用预先生成地形的几何信息，将世界模型的学习任务简化为仅预测机器人对地形的响应，从而提升了训练效率。",
+      "evidence": "We present terrain-grounded imagination (TGI), in which the world model only learns how the robot responds to a pre-generated terrain, and rewards, terminations, and robot perception are computed from differentiable queries of the terrain geometry."
+    },
+    {
+      "text": "与传统的PPO方法相比，TGI在实现同等成功率的同时，大幅减少了模型训练所需的模拟时间。",
+      "evidence": "Training for the same number of iterations takes 6.1x less time for humanoid locomotion on 2.5D terrain and 4.9x less time for contact-rich quadruped locomotion, for which PPO uses default settings."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "PPO",
+    "四足机器人",
+    "人形机器人",
+    "世界模型"
+  ]
+}

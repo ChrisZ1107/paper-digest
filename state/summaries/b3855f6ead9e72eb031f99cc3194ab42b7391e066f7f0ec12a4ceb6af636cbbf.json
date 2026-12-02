@@ -1,0 +1,19 @@
+{
+  "overview": "该研究提出了RoMA框架，探索视觉语言模型（VLM）在机器人控制中的应用。作者利用VLM构建代理世界模型，通过自动合成5000个可执行仿真环境进行训练，无需外部机器人数据或人类示范。该模型作为端到端机器人策略，实现了闭环物理推理，能够处理复杂的视觉和数学输入。实验结果表明，该模型在多个基准测试及真实环境任务中表现优异，展现了其作为通用机器人策略的潜力。",
+  "highlights": [
+    {
+      "text": "利用VLM作为代理世界模型自动合成了5000个仿真环境，实现了零外部数据或人类示范的训练。",
+      "evidence": "a VLM coding agent synthesizes 5,000 executable simulation environments, each with an automatically verified success check, enabling RoMA-27B to train with zero external robot data or human demonstrations."
+    },
+    {
+      "text": "RoMA-27B在LIBERO-Pro和RoboLab-120等基准测试中表现卓越，且具备从模拟器直接迁移到真实世界的能力。",
+      "evidence": "Scaling the pool from 100 to 5,000 environments lifts LIBERO-Pro success from 11.07% to 56.07%, with Spatial reaching 70.8% and surpassing policies trained directly with RL on LIBERO. On RoboLab-120, RoMA-27B achieves the highest overall success at 39.3% and a 53.0 Score, outperforming both DROID-trained policies and Isaac Sim RL models."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "Sim-to-Real",
+    "视觉语言动作",
+    "推理"
+  ]
+}

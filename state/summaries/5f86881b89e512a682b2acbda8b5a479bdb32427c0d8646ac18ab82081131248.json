@@ -1,0 +1,17 @@
+{
+  "overview": "针对多模态大模型（MLLM）在具身智能任务中的表现评估需求，该研究开发了基于UnrealZoo的可配置三维交互环境EmbodiedExploreGym，并构建了涵盖12种任务类型的EmbodiedExploreBench基准测试集。通过评估12种MLLM模型，研究发现长期记忆能力与跨阶段执行协调对任务成功率至关重要，揭示了提升具身智能体任务规划与完成可靠性的关键开发方向。",
+  "highlights": [
+    {
+      "text": "提出了EmbodiedExploreGym，这是一个基于UnrealZoo的可配置环境，支持通过统一工具接口进行具身任务评估。",
+      "evidence": "We introduce EmbodiedExploreGym, a configurable 3D interactive environment built on UnrealZoo for constructing and evaluating embodied tasks."
+    },
+    {
+      "text": "构建了包含307项任务的EmbodiedExploreBench基准测试，并评估了12种MLLM模型的表现。",
+      "evidence": "Within this environment, we construct EmbodiedExploreBench, comprising 307 validated tasks covering 12 task types in 11 indoor and outdoor scenes."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "导航"
+  ]
+}

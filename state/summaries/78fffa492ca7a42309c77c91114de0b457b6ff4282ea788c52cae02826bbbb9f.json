@@ -1,0 +1,17 @@
+{
+  "overview": "针对大型语言模型智能体在长程任务中产生的复杂安全风险，本文提出AgentDoG2框架，用于识别、评估和缓解这些威胁。作者更新了安全分类体系，构建了包含目标操纵攻击方法的ManipulationArena基准，并开发了一系列参数规模从0.8B到9B的评估模型。实验表明，该框架在复杂长程智能体任务中实现了高效的轨迹级与步骤级安全评估，并探索了基于此模型的递归自我对齐方法。",
+  "highlights": [
+    {
+      "text": "提出了包含ATBench-Pro安全分类体系与ManipulationArena目标操纵攻击评估的全面安全框架。",
+      "evidence": "Specifically, we update the agentic safety taxonomy to accommodate emergent risks from long-horizon execution scenarios with ATBench-Pro. We further develop ManipulationArena and introduce goal manipulation attack methods, which frequently occur in long-horizon agent tasks."
+    },
+    {
+      "text": "开发的AgentDoG2评估模型系列实现了对长程智能体任务的高效安全监测，在处理速度上较前代有显著提升。",
+      "evidence": "To identify these risks more efficiently, we train AgentDoG2, AgentDoG-Jev, and AgentDoG-Step (0.8B, 2B, 4B, 8B, and 9B parameters) for trajectory- and step-level safety evaluation, outperforming closed-source models (e.g., GPT-6.1-Sol) with almost 100x speedup compared to AgentDoG1.5."
+    }
+  ],
+  "tags": [
+    "大模型后训练",
+    "推理"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "overview": "针对利用单张RGB-D图像合成机器人策略面临的场景重建保真度挑战，本文提出Proxy2Policy框架。该方法将轨迹生成与视觉渲染解耦：利用简化3D代理场景进行物理仿真以获取动作轨迹，并通过视频生成模型将轨迹渲染为高保真视觉观测。实验表明，该方法在模拟环境和真实机器人任务中均显著提升了策略的学习成功率与表现。",
+  "highlights": [
+    {
+      "text": "Proxy2Policy通过解耦物理交互与视觉渲染，在代理场景中实现了高成功率的轨迹生成，解决了单视角下重建场景物理信息缺失的问题。",
+      "evidence": "For trajectories, our proxy scenes reach 99.0% replay success in simulation (vs. at most 64.5% for single-view baselines)."
+    },
+    {
+      "text": "该方法利用视频生成模型将粗糙的代理渲染转化为高质量观测，有效降低了感知误差并提升了下游策略的训练性能。",
+      "evidence": "For observations, our video generation halves perceptual error (LPIPS 0.23 vs. 0.46), and with trajectories fixed, policies trained on these observations outperform the best baseline by 37.0 ($\\pi_{0.5}$) and 46.5 (GR00T N1.7) points in simulation."
+    },
+    {
+      "text": "在真实机器人部署实验中，基于该框架生成的演示数据训练出的策略在四个任务上取得了73.8%的平均成功率，优于现有基准方法。",
+      "evidence": "For real-robot deployment, policies trained on our full demonstrations reach 73.8% mean success on four tasks, 1.7x the best baseline (42.5%)."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "Sim-to-Real"
+  ]
+}

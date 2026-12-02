@@ -1,0 +1,23 @@
+{
+  "overview": "针对足式操作机器人在非结构化环境下的运动精度受限问题，本文提出了一种感知全身控制策略。该方法通过在地形自适应坐标系中表达操作参考、采用螺旋线性插值轨迹以及补偿末端执行器指令中的基座运动，实现了地形遍历与动态协调的统一。实验表明，该策略使四足与人形机器人在恶劣地形上执行高精度操作任务时展现出良好的力控能力与环境交互性。",
+  "highlights": [
+    {
+      "text": "提出了一种统一的地形自适应全身控制策略，通过补偿基座运动和优化操作参考表达，显著提升了足式机器人在粗糙地形下的操作精度。",
+      "evidence": "We present a perceptive whole-body policy that unifies the capabilities of the best existing rough-terrain locomotion policies with precise task-space end-effector twist tracking."
+    },
+    {
+      "text": "该方法在多种复杂户外场景下均表现出高精度，包括在爬楼梯时进行书写任务、在粗糙地面投掷物体以及在湿滑楼梯上触碰目标。",
+      "evidence": "Our approach is validated through the execution of multiple high-level skills on rough terrain, from writing cursive text while climbing outdoor stairs with a mean error of 4.9 cm, throwing objects from rough ground at end-effector speeds of up to 7.7 ms$^{-1}$, and to reaching timed targets on wet stairs with a median error of 3.4 cm."
+    },
+    {
+      "text": "该策略具有通用性，可同时应用于配备机械臂的四足机器人及人形机器人，并保持了平均1.58厘米和0.91度的末端执行器定位精度。",
+      "evidence": "We show that our method applies equally well to quadruped robots with an arm and humanoid robots, and thus serves as a basis for moving these platforms to rough-terrain manipulation tasks."
+    }
+  ],
+  "tags": [
+    "四足机器人",
+    "人形机器人",
+    "机器人操作",
+    "足式运动"
+  ]
+}
