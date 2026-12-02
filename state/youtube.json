@@ -6342,6 +6342,32 @@
     "mmUW309h8Sw": {
       "video_id": "mmUW309h8Sw",
       "papers": []
+    },
+    "fowm3hksxM0": {
+      "video_id": "fowm3hksxM0",
+      "video_title": "Cognitive Debt in the GenAI Era: Practitioners’ Voices on Loss of Understanding (Oct 2026)",
+      "published": "2026-12-02",
+      "video_url": "https://www.youtube.com/watch?v=fowm3hksxM0",
+      "papers": [
+        {
+          "id": "2610.37888",
+          "title": "Cognitive Debt in the GenAI Era: Practitioners’ Voices on Loss of Understanding (Oct 2026)",
+          "url": "https://arxiv.org/abs/2610.37888"
+        }
+      ]
+    },
+    "TYhPD8EG9m8": {
+      "video_id": "TYhPD8EG9m8",
+      "video_title": "Single-Transformer Latent Diffusion (Nov 2026)",
+      "published": "2026-12-02",
+      "video_url": "https://www.youtube.com/watch?v=TYhPD8EG9m8",
+      "papers": [
+        {
+          "id": "2611.29064",
+          "title": "Single-Transformer Latent Diffusion (Nov 2026)",
+          "url": "https://arxiv.org/abs/2611.29064"
+        }
+      ]
     }
   }
 }
