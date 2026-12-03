@@ -6372,6 +6372,74 @@
           "abstract_zh": "潜在生成模型通常依赖于三个独立的网络：一个用于像素标记化的编码器、一个用于建模潜在分布的生成器，以及一个将潜在表示映射回像素的解码器。UNITE 近期将前两个网络合并为一个单阶段训练的生成式编码器，但其解码器仍然是一个独立的网络。我们探讨了是否可以将这最后一个网络也整合进来，从而实现用一个扩散 Transformer 来完成编码、生成和解码任务。仅仅让共享主干网络进行解码并不能奏效。成功的关键在于将这三种模式统一为基于同一个完全共享主干网络的位置对齐序列映射，仅通过模式标记和时间步长进行区分。由此产生的模型 UNIFIED 非常简洁：它是一个从头开始、在单阶段训练的模型，仅使用重构损失和流匹配损失，无需对抗性损失或预训练编码器（如 DINO）。在 ImageNet-1K 256x256 数据集上，在参数量对齐的情况下，UNIFIED 在三种尺寸（约 60M、115M 和 215M）下均提升了 gFID 指标，并以 215M 参数量达到了 2.08，这是在 250M 参数量以下模型中的最低值。在文生图任务中，UNIFIED-B (218M) 在 512x512 分辨率下达到了 0.87 的 GenEval 分数，超过了参数量约为 10 亿的单阶段像素扩散模型。因此，潜在扩散模型的完全统一不仅是可行的，而且是有益的。"
         }
       ]
+    },
+    "80LJ8qbJFTg": {
+      "video_id": "80LJ8qbJFTg",
+      "video_title": "Denotational Results in Compiler Correctness and Comparisons with Operational Approaches (Nov 2026)",
+      "published": "2026-12-03",
+      "video_url": "https://www.youtube.com/watch?v=80LJ8qbJFTg",
+      "papers": [
+        {
+          "id": "2611.31724",
+          "title": "Denotational Results in Compiler Correctness and Comparisons with Operational Approaches (Nov 2026)",
+          "url": "https://arxiv.org/abs/2611.31724"
+        }
+      ]
+    },
+    "3z0bpHJOpCk": {
+      "video_id": "3z0bpHJOpCk",
+      "papers": []
+    },
+    "2fkOfOWUJJE": {
+      "video_id": "2fkOfOWUJJE",
+      "video_title": "Mixture-of-Loops Transformer (Nov 2026)",
+      "published": "2026-12-03",
+      "video_url": "https://www.youtube.com/watch?v=2fkOfOWUJJE",
+      "papers": [
+        {
+          "id": "2611.34923",
+          "title": "Mixture-of-Loops Transformer (Nov 2026)",
+          "url": "https://arxiv.org/abs/2611.34923"
+        }
+      ]
+    },
+    "tP-OA6dRtoE": {
+      "video_id": "tP-OA6dRtoE",
+      "video_title": "How Low Can AI Precision Go? FP8, FP4 and Under One Bit per Weight, Explained",
+      "published": "2026-12-03",
+      "video_url": "https://www.youtube.com/watch?v=tP-OA6dRtoE",
+      "papers": [
+        {
+          "id": "2611.00301",
+          "title": "2611.00301",
+          "url": "https://arxiv.org/abs/2611.00301"
+        },
+        {
+          "id": "2506.13771",
+          "title": "2506.13771",
+          "url": "https://arxiv.org/abs/2506.13771"
+        },
+        {
+          "id": "2602.17063",
+          "title": "2602.17063",
+          "url": "https://arxiv.org/abs/2602.17063"
+        },
+        {
+          "id": "2402.17764",
+          "title": "2402.17764",
+          "url": "https://arxiv.org/abs/2402.17764"
+        },
+        {
+          "id": "2509.25149",
+          "title": "2509.25149",
+          "url": "https://arxiv.org/abs/2509.25149"
+        },
+        {
+          "id": "2609.37693",
+          "title": "2609.37693",
+          "url": "https://arxiv.org/abs/2609.37693"
+        }
+      ]
     }
   }
 }
