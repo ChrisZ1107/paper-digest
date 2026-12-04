@@ -1,0 +1,514 @@
+{
+  "date": "2026-12-04",
+  "timestamp": "2026-12-04T09:03:07.119787+08:00",
+  "title": "2026-12-04 热门论文 Top 10｜机器人·强化学习·AI",
+  "slug": "2026-12-04",
+  "papers": [
+    {
+      "id": "2612.02557",
+      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+      "abstract": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts. We further distill the successful RL rollouts of Neso-27B into Neso-4B and refine it with RL to enable local deployment of RUA. On LIBERO-Spatial, post-training raises the success rate of Neso-27B from 0.2% to 70.6%, and the 4B model even reaches 71.6%. In addition, Neso-27B shows strong robustness to various task perturbations, obtaining 67.8% and 68.2% success rates on the Spatial subsets of LIBERO-Plus and LIBERO-PRO, respectively. More surprisingly, although trained only on a single-arm Franka in simulation, it achieves 60.0% zero-shot success rate on the general-pickup task of RoboDojo (dual-arm ARX-X5 in simulation) and succeeds in 12 of 40 trials on four unseen real-robot tasks (OpenARM). This study provides an efficient approach for robot-use agent training, showing promising potential for scaling and generalizing to demanding real-world tasks",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-01",
+      "age_days": 3.0438324049421297,
+      "upvotes": 45,
+      "comments": 2,
+      "stars": 84,
+      "repo": "https://github.com/molinx-ai/Neso",
+      "trending_rank": 3,
+      "sources": [
+        "Hugging Face",
+        "arXiv"
+      ],
+      "date_label": "发表",
+      "relevance": 0.50702,
+      "growth": null,
+      "score": 5.535,
+      "rule_tags": [
+        "强化学习",
+        "大模型后训练"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文提出Neso系列机器人使用智能体（RUA），包含4B和27B版本，旨在实现闭环机器人操作。作者开发了Neso-RL方法，通过树状课程、可验证任务进度及阶段性上下文退火来提升训练效率。实验表明，Neso模型在LIBERO-Spatial基准测试中显著提升了成功率，并表现出一定的零样本泛化能力及对不同硬件配置的适应性，展示了大规模机器人智能体训练的可行性。",
+        "highlights": [
+          {
+            "text": "提出Neso-RL训练框架，通过树状课程、可验证进度和上下文退火机制，有效解决了机器人强化学习中的稀疏奖励和长序列探索难题。",
+            "evidence": "To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts."
+          },
+          {
+            "text": "经强化学习微调后，Neso-27B和4B模型在LIBERO-Spatial任务上的成功率显著提高，并展现出良好的任务鲁棒性和跨平台泛化潜力。",
+            "evidence": "On LIBERO-Spatial, post-training raises the success rate of Neso-27B from 0.2% to 70.6%, and the 4B model even reaches 71.6%."
+          }
+        ],
+        "tags": [
+          "强化学习",
+          "机器人操作",
+          "Sim-to-Real",
+          "大模型后训练"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.02077",
+      "title": "LeanWAM: Lean Imagination for Efficient World Action Model Training",
+      "abstract": "World action models (WAMs) typically leverage pretrained video generation backbones to couple robot action prediction with future visual dynamics modeling, enabling policies to anticipate how the environment may evolve. Although WAMs differ in how predicted futures are used at inference, future visual prediction remains a common training objective that encourages the model to learn how the scene may evolve from the current observation. We argue that, since scene evolution is inferred from the current observation and the observation stream is already updated throughout the video backbone to support action prediction, future tokens can leverage its progressively refined representations through attention to predict future frames without being updated at every layer. However, existing WAMs largely inherit full-depth future-token processing from pretrained video generators, incurring substantial training cost. Building on this insight, we introduce LeanWAM, an efficient imagination framework that employs boundary-anchored sparse depth routing to enable asymmetric computation within a shared backbone. LeanWAM preserves the original video prediction objective and supervision while substantially reducing training cost. Experiments across three action-future coupling schemes, including joint prediction, inverse-dynamics modeling, and representation-only designs, on LIBERO, RoboTwin 2.0, and real-world robotic manipulation tasks show that LeanWAM can reduce the computational cost of training by up to 2.04times while improving task success.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-01",
+      "age_days": 3.0438324049421297,
+      "upvotes": 31,
+      "comments": 3,
+      "stars": 25,
+      "repo": "https://github.com/Lexie-YU/LeanWAM",
+      "trending_rank": 48,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.46354,
+      "growth": {
+        "days": 1.1,
+        "upvotes": 3,
+        "comments": 1,
+        "stars": 2
+      },
+      "score": 5.487,
+      "rule_tags": [
+        "机器人操作"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对现有世界动作模型（WAMs）在训练时因全深度未来标记处理导致计算成本高昂的问题，本文提出LeanWAM框架。该方法引入基于边界锚定的稀疏深度路由机制，在共享骨干网中实现非对称计算，在保留原始视频预测目标和监督的前提下，有效降低训练成本，并在LIBERO及机器人操作任务中提升了成功率。",
+        "highlights": [
+          {
+            "text": "LeanWAM引入了基于边界锚定的稀疏深度路由技术，允许在共享的骨干网络内执行非对称计算，从而显著降低训练成本。",
+            "evidence": "LeanWAM, an efficient imagination framework that employs boundary-anchored sparse depth routing to enable asymmetric computation within a shared backbone."
+          },
+          {
+            "text": "在多种机器人操作基准测试中，LeanWAM在实现最高2.04倍训练成本缩减的同时，还提高了任务执行的成功率。",
+            "evidence": "Experiments across three action-future coupling schemes, including joint prediction, inverse-dynamics modeling, and representation-only designs, on LIBERO, RoboTwin 2.0, and real-world robotic manipulation tasks show that LeanWAM can reduce the computational cost of training by up to 2.04times while improving task success."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "世界模型"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2611.41771",
+      "title": "Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model",
+      "abstract": "Model-free reinforcement learning for perceptive legged locomotion queries the simulator up to billions of times to calculate state transitions at every time step. A world model is a learned, differentiable transition function that requires fewer simulator steps to learn, and model-based reinforcement learning uses it to reduce collection time. Typically, such a model would also have to predict the environment that the robot walks on and the resulting perceptive inputs for the policy. However, the terrain is generated before training and is therefore already known in simulation. We present terrain-grounded imagination (TGI), in which the world model only learns how the robot responds to a pre-generated terrain, and rewards, terminations, and robot perception are computed from differentiable queries of the terrain geometry. New terrain or perception changes the query rather than what the world model learns. Policies are trained on 3D terrains that require contact-rich locomotion for climbing, and we demonstrate using 3D perception to pass under overhangs. A world model that predicts the contact force on every body of the robot also makes rewards on contact forces available in imagination, and cutting the gradient at terrain edges reduces falls. Compared to training in simulation with proximal policy optimization (PPO), TGI policies match or exceed its success rate, with more falls for the humanoid. Training for the same number of iterations takes 6.1x less time for humanoid locomotion on 2.5D terrain and 4.9x less time for contact-rich quadruped locomotion, for which PPO uses default settings.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-11-30",
+      "age_days": 4.04383240494213,
+      "upvotes": 0,
+      "comments": 1,
+      "stars": 307,
+      "repo": "https://github.com/leggedrobotics/terrain-grounded-imagination",
+      "trending_rank": 72,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.60375,
+      "growth": {
+        "days": 1.1,
+        "upvotes": 0,
+        "comments": 0,
+        "stars": 21
+      },
+      "score": 5.319,
+      "rule_tags": [
+        "强化学习",
+        "PPO",
+        "四足机器人",
+        "人形机器人",
+        "足式运动",
+        "世界模型"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文提出了一种名为Terrain-Grounded Imagination (TGI) 的模型学习方法，旨在解决感知足式运动中模型自由强化学习模拟器查询次数过多的问题。通过利用预生成地形的几何信息，TGI世界模型仅需学习机器人对地形的反应，并结合可微查询计算奖励和感知输入。实验表明，该方法在保持或超过PPO成功率的同时，显著缩短了人形机器人及四足机器人的训练时间。",
+        "highlights": [
+          {
+            "text": "TGI通过利用预先生成地形的几何信息，将世界模型的学习任务简化为仅预测机器人对地形的响应，从而提升了训练效率。",
+            "evidence": "We present terrain-grounded imagination (TGI), in which the world model only learns how the robot responds to a pre-generated terrain, and rewards, terminations, and robot perception are computed from differentiable queries of the terrain geometry."
+          },
+          {
+            "text": "与传统的PPO方法相比，TGI在实现同等成功率的同时，大幅减少了模型训练所需的模拟时间。",
+            "evidence": "Training for the same number of iterations takes 6.1x less time for humanoid locomotion on 2.5D terrain and 4.9x less time for contact-rich quadruped locomotion, for which PPO uses default settings."
+          }
+        ],
+        "tags": [
+          "强化学习",
+          "PPO",
+          "四足机器人",
+          "人形机器人",
+          "世界模型"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2611.31098",
+      "title": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
+      "abstract": "Scaling robot manipulation learning remains challenging due to the high cost of collecting real-world interaction data. Real-to-Sim-to-Real (Real2Sim2Real) offers a promising route by enabling policy learning in simulation grounded in real-world observations, yet scaling this paradigm across diverse tasks and physical interactions remains difficult. We introduce Real2Worlds2Real, a self-improving agentic framework that integrates scalable simulation-world construction with policy development. Given limited visual observations and task descriptions, its tool-orchestration harness constructs faithful digital twins and expands them into diverse, physically executable digital cousins. The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback to refine geometry and physical behavior. Building on these worlds, the agent orchestrates policy development by coordinating data generation, policy learning, and refinement based on task requirements and simulation rollout feedback. Across both stages, the agent distills validated procedures into reusable skills that guide subsequent tasks. Experiments demonstrate improved world fidelity and successful real-world policy transfer, with performance gains from increasing world diversity and interaction-data volume. Skill reuse further improves world-building efficiency and long-horizon task success.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-11-23",
+      "age_days": 11.04383240494213,
+      "upvotes": 32,
+      "comments": 2,
+      "stars": 221,
+      "repo": "https://github.com/real2worlds2real/real2worlds2real",
+      "trending_rank": 52,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.51233,
+      "growth": {
+        "days": 1.1,
+        "upvotes": 0,
+        "comments": 0,
+        "stars": 33
+      },
+      "score": 5.257,
+      "rule_tags": [
+        "Sim-to-Real"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对机器人操作学习中真实世界数据采集成本高的问题，作者提出了Real2Worlds2Real框架。该框架结合了可扩展的仿真环境构建与策略开发，利用代理通过视觉观测和任务描述构建数字孪生及多样的物理场景。代理基于反馈迭代优化构建决策并指导策略训练，最终将验证的流程提炼为可重用技能。实验表明该方法提升了环境保真度，有效支持了策略的真实世界迁移，并增强了长程任务表现。",
+        "highlights": [
+          {
+            "text": "该框架利用代理技术自动构建高保真数字孪生环境，并根据反馈迭代改进几何与物理特性，从而支持策略的有效学习。",
+            "evidence": "The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback to refine geometry and physical behavior."
+          },
+          {
+            "text": "通过引入技能重用机制，该框架能够有效提升环境构建效率并提高长程任务的执行成功率。",
+            "evidence": "Skill reuse further improves world-building efficiency and long-horizon task success."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.02442",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "abstract": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
+      "topics": [
+        "通用 AI"
+      ],
+      "published": "2026-12-01",
+      "age_days": 3.0438324049421297,
+      "upvotes": 166,
+      "comments": 4,
+      "stars": 915,
+      "repo": "https://github.com/microsoft/FreeHand",
+      "trending_rank": 1,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.32886,
+      "growth": {
+        "days": 1.1,
+        "upvotes": 27,
+        "comments": 1,
+        "stars": 836
+      },
+      "score": 5.109,
+      "rule_tags": [],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对主流智能体框架在任务执行前预设过多逻辑的问题，研究者提出了一种通用框架Freehand。该框架通过仅为模型提供 shell、内存和计量工具，使其能够自主决定任务处理方式。实验表明，对于前沿模型，这种最小化干预策略在五个领域内均表现出更高的性能、更低的成本及更快的执行速度。",
+        "highlights": [
+          {
+            "text": "提出Freehand框架，允许前沿模型自主决策执行逻辑，而非依赖预设的提示词、工具套件和超时限制。",
+            "evidence": "We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else."
+          },
+          {
+            "text": "实验证明Freehand在多个主流模型上均优于官方框架，在降低成本的同时提升了任务完成评分并缩短了运行时间。",
+            "evidence": "It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer."
+          }
+        ],
+        "tags": [
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.02403",
+      "title": "DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
+      "abstract": "Physically grounded video generation aims to synthesize visually realistic videos that faithfully obey physical laws. While existing approaches offer effective control over appearance and coarse motion, they struggle to model complex physical interactions and their underlying causal dependencies. To address this deficiency, we propose DominoPlanner, a framework that learns to compose code tools into physically grounded, executable plans, explicitly computing interactions and coordinating dependent events prior to video synthesis. To turn these symbolic plans into reliable generator inputs, we introduce PhyHarness to execute each plan and verify it against event specifications. It then routes the resulting numerical, structural, and appearance controls into frozen video generators across diverse conditioning modes. Training a planner to produce the verifiable plans requires supervision over tool execution. Therefore, we curate DominoPlanner-100K, a dataset of verified code tool trajectories and routing decisions. With it, we employ supervised finetuning to bootstrap tool composition and reinforcement learning to further refine decisions via solver feedback and selective video rollouts. Extensive experiments on PhyGenBench, VideoPhy-2, and the VBench-2.0 physics suite demonstrate consistent improvements across diverse general video generation backbones. To further evaluate cascading causal interactions beyond single events, we propose DominoChainBench, a benchmark of multistage event chains on which our method achieves substantial gains in causal consistency. In essence, physical reasoning becomes a policy over executable controls, shifting causal dynamics from implicit pixel prediction to verifiable code execution.",
+      "topics": [
+        "强化学习"
+      ],
+      "published": "2026-12-01",
+      "age_days": 3.0438324049421297,
+      "upvotes": 26,
+      "comments": 2,
+      "stars": 15,
+      "repo": "https://github.com/inFaaa/DominoPlanner",
+      "trending_rank": 94,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.39741,
+      "growth": {
+        "days": 1.1,
+        "upvotes": 4,
+        "comments": 1,
+        "stars": 3
+      },
+      "score": 5.067,
+      "rule_tags": [
+        "强化学习",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对现有视频生成模型难以准确模拟复杂物理交互和因果依赖的问题，本文提出了DominoPlanner框架。该方法通过学习将代码工具组合为可执行的物理规划，利用PhyHarness模块进行验证与执行，并将生成的控制信号输入至冻结的视频生成模型中。实验结果表明，该方法在多个物理基准测试中提升了视频生成的物理真实性和因果一致性。",
+        "highlights": [
+          {
+            "text": "提出DominoPlanner框架，通过组合代码工具进行物理规划计算，在视频合成前明确建模交互和依赖事件。",
+            "evidence": "we propose DominoPlanner, a framework that learns to compose code tools into physically grounded, executable plans, explicitly computing interactions and coordinating dependent events prior to video synthesis."
+          },
+          {
+            "text": "引入PhyHarness验证模块，确保生成的符号化规划能准确转化为视频生成器的数值、结构和外观控制输入。",
+            "evidence": "To turn these symbolic plans into reliable generator inputs, we introduce PhyHarness to execute each plan and verify it against event specifications. It then routes the resulting numerical, structural, and appearance controls into frozen video generators across diverse conditioning modes."
+          },
+          {
+            "text": "在DominoChainBench基准测试中，该方法在多阶段事件链的因果一致性评估方面取得了显著性能提升。",
+            "evidence": "To further evaluate cascading causal interactions beyond single events, we propose DominoChainBench, a benchmark of multistage event chains on which our method achieves substantial gains in causal consistency."
+          }
+        ],
+        "tags": [],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2611.36517",
+      "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+      "abstract": "Frontier AAA games provide a challenging testbed for artificial general intelligence (AGI), requiring agents to master diverse skills, interact with dynamic environments in real time, and pursue complex objectives over extended temporal horizons. While recent game agents have demonstrated promising capabilities in small-scale games and isolated segments of AAA titles, sustained gameplay remains challenging due to highly state-dependent action semantics and the tension between real-time responsiveness and long-horizon reasoning. To address these challenges, we introduce ZETA (Zeroth Embodied Task Agent), a generalist embodied agent powered by our trained vision-language model, MOSS-ZETA-preview. ZETA adopts a dual-system architecture that decouples fast, reactive control (System 1) from long-horizon reasoning and memory management (System 2), allowing the agent to respond to immediate environmental changes while maintaining persistent task awareness. Furthermore, we introduce a dual-path inference infrastructure that addresses KV cache inconsistency arising from history compression, enabling efficient inference over prolonged interactions. ZETA successfully completes 20 hours of main-story gameplay in Grand Theft Auto V (GTA V) and demonstrates promising cross-game generalization to Grand Theft Auto VI (GTA VI) in live-streamed gameplay. We release our dual-system agent framework and inference infrastructure, with the model weights to follow upon the official model release. As a bonus, we release gameplay trajectories collected by ZETA in GTA VI to facilitate future research on world models.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-11-26",
+      "age_days": 8.04383240494213,
+      "upvotes": 33,
+      "comments": 2,
+      "stars": 112,
+      "repo": "https://github.com/OpenMOSS/MOSS-ZETA",
+      "trending_rank": 66,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.44455,
+      "growth": {
+        "days": 1.1,
+        "upvotes": 2,
+        "comments": 0,
+        "stars": 5
+      },
+      "score": 5.066,
+      "rule_tags": [
+        "世界模型",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对3A游戏复杂环境下的AGI任务，研究者提出了ZETA（Zeroth Embodied Task Agent）。该智能体采用基于MOSS-ZETA-preview视觉语言模型的双系统架构，将快速响应控制与长时推理及记忆管理分离。此外，通过双路径推理基础设施解决了长序列交互中的KV缓存不一致问题。实验表明，ZETA可在《侠盗猎车手5》中完成20小时主线任务，并展现出对《侠盗猎车手6》的跨游戏泛化能力。",
+        "highlights": [
+          {
+            "text": "ZETA采用双系统架构，实现了快速环境反应与长时任务规划的解耦，以应对3A游戏中的复杂动态挑战。",
+            "evidence": "ZETA adopts a dual-system architecture that decouples fast, reactive control (System 1) from long-horizon reasoning and memory management (System 2), allowing the agent to respond to immediate environmental changes while maintaining persistent task awareness."
+          },
+          {
+            "text": "提出的双路径推理基础设施有效解决了历史压缩带来的KV缓存不一致问题，提升了长交互场景下的推理效率。",
+            "evidence": "Furthermore, we introduce a dual-path inference infrastructure that addresses KV cache inconsistency arising from history compression, enabling efficient inference over prolonged interactions."
+          }
+        ],
+        "tags": [
+          "推理",
+          "视觉语言动作"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2611.40699",
+      "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
+      "abstract": "Photography represents one of the largest consumer markets worldwide. However, capturing compelling photographs has long relied on human judgment to actively adjust 3D viewpoints and framing, giving rise to professional photographers. We introduce Embodied Photography, which delegates this decision-making processtoAI:anagentobservesego-centricRGBviewsandexecutescontinuous6-DoFactionsin3Dspacetoseek stronger compositions. Lacking interactive testbeds and aligned trajectory data, prior work relies on 2D edits, open-loop generation, or per-scene search rather than generalizable 3D policies. We build EZCAM: (1) Data: Automated curation and graph search across Internet videos, game engines, and 3D Gaussian Splatting (3DGS) yield 443,811 score-ascending records (347,111 Internet clips, 61,000 game, and 35,700 3DGS trajectories) pairing RGB streams with 6-DoF motions. (2) Benchmark: A 49-scene 3DGS interactive benchmark enables free 6-DoF capture under continuous-path 3D collision checking and unified step budgets. (3) Policy and Insights: We train EZCAM-Policy, a flow-matching Diffusion Transformer with an aesthetic-pretrained encoder and score conditioning that predicts 32-step 6-DoF action chunks for closed-loop control with dynamic onboard top-K shutter selection. Its design reflects two insights: (i) intermediate transitions have locally non-monotonic aesthetics, making long-horizon chunk prediction essential; and (ii) aesthetic pretraining and score features supply compositional priors absent in navigation backbones. EZCAM-Policy outperforms baselines across unseen aesthetic scorers on our benchmark, wins 93.8% of 1,590 blinded human preferences (N= 106) over per-scene best baselines, and transfers zero-shot to live game engines and a DJI Matrice 30T drone with NVIDIA Orin NX.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-11-30",
+      "age_days": 4.04383240494213,
+      "upvotes": 34,
+      "comments": 3,
+      "stars": 43,
+      "repo": "https://github.com/SHAILAB-IPEC/EZCAM",
+      "trending_rank": 57,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.35093,
+      "growth": {
+        "days": 1.1,
+        "upvotes": 26,
+        "comments": 2,
+        "stars": 30
+      },
+      "score": 5.031,
+      "rule_tags": [
+        "导航"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对具身摄影中视角调整与构图决策依赖人工的现状，该研究提出具身摄影任务，旨在通过智能体观察以自我为中心的RGB视角，在3D空间中执行6自由度动作以实现更优构图。作者构建了包含大量多源视频与轨迹数据的EZCAM数据集，开发了基于3D高斯喷涂的交互式基准测试，并提出一种基于流匹配扩散Transformer的EZCAM-Policy策略，实现了闭环控制下的动态快门选择。实验表明，该策略在基准测试中优于对比基线，在人类偏好评估中表现出色，并能实现跨环境零样本迁移。",
+        "highlights": [
+          {
+            "text": "构建了包含超过44万条RGB流与6自由度运动匹配记录的数据集，并建立了基于3D高斯喷涂的交互式基准测试。",
+            "evidence": "We build EZCAM: (1) Data: Automated curation and graph search across Internet videos, game engines, and 3D Gaussian Splatting (3DGS) yield 443,811 score-ascending records (347,111 Internet clips, 61,000 game, and 35,700 3DGS trajectories) pairing RGB streams with 6-DoF motions. (2) Benchmark: A 49-scene 3DGS interactive benchmark enables free 6-DoF capture under continuous-path 3D collision checking and unified step budgets."
+          },
+          {
+            "text": "提出的EZCAM-Policy策略采用长程动作块预测方案，在盲测人类偏好评估中以93.8%的胜率优于现有最佳基线。",
+            "evidence": "EZCAM-Policy outperforms baselines across unseen aesthetic scorers on our benchmark, wins 93.8% of 1,590 blinded human preferences (N= 106) over per-scene best baselines, and transfers zero-shot to live game engines and a DJI Matrice 30T drone with NVIDIA Orin NX."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2611.18397",
+      "title": "Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent",
+      "abstract": "We introduce Gamer, a generalist agent framework built for long-horizon tasks in complex interactive environments. Its end-to-end architecture combines perception, memory management, and multi-step reasoning. A shared training and deployment pipeline supports interaction with both conventional 2D graphical interfaces and complex 3D simulated worlds. We first continue pre-training on a dataset constructed from tens of thousands of hours of device-level keyboard and mouse interaction. These trajectories span simulated games and embodied environments, allowing the model to learn environmental dynamics across both physical and virtual domains. Sparse-thinking instruction tuning then substantially reduces redundant computation while preserving the reasoning needed for complex decisions. We train the policy for long-horizon interaction with a stable multi-turn reinforcement learning method that addresses finite context windows, accumulated rollout errors, and sparse rewards. For real-time interaction, a cloud-edge inference engine serves numerous simulated game environments concurrently, supports unbounded-context execution, and keeps online inference latency low. Across multiple challenging 3D open-world games, Gamer demonstrates solid generalization and operational efficiency comparable to skilled players. It also achieves competitive results on a range of conventional 2D game benchmarks. These results suggest that even repetitive keyboard and mouse trajectories can support substantial gains from scaling data and learning algorithms. Training on these trajectories helps Gamer learn complex skills more steadily in environments with both physical and digital properties. This approach offers a path toward generalist agents that can interact across digital and physical worlds.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-11-13",
+      "age_days": 21.04383240494213,
+      "upvotes": 173,
+      "comments": 4,
+      "stars": 1751,
+      "repo": "https://github.com/RainBowLuoCS/Gamer",
+      "trending_rank": 54,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.4912,
+      "growth": {
+        "days": 1.1,
+        "upvotes": 0,
+        "comments": 0,
+        "stars": 10
+      },
+      "score": 4.995,
+      "rule_tags": [
+        "强化学习",
+        "视觉语言动作",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文介绍了一种名为Gamer的通用智能体框架，旨在处理复杂交互环境下的长程任务。该框架结合了感知、记忆管理和多步推理的端到端架构，支持在2D图形界面和3D模拟世界中交互。作者通过大规模键盘和鼠标交互数据进行预训练，并利用稀疏思维指令微调和多轮强化学习方法，提升了模型的长程决策能力与运行效率。实验结果表明，Gamer在多个3D开放世界游戏和2D基准测试中展现出良好的泛化能力和操作水平。",
+        "highlights": [
+          {
+            "text": "Gamer通过在大规模键盘与鼠标交互数据上进行预训练，有效学习了跨物理与虚拟域的环境动态。",
+            "evidence": "We first continue pre-training on a dataset constructed from tens of thousands of hours of device-level keyboard and mouse interaction. These trajectories span simulated games and embodied environments, allowing the model to learn environmental dynamics across both physical and virtual domains."
+          },
+          {
+            "text": "采用稀疏思维指令微调和多轮强化学习方法，在减少计算冗余的同时增强了长程决策的稳定性。",
+            "evidence": "Sparse-thinking instruction tuning then substantially reduces redundant computation while preserving the reasoning needed for complex decisions. We train the policy for long-horizon interaction with a stable multi-turn reinforcement learning method that addresses finite context windows, accumulated rollout errors, and sparse rewards."
+          }
+        ],
+        "tags": [
+          "视觉语言动作",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.01153",
+      "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors",
+      "abstract": "Interactive visual environments such as games and embodied control require decisions over high-dimensional visual observations and long decision horizons, making policies costly to train and tune for each new task. In-context reinforcement learning avoids per-task training by conditioning a pretrained model on past interactions. Several methods rely on domain-specific pretraining or label historical interactions using repeated value updates or a trained teacher. We show that neither is necessary for high-dimensional visual tasks and introduce Visual In-context Monte Carlo (VIMC) reinforcement learning, a simple baseline that utilizes Monte Carlo returns from completed episodes as labels. Starting with an empty first-in, first-out (FIFO) buffer, VIMC learns competitive visual policies by conditioning a general-purpose pretrained regressor on these examples as they accumulate. Analyzing the FIFO mechanism reveals that repetitive visual observations can fill the buffer and crowd out rare informative examples. We therefore propose VIMC-Pro, a prioritized context curation strategy which preserves diverse and informative historical transitions at negligible overhead from lengthy visual interactions, via grouping experiences by visual similarity and allocating context slots according to each group's prediction bias. Our methods outperform competitive baselines across diverse visual tasks. Further analysis shows their strong generalizability and potential for scalability. Code is available at https://github.com/Fir-lat/VIMC",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-01",
+      "age_days": 3.0438324049421297,
+      "upvotes": 17,
+      "comments": 2,
+      "stars": 7,
+      "repo": "https://github.com/Fir-lat/VIMC",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.37743,
+      "growth": {
+        "days": 1.1,
+        "upvotes": 2,
+        "comments": 0,
+        "stars": 0
+      },
+      "score": 4.575,
+      "rule_tags": [
+        "强化学习"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文针对交互式视觉环境中的高效策略训练问题，提出了视觉上下文蒙特卡洛（VIMC）强化学习方法。该方法利用预训练回归器，以完成回合的蒙特卡洛回报作为标签，避免了针对任务的特定训练。为解决缓冲区中冗余视觉信息的问题，作者进一步引入了VIMC-Pro，通过基于视觉相似性的优先级上下文管理策略，筛选多样化的历史经验，在多种视觉任务中实现了优于基线的性能，展现了良好的通用性和扩展潜力。",
+        "highlights": [
+          {
+            "text": "提出VIMC方法，通过将预训练回归器与蒙特卡洛回报相结合，无需特定任务的预训练或复杂的标记过程即可实现视觉策略学习。",
+            "evidence": "We show that neither is necessary for high-dimensional visual tasks and introduce Visual In-context Monte Carlo (VIMC) reinforcement learning, a simple baseline that utilizes Monte Carlo returns from completed episodes as labels."
+          },
+          {
+            "text": "提出VIMC-Pro优先级上下文管理策略，通过视觉相似性聚类和预测偏差分配槽位，有效保留了多样化和信息丰富的历史转换。",
+            "evidence": "We therefore propose VIMC-Pro, a prioritized context curation strategy which preserves diverse and informative historical transitions at negligible overhead from lengthy visual interactions, via grouping experiences by visual similarity and allocating context slots according to each group's prediction bias."
+          }
+        ],
+        "tags": [
+          "强化学习"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    }
+  ],
+  "candidate_count": 779,
+  "personalization_note": "已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。",
+  "html": "<h1>2026-12-04 热门论文 Top 10</h1>\n<p>机器人 · 强化学习 · 通用 AI</p>\n<p>生成时间：2026-12-04 09:03 CST。从 779 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>\n<p>候选来源：<a href=\"https://huggingface.co/papers\">Hugging Face Papers</a> 和启用个性化时的 arXiv 新论文。热度分结合热榜位置、点赞、讨论、时间衰减及已观测到的增长；不代表学术质量，也不覆盖全部 arXiv 论文。</p>\n<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>\n<h2>1. Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-01 · 综合分 5.54</p>\n<p>Zotero 摘要相关性：0.507（相似度分数，不是概率）。</p>\n<p>HF 点赞 45 · 讨论 2 · 本次 HF 热榜第 3 位 · 仓库累计 Star 84（仓库可能包含多篇论文）</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · 大模型后训练</p>\n<p><strong>中文概述：</strong>本文提出Neso系列机器人使用智能体（RUA），包含4B和27B版本，旨在实现闭环机器人操作。作者开发了Neso-RL方法，通过树状课程、可验证任务进度及阶段性上下文退火来提升训练效率。实验表明，Neso模型在LIBERO-Spatial基准测试中显著提升了成功率，并表现出一定的零样本泛化能力及对不同硬件配置的适应性，展示了大规模机器人智能体训练的可行性。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出Neso-RL训练框架，通过树状课程、可验证进度和上下文退火机制，有效解决了机器人强化学习中的稀疏奖励和长序列探索难题。<br><small>摘要依据：To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts.</small></li>\n<li>经强化学习微调后，Neso-27B和4B模型在LIBERO-Spatial任务上的成功率显著提高，并展现出良好的任务鲁棒性和跨平台泛化潜力。<br><small>摘要依据：On LIBERO-Spatial, post-training raises the success rate of Neso-27B from 0.2% to 70.6%, and the 4B model even reaches 71.6%.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>强化学习 · 机器人操作 · Sim-to-Real · 大模型后训练</p>\n<p><strong>原文摘要节选：</strong>We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts. We further distill the successful RL rollouts of Neso-27B into Neso-4B and refine it with RL to enable local deployment of RUA. On LIBERO-Spatial,…</p>\n<p><a href=\"https://arxiv.org/abs/2612.02557\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.02557\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.02557\">讨论与热度</a> · <a href=\"https://github.com/molinx-ai/Neso\">代码</a></p><hr>\n<h2>2. LeanWAM: Lean Imagination for Efficient World Action Model Training</h2>\n<p><strong>机器人</strong> · 发表 2026-12-01 · 综合分 5.49</p>\n<p>Zotero 摘要相关性：0.464（相似度分数，不是概率）。</p>\n<p>HF 点赞 31 · 讨论 3 · 本次 HF 热榜第 48 位 · 仓库累计 Star 25（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.1 天前）：点赞 +3 · 讨论 +1 · Star +2。</p>\n<p><strong>规则标签：</strong>机器人操作</p>\n<p><strong>中文概述：</strong>针对现有世界动作模型（WAMs）在训练时因全深度未来标记处理导致计算成本高昂的问题，本文提出LeanWAM框架。该方法引入基于边界锚定的稀疏深度路由机制，在共享骨干网中实现非对称计算，在保留原始视频预测目标和监督的前提下，有效降低训练成本，并在LIBERO及机器人操作任务中提升了成功率。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>LeanWAM引入了基于边界锚定的稀疏深度路由技术，允许在共享的骨干网络内执行非对称计算，从而显著降低训练成本。<br><small>摘要依据：LeanWAM, an efficient imagination framework that employs boundary-anchored sparse depth routing to enable asymmetric computation within a shared backbone.</small></li>\n<li>在多种机器人操作基准测试中，LeanWAM在实现最高2.04倍训练成本缩减的同时，还提高了任务执行的成功率。<br><small>摘要依据：Experiments across three action-future coupling schemes, including joint prediction, inverse-dynamics modeling, and representation-only designs, on LIBERO, RoboTwin 2.0, and real-world robotic manipulation tasks show that LeanWAM can reduce the computational cost of training by up to 2.04times while improving task success.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 世界模型</p>\n<p><strong>原文摘要节选：</strong>World action models (WAMs) typically leverage pretrained video generation backbones to couple robot action prediction with future visual dynamics modeling, enabling policies to anticipate how the environment may evolve. Although WAMs differ in how predicted futures are used at inference, future visual prediction remains a common training objective that encourages the model to learn how the scene may evolve from the current observation. We argue that, since scene evolution is inferred from the current observation and the observation stream is already updated throughout the video backbone to support action prediction, future tokens can leverage its progressively refined representations through attention to predict future frames without being updated at every layer. However, existing WAMs…</p>\n<p><a href=\"https://arxiv.org/abs/2612.02077\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.02077\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.02077\">讨论与热度</a> · <a href=\"https://github.com/Lexie-YU/LeanWAM\">代码</a></p><hr>\n<h2>3. Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-11-30 · 综合分 5.32</p>\n<p>Zotero 摘要相关性：0.604（相似度分数，不是概率）。</p>\n<p>HF 点赞 0 · 讨论 1 · 本次 HF 热榜第 72 位 · 仓库累计 Star 307（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.1 天前）：点赞 +0 · 讨论 +0 · Star +21。</p>\n<p><strong>规则标签：</strong>强化学习 · PPO · 四足机器人 · 人形机器人 · 足式运动 · 世界模型</p>\n<p><strong>中文概述：</strong>本文提出了一种名为Terrain-Grounded Imagination (TGI) 的模型学习方法，旨在解决感知足式运动中模型自由强化学习模拟器查询次数过多的问题。通过利用预生成地形的几何信息，TGI世界模型仅需学习机器人对地形的反应，并结合可微查询计算奖励和感知输入。实验表明，该方法在保持或超过PPO成功率的同时，显著缩短了人形机器人及四足机器人的训练时间。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>TGI通过利用预先生成地形的几何信息，将世界模型的学习任务简化为仅预测机器人对地形的响应，从而提升了训练效率。<br><small>摘要依据：We present terrain-grounded imagination (TGI), in which the world model only learns how the robot responds to a pre-generated terrain, and rewards, terminations, and robot perception are computed from differentiable queries of the terrain geometry.</small></li>\n<li>与传统的PPO方法相比，TGI在实现同等成功率的同时，大幅减少了模型训练所需的模拟时间。<br><small>摘要依据：Training for the same number of iterations takes 6.1x less time for humanoid locomotion on 2.5D terrain and 4.9x less time for contact-rich quadruped locomotion, for which PPO uses default settings.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>强化学习 · PPO · 四足机器人 · 人形机器人 · 世界模型</p>\n<p><strong>原文摘要节选：</strong>Model-free reinforcement learning for perceptive legged locomotion queries the simulator up to billions of times to calculate state transitions at every time step. A world model is a learned, differentiable transition function that requires fewer simulator steps to learn, and model-based reinforcement learning uses it to reduce collection time. Typically, such a model would also have to predict the environment that the robot walks on and the resulting perceptive inputs for the policy. However, the terrain is generated before training and is therefore already known in simulation. We present terrain-grounded imagination (TGI), in which the world model only learns how the robot responds to a pre-generated terrain, and rewards, terminations, and robot perception are computed from…</p>\n<p><a href=\"https://arxiv.org/abs/2611.41771\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2611.41771\">PDF</a> · <a href=\"https://huggingface.co/papers/2611.41771\">讨论与热度</a> · <a href=\"https://github.com/leggedrobotics/terrain-grounded-imagination\">代码</a></p><hr>\n<h2>4. Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation</h2>\n<p><strong>机器人</strong> · 发表 2026-11-23 · 综合分 5.26</p>\n<p>Zotero 摘要相关性：0.512（相似度分数，不是概率）。</p>\n<p>HF 点赞 32 · 讨论 2 · 本次 HF 热榜第 52 位 · 仓库累计 Star 221（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.1 天前）：点赞 +0 · 讨论 +0 · Star +33。</p>\n<p><strong>规则标签：</strong>Sim-to-Real</p>\n<p><strong>中文概述：</strong>针对机器人操作学习中真实世界数据采集成本高的问题，作者提出了Real2Worlds2Real框架。该框架结合了可扩展的仿真环境构建与策略开发，利用代理通过视觉观测和任务描述构建数字孪生及多样的物理场景。代理基于反馈迭代优化构建决策并指导策略训练，最终将验证的流程提炼为可重用技能。实验表明该方法提升了环境保真度，有效支持了策略的真实世界迁移，并增强了长程任务表现。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>该框架利用代理技术自动构建高保真数字孪生环境，并根据反馈迭代改进几何与物理特性，从而支持策略的有效学习。<br><small>摘要依据：The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback to refine geometry and physical behavior.</small></li>\n<li>通过引入技能重用机制，该框架能够有效提升环境构建效率并提高长程任务的执行成功率。<br><small>摘要依据：Skill reuse further improves world-building efficiency and long-horizon task success.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>Scaling robot manipulation learning remains challenging due to the high cost of collecting real-world interaction data. Real-to-Sim-to-Real (Real2Sim2Real) offers a promising route by enabling policy learning in simulation grounded in real-world observations, yet scaling this paradigm across diverse tasks and physical interactions remains difficult. We introduce Real2Worlds2Real, a self-improving agentic framework that integrates scalable simulation-world construction with policy development. Given limited visual observations and task descriptions, its tool-orchestration harness constructs faithful digital twins and expands them into diverse, physically executable digital cousins. The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback…</p>\n<p><a href=\"https://arxiv.org/abs/2611.31098\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2611.31098\">PDF</a> · <a href=\"https://huggingface.co/papers/2611.31098\">讨论与热度</a> · <a href=\"https://github.com/real2worlds2real/real2worlds2real\">代码</a></p><hr>\n<h2>5. Freehand: The Bitter Lesson Comes to Agent Harnesses</h2>\n<p><strong>通用 AI</strong> · 发表 2026-12-01 · 综合分 5.11</p>\n<p>Zotero 摘要相关性：0.329（相似度分数，不是概率）。</p>\n<p>HF 点赞 166 · 讨论 4 · 本次 HF 热榜第 1 位 · 仓库累计 Star 915（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.1 天前）：点赞 +27 · 讨论 +1 · Star +836。</p>\n<p><strong>中文概述：</strong>针对主流智能体框架在任务执行前预设过多逻辑的问题，研究者提出了一种通用框架Freehand。该框架通过仅为模型提供 shell、内存和计量工具，使其能够自主决定任务处理方式。实验表明，对于前沿模型，这种最小化干预策略在五个领域内均表现出更高的性能、更低的成本及更快的执行速度。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出Freehand框架，允许前沿模型自主决策执行逻辑，而非依赖预设的提示词、工具套件和超时限制。<br><small>摘要依据：We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else.</small></li>\n<li>实验证明Freehand在多个主流模型上均优于官方框架，在降低成本的同时提升了任务完成评分并缩短了运行时间。<br><small>摘要依据：It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>推理</p>\n<p><strong>原文摘要节选：</strong>The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model&#x27;s behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at…</p>\n<p><a href=\"https://arxiv.org/abs/2612.02442\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.02442\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.02442\">讨论与热度</a> · <a href=\"https://github.com/microsoft/FreeHand\">代码</a></p><hr>\n<h2>6. DominoPlanner: Making Physical Dynamics Programmable in Video Generation</h2>\n<p><strong>强化学习</strong> · 发表 2026-12-01 · 综合分 5.07</p>\n<p>Zotero 摘要相关性：0.397（相似度分数，不是概率）。</p>\n<p>HF 点赞 26 · 讨论 2 · 本次 HF 热榜第 94 位 · 仓库累计 Star 15（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.1 天前）：点赞 +4 · 讨论 +1 · Star +3。</p>\n<p><strong>规则标签：</strong>强化学习 · 推理</p>\n<p><strong>中文概述：</strong>针对现有视频生成模型难以准确模拟复杂物理交互和因果依赖的问题，本文提出了DominoPlanner框架。该方法通过学习将代码工具组合为可执行的物理规划，利用PhyHarness模块进行验证与执行，并将生成的控制信号输入至冻结的视频生成模型中。实验结果表明，该方法在多个物理基准测试中提升了视频生成的物理真实性和因果一致性。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出DominoPlanner框架，通过组合代码工具进行物理规划计算，在视频合成前明确建模交互和依赖事件。<br><small>摘要依据：we propose DominoPlanner, a framework that learns to compose code tools into physically grounded, executable plans, explicitly computing interactions and coordinating dependent events prior to video synthesis.</small></li>\n<li>引入PhyHarness验证模块，确保生成的符号化规划能准确转化为视频生成器的数值、结构和外观控制输入。<br><small>摘要依据：To turn these symbolic plans into reliable generator inputs, we introduce PhyHarness to execute each plan and verify it against event specifications. It then routes the resulting numerical, structural, and appearance controls into frozen video generators across diverse conditioning modes.</small></li>\n<li>在DominoChainBench基准测试中，该方法在多阶段事件链的因果一致性评估方面取得了显著性能提升。<br><small>摘要依据：To further evaluate cascading causal interactions beyond single events, we propose DominoChainBench, a benchmark of multistage event chains on which our method achieves substantial gains in causal consistency.</small></li>\n</ul>\n<p><strong>原文摘要节选：</strong>Physically grounded video generation aims to synthesize visually realistic videos that faithfully obey physical laws. While existing approaches offer effective control over appearance and coarse motion, they struggle to model complex physical interactions and their underlying causal dependencies. To address this deficiency, we propose DominoPlanner, a framework that learns to compose code tools into physically grounded, executable plans, explicitly computing interactions and coordinating dependent events prior to video synthesis. To turn these symbolic plans into reliable generator inputs, we introduce PhyHarness to execute each plan and verify it against event specifications. It then routes the resulting numerical, structural, and appearance controls into frozen video generators across…</p>\n<p><a href=\"https://arxiv.org/abs/2612.02403\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.02403\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.02403\">讨论与热度</a> · <a href=\"https://github.com/inFaaa/DominoPlanner\">代码</a></p><hr>\n<h2>7. ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent</h2>\n<p><strong>机器人</strong> · 发表 2026-11-26 · 综合分 5.07</p>\n<p>Zotero 摘要相关性：0.445（相似度分数，不是概率）。</p>\n<p>HF 点赞 33 · 讨论 2 · 本次 HF 热榜第 66 位 · 仓库累计 Star 112（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.1 天前）：点赞 +2 · 讨论 +0 · Star +5。</p>\n<p><strong>规则标签：</strong>世界模型 · 推理</p>\n<p><strong>中文概述：</strong>针对3A游戏复杂环境下的AGI任务，研究者提出了ZETA（Zeroth Embodied Task Agent）。该智能体采用基于MOSS-ZETA-preview视觉语言模型的双系统架构，将快速响应控制与长时推理及记忆管理分离。此外，通过双路径推理基础设施解决了长序列交互中的KV缓存不一致问题。实验表明，ZETA可在《侠盗猎车手5》中完成20小时主线任务，并展现出对《侠盗猎车手6》的跨游戏泛化能力。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>ZETA采用双系统架构，实现了快速环境反应与长时任务规划的解耦，以应对3A游戏中的复杂动态挑战。<br><small>摘要依据：ZETA adopts a dual-system architecture that decouples fast, reactive control (System 1) from long-horizon reasoning and memory management (System 2), allowing the agent to respond to immediate environmental changes while maintaining persistent task awareness.</small></li>\n<li>提出的双路径推理基础设施有效解决了历史压缩带来的KV缓存不一致问题，提升了长交互场景下的推理效率。<br><small>摘要依据：Furthermore, we introduce a dual-path inference infrastructure that addresses KV cache inconsistency arising from history compression, enabling efficient inference over prolonged interactions.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>推理 · 视觉语言动作</p>\n<p><strong>原文摘要节选：</strong>Frontier AAA games provide a challenging testbed for artificial general intelligence (AGI), requiring agents to master diverse skills, interact with dynamic environments in real time, and pursue complex objectives over extended temporal horizons. While recent game agents have demonstrated promising capabilities in small-scale games and isolated segments of AAA titles, sustained gameplay remains challenging due to highly state-dependent action semantics and the tension between real-time responsiveness and long-horizon reasoning. To address these challenges, we introduce ZETA (Zeroth Embodied Task Agent), a generalist embodied agent powered by our trained vision-language model, MOSS-ZETA-preview. ZETA adopts a dual-system architecture that decouples fast, reactive control (System 1) from…</p>\n<p><a href=\"https://arxiv.org/abs/2611.36517\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2611.36517\">PDF</a> · <a href=\"https://huggingface.co/papers/2611.36517\">讨论与热度</a> · <a href=\"https://github.com/OpenMOSS/MOSS-ZETA\">代码</a></p><hr>\n<h2>8. EZCAM: Data, Benchmark, and Policy for Embodied Photography</h2>\n<p><strong>机器人</strong> · 发表 2026-11-30 · 综合分 5.03</p>\n<p>Zotero 摘要相关性：0.351（相似度分数，不是概率）。</p>\n<p>HF 点赞 34 · 讨论 3 · 本次 HF 热榜第 57 位 · 仓库累计 Star 43（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.1 天前）：点赞 +26 · 讨论 +2 · Star +30。</p>\n<p><strong>规则标签：</strong>导航</p>\n<p><strong>中文概述：</strong>针对具身摄影中视角调整与构图决策依赖人工的现状，该研究提出具身摄影任务，旨在通过智能体观察以自我为中心的RGB视角，在3D空间中执行6自由度动作以实现更优构图。作者构建了包含大量多源视频与轨迹数据的EZCAM数据集，开发了基于3D高斯喷涂的交互式基准测试，并提出一种基于流匹配扩散Transformer的EZCAM-Policy策略，实现了闭环控制下的动态快门选择。实验表明，该策略在基准测试中优于对比基线，在人类偏好评估中表现出色，并能实现跨环境零样本迁移。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>构建了包含超过44万条RGB流与6自由度运动匹配记录的数据集，并建立了基于3D高斯喷涂的交互式基准测试。<br><small>摘要依据：We build EZCAM: (1) Data: Automated curation and graph search across Internet videos, game engines, and 3D Gaussian Splatting (3DGS) yield 443,811 score-ascending records (347,111 Internet clips, 61,000 game, and 35,700 3DGS trajectories) pairing RGB streams with 6-DoF motions. (2) Benchmark: A 49-scene 3DGS interactive benchmark enables free 6-DoF capture under continuous-path 3D collision checking and unified step budgets.</small></li>\n<li>提出的EZCAM-Policy策略采用长程动作块预测方案，在盲测人类偏好评估中以93.8%的胜率优于现有最佳基线。<br><small>摘要依据：EZCAM-Policy outperforms baselines across unseen aesthetic scorers on our benchmark, wins 93.8% of 1,590 blinded human preferences (N= 106) over per-scene best baselines, and transfers zero-shot to live game engines and a DJI Matrice 30T drone with NVIDIA Orin NX.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real · 推理</p>\n<p><strong>原文摘要节选：</strong>Photography represents one of the largest consumer markets worldwide. However, capturing compelling photographs has long relied on human judgment to actively adjust 3D viewpoints and framing, giving rise to professional photographers. We introduce Embodied Photography, which delegates this decision-making processtoAI:anagentobservesego-centricRGBviewsandexecutescontinuous6-DoFactionsin3Dspacetoseek stronger compositions. Lacking interactive testbeds and aligned trajectory data, prior work relies on 2D edits, open-loop generation, or per-scene search rather than generalizable 3D policies. We build EZCAM: (1) Data: Automated curation and graph search across Internet videos, game engines, and 3D Gaussian Splatting (3DGS) yield 443,811 score-ascending records (347,111 Internet clips, 61,000…</p>\n<p><a href=\"https://arxiv.org/abs/2611.40699\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2611.40699\">PDF</a> · <a href=\"https://huggingface.co/papers/2611.40699\">讨论与热度</a> · <a href=\"https://github.com/SHAILAB-IPEC/EZCAM\">代码</a></p><hr>\n<h2>9. Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-11-13 · 综合分 5.00</p>\n<p>Zotero 摘要相关性：0.491（相似度分数，不是概率）。</p>\n<p>HF 点赞 173 · 讨论 4 · 本次 HF 热榜第 54 位 · 仓库累计 Star 1751（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.1 天前）：点赞 +0 · 讨论 +0 · Star +10。</p>\n<p><strong>规则标签：</strong>强化学习 · 视觉语言动作 · 推理</p>\n<p><strong>中文概述：</strong>本文介绍了一种名为Gamer的通用智能体框架，旨在处理复杂交互环境下的长程任务。该框架结合了感知、记忆管理和多步推理的端到端架构，支持在2D图形界面和3D模拟世界中交互。作者通过大规模键盘和鼠标交互数据进行预训练，并利用稀疏思维指令微调和多轮强化学习方法，提升了模型的长程决策能力与运行效率。实验结果表明，Gamer在多个3D开放世界游戏和2D基准测试中展现出良好的泛化能力和操作水平。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>Gamer通过在大规模键盘与鼠标交互数据上进行预训练，有效学习了跨物理与虚拟域的环境动态。<br><small>摘要依据：We first continue pre-training on a dataset constructed from tens of thousands of hours of device-level keyboard and mouse interaction. These trajectories span simulated games and embodied environments, allowing the model to learn environmental dynamics across both physical and virtual domains.</small></li>\n<li>采用稀疏思维指令微调和多轮强化学习方法，在减少计算冗余的同时增强了长程决策的稳定性。<br><small>摘要依据：Sparse-thinking instruction tuning then substantially reduces redundant computation while preserving the reasoning needed for complex decisions. We train the policy for long-horizon interaction with a stable multi-turn reinforcement learning method that addresses finite context windows, accumulated rollout errors, and sparse rewards.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>视觉语言动作 · 推理</p>\n<p><strong>原文摘要节选：</strong>We introduce Gamer, a generalist agent framework built for long-horizon tasks in complex interactive environments. Its end-to-end architecture combines perception, memory management, and multi-step reasoning. A shared training and deployment pipeline supports interaction with both conventional 2D graphical interfaces and complex 3D simulated worlds. We first continue pre-training on a dataset constructed from tens of thousands of hours of device-level keyboard and mouse interaction. These trajectories span simulated games and embodied environments, allowing the model to learn environmental dynamics across both physical and virtual domains. Sparse-thinking instruction tuning then substantially reduces redundant computation while preserving the reasoning needed for complex decisions. We…</p>\n<p><a href=\"https://arxiv.org/abs/2611.18397\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2611.18397\">PDF</a> · <a href=\"https://huggingface.co/papers/2611.18397\">讨论与热度</a> · <a href=\"https://github.com/RainBowLuoCS/Gamer\">代码</a></p><hr>\n<h2>10. Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-01 · 综合分 4.58</p>\n<p>Zotero 摘要相关性：0.377（相似度分数，不是概率）。</p>\n<p>HF 点赞 17 · 讨论 2 · 仓库累计 Star 7（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.1 天前）：点赞 +2 · 讨论 +0 · Star +0。</p>\n<p><strong>规则标签：</strong>强化学习</p>\n<p><strong>中文概述：</strong>本文针对交互式视觉环境中的高效策略训练问题，提出了视觉上下文蒙特卡洛（VIMC）强化学习方法。该方法利用预训练回归器，以完成回合的蒙特卡洛回报作为标签，避免了针对任务的特定训练。为解决缓冲区中冗余视觉信息的问题，作者进一步引入了VIMC-Pro，通过基于视觉相似性的优先级上下文管理策略，筛选多样化的历史经验，在多种视觉任务中实现了优于基线的性能，展现了良好的通用性和扩展潜力。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出VIMC方法，通过将预训练回归器与蒙特卡洛回报相结合，无需特定任务的预训练或复杂的标记过程即可实现视觉策略学习。<br><small>摘要依据：We show that neither is necessary for high-dimensional visual tasks and introduce Visual In-context Monte Carlo (VIMC) reinforcement learning, a simple baseline that utilizes Monte Carlo returns from completed episodes as labels.</small></li>\n<li>提出VIMC-Pro优先级上下文管理策略，通过视觉相似性聚类和预测偏差分配槽位，有效保留了多样化和信息丰富的历史转换。<br><small>摘要依据：We therefore propose VIMC-Pro, a prioritized context curation strategy which preserves diverse and informative historical transitions at negligible overhead from lengthy visual interactions, via grouping experiences by visual similarity and allocating context slots according to each group&#x27;s prediction bias.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>强化学习</p>\n<p><strong>原文摘要节选：</strong>Interactive visual environments such as games and embodied control require decisions over high-dimensional visual observations and long decision horizons, making policies costly to train and tune for each new task. In-context reinforcement learning avoids per-task training by conditioning a pretrained model on past interactions. Several methods rely on domain-specific pretraining or label historical interactions using repeated value updates or a trained teacher. We show that neither is necessary for high-dimensional visual tasks and introduce Visual In-context Monte Carlo (VIMC) reinforcement learning, a simple baseline that utilizes Monte Carlo returns from completed episodes as labels. Starting with an empty first-in, first-out (FIFO) buffer, VIMC learns competitive visual policies by…</p>\n<p><a href=\"https://arxiv.org/abs/2612.01153\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.01153\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.01153\">讨论与热度</a> · <a href=\"https://github.com/Fir-lat/VIMC\">代码</a></p><hr>"
+}

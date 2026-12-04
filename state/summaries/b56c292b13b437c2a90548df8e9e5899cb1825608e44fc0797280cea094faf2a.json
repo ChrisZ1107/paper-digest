@@ -1,0 +1,16 @@
+{
+  "overview": "针对主流智能体框架在任务执行前预设过多逻辑的问题，研究者提出了一种通用框架Freehand。该框架通过仅为模型提供 shell、内存和计量工具，使其能够自主决定任务处理方式。实验表明，对于前沿模型，这种最小化干预策略在五个领域内均表现出更高的性能、更低的成本及更快的执行速度。",
+  "highlights": [
+    {
+      "text": "提出Freehand框架，允许前沿模型自主决策执行逻辑，而非依赖预设的提示词、工具套件和超时限制。",
+      "evidence": "We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else."
+    },
+    {
+      "text": "实验证明Freehand在多个主流模型上均优于官方框架，在降低成本的同时提升了任务完成评分并缩短了运行时间。",
+      "evidence": "It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer."
+    }
+  ],
+  "tags": [
+    "推理"
+  ]
+}

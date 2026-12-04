@@ -1,0 +1,18 @@
+{
+  "overview": "针对现有视频生成模型难以准确模拟复杂物理交互和因果依赖的问题，本文提出了DominoPlanner框架。该方法通过学习将代码工具组合为可执行的物理规划，利用PhyHarness模块进行验证与执行，并将生成的控制信号输入至冻结的视频生成模型中。实验结果表明，该方法在多个物理基准测试中提升了视频生成的物理真实性和因果一致性。",
+  "highlights": [
+    {
+      "text": "提出DominoPlanner框架，通过组合代码工具进行物理规划计算，在视频合成前明确建模交互和依赖事件。",
+      "evidence": "we propose DominoPlanner, a framework that learns to compose code tools into physically grounded, executable plans, explicitly computing interactions and coordinating dependent events prior to video synthesis."
+    },
+    {
+      "text": "引入PhyHarness验证模块，确保生成的符号化规划能准确转化为视频生成器的数值、结构和外观控制输入。",
+      "evidence": "To turn these symbolic plans into reliable generator inputs, we introduce PhyHarness to execute each plan and verify it against event specifications. It then routes the resulting numerical, structural, and appearance controls into frozen video generators across diverse conditioning modes."
+    },
+    {
+      "text": "在DominoChainBench基准测试中，该方法在多阶段事件链的因果一致性评估方面取得了显著性能提升。",
+      "evidence": "To further evaluate cascading causal interactions beyond single events, we propose DominoChainBench, a benchmark of multistage event chains on which our method achieves substantial gains in causal consistency."
+    }
+  ],
+  "tags": []
+}

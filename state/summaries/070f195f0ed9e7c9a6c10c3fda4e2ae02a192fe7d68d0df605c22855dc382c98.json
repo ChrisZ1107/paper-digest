@@ -1,0 +1,17 @@
+{
+  "overview": "针对现有世界动作模型（WAMs）在训练时因全深度未来标记处理导致计算成本高昂的问题，本文提出LeanWAM框架。该方法引入基于边界锚定的稀疏深度路由机制，在共享骨干网中实现非对称计算，在保留原始视频预测目标和监督的前提下，有效降低训练成本，并在LIBERO及机器人操作任务中提升了成功率。",
+  "highlights": [
+    {
+      "text": "LeanWAM引入了基于边界锚定的稀疏深度路由技术，允许在共享的骨干网络内执行非对称计算，从而显著降低训练成本。",
+      "evidence": "LeanWAM, an efficient imagination framework that employs boundary-anchored sparse depth routing to enable asymmetric computation within a shared backbone."
+    },
+    {
+      "text": "在多种机器人操作基准测试中，LeanWAM在实现最高2.04倍训练成本缩减的同时，还提高了任务执行的成功率。",
+      "evidence": "Experiments across three action-future coupling schemes, including joint prediction, inverse-dynamics modeling, and representation-only designs, on LIBERO, RoboTwin 2.0, and real-world robotic manipulation tasks show that LeanWAM can reduce the computational cost of training by up to 2.04times while improving task success."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "世界模型"
+  ]
+}

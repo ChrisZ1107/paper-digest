@@ -1,0 +1,19 @@
+{
+  "overview": "针对视觉-动作策略在环境光照、传感器噪声及物体外观变化时鲁棒性下降的问题，作者提出了一种名为World-as-Prompt（WAP）的观测重写方法。该方法利用参考图像和结构化描述作为提示，结合深度估计将输入观测转换为策略训练域内的视觉风格，无需重新训练策略或获取新的动作标签。实验表明，WAP能有效提升多种策略在不同视觉条件下的任务成功率。",
+  "highlights": [
+    {
+      "text": "WAP通过将当前观测转换为策略熟悉的视觉风格，在无需额外动作标注或策略微调的情况下，显著提升了机器人策略在不同视觉环境下的任务执行成功率。",
+      "evidence": "In closed-loop trials, WAP improves task success for every VLA and WAM tested with the translator, with gains ranging from 10.3 to 53.3 percentage points."
+    },
+    {
+      "text": "该方法具有架构无关性，单一转换器模型即可服务于不同的视觉-语言-动作及世界模型策略，且无需针对特定策略进行适配。",
+      "evidence": "Because WAP operates on the RGB observations that robot policies already use, a single translator serves different VLA and WAM architectures without policy-specific fine-tuning or additional action-labeled demonstrations."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "Sim-to-Real",
+    "视觉语言动作",
+    "推理"
+  ]
+}

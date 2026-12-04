@@ -1,0 +1,19 @@
+{
+  "overview": "本文提出Neso系列机器人使用智能体（RUA），包含4B和27B版本，旨在实现闭环机器人操作。作者开发了Neso-RL方法，通过树状课程、可验证任务进度及阶段性上下文退火来提升训练效率。实验表明，Neso模型在LIBERO-Spatial基准测试中显著提升了成功率，并表现出一定的零样本泛化能力及对不同硬件配置的适应性，展示了大规模机器人智能体训练的可行性。",
+  "highlights": [
+    {
+      "text": "提出Neso-RL训练框架，通过树状课程、可验证进度和上下文退火机制，有效解决了机器人强化学习中的稀疏奖励和长序列探索难题。",
+      "evidence": "To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts."
+    },
+    {
+      "text": "经强化学习微调后，Neso-27B和4B模型在LIBERO-Spatial任务上的成功率显著提高，并展现出良好的任务鲁棒性和跨平台泛化潜力。",
+      "evidence": "On LIBERO-Spatial, post-training raises the success rate of Neso-27B from 0.2% to 70.6%, and the 4B model even reaches 71.6%."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "机器人操作",
+    "Sim-to-Real",
+    "大模型后训练"
+  ]
+}

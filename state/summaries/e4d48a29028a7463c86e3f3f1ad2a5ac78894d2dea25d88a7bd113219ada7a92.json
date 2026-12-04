@@ -1,0 +1,16 @@
+{
+  "overview": "针对机器人面临的动态环境变化及模型失配问题，本文提出了双时间尺度模型预测控制（T2S-MPC）框架。该方法通过双时间尺度更新方案优化神经残差动力学模型：快速更新线性输出层以捕捉瞬时变化，慢速更新隐含层表征，并结合时间条件动力学模型与局部线性近似，实现了复杂动态环境下的实时自适应控制。实验表明，该方法在四旋翼无人机与四足机器人的动态任务中表现出优于对比学习型MPC方案的性能。",
+  "highlights": [
+    {
+      "text": "提出了一种双时间尺度更新方案，通过快速适配线性输出层与慢速细化隐含层，实现了对不断变化动力学环境的高效建模。",
+      "evidence": "T2S-MPC learns a neural residual dynamics model using a two-timescale update scheme: the linear output layer adapts rapidly to recent changes, while the hidden- layer representation is refined more slowly using accumulated deployment data."
+    },
+    {
+      "text": "通过时间条件动力学模型结合局部线性近似，解决了学习型MPC在满足紧凑计算约束前提下难以在线实时适应动力学模型的问题。",
+      "evidence": "A time-conditioned dy- namics model captures temporal variation over the prediction horizon, while a local linear approxima- tion of the learned residual enables efficient integration with MPC."
+    }
+  ],
+  "tags": [
+    "四足机器人"
+  ]
+}

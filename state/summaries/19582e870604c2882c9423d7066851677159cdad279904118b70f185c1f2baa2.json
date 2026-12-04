@@ -1,0 +1,23 @@
+{
+  "overview": "针对机器人在高度非结构化环境中面临的行为适应性不足问题，本文提出了一种无需重新训练控制器即可实现行为模式学习的BOLT框架。该方法通过将环境与机器人物理能力编码为上下文令牌，利用Transformer的交叉注意力机制匹配行为模式令牌，从而使四足及人形机器人能够执行多样的行为模式。作者声称该方法在复杂障碍物课程中表现优于现有的导航与运动基准，且具有跨形态的通用性。",
+  "highlights": [
+    {
+      "text": "提出了一种能够让异构机器人学习多种行为模式而无需重新训练原有控制器的方法。",
+      "evidence": "Our goal in this paper is to enable heterogeneous robots to learn a diverse distribution of behavior modes without having to retrain the original controller."
+    },
+    {
+      "text": "引入了行为模式令牌，该令牌通过编码未来的滚动效应，综合考量了机器人运动过程中的步态与轨迹。",
+      "evidence": "The novelty of our algorithm is that the behavior mode tokens encode the future rollout effects of each behavior mode that is, in addition to encoding, it also takes into account the gait and trajectory of the robot as it moves."
+    },
+    {
+      "text": "实验证明该方法具备形态无关性，适用于四足机器人及人形机器人，并优于现有基准。",
+      "evidence": "Furthermore, our approach is embodiment-agnostic: we show that our approach works with quadruped as well as humanoid robots."
+    }
+  ],
+  "tags": [
+    "四足机器人",
+    "人形机器人",
+    "足式运动",
+    "导航"
+  ]
+}

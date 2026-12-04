@@ -1,0 +1,16 @@
+{
+  "overview": "本文针对交互式视觉环境中的高效策略训练问题，提出了视觉上下文蒙特卡洛（VIMC）强化学习方法。该方法利用预训练回归器，以完成回合的蒙特卡洛回报作为标签，避免了针对任务的特定训练。为解决缓冲区中冗余视觉信息的问题，作者进一步引入了VIMC-Pro，通过基于视觉相似性的优先级上下文管理策略，筛选多样化的历史经验，在多种视觉任务中实现了优于基线的性能，展现了良好的通用性和扩展潜力。",
+  "highlights": [
+    {
+      "text": "提出VIMC方法，通过将预训练回归器与蒙特卡洛回报相结合，无需特定任务的预训练或复杂的标记过程即可实现视觉策略学习。",
+      "evidence": "We show that neither is necessary for high-dimensional visual tasks and introduce Visual In-context Monte Carlo (VIMC) reinforcement learning, a simple baseline that utilizes Monte Carlo returns from completed episodes as labels."
+    },
+    {
+      "text": "提出VIMC-Pro优先级上下文管理策略，通过视觉相似性聚类和预测偏差分配槽位，有效保留了多样化和信息丰富的历史转换。",
+      "evidence": "We therefore propose VIMC-Pro, a prioritized context curation strategy which preserves diverse and informative historical transitions at negligible overhead from lengthy visual interactions, via grouping experiences by visual similarity and allocating context slots according to each group's prediction bias."
+    }
+  ],
+  "tags": [
+    "强化学习"
+  ]
+}
