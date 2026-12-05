@@ -1,0 +1,21 @@
+{
+  "overview": "针对现有物理人工智能基准在机器人平台和任务范围上的局限性，作者提出了EmbodiVerse，这是一个专注于开放世界具身智能的大规模基准测试。该项目包含基于真实场景构建的1000个任务，涵盖143种机器人形态。通过评估在传感器故障、执行器故障等现实扰动下的适应能力，该研究揭示了前沿基础模型在多样化形态操作与运动中的具身感知潜力，同时也指出在实现精确接触控制与动态稳定方面仍面临挑战。",
+  "highlights": [
+    {
+      "text": "EmbodiVerse是首个专注于开放世界具身形态与任务场景的大规模基准，涵盖143种形态和1000个任务。",
+      "evidence": "We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline."
+    },
+    {
+      "text": "该基准通过模拟传感器和执行器故障等实际部署中的扰动，评估了模型在复杂环境下的适应能力。",
+      "evidence": "Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults."
+    },
+    {
+      "text": "实验表明前沿基础模型在不同形态下展现出了一定的具身感知能力，但在精确控制与动态稳定方面仍存在挑战。",
+      "evidence": "Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "足式运动"
+  ]
+}

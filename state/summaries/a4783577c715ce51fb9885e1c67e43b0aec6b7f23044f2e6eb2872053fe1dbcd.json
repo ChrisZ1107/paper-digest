@@ -1,0 +1,22 @@
+{
+  "overview": "针对深度研究智能体在长程强化学习中面临的搜索耗时、成本高及任务合成困难问题，本文提出了DR-Anything框架。该框架通过自动化构建研究任务与模拟搜索环境，利用文档集合与种子数据合成任务并扩展本地搜索语料。作者声称，该方法大幅降低了搜索延迟与开销，在模拟环境训练出的DR-Tulu2-4B模型在多个基准测试中表现出色，性能达到甚至超越了更大规模的同类模型，且未出现明显的Sim-to-Real差距。",
+  "highlights": [
+    {
+      "text": "DR-Anything框架显著提升了训练吞吐量，并消除了查询搜索的API费用。",
+      "evidence": "Local retrieval reduces search wait time per rollout 233-fold, enabling substantially higher training throughput without per-query API fees."
+    },
+    {
+      "text": "在模拟环境中训练的智能体展示了与实时搜索训练相当的性能，不存在Sim-to-Real差距。",
+      "evidence": "We observe no sim-to-real gap across the three domains, with agents trained in simulation matching the performance of those trained using live search."
+    },
+    {
+      "text": "DR-Tulu2-4B在多个基准测试中刷新了开源深度研究智能体的最佳表现。",
+      "evidence": "Trained entirely in these simulated environments, our model, DR-Tulu2-4B, sets a new state of the art among open Deep Research agents on 9 of 10 diverse benchmarks"
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "Sim-to-Real",
+    "推理"
+  ]
+}

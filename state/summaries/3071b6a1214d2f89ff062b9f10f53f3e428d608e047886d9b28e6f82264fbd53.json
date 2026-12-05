@@ -1,0 +1,14 @@
+{
+  "overview": "针对足式机器人在复杂地形中因感知不可靠导致的运动性能下降问题，本文提出了UA-WMP框架。该方法通过将感知可靠性纳入世界模型表示和时间聚合中，利用空间深度不确定性与潜在状态偏差来指导策略学习，并引入风险分数惩罚。仿真实验表明，该方法在多种复杂地形上提升了速度追踪精度，且在基于3D高斯喷溅重建的场景中优于现有基准。",
+  "highlights": [
+    {
+      "text": "通过引入空间深度不确定性和潜在状态偏差，该方法增强了机器人对感知可靠性的评估，并结合置信度加权的时间聚合机制，有效降低了不可靠感知信息的影响。",
+      "evidence": "A spatial depth uncertainty representation and posterior--prior latent disagreement are incorporated into the policy features, while historical recurrent states are aggregated through confidence-dependent weighting to reduce the influence of unreliable temporal information."
+    }
+  ],
+  "tags": [
+    "四足机器人",
+    "足式运动",
+    "世界模型"
+  ]
+}

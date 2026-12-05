@@ -1,0 +1,18 @@
+{
+  "overview": "针对模仿学习在执行过程中易产生累积误差的问题，本文提出了UniKey框架。该方法以关键点作为策略监控和运动规划的统一接口，通过自动化的纠错数据采集流程，将操纵任务建模为关键点优化问题。当检测到策略偏离时，利用运动规划器生成纠正演示并将其纳入训练集进行微调，从而在仿真和现实任务中实现了更高的数据效率与策略鲁棒性。",
+  "highlights": [
+    {
+      "text": "UniKey通过关键点作为统一接口，能够自动识别策略偏离并生成纠正性演示，从而提升策略鲁棒性。",
+      "evidence": "In this work, we introduce UniKey that uses keypoints as a unified interface for policy monitoring and motion planning, which automates corrective data collection, enabling robust policy performance."
+    },
+    {
+      "text": "该方法在仿真和真实世界的实验中表现出显著的优越性，相比密集采样具有更高的数据效率。",
+      "evidence": "Compared with dense sampling, our approach achieves 2.65$\\times$ higher data efficiency and near-perfect policy performance in both simulation and real world."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "Sim-to-Real",
+    "模仿学习"
+  ]
+}

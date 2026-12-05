@@ -1,0 +1,17 @@
+{
+  "overview": "针对小型四足操作机器人面临的运动稳定性与操作灵活性之间的平衡难题，该论文提出了QLIMB端到端全身控制框架。该方法引入潜在信念融合机制，自适应地融合运动与操作的状态表示，实现了在复杂地形下的敏捷运动与稳定交互。实验结果表明，该系统能有效应对非结构化地形，并表现出腿部与手臂的协同配合与自平衡能力。",
+  "highlights": [
+    {
+      "text": "提出了一种潜在信念融合机制，实现了运动控制与操作任务在统一策略下的解耦与状态估计。",
+      "evidence": "We introduce a latent belief mixing mechanism that adaptively fuses mode-specific state representations to decouple state estimation for agile locomotion and stable manipulation within a unified policy, enabling seamless transitions between mobility and interaction modes."
+    },
+    {
+      "text": "该控制策略能够激发腿部与手臂的协调配合，提升复杂地形下的操作稳定性与自平衡能力。",
+      "evidence": "Furthermore, the policy exhibits emergent leg-arm coordination, ensuring smooth postural adaptations and intrinsic self-balancing during manipulation."
+    }
+  ],
+  "tags": [
+    "四足机器人",
+    "机器人操作"
+  ]
+}

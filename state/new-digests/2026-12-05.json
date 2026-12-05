@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-05",
+  "timestamp": "2026-12-05T09:01:44.062257+08:00",
+  "title": "2026-12-05 每日新论文 5",
+  "slug": "2026-12-05-new",
+  "papers": [
+    {
+      "id": "2612.04822",
+      "title": "UA-WMP: Uncertainty-Aware World Models toward Robust Perceptive Legged Locomotion over Challenging Terrains",
+      "abstract": "Legged robots require accurate perception of both their internal states and surrounding environments to traverse challenging terrains. Recent end-to-end perceptive locomotion approaches leverage world models to encode high-dimensional visual observations into compact latent representations. However, these latent representations are incorporated into the policy input without an explicit estimate of perceptual reliability, which may degrade locomotion performance under ambiguous or temporally inconsistent depth observations. In this work, we propose Uncertainty-Aware World Model-based Perception (UA-WMP), which incorporates perceptual reliability into world-model representation and temporal aggregation. A spatial depth uncertainty representation and posterior--prior latent disagreement are incorporated into the policy features, while historical recurrent states are aggregated through confidence-dependent weighting to reduce the influence of unreliable temporal information. We further use the estimated uncertainty to compute a risk score, which is incorporated into a speed-dependent penalty during policy optimization. Simulation experiments with a quadrupedal robot show improved performance across diverse terrains, with particularly large reductions in velocity tracking error on the challenging Tilt and Crawl terrains. Evaluation in simulation environments reconstructed from real-world scenes using 3D Gaussian Splatting further shows higher average locomotion performance than the state-of-the-art baseline. Further analysis of the relationships among estimated uncertainty, depth prediction error, and velocity tracking error indicates that the uncertainty estimate reflects perceptual reliability relevant to locomotion performance.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-04",
+      "date_label": "公告",
+      "age_days": 0.8345377576041666,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.57188,
+      "growth": null,
+      "score": 3.717,
+      "rule_tags": [
+        "四足机器人",
+        "足式运动",
+        "世界模型"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对足式机器人在复杂地形中因感知不可靠导致的运动性能下降问题，本文提出了UA-WMP框架。该方法通过将感知可靠性纳入世界模型表示和时间聚合中，利用空间深度不确定性与潜在状态偏差来指导策略学习，并引入风险分数惩罚。仿真实验表明，该方法在多种复杂地形上提升了速度追踪精度，且在基于3D高斯喷溅重建的场景中优于现有基准。",
+        "highlights": [
+          {
+            "text": "通过引入空间深度不确定性和潜在状态偏差，该方法增强了机器人对感知可靠性的评估，并结合置信度加权的时间聚合机制，有效降低了不可靠感知信息的影响。",
+            "evidence": "A spatial depth uncertainty representation and posterior--prior latent disagreement are incorporated into the policy features, while historical recurrent states are aggregated through confidence-dependent weighting to reduce the influence of unreliable temporal information."
+          }
+        ],
+        "tags": [
+          "四足机器人",
+          "足式运动",
+          "世界模型"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.04860",
+      "title": "QLIMB: End-to-End Whole-Body Control for Quadruped Loco-Manipulation and Balance on Complex Terrains",
+      "abstract": "Equipping quadruped robots with manipulators significantly expands their operational workspace. However, for small-scale systems constrained by limited joint torques, achieving robust whole-body control on unstructured terrains remains a substantial challenge. Existing learning-based methods often face an inherent trade-off between locomotion stability and manipulation dexterity: traversing terrains introduces continuous base perturbations that constantly disturb state observations, significantly disrupting precise manipulation learning, whereas training exclusively on flat ground fails to yield robust locomotion skills for unstructured environments. To address these challenges, we propose QLIMB, a novel end-to-end whole-body control framework tailored for small-scale quadruped manipulators. We introduce a latent belief mixing mechanism that adaptively fuses mode-specific state representations to decouple state estimation for agile locomotion and stable manipulation within a unified policy, enabling seamless transitions between mobility and interaction modes. Furthermore, the policy exhibits emergent leg-arm coordination, ensuring smooth postural adaptations and intrinsic self-balancing during manipulation. Extensive real-world experiments demonstrate that QLIMB enables small-scale quadruped manipulators to achieve robust locomotion and stable manipulation on challenging terrains.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-04",
+      "date_label": "公告",
+      "age_days": 0.8345377576041666,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.54919,
+      "growth": null,
+      "score": 3.57,
+      "rule_tags": [
+        "四足机器人",
+        "足式运动"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对小型四足操作机器人面临的运动稳定性与操作灵活性之间的平衡难题，该论文提出了QLIMB端到端全身控制框架。该方法引入潜在信念融合机制，自适应地融合运动与操作的状态表示，实现了在复杂地形下的敏捷运动与稳定交互。实验结果表明，该系统能有效应对非结构化地形，并表现出腿部与手臂的协同配合与自平衡能力。",
+        "highlights": [
+          {
+            "text": "提出了一种潜在信念融合机制，实现了运动控制与操作任务在统一策略下的解耦与状态估计。",
+            "evidence": "We introduce a latent belief mixing mechanism that adaptively fuses mode-specific state representations to decouple state estimation for agile locomotion and stable manipulation within a unified policy, enabling seamless transitions between mobility and interaction modes."
+          },
+          {
+            "text": "该控制策略能够激发腿部与手臂的协调配合，提升复杂地形下的操作稳定性与自平衡能力。",
+            "evidence": "Furthermore, the policy exhibits emergent leg-arm coordination, ensuring smooth postural adaptations and intrinsic self-balancing during manipulation."
+          }
+        ],
+        "tags": [
+          "四足机器人",
+          "机器人操作"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.04842",
+      "title": "Learning Visual Navigation Policies through Differentiable Motion Prediction",
+      "abstract": "Quadruped navigation requires velocity commands that account for the execution response of the robot and its locomotion controller. We learn compact visual navigation policies through a differentiable motion predictor trained on recorded execution. The predictor maps measured states and candidate commands to future planar poses and body velocities. During offline imitation learning, it remains frozen while trajectory, footprint-aware safety, and reference endpoint losses update the policy through predicted motion. The policy combines depth, a local goal, recent commands, and causal motion history to generate forward-velocity and yaw-rate sequences. Evaluations on simulated trajectories and held-out Unitree Go2 recordings show improved prediction over analytic SE(2) integration. Closed-loop evaluation on 1,500 matched simulation episodes compares our framework with analytic-integration training and navigation baselines. On Cluttered-Hard, training through the learned predictor improves the in-goal rate from 92.93\\% to 95.20\\%. The deployed navigation model contains 5.39 million parameters and averages 12.00 ms per complete inference call on a Jetson Orin NX. We further deploy the policy on a physical Unitree Go2 through its existing locomotion controller.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-04",
+      "date_label": "公告",
+      "age_days": 0.8345377576041666,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.5304,
+      "growth": null,
+      "score": 3.448,
+      "rule_tags": [
+        "四足机器人",
+        "足式运动",
+        "导航",
+        "模仿学习"
+      ],
+      "summary_status": "Gemini 暂不可用，显示规则标签与原文摘要。"
+    },
+    {
+      "id": "2612.05265",
+      "title": "UniKey: Keypoints as a Unified Interface for Scalable Data Generation and Policy Learning",
+      "abstract": "Imitation learning policies are prone to compounding errors during rollout. Improving robustness typically requires multiple iterations of policy evaluation and human corrective demonstrations around failure regions, which is costly and difficult to scale. In this work, we introduce UniKey that uses keypoints as a unified interface for policy monitoring and motion planning, which automates corrective data collection, enabling robust policy performance. We formulate manipulation tasks as an optimization problem over relational keypoints. Additionally, we reuse the same set of keypoints to monitor task progress and detect policy deviations during rollout. Once a failure is detected, the motion planner takes over from the deviated state and generates corrective demonstrations, which are aggregated into the training dataset for policy finetuning. We evaluate our framework on three sim-to-real tasks and ten tasks from the RoboTwin benchmark. Compared with dense sampling, our approach achieves 2.65$\\times$ higher data efficiency and near-perfect policy performance in both simulation and real world. Website: https://yfang777.github.io/UniKey_Blog",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-04",
+      "date_label": "公告",
+      "age_days": 0.8345377576041666,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.52434,
+      "growth": null,
+      "score": 3.408,
+      "rule_tags": [
+        "Sim-to-Real",
+        "模仿学习"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对模仿学习在执行过程中易产生累积误差的问题，本文提出了UniKey框架。该方法以关键点作为策略监控和运动规划的统一接口，通过自动化的纠错数据采集流程，将操纵任务建模为关键点优化问题。当检测到策略偏离时，利用运动规划器生成纠正演示并将其纳入训练集进行微调，从而在仿真和现实任务中实现了更高的数据效率与策略鲁棒性。",
+        "highlights": [
+          {
+            "text": "UniKey通过关键点作为统一接口，能够自动识别策略偏离并生成纠正性演示，从而提升策略鲁棒性。",
+            "evidence": "In this work, we introduce UniKey that uses keypoints as a unified interface for policy monitoring and motion planning, which automates corrective data collection, enabling robust policy performance."
+          },
+          {
+            "text": "该方法在仿真和真实世界的实验中表现出显著的优越性，相比密集采样具有更高的数据效率。",
+            "evidence": "Compared with dense sampling, our approach achieves 2.65$\\times$ higher data efficiency and near-perfect policy performance in both simulation and real world."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real",
+          "模仿学习"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.05579",
+      "title": "Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning",
+      "abstract": "Must a robot reason at every step to benefit from a general-purpose agent's capabilities? We investigate a different paradigm: using agent computation to improve a robot policy rather than requiring the agent to control the robot at deployment. The central question is how external knowledge can become behavior that a foundation policy can execute on its own. We introduce Agentic Test-Time Policy Optimization for robot learning, which does policy improvement via a cycle of experience, imagination, and learning. The foundation policy provides a behavioral prior; an agent constructs a simulator through an agentic harness and searches for local corrections to policy failures; and a shared agentic rubric guides behavioral evaluation and policy refinement. Test-time compute scales through search depth: each iteration uses execution feedback to revise corrections and evaluate how the policy continues after intervention. This separates the computation used to discover better behavior from the computation required to execute it. Across multiple models, environments, benchmarks, and on a real robot, we study how deeper agent-guided search improves task execution and how subsequent learning improves policy performance. The results support a paradigm in which external agent capabilities contribute to policy improvement while deployment retains real-time control without online agent intervention.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-04",
+      "date_label": "公告",
+      "age_days": 0.8345377576041666,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.52403,
+      "growth": null,
+      "score": 3.406,
+      "rule_tags": [],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "该研究探讨了如何利用通用智能体的计算能力优化机器人策略，而非直接进行实时控制。作者提出了“智能体测试时策略优化”方法，通过经验、想象与学习的循环，利用智能体构建模拟器并搜索局部修正方案以完善基础策略。该方法将策略优化的计算过程与部署时的实时执行过程分离，支持在保持实时控制的同时，通过深入搜索和后续学习提升策略任务执行性能。",
+        "highlights": [
+          {
+            "text": "提出了一种将策略优化与实时部署分离的新范式，利用智能体在测试时搜索局部修正来改进基础策略。",
+            "evidence": "We introduce Agentic Test-Time Policy Optimization for robot learning, which does policy improvement via a cycle of experience, imagination, and learning."
+          },
+          {
+            "text": "该方法通过增加搜索深度利用执行反馈进行迭代修正，并能有效提升机器人在多种环境和真实世界中的任务表现。",
+            "evidence": "Across multiple models, environments, benchmarks, and on a real robot, we study how deeper agent-guided search improves task execution and how subsequent learning improves policy performance."
+          }
+        ],
+        "tags": [
+          "机器人操作"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    }
+  ],
+  "candidate_count": 829,
+  "personalization_note": "已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。",
+  "html": "<h1>2026-12-05 每日新论文 5</h1>\n<p>机器人 · 强化学习 · 通用 AI</p>\n<p>生成时间：2026-12-05 09:01 CST。从 829 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>\n<p>本栏优先收录最近发布且未出现在近期日报的 arXiv 论文，不按热度排序；相关性分用于结合你的 Zotero 收藏偏好。</p>\n<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>\n<p>本次合格候选不足 10 篇，实际收录 5 篇。</p>\n<h2>1. UA-WMP: Uncertainty-Aware World Models toward Robust Perceptive Legged Locomotion over Challenging Terrains</h2>\n<p><strong>机器人</strong> · 公告 2026-12-04 · 综合分 3.72</p>\n<p>Zotero 摘要相关性：0.572（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>四足机器人 · 足式运动 · 世界模型</p>\n<p><strong>中文概述：</strong>针对足式机器人在复杂地形中因感知不可靠导致的运动性能下降问题，本文提出了UA-WMP框架。该方法通过将感知可靠性纳入世界模型表示和时间聚合中，利用空间深度不确定性与潜在状态偏差来指导策略学习，并引入风险分数惩罚。仿真实验表明，该方法在多种复杂地形上提升了速度追踪精度，且在基于3D高斯喷溅重建的场景中优于现有基准。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>通过引入空间深度不确定性和潜在状态偏差，该方法增强了机器人对感知可靠性的评估，并结合置信度加权的时间聚合机制，有效降低了不可靠感知信息的影响。<br><small>摘要依据：A spatial depth uncertainty representation and posterior--prior latent disagreement are incorporated into the policy features, while historical recurrent states are aggregated through confidence-dependent weighting to reduce the influence of unreliable temporal information.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>四足机器人 · 足式运动 · 世界模型</p>\n<p><strong>原文摘要节选：</strong>Legged robots require accurate perception of both their internal states and surrounding environments to traverse challenging terrains. Recent end-to-end perceptive locomotion approaches leverage world models to encode high-dimensional visual observations into compact latent representations. However, these latent representations are incorporated into the policy input without an explicit estimate of perceptual reliability, which may degrade locomotion performance under ambiguous or temporally inconsistent depth observations. In this work, we propose Uncertainty-Aware World Model-based Perception (UA-WMP), which incorporates perceptual reliability into world-model representation and temporal aggregation. A spatial depth uncertainty representation and posterior--prior latent disagreement are…</p>\n<p><a href=\"https://arxiv.org/abs/2612.04822\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.04822\">PDF</a></p><hr>\n<h2>2. QLIMB: End-to-End Whole-Body Control for Quadruped Loco-Manipulation and Balance on Complex Terrains</h2>\n<p><strong>机器人</strong> · 公告 2026-12-04 · 综合分 3.57</p>\n<p>Zotero 摘要相关性：0.549（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>四足机器人 · 足式运动</p>\n<p><strong>中文概述：</strong>针对小型四足操作机器人面临的运动稳定性与操作灵活性之间的平衡难题，该论文提出了QLIMB端到端全身控制框架。该方法引入潜在信念融合机制，自适应地融合运动与操作的状态表示，实现了在复杂地形下的敏捷运动与稳定交互。实验结果表明，该系统能有效应对非结构化地形，并表现出腿部与手臂的协同配合与自平衡能力。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出了一种潜在信念融合机制，实现了运动控制与操作任务在统一策略下的解耦与状态估计。<br><small>摘要依据：We introduce a latent belief mixing mechanism that adaptively fuses mode-specific state representations to decouple state estimation for agile locomotion and stable manipulation within a unified policy, enabling seamless transitions between mobility and interaction modes.</small></li>\n<li>该控制策略能够激发腿部与手臂的协调配合，提升复杂地形下的操作稳定性与自平衡能力。<br><small>摘要依据：Furthermore, the policy exhibits emergent leg-arm coordination, ensuring smooth postural adaptations and intrinsic self-balancing during manipulation.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>四足机器人 · 机器人操作</p>\n<p><strong>原文摘要节选：</strong>Equipping quadruped robots with manipulators significantly expands their operational workspace. However, for small-scale systems constrained by limited joint torques, achieving robust whole-body control on unstructured terrains remains a substantial challenge. Existing learning-based methods often face an inherent trade-off between locomotion stability and manipulation dexterity: traversing terrains introduces continuous base perturbations that constantly disturb state observations, significantly disrupting precise manipulation learning, whereas training exclusively on flat ground fails to yield robust locomotion skills for unstructured environments. To address these challenges, we propose QLIMB, a novel end-to-end whole-body control framework tailored for small-scale quadruped…</p>\n<p><a href=\"https://arxiv.org/abs/2612.04860\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.04860\">PDF</a></p><hr>\n<h2>3. Learning Visual Navigation Policies through Differentiable Motion Prediction</h2>\n<p><strong>机器人</strong> · 公告 2026-12-04 · 综合分 3.45</p>\n<p>Zotero 摘要相关性：0.530（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>四足机器人 · 足式运动 · 导航 · 模仿学习</p>\n<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>\n<p><strong>原文摘要节选：</strong>Quadruped navigation requires velocity commands that account for the execution response of the robot and its locomotion controller. We learn compact visual navigation policies through a differentiable motion predictor trained on recorded execution. The predictor maps measured states and candidate commands to future planar poses and body velocities. During offline imitation learning, it remains frozen while trajectory, footprint-aware safety, and reference endpoint losses update the policy through predicted motion. The policy combines depth, a local goal, recent commands, and causal motion history to generate forward-velocity and yaw-rate sequences. Evaluations on simulated trajectories and held-out Unitree Go2 recordings show improved prediction over analytic SE(2) integration.…</p>\n<p><a href=\"https://arxiv.org/abs/2612.04842\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.04842\">PDF</a></p><hr>\n<h2>4. UniKey: Keypoints as a Unified Interface for Scalable Data Generation and Policy Learning</h2>\n<p><strong>机器人</strong> · 公告 2026-12-04 · 综合分 3.41</p>\n<p>Zotero 摘要相关性：0.524（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>Sim-to-Real · 模仿学习</p>\n<p><strong>中文概述：</strong>针对模仿学习在执行过程中易产生累积误差的问题，本文提出了UniKey框架。该方法以关键点作为策略监控和运动规划的统一接口，通过自动化的纠错数据采集流程，将操纵任务建模为关键点优化问题。当检测到策略偏离时，利用运动规划器生成纠正演示并将其纳入训练集进行微调，从而在仿真和现实任务中实现了更高的数据效率与策略鲁棒性。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>UniKey通过关键点作为统一接口，能够自动识别策略偏离并生成纠正性演示，从而提升策略鲁棒性。<br><small>摘要依据：In this work, we introduce UniKey that uses keypoints as a unified interface for policy monitoring and motion planning, which automates corrective data collection, enabling robust policy performance.</small></li>\n<li>该方法在仿真和真实世界的实验中表现出显著的优越性，相比密集采样具有更高的数据效率。<br><small>摘要依据：Compared with dense sampling, our approach achieves 2.65$\\times$ higher data efficiency and near-perfect policy performance in both simulation and real world.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real · 模仿学习</p>\n<p><strong>原文摘要节选：</strong>Imitation learning policies are prone to compounding errors during rollout. Improving robustness typically requires multiple iterations of policy evaluation and human corrective demonstrations around failure regions, which is costly and difficult to scale. In this work, we introduce UniKey that uses keypoints as a unified interface for policy monitoring and motion planning, which automates corrective data collection, enabling robust policy performance. We formulate manipulation tasks as an optimization problem over relational keypoints. Additionally, we reuse the same set of keypoints to monitor task progress and detect policy deviations during rollout. Once a failure is detected, the motion planner takes over from the deviated state and generates corrective demonstrations, which are…</p>\n<p><a href=\"https://arxiv.org/abs/2612.05265\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.05265\">PDF</a></p><hr>\n<h2>5. Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning</h2>\n<p><strong>机器人</strong> · 公告 2026-12-04 · 综合分 3.41</p>\n<p>Zotero 摘要相关性：0.524（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>中文概述：</strong>该研究探讨了如何利用通用智能体的计算能力优化机器人策略，而非直接进行实时控制。作者提出了“智能体测试时策略优化”方法，通过经验、想象与学习的循环，利用智能体构建模拟器并搜索局部修正方案以完善基础策略。该方法将策略优化的计算过程与部署时的实时执行过程分离，支持在保持实时控制的同时，通过深入搜索和后续学习提升策略任务执行性能。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出了一种将策略优化与实时部署分离的新范式，利用智能体在测试时搜索局部修正来改进基础策略。<br><small>摘要依据：We introduce Agentic Test-Time Policy Optimization for robot learning, which does policy improvement via a cycle of experience, imagination, and learning.</small></li>\n<li>该方法通过增加搜索深度利用执行反馈进行迭代修正，并能有效提升机器人在多种环境和真实世界中的任务表现。<br><small>摘要依据：Across multiple models, environments, benchmarks, and on a real robot, we study how deeper agent-guided search improves task execution and how subsequent learning improves policy performance.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作</p>\n<p><strong>原文摘要节选：</strong>Must a robot reason at every step to benefit from a general-purpose agent&#x27;s capabilities? We investigate a different paradigm: using agent computation to improve a robot policy rather than requiring the agent to control the robot at deployment. The central question is how external knowledge can become behavior that a foundation policy can execute on its own. We introduce Agentic Test-Time Policy Optimization for robot learning, which does policy improvement via a cycle of experience, imagination, and learning. The foundation policy provides a behavioral prior; an agent constructs a simulator through an agentic harness and searches for local corrections to policy failures; and a shared agentic rubric guides behavioral evaluation and policy refinement. Test-time compute scales through…</p>\n<p><a href=\"https://arxiv.org/abs/2612.05579\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.05579\">PDF</a></p><hr>"
+}

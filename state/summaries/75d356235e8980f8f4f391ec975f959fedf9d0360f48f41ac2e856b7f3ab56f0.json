@@ -1,0 +1,16 @@
+{
+  "overview": "该研究探讨了如何利用通用智能体的计算能力优化机器人策略，而非直接进行实时控制。作者提出了“智能体测试时策略优化”方法，通过经验、想象与学习的循环，利用智能体构建模拟器并搜索局部修正方案以完善基础策略。该方法将策略优化的计算过程与部署时的实时执行过程分离，支持在保持实时控制的同时，通过深入搜索和后续学习提升策略任务执行性能。",
+  "highlights": [
+    {
+      "text": "提出了一种将策略优化与实时部署分离的新范式，利用智能体在测试时搜索局部修正来改进基础策略。",
+      "evidence": "We introduce Agentic Test-Time Policy Optimization for robot learning, which does policy improvement via a cycle of experience, imagination, and learning."
+    },
+    {
+      "text": "该方法通过增加搜索深度利用执行反馈进行迭代修正，并能有效提升机器人在多种环境和真实世界中的任务表现。",
+      "evidence": "Across multiple models, environments, benchmarks, and on a real robot, we study how deeper agent-guided search improves task execution and how subsequent learning improves policy performance."
+    }
+  ],
+  "tags": [
+    "机器人操作"
+  ]
+}

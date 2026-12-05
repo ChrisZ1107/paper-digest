@@ -1,0 +1,17 @@
+{
+  "overview": "针对计算机使用智能体（CUA）在处理任务时忽略屏幕信息、导致动作缺乏依据的问题，作者提出了接地策略学习（GPL）框架。该方法通过构建反事实状态对进行强化学习，强制智能体根据当前屏幕内容而非仅凭指令和历史动作采取行动。实验表明，GPL在CUASense基准测试中显著提升了智能体的屏幕敏感度，并在OSWorld-Verified评估中提高了多个模型的任务成功率。",
+  "highlights": [
+    {
+      "text": "GPL通过构建反事实状态对进行强化学习，使智能体的动作与当前屏幕内容相匹配，从而解决了仅凭任务指令预测动作的现象。",
+      "evidence": "To address this, we introduce Grounded Policy Learning (GPL), a simple, yet effective reinforcement learning framework that rewards a CUA for actions that match the current screen rather than for actions that are merely plausible for the given task."
+    },
+    {
+      "text": "GPL显著提高了智能体的屏幕敏感度，并在多个基础模型上提升了计算机任务的成功率。",
+      "evidence": "With only 1K AgentNet demonstrations, GPL improves the OSWorld-Verified success rate from 37.6% to 48.0% on Qwen3.5-9B and from 63.6% to 68.3% on UI-Venus-2-9B, while increasing screen sensitivity index from 54.7 to 63.0 on Qwen3.5-9B."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "模仿学习"
+  ]
+}

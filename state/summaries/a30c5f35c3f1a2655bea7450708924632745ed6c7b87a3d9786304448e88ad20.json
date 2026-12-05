@@ -1,0 +1,17 @@
+{
+  "overview": "USDCraft v2是一种通过编码智能体进行自我改进的物理类型程序化建模方法，旨在生成适用于机器人模拟的日常物体。该方法通过一个持续循环机制，记录对模拟故障的修复方案，从而优化后续物体的生成过程。系统包含稳定性规则设置、模拟前验证及在模拟中验证等模块，并利用DailyAct基准测试生成的物体。实验表明，该方法生成的物体更具稳定性与功能性，且能支持模拟训练的策略在真实机器人上成功迁移。",
+  "highlights": [
+    {
+      "text": "提出了一种自我改进的程序化建模框架，通过在循环中保留对模拟故障的修复经验，持续提升生成物体的质量。",
+      "evidence": "We build a self-improving loop that keeps every fix for a simulation failure in the harness system, where it improves the generation of all later objects."
+    },
+    {
+      "text": "USDCraft v2生成的物体在稳定性与功能性上优于现有生成器，且支持模拟训练的策略成功迁移至真实机器人。",
+      "evidence": "Experiments show that USDCraft v2 generates more stable and functional objects than prior generators, and that policies trained in simulation on our generated deformable objects transfer successfully to a real robot."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "Sim-to-Real"
+  ]
+}
