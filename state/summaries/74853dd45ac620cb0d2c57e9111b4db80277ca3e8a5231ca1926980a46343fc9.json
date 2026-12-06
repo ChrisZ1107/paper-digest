@@ -1,0 +1,17 @@
+{
+  "overview": "为了提升具身智能体在动态环境中处理视觉证据并执行任务的能力，本文提出了EviPilot模型。该方法采用统一的基于代码的框架，结合监督微调与代理强化学习，训练模型根据环境反馈自主调用工具、处理输出及修正计算。实验表明，该方法在视觉基准测试和闭环具身评估中表现优于基准视觉语言模型，验证了通过视觉问题训练提升具身执行能力的有效性。",
+  "highlights": [
+    {
+      "text": "提出了一种通过基于代码的框架连接视觉推理与环境交互的VLM训练方法，支持工具组合、计算及结果复用。",
+      "evidence": "We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and reuse intermediate results."
+    },
+    {
+      "text": "通过监督微调与代理强化学习相结合的训练策略，使模型具备了工具调用、反馈引导的计算修正及证据采集能力。",
+      "evidence": "Training combines cold-start supervised fine-tuning with agentic reinforcement learning guided by verifiable answer rewards. Visual inputs remain fixed during training, but reasoning is interactive: the model executes code, inspects feedback, and revises its computations."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "大模型后训练"
+  ]
+}

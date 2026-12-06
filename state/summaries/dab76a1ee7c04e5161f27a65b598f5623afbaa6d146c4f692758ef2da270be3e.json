@@ -1,0 +1,17 @@
+{
+  "overview": "本文提出了SageVLA-A2具身基础模型，旨在通过统一的任意到任意自回归推理解决任务执行问题。该模型在单一视觉语言骨干网络中整合长视觉历史、多模态推理与离散动作，并辅以流匹配解码器实现连续控制。通过在海量机器人演示与多模态数据上训练，该模型在未经任务特定微调的情况下，在多种机器人平台上实现了零样本操纵任务执行及从错误中恢复的能力。",
+  "highlights": [
+    {
+      "text": "SageVLA-A2通过统一的自回归架构，整合了长程视觉历史、具身推理及动作生成，并配合轻量级解码器实现实时控制。",
+      "evidence": "Within one autoregressive vision-language backbone, \\ours models long visual history, multimodal embodied reasoning, and discrete actions in a shared token space, paired with a lightweight flow-matching decoder for low-latency continuous control."
+    },
+    {
+      "text": "该模型在未经过任务特定后训练的情况下，在ARX-ACONE和ARX-LIFT2机器人上实现了全新的操纵任务零样本执行。",
+      "evidence": "a single checkpoint executes completely new manipulation tasks zero-shot on its pre-training robots, ARX-ACONE and ARX-LIFT2, across mostly unseen objects and randomized placements without task-specific post-training"
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "视觉语言动作"
+  ]
+}

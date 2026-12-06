@@ -1,0 +1,16 @@
+{
+  "overview": "本文针对现有几何感知方法因推理程序预先设计而难以应对复杂输入的问题，提出了“智能体几何感知（Agentic Geometric Perception）”框架。该方法利用现成的编码智能体在测试阶段动态构建程序，通过调用现有工具实现对三维结构和运动恢复的自适应推理，无需针对特定任务进行训练。实验表明，该方法在相机位姿估计、点追踪及视图合成等多个任务中显著提升了准确性。",
+  "highlights": [
+    {
+      "text": "提出了通过智能体在测试时搜索推理程序的几何感知新范式，克服了固定推理流程的局限性。",
+      "evidence": "We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself."
+    },
+    {
+      "text": "该方法在包含相机和物体位姿估计、点追踪及视图合成的12项任务中表现优于现有方法。",
+      "evidence": "Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x."
+    }
+  ],
+  "tags": [
+    "推理"
+  ]
+}

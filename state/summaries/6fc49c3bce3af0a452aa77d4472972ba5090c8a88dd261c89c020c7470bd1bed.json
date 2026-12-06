@@ -1,0 +1,17 @@
+{
+  "overview": "该论文针对代理机器人中视觉语言模型(VLM)规划器与底层执行策略在状态感知上的不一致问题，提出了InSync框架。该框架通过强化学习将系统2规划与系统1执行显式对齐，引入包含世界状态验证器的两阶段奖励机制，在训练期间利用反馈指导规划器，从而实现无需特权信息的推理。实验表明，InSync提升了任务成功率、训练效率并降低了规划不一致性。",
+  "highlights": [
+    {
+      "text": "InSync框架通过包含世界状态验证器的两阶段奖励机制，有效实现了代理机器人系统2规划与系统1执行的对齐。",
+      "evidence": "InSync extends GRPO with a world-state verifier that provides rewards at two stages. Before execution, the verifier checks whether proposed commands account for expected state changes; after execution, it checks whether subsequent plans adapt to actual execution outcomes."
+    },
+    {
+      "text": "InSync在EB-ALFRED和RoboLab-120等基准测试中表现出比现有强化学习基线更高的训练效率和任务成功率。",
+      "evidence": "Across EB-ALFRED and RoboLab-120, InSync consistently outperforms existing RL baselines with up to 4.5x better training efficiency than GRPO. Furthermore, InSync generalizes to unseen environments and tasks, achieving at least 1.3x higher task success and 3x fewer planning inconsistencies than prior agentic RL methods on EB-Habitat."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "推理"
+  ]
+}
