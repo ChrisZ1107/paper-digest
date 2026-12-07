@@ -1,0 +1,17 @@
+{
+  "overview": "本文针对视觉语言模型（VLM）与视觉语言动作模型（VLA/WAM）在机器人任务中的局限性，探讨了如何通过策略适配器（Harness）结合两者的优势。通过对47万次模拟实验进行大规模评估，研究分析了适配器配置对性能的影响。作者提出了X-Harness方案，无需模型权重更新即可提升机器人在长程记忆、推理及域适应任务中的表现，最高提升达42.8个百分点。",
+  "highlights": [
+    {
+      "text": "提出X-Harness方案，通过优化适配器结构，在无需权重更新的情况下显著提升了机器人策略的综合性能。",
+      "evidence": "The reference recipe X-Harness shows that these findings compose without weight updates, lifting base policies up to +42.8 points across memory, reasoning, and domain shifts."
+    },
+    {
+      "text": "基于超过47万次实验评估，明确了适配器设计需根据VLM和VLA/WAM的具体能力进行定制的原则。",
+      "evidence": "Seven controlled studies show effective harnesses must adapt to both VLM and VLA/WAM capabilities."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "推理"
+  ]
+}

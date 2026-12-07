@@ -1,0 +1,508 @@
+{
+  "date": "2026-12-07",
+  "timestamp": "2026-12-07T17:40:40.834489+08:00",
+  "title": "2026-12-07 热门论文 Top 10｜机器人·强化学习·AI",
+  "slug": "2026-12-07",
+  "papers": [
+    {
+      "id": "2612.02557",
+      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+      "abstract": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts. We further distill the successful RL rollouts of Neso-27B into Neso-4B and refine it with RL to enable local deployment of RUA. On LIBERO-Spatial, post-training raises the success rate of Neso-27B from 0.2% to 70.6%, and the 4B model even reaches 71.6%. In addition, Neso-27B shows strong robustness to various task perturbations, obtaining 67.8% and 68.2% success rates on the Spatial subsets of LIBERO-Plus and LIBERO-PRO, respectively. More surprisingly, although trained only on a single-arm Franka in simulation, it achieves 60.0% zero-shot success rate on the general-pickup task of RoboDojo (dual-arm ARX-X5 in simulation) and succeeds in 12 of 40 trials on four unseen real-robot tasks (OpenARM). This study provides an efficient approach for robot-use agent training, showing promising potential for scaling and generalizing to demanding real-world tasks",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-01",
+      "age_days": 6.4032503991782415,
+      "upvotes": 50,
+      "comments": 3,
+      "stars": 130,
+      "repo": "https://github.com/molinx-ai/Neso",
+      "trending_rank": 15,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.50702,
+      "growth": {
+        "days": 1.04,
+        "upvotes": 1,
+        "comments": 0,
+        "stars": 8
+      },
+      "score": 5.578,
+      "rule_tags": [
+        "强化学习",
+        "大模型后训练"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文提出Neso系列机器人使用智能体（RUA），包含4B和27B版本，旨在实现闭环机器人操作。作者开发了Neso-RL方法，通过树状课程、可验证任务进度及阶段性上下文退火来提升训练效率。实验表明，Neso模型在LIBERO-Spatial基准测试中显著提升了成功率，并表现出一定的零样本泛化能力及对不同硬件配置的适应性，展示了大规模机器人智能体训练的可行性。",
+        "highlights": [
+          {
+            "text": "提出Neso-RL训练框架，通过树状课程、可验证进度和上下文退火机制，有效解决了机器人强化学习中的稀疏奖励和长序列探索难题。",
+            "evidence": "To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts."
+          },
+          {
+            "text": "经强化学习微调后，Neso-27B和4B模型在LIBERO-Spatial任务上的成功率显著提高，并展现出良好的任务鲁棒性和跨平台泛化潜力。",
+            "evidence": "On LIBERO-Spatial, post-training raises the success rate of Neso-27B from 0.2% to 70.6%, and the 4B model even reaches 71.6%."
+          }
+        ],
+        "tags": [
+          "强化学习",
+          "机器人操作",
+          "Sim-to-Real",
+          "大模型后训练"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.04362",
+      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "abstract": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-02",
+      "age_days": 5.403250399178241,
+      "upvotes": 219,
+      "comments": 2,
+      "stars": 113,
+      "repo": "https://github.com/MirroS-Lab/EmbodiVerse",
+      "trending_rank": 52,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.42252,
+      "growth": {
+        "days": 1.04,
+        "upvotes": 4,
+        "comments": 0,
+        "stars": 6
+      },
+      "score": 5.277,
+      "rule_tags": [
+        "足式运动"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对现有物理人工智能基准在机器人平台和任务范围上的局限性，作者提出了EmbodiVerse，这是一个专注于开放世界具身智能的大规模基准测试。该项目包含基于真实场景构建的1000个任务，涵盖143种机器人形态。通过评估在传感器故障、执行器故障等现实扰动下的适应能力，该研究揭示了前沿基础模型在多样化形态操作与运动中的具身感知潜力，同时也指出在实现精确接触控制与动态稳定方面仍面临挑战。",
+        "highlights": [
+          {
+            "text": "EmbodiVerse是首个专注于开放世界具身形态与任务场景的大规模基准，涵盖143种形态和1000个任务。",
+            "evidence": "We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline."
+          },
+          {
+            "text": "该基准通过模拟传感器和执行器故障等实际部署中的扰动，评估了模型在复杂环境下的适应能力。",
+            "evidence": "Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults."
+          },
+          {
+            "text": "实验表明前沿基础模型在不同形态下展现出了一定的具身感知能力，但在精确控制与动态稳定方面仍存在挑战。",
+            "evidence": "Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "足式运动"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2611.31098",
+      "title": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
+      "abstract": "Scaling robot manipulation learning remains challenging due to the high cost of collecting real-world interaction data. Real-to-Sim-to-Real (Real2Sim2Real) offers a promising route by enabling policy learning in simulation grounded in real-world observations, yet scaling this paradigm across diverse tasks and physical interactions remains difficult. We introduce Real2Worlds2Real, a self-improving agentic framework that integrates scalable simulation-world construction with policy development. Given limited visual observations and task descriptions, its tool-orchestration harness constructs faithful digital twins and expands them into diverse, physically executable digital cousins. The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback to refine geometry and physical behavior. Building on these worlds, the agent orchestrates policy development by coordinating data generation, policy learning, and refinement based on task requirements and simulation rollout feedback. Across both stages, the agent distills validated procedures into reusable skills that guide subsequent tasks. Experiments demonstrate improved world fidelity and successful real-world policy transfer, with performance gains from increasing world diversity and interaction-data volume. Skill reuse further improves world-building efficiency and long-horizon task success.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-11-23",
+      "age_days": 14.40325039917824,
+      "upvotes": 33,
+      "comments": 2,
+      "stars": 259,
+      "repo": "https://github.com/real2worlds2real/real2worlds2real",
+      "trending_rank": 67,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.51233,
+      "growth": {
+        "days": 1.04,
+        "upvotes": 1,
+        "comments": 0,
+        "stars": 15
+      },
+      "score": 5.269,
+      "rule_tags": [
+        "Sim-to-Real"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对机器人操作学习中真实世界数据采集成本高的问题，作者提出了Real2Worlds2Real框架。该框架结合了可扩展的仿真环境构建与策略开发，利用代理通过视觉观测和任务描述构建数字孪生及多样的物理场景。代理基于反馈迭代优化构建决策并指导策略训练，最终将验证的流程提炼为可重用技能。实验表明该方法提升了环境保真度，有效支持了策略的真实世界迁移，并增强了长程任务表现。",
+        "highlights": [
+          {
+            "text": "该框架利用代理技术自动构建高保真数字孪生环境，并根据反馈迭代改进几何与物理特性，从而支持策略的有效学习。",
+            "evidence": "The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback to refine geometry and physical behavior."
+          },
+          {
+            "text": "通过引入技能重用机制，该框架能够有效提升环境构建效率并提高长程任务的执行成功率。",
+            "evidence": "Skill reuse further improves world-building efficiency and long-horizon task success."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.05163",
+      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+      "abstract": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and reuse intermediate results. Training combines cold-start supervised fine-tuning with agentic reinforcement learning guided by verifiable answer rewards. Visual inputs remain fixed during training, but reasoning is interactive: the model executes code, inspects feedback, and revises its computations. The resulting policy transfers to VIGIL and EmbodiedBench without simulator rollouts during post-training. Across 12 visual benchmarks and closed-loop embodied evaluations, EviPilot improves results over the base VLM using the same harness. Trajectory analyses reveal task-dependent tool use, feedback-guided revision, and evidence acquisition from updated observations. Additional RL on VIGIL training tasks further improves performance. These results establish visual-question training as a practical route to learning evidence-use capabilities for embodied execution.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-03",
+      "age_days": 4.403250399178241,
+      "upvotes": 42,
+      "comments": 3,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.44298,
+      "growth": {
+        "days": 1.04,
+        "upvotes": 3,
+        "comments": 1
+      },
+      "score": 5.222,
+      "rule_tags": [
+        "强化学习",
+        "大模型后训练",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "为了提升具身智能体在动态环境中处理视觉证据并执行任务的能力，本文提出了EviPilot模型。该方法采用统一的基于代码的框架，结合监督微调与代理强化学习，训练模型根据环境反馈自主调用工具、处理输出及修正计算。实验表明，该方法在视觉基准测试和闭环具身评估中表现优于基准视觉语言模型，验证了通过视觉问题训练提升具身执行能力的有效性。",
+        "highlights": [
+          {
+            "text": "提出了一种通过基于代码的框架连接视觉推理与环境交互的VLM训练方法，支持工具组合、计算及结果复用。",
+            "evidence": "We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and reuse intermediate results."
+          },
+          {
+            "text": "通过监督微调与代理强化学习相结合的训练策略，使模型具备了工具调用、反馈引导的计算修正及证据采集能力。",
+            "evidence": "Training combines cold-start supervised fine-tuning with agentic reinforcement learning guided by verifiable answer rewards. Visual inputs remain fixed during training, but reasoning is interactive: the model executes code, inspects feedback, and revises its computations."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "大模型后训练"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.04357",
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "abstract": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its intended effect. The agent can therefore predict the next action from the instruction and its previous actions without reading the current screen. To address this, we introduce Grounded Policy Learning (GPL), a simple, yet effective reinforcement learning framework that rewards a CUA for actions that match the current screen rather than for actions that are merely plausible for the given task. Specifically, to prevent the agent from earning this reward without reading the screen, GPL first constructs counterfactual state pairs and then trains the agent using the pairs. Each pair keeps the instruction and previous actions the same and contrasts a screenshot and the screen description that the agent writes before acting with a realistic variant. The variant replaces either one sentence of the description with a sentence that describes the previous or next screen, or one interface element in the screenshot with a similar element from another screenshot. We also introduce a new benchmark called CUASense, whose screen sensitivity index measures how much the actions of a CUA change when only the current screenshot is edited. With only 1K AgentNet demonstrations, GPL improves the OSWorld-Verified success rate from 37.6% to 48.0% on Qwen3.5-9B and from 63.6% to 68.3% on UI-Venus-2-9B, while increasing screen sensitivity index from 54.7 to 63.0 on Qwen3.5-9B.",
+      "topics": [
+        "强化学习"
+      ],
+      "published": "2026-12-02",
+      "age_days": 5.403250399178241,
+      "upvotes": 44,
+      "comments": 3,
+      "stars": 4,
+      "repo": "https://github.com/yanghyeonseo/GPL",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.44176,
+      "growth": {
+        "days": 1.04,
+        "upvotes": 5,
+        "comments": 0,
+        "stars": 0
+      },
+      "score": 5.19,
+      "rule_tags": [
+        "强化学习",
+        "模仿学习"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对计算机使用智能体（CUA）在处理任务时忽略屏幕信息、导致动作缺乏依据的问题，作者提出了接地策略学习（GPL）框架。该方法通过构建反事实状态对进行强化学习，强制智能体根据当前屏幕内容而非仅凭指令和历史动作采取行动。实验表明，GPL在CUASense基准测试中显著提升了智能体的屏幕敏感度，并在OSWorld-Verified评估中提高了多个模型的任务成功率。",
+        "highlights": [
+          {
+            "text": "GPL通过构建反事实状态对进行强化学习，使智能体的动作与当前屏幕内容相匹配，从而解决了仅凭任务指令预测动作的现象。",
+            "evidence": "To address this, we introduce Grounded Policy Learning (GPL), a simple, yet effective reinforcement learning framework that rewards a CUA for actions that match the current screen rather than for actions that are merely plausible for the given task."
+          },
+          {
+            "text": "GPL显著提高了智能体的屏幕敏感度，并在多个基础模型上提升了计算机任务的成功率。",
+            "evidence": "With only 1K AgentNet demonstrations, GPL improves the OSWorld-Verified success rate from 37.6% to 48.0% on Qwen3.5-9B and from 63.6% to 68.3% on UI-Venus-2-9B, while increasing screen sensitivity index from 54.7 to 63.0 on Qwen3.5-9B."
+          }
+        ],
+        "tags": [
+          "强化学习",
+          "模仿学习"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2611.34778",
+      "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
+      "abstract": "Recent vision-language models (VLMs) can act as robot-use agents that understand diverse scenes and control robots through policy code and tools. However, they predict 3D gripper poses poorly even with extended reasoning, struggling with precise manipulation. Vision-language-action (VLA) and world-action (WAM) models are the opposite: they execute fast, smooth control on trained tasks, yet fail under domain shifts or when tasks require long-horizon memory and reasoning. Agentic robots therefore combine VLM reasoning and perception with precise VLA/WAM control through a policy harness. Yet harness design spans thousands of configurations, shifting success by tens of points with the same models. Moreover, testing even one design takes thousands of rollouts at high API and GPU cost, so prior works often commit to a single design chosen from few alternatives. To guide harness design, we evaluate over 470,000 rollouts across eight simulation benchmarks, six VLMs, and 15 VLA/WAM checkpoints. Seven controlled studies show effective harnesses must adapt to both VLM and VLA/WAM capabilities. Our findings specify what structure the VLM's policy code needs, where VLA manipulation needs help from tools and policy code, and when to involve the VLM at test time. The reference recipe X-Harness shows that these findings compose without weight updates, lifting base policies up to +42.8 points across memory, reasoning, and domain shifts.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-11-25",
+      "age_days": 12.40325039917824,
+      "upvotes": 10,
+      "comments": 3,
+      "stars": 81,
+      "repo": "https://github.com/google-research/x-as-policies",
+      "trending_rank": 69,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.48033,
+      "growth": {
+        "days": 1.04,
+        "upvotes": 2,
+        "comments": 1,
+        "stars": 12
+      },
+      "score": 5.168,
+      "rule_tags": [
+        "视觉语言动作",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文针对视觉语言模型（VLM）与视觉语言动作模型（VLA/WAM）在机器人任务中的局限性，探讨了如何通过策略适配器（Harness）结合两者的优势。通过对47万次模拟实验进行大规模评估，研究分析了适配器配置对性能的影响。作者提出了X-Harness方案，无需模型权重更新即可提升机器人在长程记忆、推理及域适应任务中的表现，最高提升达42.8个百分点。",
+        "highlights": [
+          {
+            "text": "提出X-Harness方案，通过优化适配器结构，在无需权重更新的情况下显著提升了机器人策略的综合性能。",
+            "evidence": "The reference recipe X-Harness shows that these findings compose without weight updates, lifting base policies up to +42.8 points across memory, reasoning, and domain shifts."
+          },
+          {
+            "text": "基于超过47万次实验评估，明确了适配器设计需根据VLM和VLA/WAM的具体能力进行定制的原则。",
+            "evidence": "Seven controlled studies show effective harnesses must adapt to both VLM and VLA/WAM capabilities."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.03411",
+      "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+      "abstract": "Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object its own physical model. Even with the right physical models, an asset often fails to simulate stably, and prior methods repair it by simulating each object separately, so a fix found for one object does not help the next. To address these limitations, we introduce USDCraft v2, which formulates everyday-object generation as self-improving physics-typed programmatic modeling with a coding agent. We build a self-improving loop that keeps every fix for a simulation failure in the harness system, where it improves the generation of all later objects. The loop improves three modules of this system, namely stability rules that set the solver parameters of each part from its material and geometry, simulation-free validation that statically checks the physical validity of each edit, and in-simulation validation, which the loop runs on development assets under a library of everyday actions. To represent everyday objects, the agent writes an executable part program in which every part is typed as a rigid body, rod, shell or volume, and the parts are joined by couplings. We further build DailyAct, a benchmark that tests the stability and function of generated assets under everyday actions. Experiments show that USDCraft v2 generates more stable and functional objects than prior generators, and that policies trained in simulation on our generated deformable objects transfer successfully to a real robot. We also test the self-improving loop on deformable objects and liquids, and show that the improvements the agent makes by itself carry over to objects it has not seen.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-02",
+      "age_days": 5.403250399178241,
+      "upvotes": 48,
+      "comments": 3,
+      "stars": 247,
+      "repo": "https://github.com/NVlabs/USDCraft",
+      "trending_rank": 12,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.3962,
+      "growth": {
+        "days": 1.04,
+        "upvotes": 2,
+        "comments": 1,
+        "stars": 51
+      },
+      "score": 5.088,
+      "rule_tags": [],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "USDCraft v2是一种通过编码智能体进行自我改进的物理类型程序化建模方法，旨在生成适用于机器人模拟的日常物体。该方法通过一个持续循环机制，记录对模拟故障的修复方案，从而优化后续物体的生成过程。系统包含稳定性规则设置、模拟前验证及在模拟中验证等模块，并利用DailyAct基准测试生成的物体。实验表明，该方法生成的物体更具稳定性与功能性，且能支持模拟训练的策略在真实机器人上成功迁移。",
+        "highlights": [
+          {
+            "text": "提出了一种自我改进的程序化建模框架，通过在循环中保留对模拟故障的修复经验，持续提升生成物体的质量。",
+            "evidence": "We build a self-improving loop that keeps every fix for a simulation failure in the harness system, where it improves the generation of all later objects."
+          },
+          {
+            "text": "USDCraft v2生成的物体在稳定性与功能性上优于现有生成器，且支持模拟训练的策略成功迁移至真实机器人。",
+            "evidence": "Experiments show that USDCraft v2 generates more stable and functional objects than prior generators, and that policies trained in simulation on our generated deformable objects transfer successfully to a real robot."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.06322",
+      "title": "Agentic Geometric Perception",
+      "abstract": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. Beyond improving accuracy, the programs constructed by the agent reveal useful combinations of information and geometric reasoning, suggesting directions for future geometric perception methods.",
+      "topics": [
+        "通用 AI"
+      ],
+      "published": "2026-12-03",
+      "age_days": 4.403250399178241,
+      "upvotes": 84,
+      "comments": 3,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.39389,
+      "growth": {
+        "days": 1.04,
+        "upvotes": 7,
+        "comments": 0
+      },
+      "score": 5.023,
+      "rule_tags": [
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文针对现有几何感知方法因推理程序预先设计而难以应对复杂输入的问题，提出了“智能体几何感知（Agentic Geometric Perception）”框架。该方法利用现成的编码智能体在测试阶段动态构建程序，通过调用现有工具实现对三维结构和运动恢复的自适应推理，无需针对特定任务进行训练。实验表明，该方法在相机位姿估计、点追踪及视图合成等多个任务中显著提升了准确性。",
+        "highlights": [
+          {
+            "text": "提出了通过智能体在测试时搜索推理程序的几何感知新范式，克服了固定推理流程的局限性。",
+            "evidence": "We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself."
+          },
+          {
+            "text": "该方法在包含相机和物体位姿估计、点追踪及视图合成的12项任务中表现优于现有方法。",
+            "evidence": "Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x."
+          }
+        ],
+        "tags": [
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.04415",
+      "title": "InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning",
+      "abstract": "Combining System 2 VLM planners with System 1 low-level policies is a powerful approach to agentic robotics. However, existing VLM planners often fail to track the outcomes of System 1 action execution, leading to commands that conflict with the current world state. To address this issue, we introduce InSync, the first reinforcement learning (RL) framework for agentic robotics to explicitly align System 2 planning with System 1 execution through turn-level feedback. InSync extends GRPO with a world-state verifier that provides rewards at two stages. Before execution, the verifier checks whether proposed commands account for expected state changes; after execution, it checks whether subsequent plans adapt to actual execution outcomes. The verifier is used only during training, so the planner requires no privileged world-state information at inference. Our framework supports a wide range of low-level policies, including symbolic skill executors, VLAs, and WAMs. Across EB-ALFRED and RoboLab-120, InSync consistently outperforms existing RL baselines with up to 4.5x better training efficiency than GRPO. Furthermore, InSync generalizes to unseen environments and tasks, achieving at least 1.3x higher task success and 3x fewer planning inconsistencies than prior agentic RL methods on EB-Habitat. It also transfers across low-level policies from π_{0.5} to Cosmos3-Nano-Policy without further training.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-01",
+      "age_days": 6.4032503991782415,
+      "upvotes": 4,
+      "comments": 2,
+      "stars": 54,
+      "repo": "https://github.com/InSync-robotics/InSync",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.51665,
+      "growth": {
+        "days": 1.04,
+        "upvotes": 0,
+        "comments": 0,
+        "stars": 14
+      },
+      "score": 4.94,
+      "rule_tags": [
+        "强化学习",
+        "大模型后训练"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "该论文针对代理机器人中视觉语言模型(VLM)规划器与底层执行策略在状态感知上的不一致问题，提出了InSync框架。该框架通过强化学习将系统2规划与系统1执行显式对齐，引入包含世界状态验证器的两阶段奖励机制，在训练期间利用反馈指导规划器，从而实现无需特权信息的推理。实验表明，InSync提升了任务成功率、训练效率并降低了规划不一致性。",
+        "highlights": [
+          {
+            "text": "InSync框架通过包含世界状态验证器的两阶段奖励机制，有效实现了代理机器人系统2规划与系统1执行的对齐。",
+            "evidence": "InSync extends GRPO with a world-state verifier that provides rewards at two stages. Before execution, the verifier checks whether proposed commands account for expected state changes; after execution, it checks whether subsequent plans adapt to actual execution outcomes."
+          },
+          {
+            "text": "InSync在EB-ALFRED和RoboLab-120等基准测试中表现出比现有强化学习基线更高的训练效率和任务成功率。",
+            "evidence": "Across EB-ALFRED and RoboLab-120, InSync consistently outperforms existing RL baselines with up to 4.5x better training efficiency than GRPO. Furthermore, InSync generalizes to unseen environments and tasks, achieving at least 1.3x higher task success and 3x fewer planning inconsistencies than prior agentic RL methods on EB-Habitat."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.02442",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "abstract": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
+      "topics": [
+        "通用 AI"
+      ],
+      "published": "2026-12-01",
+      "age_days": 6.4032503991782415,
+      "upvotes": 188,
+      "comments": 4,
+      "stars": 3990,
+      "repo": "https://github.com/microsoft/FreeHand",
+      "trending_rank": 1,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.32886,
+      "growth": {
+        "days": 1.04,
+        "upvotes": 4,
+        "comments": 0,
+        "stars": 1320
+      },
+      "score": 4.919,
+      "rule_tags": [],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对主流智能体框架在任务执行前预设过多逻辑的问题，研究者提出了一种通用框架Freehand。该框架通过仅为模型提供 shell、内存和计量工具，使其能够自主决定任务处理方式。实验表明，对于前沿模型，这种最小化干预策略在五个领域内均表现出更高的性能、更低的成本及更快的执行速度。",
+        "highlights": [
+          {
+            "text": "提出Freehand框架，允许前沿模型自主决策执行逻辑，而非依赖预设的提示词、工具套件和超时限制。",
+            "evidence": "We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else."
+          },
+          {
+            "text": "实验证明Freehand在多个主流模型上均优于官方框架，在降低成本的同时提升了任务完成评分并缩短了运行时间。",
+            "evidence": "It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer."
+          }
+        ],
+        "tags": [
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    }
+  ],
+  "candidate_count": 708,
+  "personalization_note": "已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。",
+  "html": "<h1>2026-12-07 热门论文 Top 10</h1>\n<p>机器人 · 强化学习 · 通用 AI</p>\n<p>生成时间：2026-12-07 17:40 CST。从 708 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>\n<p>候选来源：<a href=\"https://huggingface.co/papers\">Hugging Face Papers</a> 和启用个性化时的 arXiv 新论文。热度分结合热榜位置、点赞、讨论、时间衰减及已观测到的增长；不代表学术质量，也不覆盖全部 arXiv 论文。</p>\n<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>\n<h2>1. Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-01 · 综合分 5.58</p>\n<p>Zotero 摘要相关性：0.507（相似度分数，不是概率）。</p>\n<p>HF 点赞 50 · 讨论 3 · 本次 HF 热榜第 15 位 · 仓库累计 Star 130（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.04 天前）：点赞 +1 · 讨论 +0 · Star +8。</p>\n<p><strong>规则标签：</strong>强化学习 · 大模型后训练</p>\n<p><strong>中文概述：</strong>本文提出Neso系列机器人使用智能体（RUA），包含4B和27B版本，旨在实现闭环机器人操作。作者开发了Neso-RL方法，通过树状课程、可验证任务进度及阶段性上下文退火来提升训练效率。实验表明，Neso模型在LIBERO-Spatial基准测试中显著提升了成功率，并表现出一定的零样本泛化能力及对不同硬件配置的适应性，展示了大规模机器人智能体训练的可行性。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出Neso-RL训练框架，通过树状课程、可验证进度和上下文退火机制，有效解决了机器人强化学习中的稀疏奖励和长序列探索难题。<br><small>摘要依据：To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts.</small></li>\n<li>经强化学习微调后，Neso-27B和4B模型在LIBERO-Spatial任务上的成功率显著提高，并展现出良好的任务鲁棒性和跨平台泛化潜力。<br><small>摘要依据：On LIBERO-Spatial, post-training raises the success rate of Neso-27B from 0.2% to 70.6%, and the 4B model even reaches 71.6%.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>强化学习 · 机器人操作 · Sim-to-Real · 大模型后训练</p>\n<p><strong>原文摘要节选：</strong>We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts. We further distill the successful RL rollouts of Neso-27B into Neso-4B and refine it with RL to enable local deployment of RUA. On LIBERO-Spatial,…</p>\n<p><a href=\"https://arxiv.org/abs/2612.02557\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.02557\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.02557\">讨论与热度</a> · <a href=\"https://github.com/molinx-ai/Neso\">代码</a></p><hr>\n<h2>2. EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments</h2>\n<p><strong>机器人</strong> · 发表 2026-12-02 · 综合分 5.28</p>\n<p>Zotero 摘要相关性：0.423（相似度分数，不是概率）。</p>\n<p>HF 点赞 219 · 讨论 2 · 本次 HF 热榜第 52 位 · 仓库累计 Star 113（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.04 天前）：点赞 +4 · 讨论 +0 · Star +6。</p>\n<p><strong>规则标签：</strong>足式运动</p>\n<p><strong>中文概述：</strong>针对现有物理人工智能基准在机器人平台和任务范围上的局限性，作者提出了EmbodiVerse，这是一个专注于开放世界具身智能的大规模基准测试。该项目包含基于真实场景构建的1000个任务，涵盖143种机器人形态。通过评估在传感器故障、执行器故障等现实扰动下的适应能力，该研究揭示了前沿基础模型在多样化形态操作与运动中的具身感知潜力，同时也指出在实现精确接触控制与动态稳定方面仍面临挑战。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>EmbodiVerse是首个专注于开放世界具身形态与任务场景的大规模基准，涵盖143种形态和1000个任务。<br><small>摘要依据：We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline.</small></li>\n<li>该基准通过模拟传感器和执行器故障等实际部署中的扰动，评估了模型在复杂环境下的适应能力。<br><small>摘要依据：Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults.</small></li>\n<li>实验表明前沿基础模型在不同形态下展现出了一定的具身感知能力，但在精确控制与动态稳定方面仍存在挑战。<br><small>摘要依据：Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 足式运动</p>\n<p><strong>原文摘要节选：</strong>Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and…</p>\n<p><a href=\"https://arxiv.org/abs/2612.04362\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.04362\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.04362\">讨论与热度</a> · <a href=\"https://github.com/MirroS-Lab/EmbodiVerse\">代码</a></p><hr>\n<h2>3. Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation</h2>\n<p><strong>机器人</strong> · 发表 2026-11-23 · 综合分 5.27</p>\n<p>Zotero 摘要相关性：0.512（相似度分数，不是概率）。</p>\n<p>HF 点赞 33 · 讨论 2 · 本次 HF 热榜第 67 位 · 仓库累计 Star 259（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.04 天前）：点赞 +1 · 讨论 +0 · Star +15。</p>\n<p><strong>规则标签：</strong>Sim-to-Real</p>\n<p><strong>中文概述：</strong>针对机器人操作学习中真实世界数据采集成本高的问题，作者提出了Real2Worlds2Real框架。该框架结合了可扩展的仿真环境构建与策略开发，利用代理通过视觉观测和任务描述构建数字孪生及多样的物理场景。代理基于反馈迭代优化构建决策并指导策略训练，最终将验证的流程提炼为可重用技能。实验表明该方法提升了环境保真度，有效支持了策略的真实世界迁移，并增强了长程任务表现。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>该框架利用代理技术自动构建高保真数字孪生环境，并根据反馈迭代改进几何与物理特性，从而支持策略的有效学习。<br><small>摘要依据：The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback to refine geometry and physical behavior.</small></li>\n<li>通过引入技能重用机制，该框架能够有效提升环境构建效率并提高长程任务的执行成功率。<br><small>摘要依据：Skill reuse further improves world-building efficiency and long-horizon task success.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>Scaling robot manipulation learning remains challenging due to the high cost of collecting real-world interaction data. Real-to-Sim-to-Real (Real2Sim2Real) offers a promising route by enabling policy learning in simulation grounded in real-world observations, yet scaling this paradigm across diverse tasks and physical interactions remains difficult. We introduce Real2Worlds2Real, a self-improving agentic framework that integrates scalable simulation-world construction with policy development. Given limited visual observations and task descriptions, its tool-orchestration harness constructs faithful digital twins and expands them into diverse, physically executable digital cousins. The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback…</p>\n<p><a href=\"https://arxiv.org/abs/2611.31098\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2611.31098\">PDF</a> · <a href=\"https://huggingface.co/papers/2611.31098\">讨论与热度</a> · <a href=\"https://github.com/real2worlds2real/real2worlds2real\">代码</a></p><hr>\n<h2>4. From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-03 · 综合分 5.22</p>\n<p>Zotero 摘要相关性：0.443（相似度分数，不是概率）。</p>\n<p>HF 点赞 42 · 讨论 3</p>\n<p>较上次观测（1.04 天前）：点赞 +3 · 讨论 +1。</p>\n<p><strong>规则标签：</strong>强化学习 · 大模型后训练 · 推理</p>\n<p><strong>中文概述：</strong>为了提升具身智能体在动态环境中处理视觉证据并执行任务的能力，本文提出了EviPilot模型。该方法采用统一的基于代码的框架，结合监督微调与代理强化学习，训练模型根据环境反馈自主调用工具、处理输出及修正计算。实验表明，该方法在视觉基准测试和闭环具身评估中表现优于基准视觉语言模型，验证了通过视觉问题训练提升具身执行能力的有效性。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出了一种通过基于代码的框架连接视觉推理与环境交互的VLM训练方法，支持工具组合、计算及结果复用。<br><small>摘要依据：We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and reuse intermediate results.</small></li>\n<li>通过监督微调与代理强化学习相结合的训练策略，使模型具备了工具调用、反馈引导的计算修正及证据采集能力。<br><small>摘要依据：Training combines cold-start supervised fine-tuning with agentic reinforcement learning guided by verifiable answer rewards. Visual inputs remain fixed during training, but reasoning is interactive: the model executes code, inspects feedback, and revises its computations.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 大模型后训练</p>\n<p><strong>原文摘要节选：</strong>Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and reuse intermediate results. Training combines cold-start supervised fine-tuning with agentic reinforcement learning guided by verifiable answer rewards. Visual inputs remain fixed during training, but reasoning is interactive: the model executes code, inspects feedback, and…</p>\n<p><a href=\"https://arxiv.org/abs/2612.05163\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.05163\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.05163\">讨论与热度</a></p><hr>\n<h2>5. Grounded Policy Learning for Computer Use Agents</h2>\n<p><strong>强化学习</strong> · 发表 2026-12-02 · 综合分 5.19</p>\n<p>Zotero 摘要相关性：0.442（相似度分数，不是概率）。</p>\n<p>HF 点赞 44 · 讨论 3 · 仓库累计 Star 4（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.04 天前）：点赞 +5 · 讨论 +0 · Star +0。</p>\n<p><strong>规则标签：</strong>强化学习 · 模仿学习</p>\n<p><strong>中文概述：</strong>针对计算机使用智能体（CUA）在处理任务时忽略屏幕信息、导致动作缺乏依据的问题，作者提出了接地策略学习（GPL）框架。该方法通过构建反事实状态对进行强化学习，强制智能体根据当前屏幕内容而非仅凭指令和历史动作采取行动。实验表明，GPL在CUASense基准测试中显著提升了智能体的屏幕敏感度，并在OSWorld-Verified评估中提高了多个模型的任务成功率。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>GPL通过构建反事实状态对进行强化学习，使智能体的动作与当前屏幕内容相匹配，从而解决了仅凭任务指令预测动作的现象。<br><small>摘要依据：To address this, we introduce Grounded Policy Learning (GPL), a simple, yet effective reinforcement learning framework that rewards a CUA for actions that match the current screen rather than for actions that are merely plausible for the given task.</small></li>\n<li>GPL显著提高了智能体的屏幕敏感度，并在多个基础模型上提升了计算机任务的成功率。<br><small>摘要依据：With only 1K AgentNet demonstrations, GPL improves the OSWorld-Verified success rate from 37.6% to 48.0% on Qwen3.5-9B and from 63.6% to 68.3% on UI-Venus-2-9B, while increasing screen sensitivity index from 54.7 to 63.0 on Qwen3.5-9B.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>强化学习 · 模仿学习</p>\n<p><strong>原文摘要节选：</strong>Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its intended effect. The agent can therefore predict the next action from the instruction and its previous actions without reading the current screen. To address this, we introduce Grounded Policy Learning (GPL), a simple, yet effective reinforcement learning framework that rewards a CUA for actions that match the current screen rather than for actions that are merely plausible for the given task.…</p>\n<p><a href=\"https://arxiv.org/abs/2612.04357\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.04357\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.04357\">讨论与热度</a> · <a href=\"https://github.com/yanghyeonseo/GPL\">代码</a></p><hr>\n<h2>6. Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents</h2>\n<p><strong>机器人</strong> · 发表 2026-11-25 · 综合分 5.17</p>\n<p>Zotero 摘要相关性：0.480（相似度分数，不是概率）。</p>\n<p>HF 点赞 10 · 讨论 3 · 本次 HF 热榜第 69 位 · 仓库累计 Star 81（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.04 天前）：点赞 +2 · 讨论 +1 · Star +12。</p>\n<p><strong>规则标签：</strong>视觉语言动作 · 推理</p>\n<p><strong>中文概述：</strong>本文针对视觉语言模型（VLM）与视觉语言动作模型（VLA/WAM）在机器人任务中的局限性，探讨了如何通过策略适配器（Harness）结合两者的优势。通过对47万次模拟实验进行大规模评估，研究分析了适配器配置对性能的影响。作者提出了X-Harness方案，无需模型权重更新即可提升机器人在长程记忆、推理及域适应任务中的表现，最高提升达42.8个百分点。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出X-Harness方案，通过优化适配器结构，在无需权重更新的情况下显著提升了机器人策略的综合性能。<br><small>摘要依据：The reference recipe X-Harness shows that these findings compose without weight updates, lifting base policies up to +42.8 points across memory, reasoning, and domain shifts.</small></li>\n<li>基于超过47万次实验评估，明确了适配器设计需根据VLM和VLA/WAM的具体能力进行定制的原则。<br><small>摘要依据：Seven controlled studies show effective harnesses must adapt to both VLM and VLA/WAM capabilities.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 推理</p>\n<p><strong>原文摘要节选：</strong>Recent vision-language models (VLMs) can act as robot-use agents that understand diverse scenes and control robots through policy code and tools. However, they predict 3D gripper poses poorly even with extended reasoning, struggling with precise manipulation. Vision-language-action (VLA) and world-action (WAM) models are the opposite: they execute fast, smooth control on trained tasks, yet fail under domain shifts or when tasks require long-horizon memory and reasoning. Agentic robots therefore combine VLM reasoning and perception with precise VLA/WAM control through a policy harness. Yet harness design spans thousands of configurations, shifting success by tens of points with the same models. Moreover, testing even one design takes thousands of rollouts at high API and GPU cost, so prior…</p>\n<p><a href=\"https://arxiv.org/abs/2611.34778\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2611.34778\">PDF</a> · <a href=\"https://huggingface.co/papers/2611.34778\">讨论与热度</a> · <a href=\"https://github.com/google-research/x-as-policies\">代码</a></p><hr>\n<h2>7. USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation</h2>\n<p><strong>机器人</strong> · 发表 2026-12-02 · 综合分 5.09</p>\n<p>Zotero 摘要相关性：0.396（相似度分数，不是概率）。</p>\n<p>HF 点赞 48 · 讨论 3 · 本次 HF 热榜第 12 位 · 仓库累计 Star 247（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.04 天前）：点赞 +2 · 讨论 +1 · Star +51。</p>\n<p><strong>中文概述：</strong>USDCraft v2是一种通过编码智能体进行自我改进的物理类型程序化建模方法，旨在生成适用于机器人模拟的日常物体。该方法通过一个持续循环机制，记录对模拟故障的修复方案，从而优化后续物体的生成过程。系统包含稳定性规则设置、模拟前验证及在模拟中验证等模块，并利用DailyAct基准测试生成的物体。实验表明，该方法生成的物体更具稳定性与功能性，且能支持模拟训练的策略在真实机器人上成功迁移。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出了一种自我改进的程序化建模框架，通过在循环中保留对模拟故障的修复经验，持续提升生成物体的质量。<br><small>摘要依据：We build a self-improving loop that keeps every fix for a simulation failure in the harness system, where it improves the generation of all later objects.</small></li>\n<li>USDCraft v2生成的物体在稳定性与功能性上优于现有生成器，且支持模拟训练的策略成功迁移至真实机器人。<br><small>摘要依据：Experiments show that USDCraft v2 generates more stable and functional objects than prior generators, and that policies trained in simulation on our generated deformable objects transfer successfully to a real robot.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object its own physical model. Even with the right physical models, an asset often fails to simulate stably, and prior methods repair it by simulating each object separately, so a fix found for one object does not help the next. To address these limitations, we introduce USDCraft v2, which formulates everyday-object generation as self-improving physics-typed programmatic modeling with a coding agent. We build a self-improving loop that keeps every fix for a simulation failure in the harness system, where it improves the generation of all later objects. The loop improves three modules…</p>\n<p><a href=\"https://arxiv.org/abs/2612.03411\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.03411\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.03411\">讨论与热度</a> · <a href=\"https://github.com/NVlabs/USDCraft\">代码</a></p><hr>\n<h2>8. Agentic Geometric Perception</h2>\n<p><strong>通用 AI</strong> · 发表 2026-12-03 · 综合分 5.02</p>\n<p>Zotero 摘要相关性：0.394（相似度分数，不是概率）。</p>\n<p>HF 点赞 84 · 讨论 3</p>\n<p>较上次观测（1.04 天前）：点赞 +7 · 讨论 +0。</p>\n<p><strong>规则标签：</strong>推理</p>\n<p><strong>中文概述：</strong>本文针对现有几何感知方法因推理程序预先设计而难以应对复杂输入的问题，提出了“智能体几何感知（Agentic Geometric Perception）”框架。该方法利用现成的编码智能体在测试阶段动态构建程序，通过调用现有工具实现对三维结构和运动恢复的自适应推理，无需针对特定任务进行训练。实验表明，该方法在相机位姿估计、点追踪及视图合成等多个任务中显著提升了准确性。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出了通过智能体在测试时搜索推理程序的几何感知新范式，克服了固定推理流程的局限性。<br><small>摘要依据：We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself.</small></li>\n<li>该方法在包含相机和物体位姿估计、点追踪及视图合成的12项任务中表现优于现有方法。<br><small>摘要依据：Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>推理</p>\n<p><strong>原文摘要节选：</strong>AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this…</p>\n<p><a href=\"https://arxiv.org/abs/2612.06322\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.06322\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.06322\">讨论与热度</a></p><hr>\n<h2>9. InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-01 · 综合分 4.94</p>\n<p>Zotero 摘要相关性：0.517（相似度分数，不是概率）。</p>\n<p>HF 点赞 4 · 讨论 2 · 仓库累计 Star 54（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.04 天前）：点赞 +0 · 讨论 +0 · Star +14。</p>\n<p><strong>规则标签：</strong>强化学习 · 大模型后训练</p>\n<p><strong>中文概述：</strong>该论文针对代理机器人中视觉语言模型(VLM)规划器与底层执行策略在状态感知上的不一致问题，提出了InSync框架。该框架通过强化学习将系统2规划与系统1执行显式对齐，引入包含世界状态验证器的两阶段奖励机制，在训练期间利用反馈指导规划器，从而实现无需特权信息的推理。实验表明，InSync提升了任务成功率、训练效率并降低了规划不一致性。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>InSync框架通过包含世界状态验证器的两阶段奖励机制，有效实现了代理机器人系统2规划与系统1执行的对齐。<br><small>摘要依据：InSync extends GRPO with a world-state verifier that provides rewards at two stages. Before execution, the verifier checks whether proposed commands account for expected state changes; after execution, it checks whether subsequent plans adapt to actual execution outcomes.</small></li>\n<li>InSync在EB-ALFRED和RoboLab-120等基准测试中表现出比现有强化学习基线更高的训练效率和任务成功率。<br><small>摘要依据：Across EB-ALFRED and RoboLab-120, InSync consistently outperforms existing RL baselines with up to 4.5x better training efficiency than GRPO. Furthermore, InSync generalizes to unseen environments and tasks, achieving at least 1.3x higher task success and 3x fewer planning inconsistencies than prior agentic RL methods on EB-Habitat.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 推理</p>\n<p><strong>原文摘要节选：</strong>Combining System 2 VLM planners with System 1 low-level policies is a powerful approach to agentic robotics. However, existing VLM planners often fail to track the outcomes of System 1 action execution, leading to commands that conflict with the current world state. To address this issue, we introduce InSync, the first reinforcement learning (RL) framework for agentic robotics to explicitly align System 2 planning with System 1 execution through turn-level feedback. InSync extends GRPO with a world-state verifier that provides rewards at two stages. Before execution, the verifier checks whether proposed commands account for expected state changes; after execution, it checks whether subsequent plans adapt to actual execution outcomes. The verifier is used only during training, so the…</p>\n<p><a href=\"https://arxiv.org/abs/2612.04415\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.04415\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.04415\">讨论与热度</a> · <a href=\"https://github.com/InSync-robotics/InSync\">代码</a></p><hr>\n<h2>10. Freehand: The Bitter Lesson Comes to Agent Harnesses</h2>\n<p><strong>通用 AI</strong> · 发表 2026-12-01 · 综合分 4.92</p>\n<p>Zotero 摘要相关性：0.329（相似度分数，不是概率）。</p>\n<p>HF 点赞 188 · 讨论 4 · 本次 HF 热榜第 1 位 · 仓库累计 Star 3990（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.04 天前）：点赞 +4 · 讨论 +0 · Star +1320。</p>\n<p><strong>中文概述：</strong>针对主流智能体框架在任务执行前预设过多逻辑的问题，研究者提出了一种通用框架Freehand。该框架通过仅为模型提供 shell、内存和计量工具，使其能够自主决定任务处理方式。实验表明，对于前沿模型，这种最小化干预策略在五个领域内均表现出更高的性能、更低的成本及更快的执行速度。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出Freehand框架，允许前沿模型自主决策执行逻辑，而非依赖预设的提示词、工具套件和超时限制。<br><small>摘要依据：We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else.</small></li>\n<li>实验证明Freehand在多个主流模型上均优于官方框架，在降低成本的同时提升了任务完成评分并缩短了运行时间。<br><small>摘要依据：It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>推理</p>\n<p><strong>原文摘要节选：</strong>The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model&#x27;s behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at…</p>\n<p><a href=\"https://arxiv.org/abs/2612.02442\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.02442\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.02442\">讨论与热度</a> · <a href=\"https://github.com/microsoft/FreeHand\">代码</a></p><hr>"
+}

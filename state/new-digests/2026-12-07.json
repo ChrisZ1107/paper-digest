@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-07",
+  "timestamp": "2026-12-07T17:40:40.834489+08:00",
+  "title": "2026-12-07 每日新论文 5",
+  "slug": "2026-12-07-new",
+  "papers": [
+    {
+      "id": "2612.07435",
+      "title": "AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction",
+      "abstract": "Humanoid robots for general-purpose applications must handle interactions beyond their predefined skills, but acquiring new skills should not require retraining the controller. We present AgentHOI, an agentic framework for humanoid loco-manipulation that integrates an interaction behavior foundation model (BFM) with an agent for skill acquisition and reuse. The BFM exploits forward-backward representations and unsupervised reinforcement learning to embed body and object states in a shared latent space. Its policy follows reward, goal, and motion prompts using only proprioception and object pose. For multi-stage tasks, the agent combines measured latent behaviors with newly generated reward prompts to build state-feedback programs. It improves these programs based on trial outcomes and adds them to a persistent skill library when they pass designed completion criteria. In simulation, AgentHOI outperforms four recent interaction controllers on box pickup, carrying, pushing and kicking. Across four tasks without predefined callable skills, AgentHOI achieves 79.0% held-out success, against 69.9% for staged reward programs. Real-world demonstrations on a humanoid further show shelf placement with acquired skills, long-horizon box transport, object-free dancing, adaptation to changing goals, and recovery from falls, failed grasps, and human interference. These results indicate that AgentHOI can support the acquisition and reuse of new skills without updating the underlying controller. Project page: https://agenthoi.github.io/",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-07",
+      "date_label": "公告",
+      "age_days": 0.19491706584490742,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.5053,
+      "growth": null,
+      "score": 3.284,
+      "rule_tags": [
+        "强化学习",
+        "人形机器人"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对通用人形机器人交互能力扩展问题，本文提出了一种名为AgentHOI的代理框架。该方法整合了交互行为基础模型（BFM）与技能获取代理，利用前向-后向表示和无监督强化学习，在共享潜在空间中嵌入身体与物体状态。系统通过奖励、目标和动作提示实现交互，并支持通过试验结果自动构建和优化状态反馈程序，从而在无需重新训练底层控制器的情况下实现新技能的获取、复用及多阶段任务执行。",
+        "highlights": [
+          {
+            "text": "AgentHOI能够支持新技能的获取与复用，且无需更新底层控制器。",
+            "evidence": "These results indicate that AgentHOI can support the acquisition and reuse of new skills without updating the underlying controller."
+          },
+          {
+            "text": "该方法在模拟环境中的多项交互任务中表现优于四种近期交互控制器，并在无预定义技能的情况下取得了更高的任务成功率。",
+            "evidence": "Across four tasks without predefined callable skills, AgentHOI achieves 79.0% held-out success, against 69.9% for staged reward programs."
+          }
+        ],
+        "tags": [
+          "人形机器人",
+          "机器人操作",
+          "强化学习"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.06431",
+      "title": "${\\Psi}_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation",
+      "abstract": "Vision-language-action models predict action chunks efficiently but tend to blindly follow training trajectories when facing out-of-domain tasks. While world models generalize more robustly, their longer inference times hinder humanoid loco-manipulation, which demands real-time execution. Combining the best of both, we present $\\Psi_{0.1}$, a hybrid humanoid foundation model with unprecedented steerability that enables up to five minutes of autonomous execution on long-horizon, whole-body loco-manipulation tasks. Specifically, we first train a predictor: a time-conditioned image world model that predicts a future image to steer task execution. We then re-purpose an existing VLA model, which predicts actions from only the current observation, to also condition on a future image. It acts as a planner in action space, steering the humanoid from the current observation toward the future image. Finally, we implement a real-time execution pipeline that streams actions to a whole-body controller, enabling more diverse motions, such as kicking and bending, that are challenging for a decoupled controller. To obtain steerability, we draw on priors from the existing image generation model and further condition it on the time horizon and language instruction. In addition, we pretrain the VLA model with variable-length action chunk prediction, allowing it to better understand the dynamics between the current observation and future image. Compared with baselines, $\\Psi_{0.1}$ generalizes better, follows language instructions more reliably, and succeeds more often on long-horizon tasks. Across seven real-world tasks, our model achieves the highest overall performance, outperforming the strongest baseline by 25% in success rate in novel scenes with unseen objects and layouts, and by 43% in task progress on cross-task transitions, supporting whole-body loco-manipulation tasks lasting up to five minutes.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-07",
+      "date_label": "公告",
+      "age_days": 0.19491706584490742,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.50393,
+      "growth": null,
+      "score": 3.276,
+      "rule_tags": [
+        "人形机器人",
+        "世界模型",
+        "视觉语言动作"
+      ],
+      "summary_status": "Gemini 暂不可用，显示规则标签与原文摘要。"
+    },
+    {
+      "id": "2612.06980",
+      "title": "AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments",
+      "abstract": "Training a reinforcement learning (RL) policy for loco-manipulation requires an expert to shape a reward, a slow process even for a single skill. Long-horizon tasks are even harder: the expert must either write a complicated reward or divide the task into sub-tasks, write a reward for each, and keep each new reward from undoing the skills learned before it, and must redo all of it for every new robot. We present AutoStageRL, which turns one human video and a robot description into a trained policy for any type of embodiment. A vision-language model (VLM) decomposes a long-horizon task into stages (sub-tasks), reads the task's intent from the human video, and writes a reward for each stage, and one policy learns the stages in sequence on top of the robot's pretrained whole-body controller. Because 95% of the VLM's first-attempt sub-task rewards give no learning signal, two mechanisms make the generated rewards usable: reward checks reject untrainable rewards before any training, and a skill-continuity constraint keeps skills acquired in earlier stages rewarded in later stages. We show it on three types of embodiment, a quadruped manipulator (B1Z1), a humanoid (G1), and a wheeled manipulator (CURI), with one human video per task shared by all three. AutoStageRL reaches a 68.1-98.6% success rate on pick-and-lift, drawer opening, and carry-and-place, whereas Eureka-style baselines and an expert-designed reward never complete a task. With AutoStageRL, different embodiments can be taught a new task using only a human video, task observations, and a robot description.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-07",
+      "date_label": "公告",
+      "age_days": 0.19491706584490742,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.50089,
+      "growth": null,
+      "score": 3.256,
+      "rule_tags": [
+        "强化学习",
+        "四足机器人",
+        "人形机器人"
+      ],
+      "summary_status": "Gemini 暂不可用，显示规则标签与原文摘要。"
+    },
+    {
+      "id": "2612.07133",
+      "title": "Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour",
+      "abstract": "Humanoid parkour requires coordinated whole-body motion and precise physical interaction with obstacles. Existing motion-tracking approaches can reproduce complex parkour skills, but rely on paired motion-obstacle references whose limited coverage restricts adaptation to new obstacle conditions. Adversarial Motion Priors (AMP) avoid explicit reference tracking by regularizing policy behavior with a motion discriminator. However, because AMP primarily models kinematic motion without explicitly capturing robot-environment interaction, we find that motion priors alone provide insufficient guidance for reliable contact-rich parkour. To address this limitation, we propose Adversarial Force Priors (AFP), a force-aware learning framework that complements the kinematic motion prior with an interaction prior capturing full-body contact forces and the resulting body dynamics. Starting from a single retargeted parkour demonstration, we execute the motion in physics simulation to obtain contact forces and body accelerations. Two obstacle-conditioned discriminators then separately model kinematic motion and interaction dynamics, providing complementary adversarial rewards for policy learning. Combined with task rewards, these priors enable a single visuomotor policy to adapt its motion and interaction strategy to perceived obstacles without tracking the demonstration. At deployment, the policy requires only proprioception, depth observations, and velocity commands, without reference motions or force measurements. Simulation and real-world experiments demonstrate autonomous transitions between locomotion and parkour. The same policy achieves a 95% real-world success rate over 20 trials across four boundary conditions spanning obstacle heights of 70-130 cm and yaw angles up to +/-30 degrees.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-07",
+      "date_label": "公告",
+      "age_days": 0.19491706584490742,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.494,
+      "growth": null,
+      "score": 3.211,
+      "rule_tags": [
+        "人形机器人",
+        "足式运动"
+      ],
+      "summary_status": "Gemini 暂不可用，显示规则标签与原文摘要。"
+    },
+    {
+      "id": "2612.06923",
+      "title": "CURRY: A Vision-Conditioned Residual Learning Framework for Agile Whole-Body Loco-Manipulation",
+      "abstract": "Agile whole-body loco-manipulation requires a humanoid robot to use egocentric perception to time contact with objects while maintaining balance. Existing approaches often learn complete pixel-to-action policies through computationally expensive visual reinforcement learning or policy distillation, or compress visual feedback into low-frequency motion commands that may respond slowly during dynamic interactions. To address these limitations, we present CURRY: a vision-Conditioned residUal leaRning fRamework for agile whole-bodY loco-manipulation. It preserves a stable proprioceptive base policy and learns only the vision-dependent action corrections required for interaction. Our framework follows three stages. First, an object-free base policy is trained to track reference whole-body motions. Second, an object-aware teacher policy learns interaction skills using privileged object states. Third, the two policies are queried at matched teacher-visited states, and their action discrepancy is used to supervise a residual policy through behavior-cloning. The residual policy predicts action corrections from proprioception and egocentric depth observations. The proposed framework is evaluated on pick-and-place, catch-and-throw, and single-hand dribbling tasks. We evaluate all three tasks in simulation and successfully deploy pick-and-place and catch-and-throw on a real Unitree G1 humanoid. Experimental results demonstrate that our framework enables a control frequency at 50 Hz using 224x224 depth observations, allowing it to handle diverse and highly dynamic tasks. It further outperforms strong baselines, achieving higher task success rates and greater training efficiency.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-07",
+      "date_label": "公告",
+      "age_days": 0.19491706584490742,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.48923,
+      "growth": null,
+      "score": 3.18,
+      "rule_tags": [
+        "强化学习",
+        "人形机器人"
+      ],
+      "summary_status": "Gemini 暂不可用，显示规则标签与原文摘要。"
+    }
+  ],
+  "candidate_count": 708,
+  "personalization_note": "已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。",
+  "html": "<h1>2026-12-07 每日新论文 5</h1>\n<p>机器人 · 强化学习 · 通用 AI</p>\n<p>生成时间：2026-12-07 17:40 CST。从 708 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>\n<p>本栏优先收录最近发布且未出现在近期日报的 arXiv 论文，不按热度排序；相关性分用于结合你的 Zotero 收藏偏好。</p>\n<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>\n<p>本次合格候选不足 10 篇，实际收录 5 篇。</p>\n<h2>1. AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction</h2>\n<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-07 · 综合分 3.28</p>\n<p>Zotero 摘要相关性：0.505（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · 人形机器人</p>\n<p><strong>中文概述：</strong>针对通用人形机器人交互能力扩展问题，本文提出了一种名为AgentHOI的代理框架。该方法整合了交互行为基础模型（BFM）与技能获取代理，利用前向-后向表示和无监督强化学习，在共享潜在空间中嵌入身体与物体状态。系统通过奖励、目标和动作提示实现交互，并支持通过试验结果自动构建和优化状态反馈程序，从而在无需重新训练底层控制器的情况下实现新技能的获取、复用及多阶段任务执行。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>AgentHOI能够支持新技能的获取与复用，且无需更新底层控制器。<br><small>摘要依据：These results indicate that AgentHOI can support the acquisition and reuse of new skills without updating the underlying controller.</small></li>\n<li>该方法在模拟环境中的多项交互任务中表现优于四种近期交互控制器，并在无预定义技能的情况下取得了更高的任务成功率。<br><small>摘要依据：Across four tasks without predefined callable skills, AgentHOI achieves 79.0% held-out success, against 69.9% for staged reward programs.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>人形机器人 · 机器人操作 · 强化学习</p>\n<p><strong>原文摘要节选：</strong>Humanoid robots for general-purpose applications must handle interactions beyond their predefined skills, but acquiring new skills should not require retraining the controller. We present AgentHOI, an agentic framework for humanoid loco-manipulation that integrates an interaction behavior foundation model (BFM) with an agent for skill acquisition and reuse. The BFM exploits forward-backward representations and unsupervised reinforcement learning to embed body and object states in a shared latent space. Its policy follows reward, goal, and motion prompts using only proprioception and object pose. For multi-stage tasks, the agent combines measured latent behaviors with newly generated reward prompts to build state-feedback programs. It improves these programs based on trial outcomes and…</p>\n<p><a href=\"https://arxiv.org/abs/2612.07435\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.07435\">PDF</a></p><hr>\n<h2>2. ${\\Psi}_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation</h2>\n<p><strong>机器人</strong> · 公告 2026-12-07 · 综合分 3.28</p>\n<p>Zotero 摘要相关性：0.504（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>人形机器人 · 世界模型 · 视觉语言动作</p>\n<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>\n<p><strong>原文摘要节选：</strong>Vision-language-action models predict action chunks efficiently but tend to blindly follow training trajectories when facing out-of-domain tasks. While world models generalize more robustly, their longer inference times hinder humanoid loco-manipulation, which demands real-time execution. Combining the best of both, we present $\\Psi_{0.1}$, a hybrid humanoid foundation model with unprecedented steerability that enables up to five minutes of autonomous execution on long-horizon, whole-body loco-manipulation tasks. Specifically, we first train a predictor: a time-conditioned image world model that predicts a future image to steer task execution. We then re-purpose an existing VLA model, which predicts actions from only the current observation, to also condition on a future image. It acts as…</p>\n<p><a href=\"https://arxiv.org/abs/2612.06431\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.06431\">PDF</a></p><hr>\n<h2>3. AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments</h2>\n<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-07 · 综合分 3.26</p>\n<p>Zotero 摘要相关性：0.501（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · 四足机器人 · 人形机器人</p>\n<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>\n<p><strong>原文摘要节选：</strong>Training a reinforcement learning (RL) policy for loco-manipulation requires an expert to shape a reward, a slow process even for a single skill. Long-horizon tasks are even harder: the expert must either write a complicated reward or divide the task into sub-tasks, write a reward for each, and keep each new reward from undoing the skills learned before it, and must redo all of it for every new robot. We present AutoStageRL, which turns one human video and a robot description into a trained policy for any type of embodiment. A vision-language model (VLM) decomposes a long-horizon task into stages (sub-tasks), reads the task&#x27;s intent from the human video, and writes a reward for each stage, and one policy learns the stages in sequence on top of the robot&#x27;s pretrained whole-body controller.…</p>\n<p><a href=\"https://arxiv.org/abs/2612.06980\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.06980\">PDF</a></p><hr>\n<h2>4. Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour</h2>\n<p><strong>机器人</strong> · 公告 2026-12-07 · 综合分 3.21</p>\n<p>Zotero 摘要相关性：0.494（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>人形机器人 · 足式运动</p>\n<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>\n<p><strong>原文摘要节选：</strong>Humanoid parkour requires coordinated whole-body motion and precise physical interaction with obstacles. Existing motion-tracking approaches can reproduce complex parkour skills, but rely on paired motion-obstacle references whose limited coverage restricts adaptation to new obstacle conditions. Adversarial Motion Priors (AMP) avoid explicit reference tracking by regularizing policy behavior with a motion discriminator. However, because AMP primarily models kinematic motion without explicitly capturing robot-environment interaction, we find that motion priors alone provide insufficient guidance for reliable contact-rich parkour. To address this limitation, we propose Adversarial Force Priors (AFP), a force-aware learning framework that complements the kinematic motion prior with an…</p>\n<p><a href=\"https://arxiv.org/abs/2612.07133\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.07133\">PDF</a></p><hr>\n<h2>5. CURRY: A Vision-Conditioned Residual Learning Framework for Agile Whole-Body Loco-Manipulation</h2>\n<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-07 · 综合分 3.18</p>\n<p>Zotero 摘要相关性：0.489（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · 人形机器人</p>\n<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>\n<p><strong>原文摘要节选：</strong>Agile whole-body loco-manipulation requires a humanoid robot to use egocentric perception to time contact with objects while maintaining balance. Existing approaches often learn complete pixel-to-action policies through computationally expensive visual reinforcement learning or policy distillation, or compress visual feedback into low-frequency motion commands that may respond slowly during dynamic interactions. To address these limitations, we present CURRY: a vision-Conditioned residUal leaRning fRamework for agile whole-bodY loco-manipulation. It preserves a stable proprioceptive base policy and learns only the vision-dependent action corrections required for interaction. Our framework follows three stages. First, an object-free base policy is trained to track reference whole-body…</p>\n<p><a href=\"https://arxiv.org/abs/2612.06923\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.06923\">PDF</a></p><hr>"
+}

@@ -1,0 +1,18 @@
+{
+  "overview": "针对通用人形机器人交互能力扩展问题，本文提出了一种名为AgentHOI的代理框架。该方法整合了交互行为基础模型（BFM）与技能获取代理，利用前向-后向表示和无监督强化学习，在共享潜在空间中嵌入身体与物体状态。系统通过奖励、目标和动作提示实现交互，并支持通过试验结果自动构建和优化状态反馈程序，从而在无需重新训练底层控制器的情况下实现新技能的获取、复用及多阶段任务执行。",
+  "highlights": [
+    {
+      "text": "AgentHOI能够支持新技能的获取与复用，且无需更新底层控制器。",
+      "evidence": "These results indicate that AgentHOI can support the acquisition and reuse of new skills without updating the underlying controller."
+    },
+    {
+      "text": "该方法在模拟环境中的多项交互任务中表现优于四种近期交互控制器，并在无预定义技能的情况下取得了更高的任务成功率。",
+      "evidence": "Across four tasks without predefined callable skills, AgentHOI achieves 79.0% held-out success, against 69.9% for staged reward programs."
+    }
+  ],
+  "tags": [
+    "人形机器人",
+    "机器人操作",
+    "强化学习"
+  ]
+}
