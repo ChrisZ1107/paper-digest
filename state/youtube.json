@@ -6472,6 +6472,88 @@
     "V6U6wNII8NY": {
       "video_id": "V6U6wNII8NY",
       "papers": []
+    },
+    "oPtvh_wi-fY": {
+      "video_id": "oPtvh_wi-fY",
+      "video_title": "Exit Signs: a Deep Dive into the Backhaul Infrastructure of User-Installed Residential Proxies",
+      "published": "2026-12-08",
+      "video_url": "https://www.youtube.com/watch?v=oPtvh_wi-fY",
+      "papers": [
+        {
+          "id": "2612.07426",
+          "title": "Exit Signs: a Deep Dive into the Backhaul Infrastructure of User-Installed Residential Proxies (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.07426"
+        }
+      ]
+    },
+    "2BFK-BdX2pY": {
+      "video_id": "2BFK-BdX2pY",
+      "video_title": "“I Know Better Than You”: Silent Instruction Overrides in Language Models (Dec 2026)",
+      "published": "2026-12-08",
+      "video_url": "https://www.youtube.com/watch?v=2BFK-BdX2pY",
+      "papers": [
+        {
+          "id": "2612.03914",
+          "title": "“I Know Better Than You”: Silent Instruction Overrides in Language Models (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.03914"
+        }
+      ]
+    },
+    "-8Nbf98l9fk": {
+      "video_id": "-8Nbf98l9fk",
+      "video_title": "Quantization Everywhere with Rotated Fourier Surrogate (Nov 2026)",
+      "published": "2026-12-08",
+      "video_url": "https://www.youtube.com/watch?v=-8Nbf98l9fk",
+      "papers": [
+        {
+          "id": "2612.00568",
+          "title": "Quantization Everywhere with Rotated Fourier Surrogate (Nov 2026)",
+          "url": "https://arxiv.org/abs/2612.00568"
+        }
+      ]
+    },
+    "_6BYqUvvg7Q": {
+      "video_id": "_6BYqUvvg7Q",
+      "video_title": "Augmenting Self-attention with Persistent Memory (Jul 2019)",
+      "published": "2026-12-08",
+      "video_url": "https://www.youtube.com/watch?v=_6BYqUvvg7Q",
+      "papers": [
+        {
+          "id": "1907.01470",
+          "title": "Augmenting Self-attention with Persistent Memory (Jul 2019)",
+          "url": "https://arxiv.org/abs/1907.01470"
+        }
+      ]
+    },
+    "qFT9IDHJN0A": {
+      "video_id": "qFT9IDHJN0A",
+      "video_title": "Recurloop Transformer: Superposition Across Depth and Tokens (Dec 2026)",
+      "published": "2026-12-08",
+      "video_url": "https://www.youtube.com/watch?v=qFT9IDHJN0A",
+      "papers": [
+        {
+          "id": "2612.03907",
+          "title": "Recurloop Transformer: Superposition Across Depth and Tokens (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.03907"
+        }
+      ]
+    },
+    "kutA9liXfA0": {
+      "video_id": "kutA9liXfA0",
+      "video_title": "Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data (Nov 2026)",
+      "published": "2026-12-08",
+      "video_url": "https://www.youtube.com/watch?v=kutA9liXfA0",
+      "papers": [
+        {
+          "id": "2611.41696",
+          "title": "Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data (Nov 2026)",
+          "url": "https://arxiv.org/abs/2611.41696"
+        }
+      ]
+    },
+    "fIZGKbiXzGc": {
+      "video_id": "fIZGKbiXzGc",
+      "papers": []
     }
   }
 }
