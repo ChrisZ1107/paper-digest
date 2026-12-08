@@ -1,0 +1,17 @@
+{
+  "overview": "MaD-WAM 是一种统一的掩码离散世界-动作模型，旨在通过单一 Transformer 架构共同建模视觉动态与机器人动作。该方法将预测与控制任务表述为共享视频-动作序列的条件补全问题。通过联合补全实现双向交互，并支持前向和逆向动态建模。实验表明，该模型在基准测试中展现出有效的规划预测能力和策略性能，并能通过保持已提交动作不变来实现异步控制。",
+  "highlights": [
+    {
+      "text": "MaD-WAM 通过共享的 Transformer 架构实现了视频与动作的联合补全，支持前向与逆向动态建模。",
+      "evidence": "A single Transformer learns to reconstruct discrete video and action tokens with a shared categorical predictor. Joint completion permits bidirectional video--action interaction, while modality-conditioned completion supports forward and inverse dynamics."
+    },
+    {
+      "text": "该模型支持异步控制，能够在执行过程中保持已提交动作不变并自动补全剩余轨迹。",
+      "evidence": "During execution, committed action tokens remain fixed while the model completes the remaining trajectory, enabling asynchronous control without RTC-specific training."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "世界模型"
+  ]
+}

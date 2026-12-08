@@ -1,0 +1,18 @@
+{
+  "overview": "针对手术操作中部分观测和示教数据有限导致的控制精度问题，作者提出了手术混合非对称残差策略（SHARP）。该方法利用特权仿真信息、基于示教的残差学习以及计划探索，在冻结的模仿学习策略基础上引入闭环修正。实验结果显示，SHARP在SurRoL手术任务中显著优于基线方法，在通用任务中成功率超过90%，并在双臂挑战任务中实现了最高两倍的提升，同时在实体机器人上验证了其任务执行能力。",
+  "highlights": [
+    {
+      "text": "提出SHARP方法，结合非对称演员-评论家架构与残差学习，在手术操作任务中超越了现有基线。",
+      "evidence": "SHARP combines an asymmetric actor-critic architecture using privileged simulation information, demonstration-guided residual learning, and scheduled exploration."
+    },
+    {
+      "text": "在SurRoL模拟手术任务中达到超过90%的成功率，并在复杂双臂任务中实现性能翻倍。",
+      "evidence": "Across image-based surgical tasks in SurRoL, SHARP improves over non-residual policies and residual reinforcement learning baselines, achieving success rates above 90% on general tasks and up to a twofold gain on challenging bimanual tasks."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "模仿学习",
+    "Sim-to-Real"
+  ]
+}

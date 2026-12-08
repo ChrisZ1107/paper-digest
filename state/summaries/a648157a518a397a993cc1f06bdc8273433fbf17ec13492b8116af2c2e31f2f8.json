@@ -1,0 +1,17 @@
+{
+  "overview": "针对工业操作场景，作者提出了LiteVA，一种仅含954万参数的任务条件化视觉-动作策略。该方法利用任务ID替代自由语言输入，通过结合ConvNeXt V2编码器、混合Transformer融合架构以及流匹配动作生成技术，旨在提升实时性与控制精度。实验证明，LiteVA在模拟环境和物理工作单元中均表现出优于对比模型SmolVLA的成功率，并能满足嵌入式设备的实时控制需求。",
+  "highlights": [
+    {
+      "text": "LiteVA通过将任务条件化而非自由语言处理，大幅降低了参数量，在模拟环境下实现了显著的成功率提升。",
+      "evidence": "On a frozen 500-case RoboTwin 2.0 suite, LiteVA reaches 78.5% success, 48.2 percentage points above SmolVLA's 30.3%, with 47$\\times$ fewer parameters."
+    },
+    {
+      "text": "该模型在嵌入式硬件上展现了出色的实时性能，推理速度显著快于对比模型并满足工业控制周期需求。",
+      "evidence": "on a Jetson AGX Orin, a TensorRT build of the simulated-task checkpoint generates a 50-action chunk in 14.2 ms end to end, 8$\\times$ faster than SmolVLA's 113.9 ms and within the 33.3 ms period of a 30 Hz controller."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "Sim-to-Real"
+  ]
+}

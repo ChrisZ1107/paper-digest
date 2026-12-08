@@ -1,0 +1,22 @@
+{
+  "overview": "针对机器人灵巧操作中示范数据稀缺及动作执行缓慢的问题，研究者提出了GigaWorld-Policy-0.6模型。该模型利用统一的人机动作表示，将人类视频与机器人示范数据结合以共同监督动作生成与视觉动力学。同时，作者引入时间压缩策略学习，通过同步的帧跨度动作与视频目标，实现了更快速、协调的手臂与灵巧手控制。仿真与现实实验表明，该方法在相关基准测试中表现优异。",
+  "highlights": [
+    {
+      "text": "通过统一的人机动作表示与时间压缩策略学习，将多样化的人类交互经验转化为可执行的机器人技能。",
+      "evidence": "We introduce GigaWorld-Policy-0.6, a WAM that addresses these limitations through unified human-robot action representations and temporally compressed policy learning."
+    },
+    {
+      "text": "利用大规模人类视角的身体动作与灵巧手轨迹数据集，结合真实机器人演示进行混合训练，提升了操作灵活性。",
+      "evidence": "We curate a large-scale egocentric dataset with arm end-effector and dexterous-hand joint trajectories and combine it with real-robot demonstrations for hybrid training, translating diverse human interaction experience into executable robot skills."
+    },
+    {
+      "text": "通过同步的帧跨度动作与视频目标训练，有效解决了模仿学习策略执行速度缓慢的问题。",
+      "evidence": "To address the slow execution of imitation-learned policies, we introduce temporally compressed policy learning, using synchronized frame-strided action and video targets to teach faster, coordinated arm-hand motions while preserving action-visual alignment."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "模仿学习",
+    "Sim-to-Real"
+  ]
+}

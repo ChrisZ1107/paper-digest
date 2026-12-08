@@ -1,0 +1,17 @@
+{
+  "overview": "针对机器人完成新任务时缺乏既往经验积累的问题，本文提出了名为SnowBall的框架。该框架利用记忆智能体将历史执行记录转化为可重用知识，辅助冻结的视觉语言模型（VLM）处理当前场景。通过构建执行与经验反馈的递归循环，系统能够利用过往经验指导动作执行并反向优化经验库。实验证明，该方法在模拟和真实机器人任务中有效提升了任务成功率并减少了决策开销。",
+  "highlights": [
+    {
+      "text": "SnowBall框架通过记忆智能体将历史执行记录转化为可供视觉语言模型使用的条件案例和可重用知识，实现经验的积累与迁移。",
+      "evidence": "We present SnowBall, a framework that turns past robot executions into reusable experience for a frozen vision-language model (VLM). A memory agent first turns execution records into conditional cases and reusable knowledge, supplying the VLM with applicability conditions and supporting evidence."
+    },
+    {
+      "text": "实验结果表明，该方法在RoboDojo平台上取得了56.5%的平均成功率，并在多项任务中证明了经验重用和跨实体迁移的有效性。",
+      "evidence": "SnowBall achieves an average success rate of 56.50% on RoboDojo, while fixed libraries raise task-averaged success on held-out settings from 27.3% to 35.5%. Further evaluations show fewer control decisions in later successful Franka trials and reuse across tasks and embodiments."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "视觉语言动作"
+  ]
+}

@@ -1,0 +1,146 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>2026-12-08 热门论文 Top 10｜机器人·强化学习·AI</title><body><h1>2026-12-08 热门论文 Top 10</h1>
+<p>机器人 · 强化学习 · 通用 AI</p>
+<p>生成时间：2026-12-08 09:03 CST。从 696 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>
+<p>候选来源：<a href="https://huggingface.co/papers">Hugging Face Papers</a> 和启用个性化时的 arXiv 新论文。热度分结合热榜位置、点赞、讨论、时间衰减及已观测到的增长；不代表学术质量，也不覆盖全部 arXiv 论文。</p>
+<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>
+<h2>1. Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning</h2>
+<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-01 · 综合分 5.39</p>
+<p>Zotero 摘要相关性：0.507（相似度分数，不是概率）。</p>
+<p>HF 点赞 48 · 讨论 3 · 本次 HF 热榜第 21 位 · 仓库累计 Star 135（仓库可能包含多篇论文）</p>
+<p>较上次观测（0.64 天前）：点赞 -2 · 讨论 +0 · Star +5。</p>
+<p><strong>规则标签：</strong>强化学习 · 大模型后训练</p>
+<p><strong>中文概述：</strong>本文提出Neso系列机器人使用智能体（RUA），包含4B和27B版本，旨在实现闭环机器人操作。作者开发了Neso-RL方法，通过树状课程、可验证任务进度及阶段性上下文退火来提升训练效率。实验表明，Neso模型在LIBERO-Spatial基准测试中显著提升了成功率，并表现出一定的零样本泛化能力及对不同硬件配置的适应性，展示了大规模机器人智能体训练的可行性。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>提出Neso-RL训练框架，通过树状课程、可验证进度和上下文退火机制，有效解决了机器人强化学习中的稀疏奖励和长序列探索难题。<br><small>摘要依据：To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts.</small></li>
+<li>经强化学习微调后，Neso-27B和4B模型在LIBERO-Spatial任务上的成功率显著提高，并展现出良好的任务鲁棒性和跨平台泛化潜力。<br><small>摘要依据：On LIBERO-Spatial, post-training raises the success rate of Neso-27B from 0.2% to 70.6%, and the 4B model even reaches 71.6%.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>强化学习 · 机器人操作 · Sim-to-Real · 大模型后训练</p>
+<p><strong>原文摘要节选：</strong>We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts. We further distill the successful RL rollouts of Neso-27B into Neso-4B and refine it with RL to enable local deployment of RUA. On LIBERO-Spatial,…</p>
+<p><a href="https://arxiv.org/abs/2612.02557">论文原文</a> · <a href="https://arxiv.org/pdf/2612.02557">PDF</a> · <a href="https://huggingface.co/papers/2612.02557">讨论与热度</a> · <a href="https://github.com/molinx-ai/Neso">代码</a></p><hr>
+<h2>2. GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos</h2>
+<p><strong>机器人</strong> · 发表 2026-11-30 · 综合分 5.20</p>
+<p>Zotero 摘要相关性：0.476（相似度分数，不是概率）。</p>
+<p>HF 点赞 14 · 讨论 1</p>
+<p>较上次观测（0.64 天前）：点赞 +4 · 讨论 +0。</p>
+<p><strong>规则标签：</strong>机器人操作</p>
+<p><strong>中文概述：</strong>针对机器人灵巧操作中示范数据稀缺及动作执行缓慢的问题，研究者提出了GigaWorld-Policy-0.6模型。该模型利用统一的人机动作表示，将人类视频与机器人示范数据结合以共同监督动作生成与视觉动力学。同时，作者引入时间压缩策略学习，通过同步的帧跨度动作与视频目标，实现了更快速、协调的手臂与灵巧手控制。仿真与现实实验表明，该方法在相关基准测试中表现优异。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>通过统一的人机动作表示与时间压缩策略学习，将多样化的人类交互经验转化为可执行的机器人技能。<br><small>摘要依据：We introduce GigaWorld-Policy-0.6, a WAM that addresses these limitations through unified human-robot action representations and temporally compressed policy learning.</small></li>
+<li>利用大规模人类视角的身体动作与灵巧手轨迹数据集，结合真实机器人演示进行混合训练，提升了操作灵活性。<br><small>摘要依据：We curate a large-scale egocentric dataset with arm end-effector and dexterous-hand joint trajectories and combine it with real-robot demonstrations for hybrid training, translating diverse human interaction experience into executable robot skills.</small></li>
+<li>通过同步的帧跨度动作与视频目标训练，有效解决了模仿学习策略执行速度缓慢的问题。<br><small>摘要依据：To address the slow execution of imitation-learned policies, we introduce temporally compressed policy learning, using synchronized frame-strided action and video targets to teach faster, coordinated arm-hand motions while preserving action-visual alignment.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · 模仿学习 · Sim-to-Real</p>
+<p><strong>原文摘要节选：</strong>Dexterous manipulation is essential for many real-world tasks, yet robots still struggle to achieve human-like agility under occlusion and complex hand-object interactions. World-action models (WAMs) offer a promising approach by jointly learning action generation and visual dynamics. However, robot demonstrations are costly and limited in diversity. Compared with gripper-based manipulation, dexterous manipulation also demands more complex coordination and contact control, resulting in conservative demonstration speeds that imitation-learned policies inherit. We introduce GigaWorld-Policy-0.6, a WAM that addresses these limitations through unified human-robot action representations and temporally compressed policy learning. Our key insight is to express human arm motion and retargeted…</p>
+<p><a href="https://arxiv.org/abs/2611.40739">论文原文</a> · <a href="https://arxiv.org/pdf/2611.40739">PDF</a> · <a href="https://huggingface.co/papers/2611.40739">讨论与热度</a></p><hr>
+<h2>3. Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation</h2>
+<p><strong>机器人</strong> · 发表 2026-11-23 · 综合分 5.10</p>
+<p>Zotero 摘要相关性：0.512（相似度分数，不是概率）。</p>
+<p>HF 点赞 33 · 讨论 2 · 本次 HF 热榜第 62 位 · 仓库累计 Star 272（仓库可能包含多篇论文）</p>
+<p>较上次观测（0.64 天前）：点赞 +0 · 讨论 +0 · Star +13。</p>
+<p><strong>规则标签：</strong>Sim-to-Real</p>
+<p><strong>中文概述：</strong>针对机器人操作学习中真实世界数据采集成本高的问题，作者提出了Real2Worlds2Real框架。该框架结合了可扩展的仿真环境构建与策略开发，利用代理通过视觉观测和任务描述构建数字孪生及多样的物理场景。代理基于反馈迭代优化构建决策并指导策略训练，最终将验证的流程提炼为可重用技能。实验表明该方法提升了环境保真度，有效支持了策略的真实世界迁移，并增强了长程任务表现。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>该框架利用代理技术自动构建高保真数字孪生环境，并根据反馈迭代改进几何与物理特性，从而支持策略的有效学习。<br><small>摘要依据：The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback to refine geometry and physical behavior.</small></li>
+<li>通过引入技能重用机制，该框架能够有效提升环境构建效率并提高长程任务的执行成功率。<br><small>摘要依据：Skill reuse further improves world-building efficiency and long-horizon task success.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real</p>
+<p><strong>原文摘要节选：</strong>Scaling robot manipulation learning remains challenging due to the high cost of collecting real-world interaction data. Real-to-Sim-to-Real (Real2Sim2Real) offers a promising route by enabling policy learning in simulation grounded in real-world observations, yet scaling this paradigm across diverse tasks and physical interactions remains difficult. We introduce Real2Worlds2Real, a self-improving agentic framework that integrates scalable simulation-world construction with policy development. Given limited visual observations and task descriptions, its tool-orchestration harness constructs faithful digital twins and expands them into diverse, physically executable digital cousins. The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback…</p>
+<p><a href="https://arxiv.org/abs/2611.31098">论文原文</a> · <a href="https://arxiv.org/pdf/2611.31098">PDF</a> · <a href="https://huggingface.co/papers/2611.31098">讨论与热度</a> · <a href="https://github.com/real2worlds2real/real2worlds2real">代码</a></p><hr>
+<h2>4. EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments</h2>
+<p><strong>机器人</strong> · 发表 2026-12-02 · 综合分 5.06</p>
+<p>Zotero 摘要相关性：0.423（相似度分数，不是概率）。</p>
+<p>HF 点赞 209 · 讨论 2 · 本次 HF 热榜第 56 位 · 仓库累计 Star 131（仓库可能包含多篇论文）</p>
+<p>较上次观测（0.64 天前）：点赞 -10 · 讨论 +0 · Star +18。</p>
+<p><strong>规则标签：</strong>足式运动</p>
+<p><strong>中文概述：</strong>针对现有物理人工智能基准在机器人平台和任务范围上的局限性，作者提出了EmbodiVerse，这是一个专注于开放世界具身智能的大规模基准测试。该项目包含基于真实场景构建的1000个任务，涵盖143种机器人形态。通过评估在传感器故障、执行器故障等现实扰动下的适应能力，该研究揭示了前沿基础模型在多样化形态操作与运动中的具身感知潜力，同时也指出在实现精确接触控制与动态稳定方面仍面临挑战。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>EmbodiVerse是首个专注于开放世界具身形态与任务场景的大规模基准，涵盖143种形态和1000个任务。<br><small>摘要依据：We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline.</small></li>
+<li>该基准通过模拟传感器和执行器故障等实际部署中的扰动，评估了模型在复杂环境下的适应能力。<br><small>摘要依据：Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults.</small></li>
+<li>实验表明前沿基础模型在不同形态下展现出了一定的具身感知能力，但在精确控制与动态稳定方面仍存在挑战。<br><small>摘要依据：Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · 足式运动</p>
+<p><strong>原文摘要节选：</strong>Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and…</p>
+<p><a href="https://arxiv.org/abs/2612.04362">论文原文</a> · <a href="https://arxiv.org/pdf/2612.04362">PDF</a> · <a href="https://huggingface.co/papers/2612.04362">讨论与热度</a> · <a href="https://github.com/MirroS-Lab/EmbodiVerse">代码</a></p><hr>
+<h2>5. Robots Should Not Start Over</h2>
+<p><strong>机器人</strong> · 发表 2026-12-03 · 综合分 5.06</p>
+<p>Zotero 摘要相关性：0.432（相似度分数，不是概率）。</p>
+<p>HF 点赞 17 · 讨论 2 · 仓库累计 Star 6（仓库可能包含多篇论文）</p>
+<p>较上次观测（0.64 天前）：点赞 +1 · 讨论 +1 · Star +4。</p>
+<p><strong>中文概述：</strong>针对机器人完成新任务时缺乏既往经验积累的问题，本文提出了名为SnowBall的框架。该框架利用记忆智能体将历史执行记录转化为可重用知识，辅助冻结的视觉语言模型（VLM）处理当前场景。通过构建执行与经验反馈的递归循环，系统能够利用过往经验指导动作执行并反向优化经验库。实验证明，该方法在模拟和真实机器人任务中有效提升了任务成功率并减少了决策开销。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>SnowBall框架通过记忆智能体将历史执行记录转化为可供视觉语言模型使用的条件案例和可重用知识，实现经验的积累与迁移。<br><small>摘要依据：We present SnowBall, a framework that turns past robot executions into reusable experience for a frozen vision-language model (VLM). A memory agent first turns execution records into conditional cases and reusable knowledge, supplying the VLM with applicability conditions and supporting evidence.</small></li>
+<li>实验结果表明，该方法在RoboDojo平台上取得了56.5%的平均成功率，并在多项任务中证明了经验重用和跨实体迁移的有效性。<br><small>摘要依据：SnowBall achieves an average success rate of 56.50% on RoboDojo, while fixed libraries raise task-averaged success on held-out settings from 27.3% to 35.5%. Further evaluations show fewer control decisions in later successful Franka trials and reuse across tasks and embodiments.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · 视觉语言动作</p>
+<p><strong>原文摘要节选：</strong>A new task episode is not always a new problem. Past attempts may already hold the key to the robot&#x27;s next success. Successes offer strategies to build on; failures, lessons to carry forward. Carrying these experiences into similar tasks lets the robot build on what came before, instead of starting over. We present SnowBall, a framework that turns past robot executions into reusable experience for a frozen vision-language model (VLM). A memory agent first turns execution records into conditional cases and reusable knowledge, supplying the VLM with applicability conditions and supporting evidence. Using this context, the VLM determines how past experience applies to the current scene and takes new measurements where needed to adapt its actions. Feedback from these actions then informs the…</p>
+<p><a href="https://arxiv.org/abs/2612.05284">论文原文</a> · <a href="https://arxiv.org/pdf/2612.05284">PDF</a> · <a href="https://huggingface.co/papers/2612.05284">讨论与热度</a> · <a href="https://github.com/robbyant-research/Agentic-SnowBall">代码</a></p><hr>
+<h2>6. Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents</h2>
+<p><strong>机器人</strong> · 发表 2026-11-25 · 综合分 5.05</p>
+<p>Zotero 摘要相关性：0.480（相似度分数，不是概率）。</p>
+<p>HF 点赞 11 · 讨论 3 · 本次 HF 热榜第 73 位 · 仓库累计 Star 89（仓库可能包含多篇论文）</p>
+<p>较上次观测（0.64 天前）：点赞 +1 · 讨论 +0 · Star +8。</p>
+<p><strong>规则标签：</strong>视觉语言动作 · 推理</p>
+<p><strong>中文概述：</strong>本文针对视觉语言模型（VLM）与视觉语言动作模型（VLA/WAM）在机器人任务中的局限性，探讨了如何通过策略适配器（Harness）结合两者的优势。通过对47万次模拟实验进行大规模评估，研究分析了适配器配置对性能的影响。作者提出了X-Harness方案，无需模型权重更新即可提升机器人在长程记忆、推理及域适应任务中的表现，最高提升达42.8个百分点。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>提出X-Harness方案，通过优化适配器结构，在无需权重更新的情况下显著提升了机器人策略的综合性能。<br><small>摘要依据：The reference recipe X-Harness shows that these findings compose without weight updates, lifting base policies up to +42.8 points across memory, reasoning, and domain shifts.</small></li>
+<li>基于超过47万次实验评估，明确了适配器设计需根据VLM和VLA/WAM的具体能力进行定制的原则。<br><small>摘要依据：Seven controlled studies show effective harnesses must adapt to both VLM and VLA/WAM capabilities.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · 推理</p>
+<p><strong>原文摘要节选：</strong>Recent vision-language models (VLMs) can act as robot-use agents that understand diverse scenes and control robots through policy code and tools. However, they predict 3D gripper poses poorly even with extended reasoning, struggling with precise manipulation. Vision-language-action (VLA) and world-action (WAM) models are the opposite: they execute fast, smooth control on trained tasks, yet fail under domain shifts or when tasks require long-horizon memory and reasoning. Agentic robots therefore combine VLM reasoning and perception with precise VLA/WAM control through a policy harness. Yet harness design spans thousands of configurations, shifting success by tens of points with the same models. Moreover, testing even one design takes thousands of rollouts at high API and GPU cost, so prior…</p>
+<p><a href="https://arxiv.org/abs/2611.34778">论文原文</a> · <a href="https://arxiv.org/pdf/2611.34778">PDF</a> · <a href="https://huggingface.co/papers/2611.34778">讨论与热度</a> · <a href="https://github.com/google-research/x-as-policies">代码</a></p><hr>
+<h2>7. Agentic Geometric Perception</h2>
+<p><strong>通用 AI</strong> · 发表 2026-12-03 · 综合分 4.89</p>
+<p>Zotero 摘要相关性：0.394（相似度分数，不是概率）。</p>
+<p>HF 点赞 86 · 讨论 3</p>
+<p>较上次观测（0.64 天前）：点赞 +2 · 讨论 +0。</p>
+<p><strong>规则标签：</strong>推理</p>
+<p><strong>中文概述：</strong>本文针对现有几何感知方法因推理程序预先设计而难以应对复杂输入的问题，提出了“智能体几何感知（Agentic Geometric Perception）”框架。该方法利用现成的编码智能体在测试阶段动态构建程序，通过调用现有工具实现对三维结构和运动恢复的自适应推理，无需针对特定任务进行训练。实验表明，该方法在相机位姿估计、点追踪及视图合成等多个任务中显著提升了准确性。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>提出了通过智能体在测试时搜索推理程序的几何感知新范式，克服了固定推理流程的局限性。<br><small>摘要依据：We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself.</small></li>
+<li>该方法在包含相机和物体位姿估计、点追踪及视图合成的12项任务中表现优于现有方法。<br><small>摘要依据：Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>推理</p>
+<p><strong>原文摘要节选：</strong>AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this…</p>
+<p><a href="https://arxiv.org/abs/2612.06322">论文原文</a> · <a href="https://arxiv.org/pdf/2612.06322">PDF</a> · <a href="https://huggingface.co/papers/2612.06322">讨论与热度</a></p><hr>
+<h2>8. VideoPkg: Bringing Code-as-Action to Small Video Agents</h2>
+<p><strong>强化学习</strong> · 发表 2026-12-03 · 综合分 4.88</p>
+<p>Zotero 摘要相关性：0.373（相似度分数，不是概率）。</p>
+<p>HF 点赞 19 · 讨论 1 · 本次 HF 热榜第 46 位 · 仓库累计 Star 16（仓库可能包含多篇论文）</p>
+<p>较上次观测（0.64 天前）：点赞 +4 · 讨论 +0 · Star +12。</p>
+<p><strong>规则标签：</strong>强化学习 · 推理</p>
+<p><strong>中文概述：</strong>针对小参数视觉语言模型在视频推理任务中编写可靠代码以获取视觉证据的困难，本文提出了VideoPkg框架。该方法通过引入预定义的视频处理与感知助手函数库，并结合Code-as-Action Video Harness环境来管理代码执行与状态反馈。作者声称，通过监督微调与强化学习训练，该方法显著提升了小参数模型在长视频理解及深度研究任务中的性能表现。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>引入VideoPkg工具包简化了视频推理的代码编写负担，使小模型能够更有效地执行视频处理与感知任务。<br><small>摘要依据：We introduce VideoPkg to reduce the burden of writing code for video reasoning. It includes an importable Python package of video processing and perception helpers that agents can call while remaining free to write code beyond the provided functions.</small></li>
+<li>通过监督微调结合强化学习训练的2B视频智能体，在长视频理解和深度研究任务中超越了基础模型。<br><small>摘要依据：SFT followed by RL enables a 2B model to outperform its base model on long-video understanding and video deep research.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>推理 · 大模型后训练</p>
+<p><strong>原文摘要节选：</strong>Code-as-Action enables video agents to gather evidence and perform computations through executable Python code. Small vision-language models offer faster inference and enable deployment on memory-constrained devices. However, small models often struggle to write reliable Python code for tasks such as extracting video clips and cropping frames, preventing them from obtaining the visual evidence needed for reasoning. We introduce VideoPkg to reduce the burden of writing code for video reasoning. It includes an importable Python package of video processing and perception helpers that agents can call while remaining free to write code beyond the provided functions. We develop the Code-as-Action Video Harness (CAVH) to connect isolated code execution with video and perception services,…</p>
+<p><a href="https://arxiv.org/abs/2612.06392">论文原文</a> · <a href="https://arxiv.org/pdf/2612.06392">PDF</a> · <a href="https://huggingface.co/papers/2612.06392">讨论与热度</a> · <a href="https://github.com/HKU-MMLab/VideoPkg">代码</a></p><hr>
+<h2>9. Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence</h2>
+<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-01 · 综合分 4.52</p>
+<p>Zotero 摘要相关性：0.396（相似度分数，不是概率）。</p>
+<p>HF 点赞 6 · 讨论 1 · 仓库累计 Star 29（仓库可能包含多篇论文）</p>
+<p>较上次观测（0.64 天前）：点赞 +2 · 讨论 +0 · Star +1。</p>
+<p><strong>规则标签：</strong>强化学习 · 大模型后训练</p>
+<p><strong>中文概述：</strong>针对具身智能中视觉多样性不足的问题，作者提出了Xiaomi-Robotics-U1模型。该模型是一个34B参数的自回归模型，能够执行形状保持的迁移、替换、添加、移除和空间移动等多种多视角图像编辑任务。通过联合训练编辑、状态条件生成和图像合成任务，该模型学习了机器人配置和跨相机几何关系，并通过VLM引导的强化学习优化，有效提升了机器人在模拟及真实环境中的泛化成功率。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>U1支持包括形状保持迁移、替换、添加、移除和空间移动在内的多种多视角图像编辑功能。<br><small>摘要依据：To our knowledge, U1 is the first general embodied editor to support shape-preserving transfer, replacement, addition, removal, and spatial movement through a single interface that takes multi-view images and an instruction and returns edited multi-view images.</small></li>
+<li>使用该模型进行数据增强后，机器人在模拟环境和真实机器人任务中的泛化成功率均显著提升。<br><small>摘要依据：Co-training XR-1 policies on edited observations without downstream filtering raises out-of-distribution success from 4.4% to 16.3% across 12 simulated generalization tasks in RoboDojo and from 11.1% to 82.2% across five real-robot tasks, with 1-8 hours of demonstrations per real-robot task.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real</p>
+<p><strong>原文摘要节选：</strong>Visual diversity is essential for learning robot policies from limited demonstrations, but language-controlled editing must preserve fine details and consistency across robot cameras. We present Xiaomi-Robotics-U1, a 34B-parameter autoregressive model for embodied multi-view editing. To our knowledge, U1 is the first general embodied editor to support shape-preserving transfer, replacement, addition, removal, and spatial movement through a single interface that takes multi-view images and an instruction and returns edited multi-view images. This extends style transfer conditioned on intermediate representations to a broader range of scene edits. We train U1 jointly on editing, state-conditioned multi-view scene generation from robot proprioception and scene descriptions, and general image…</p>
+<p><a href="https://arxiv.org/abs/2612.01730">论文原文</a> · <a href="https://arxiv.org/pdf/2612.01730">PDF</a> · <a href="https://huggingface.co/papers/2612.01730">讨论与热度</a> · <a href="https://github.com/XiaomiRobotics/Xiaomi-Robotics-U1">代码</a></p><hr>
+<h2>10. CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning</h2>
+<p><strong>强化学习</strong> · 发表 2026-11-30 · 综合分 4.45</p>
+<p>Zotero 摘要相关性：0.407（相似度分数，不是概率）。</p>
+<p>HF 点赞 23 · 讨论 2 · 仓库累计 Star 73（仓库可能包含多篇论文）</p>
+<p>较上次观测（0.64 天前）：点赞 +0 · 讨论 +0 · Star +6。</p>
+<p><strong>规则标签：</strong>强化学习</p>
+<p><strong>中文概述：</strong>针对视觉输入表征问题，该论文提出CodingDINO框架，通过智能体强化学习将视觉图像和视频重构为可执行代码。该方法利用SVG、HTML等多种渲染环境进行观测-渲染一致性训练，使模型能够通过编写、渲染、检查和修改代码来学习内部视觉表征。实验表明，该方法在多个图像与视频转代码基准测试中表现出与前沿大模型相当的性能，验证了代码重构作为学习可复用视觉表征路径的可行性。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>提出了一种统一的智能体强化学习框架CodingDINO，通过代码重构学习内部视觉表征。<br><small>摘要依据：We introduce CodingDINO, a unified agentic reinforcement learning (RL) framework for learning internal visual representations through code-based reconstruction.</small></li>
+<li>CodingDINO在六个图像及视频转代码基准测试中展现了与前沿大模型相当的竞争力。<br><small>摘要依据：Across six image-to-code and video-to-code benchmarks, CodingDINO rivals frontier LLMs such as Opus 5.5 and GPT-6 Astra, ranking first on 10 of 12 headline metrics and in the top three on 10.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>强化学习 · 大模型后训练 · 推理</p>
+<p><strong>原文摘要节选：</strong>Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing images and videos as executable programs makes appearance, geometry, and temporal dynamics explicit, yielding compositional representations that LLMs can directly inspect, reason over, and edit. Existing vision-to-code methods largely emphasize single-pass generation or inference-time refinement, leaving a gap between using visual feedback and learning from it. We introduce CodingDINO, a unified agentic reinforcement learning (RL) framework for learning internal visual representations through code-based reconstruction. Inspired by DINO, our approach uses observation-to-render consistency as a…</p>
+<p><a href="https://arxiv.org/abs/2611.40817">论文原文</a> · <a href="https://arxiv.org/pdf/2611.40817">PDF</a> · <a href="https://huggingface.co/papers/2611.40817">讨论与热度</a> · <a href="https://github.com/Skywalker-yqz/CodingDINO">代码</a></p><hr></body></html>

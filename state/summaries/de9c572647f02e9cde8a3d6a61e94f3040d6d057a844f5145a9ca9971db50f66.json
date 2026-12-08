@@ -1,0 +1,17 @@
+{
+  "overview": "针对小参数视觉语言模型在视频推理任务中编写可靠代码以获取视觉证据的困难，本文提出了VideoPkg框架。该方法通过引入预定义的视频处理与感知助手函数库，并结合Code-as-Action Video Harness环境来管理代码执行与状态反馈。作者声称，通过监督微调与强化学习训练，该方法显著提升了小参数模型在长视频理解及深度研究任务中的性能表现。",
+  "highlights": [
+    {
+      "text": "引入VideoPkg工具包简化了视频推理的代码编写负担，使小模型能够更有效地执行视频处理与感知任务。",
+      "evidence": "We introduce VideoPkg to reduce the burden of writing code for video reasoning. It includes an importable Python package of video processing and perception helpers that agents can call while remaining free to write code beyond the provided functions."
+    },
+    {
+      "text": "通过监督微调结合强化学习训练的2B视频智能体，在长视频理解和深度研究任务中超越了基础模型。",
+      "evidence": "SFT followed by RL enables a 2B model to outperform its base model on long-video understanding and video deep research."
+    }
+  ],
+  "tags": [
+    "推理",
+    "大模型后训练"
+  ]
+}

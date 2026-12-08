@@ -1,0 +1,17 @@
+{
+  "overview": "针对具身智能中视觉多样性不足的问题，作者提出了Xiaomi-Robotics-U1模型。该模型是一个34B参数的自回归模型，能够执行形状保持的迁移、替换、添加、移除和空间移动等多种多视角图像编辑任务。通过联合训练编辑、状态条件生成和图像合成任务，该模型学习了机器人配置和跨相机几何关系，并通过VLM引导的强化学习优化，有效提升了机器人在模拟及真实环境中的泛化成功率。",
+  "highlights": [
+    {
+      "text": "U1支持包括形状保持迁移、替换、添加、移除和空间移动在内的多种多视角图像编辑功能。",
+      "evidence": "To our knowledge, U1 is the first general embodied editor to support shape-preserving transfer, replacement, addition, removal, and spatial movement through a single interface that takes multi-view images and an instruction and returns edited multi-view images."
+    },
+    {
+      "text": "使用该模型进行数据增强后，机器人在模拟环境和真实机器人任务中的泛化成功率均显著提升。",
+      "evidence": "Co-training XR-1 policies on edited observations without downstream filtering raises out-of-distribution success from 4.4% to 16.3% across 12 simulated generalization tasks in RoboDojo and from 11.1% to 82.2% across five real-robot tasks, with 1-8 hours of demonstrations per real-robot task."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "Sim-to-Real"
+  ]
+}

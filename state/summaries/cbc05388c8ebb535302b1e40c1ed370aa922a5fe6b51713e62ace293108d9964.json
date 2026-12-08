@@ -1,0 +1,20 @@
+{
+  "overview": "本文针对空中机器人在部分可观测和目标不确定性下的高速视觉拦截任务，提出了一种基于流的在线强化学习框架：近端效用引导流优化（PUFO）。该框架利用条件连续归一化流建模动作分布，并通过速度场近端替代函数更新策略。此外，引入了效用引导匹配机制，通过效用评估器和行为邻近惩罚优化策略导向。仿真与室外飞行实验表明，PUFO在拦截成功率、效率及泛化能力方面优于现有基准，并在实际四足飞行器上实现了高速目标的零样本拦截。",
+  "highlights": [
+    {
+      "text": "提出一种基于流的在线强化学习框架PUFO，通过条件连续归一化流建模动作分布并更新策略。",
+      "evidence": "PUFO models the action distribution using a conditional continuous normalizing flow that transforms Gaussian noise into actions conditioned on onboard observations, and updates the policy through a velocity-field proximal surrogate."
+    },
+    {
+      "text": "引入效用引导匹配机制，利用效用评估器和行为邻近惩罚引导策略优化，且不增加部署开销。",
+      "evidence": "To further shape the flow policy toward desirable behavior, we introduce a utility-guided matching mechanism to prioritize actions sampled from a reference policy using a utility critic and a behavioral proximity penalty. This mechanism guides policy improvement during training without adding deployment overhead."
+    },
+    {
+      "text": "实地实验验证了该方法在四足飞行器上的零样本部署能力，成功拦截了速度达17.63 m/s的空中目标。",
+      "evidence": "Outdoor flight experiments further validate zero-shot deployment on a physical quadrotor against moving ground and aerial targets, including interception of a cruising aerial target at 17.63 m/s."
+    }
+  ],
+  "tags": [
+    "强化学习"
+  ]
+}

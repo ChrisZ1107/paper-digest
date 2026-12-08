@@ -1,0 +1,18 @@
+{
+  "overview": "针对视觉输入表征问题，该论文提出CodingDINO框架，通过智能体强化学习将视觉图像和视频重构为可执行代码。该方法利用SVG、HTML等多种渲染环境进行观测-渲染一致性训练，使模型能够通过编写、渲染、检查和修改代码来学习内部视觉表征。实验表明，该方法在多个图像与视频转代码基准测试中表现出与前沿大模型相当的性能，验证了代码重构作为学习可复用视觉表征路径的可行性。",
+  "highlights": [
+    {
+      "text": "提出了一种统一的智能体强化学习框架CodingDINO，通过代码重构学习内部视觉表征。",
+      "evidence": "We introduce CodingDINO, a unified agentic reinforcement learning (RL) framework for learning internal visual representations through code-based reconstruction."
+    },
+    {
+      "text": "CodingDINO在六个图像及视频转代码基准测试中展现了与前沿大模型相当的竞争力。",
+      "evidence": "Across six image-to-code and video-to-code benchmarks, CodingDINO rivals frontier LLMs such as Opus 5.5 and GPT-6 Astra, ranking first on 10 of 12 headline metrics and in the top three on 10."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "大模型后训练",
+    "推理"
+  ]
+}
