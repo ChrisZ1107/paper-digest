@@ -6566,6 +6566,32 @@
     "fIZGKbiXzGc": {
       "video_id": "fIZGKbiXzGc",
       "papers": []
+    },
+    "PfRtCQydAbg": {
+      "video_id": "PfRtCQydAbg",
+      "video_title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries (Nov 2026)",
+      "published": "2026-12-09",
+      "video_url": "https://www.youtube.com/watch?v=PfRtCQydAbg",
+      "papers": [
+        {
+          "id": "2611.27112",
+          "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries (Nov 2026)",
+          "url": "https://arxiv.org/abs/2611.27112"
+        }
+      ]
+    },
+    "msY7Lxf0DIs": {
+      "video_id": "msY7Lxf0DIs",
+      "video_title": "You Don't Need Long Context, You Need the Record (Nov 2026)",
+      "published": "2026-12-09",
+      "video_url": "https://www.youtube.com/watch?v=msY7Lxf0DIs",
+      "papers": [
+        {
+          "id": "2611.39334",
+          "title": "You Don't Need Long Context, You Need the Record (Nov 2026)",
+          "url": "https://arxiv.org/abs/2611.39334"
+        }
+      ]
     }
   }
 }
