@@ -1,0 +1,20 @@
+{
+  "overview": "本文提出了LuBan框架，旨在提升四足机器人多步态运动控制的性能。针对无模型强化学习方差大以及传统反向传播在接触丰富环境中梯度不稳定的问题，LuBan结合了学习型残差世界模型与短期预测优化。作者声称，该方法通过引入连续梯度调节技术，有效改进了步态的对称性与稳定性，实现了在不同地形与速度下的零样本迁移。",
+  "highlights": [
+    {
+      "text": "LuBan框架通过学习型残差世界模型进行短期预测，优化由PPO初始化的多步态策略，以克服无模型强化学习中高方差导致的步态调整难题。",
+      "evidence": "We present LuBan, a world-model BPTT framework that refines a multi-gait policy initialized from proximal policy optimization via short imagined rollouts in a learned residual world model."
+    },
+    {
+      "text": "提出连续梯度调节（CGC）技术，通过引入可微分的着陆、平滑碰撞处理及高度调节，解决了在接触丰富环境中梯度消失与冲突的问题。",
+      "evidence": "To resolve vanishing, conflicting, and discontinuous first-order gradients in contact-rich adversarial BPTT, we introduce continuous gradient conditioning (CGC), unifying an unclipped, height-modulated style prior and inverse-kinematics height resets with differentiable landing, smooth link-collision, and straight-through terrain gradients."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "四足机器人",
+    "足式运动",
+    "世界模型",
+    "Sim-to-Real"
+  ]
+}

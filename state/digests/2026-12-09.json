@@ -1,0 +1,516 @@
+{
+  "date": "2026-12-09",
+  "timestamp": "2026-12-09T09:01:15.333003+08:00",
+  "title": "2026-12-09 热门论文 Top 10｜机器人·强化学习·AI",
+  "slug": "2026-12-09",
+  "papers": [
+    {
+      "id": "2612.02557",
+      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+      "abstract": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts. We further distill the successful RL rollouts of Neso-27B into Neso-4B and refine it with RL to enable local deployment of RUA. On LIBERO-Spatial, post-training raises the success rate of Neso-27B from 0.2% to 70.6%, and the 4B model even reaches 71.6%. In addition, Neso-27B shows strong robustness to various task perturbations, obtaining 67.8% and 68.2% success rates on the Spatial subsets of LIBERO-Plus and LIBERO-PRO, respectively. More surprisingly, although trained only on a single-arm Franka in simulation, it achieves 60.0% zero-shot success rate on the general-pickup task of RoboDojo (dual-arm ARX-X5 in simulation) and succeeds in 12 of 40 trials on four unseen real-robot tasks (OpenARM). This study provides an efficient approach for robot-use agent training, showing promising potential for scaling and generalizing to demanding real-world tasks",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-01",
+      "age_days": 8.042538576423611,
+      "upvotes": 48,
+      "comments": 3,
+      "stars": 140,
+      "repo": "https://github.com/molinx-ai/Neso",
+      "trending_rank": 32,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.50702,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 0,
+        "comments": 0,
+        "stars": 5
+      },
+      "score": 5.311,
+      "rule_tags": [
+        "强化学习",
+        "大模型后训练"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文提出Neso系列机器人使用智能体（RUA），包含4B和27B版本，旨在实现闭环机器人操作。作者开发了Neso-RL方法，通过树状课程、可验证任务进度及阶段性上下文退火来提升训练效率。实验表明，Neso模型在LIBERO-Spatial基准测试中显著提升了成功率，并表现出一定的零样本泛化能力及对不同硬件配置的适应性，展示了大规模机器人智能体训练的可行性。",
+        "highlights": [
+          {
+            "text": "提出Neso-RL训练框架，通过树状课程、可验证进度和上下文退火机制，有效解决了机器人强化学习中的稀疏奖励和长序列探索难题。",
+            "evidence": "To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts."
+          },
+          {
+            "text": "经强化学习微调后，Neso-27B和4B模型在LIBERO-Spatial任务上的成功率显著提高，并展现出良好的任务鲁棒性和跨平台泛化潜力。",
+            "evidence": "On LIBERO-Spatial, post-training raises the success rate of Neso-27B from 0.2% to 70.6%, and the 4B model even reaches 71.6%."
+          }
+        ],
+        "tags": [
+          "强化学习",
+          "机器人操作",
+          "Sim-to-Real",
+          "大模型后训练"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.04362",
+      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "abstract": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-02",
+      "age_days": 7.0425385764236115,
+      "upvotes": 210,
+      "comments": 2,
+      "stars": 171,
+      "repo": "https://github.com/MirroS-Lab/EmbodiVerse",
+      "trending_rank": 42,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.42252,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 1,
+        "comments": 0,
+        "stars": 40
+      },
+      "score": 5.158,
+      "rule_tags": [
+        "足式运动"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对现有物理人工智能基准在机器人平台和任务范围上的局限性，作者提出了EmbodiVerse，这是一个专注于开放世界具身智能的大规模基准测试。该项目包含基于真实场景构建的1000个任务，涵盖143种机器人形态。通过评估在传感器故障、执行器故障等现实扰动下的适应能力，该研究揭示了前沿基础模型在多样化形态操作与运动中的具身感知潜力，同时也指出在实现精确接触控制与动态稳定方面仍面临挑战。",
+        "highlights": [
+          {
+            "text": "EmbodiVerse是首个专注于开放世界具身形态与任务场景的大规模基准，涵盖143种形态和1000个任务。",
+            "evidence": "We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline."
+          },
+          {
+            "text": "该基准通过模拟传感器和执行器故障等实际部署中的扰动，评估了模型在复杂环境下的适应能力。",
+            "evidence": "Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults."
+          },
+          {
+            "text": "实验表明前沿基础模型在不同形态下展现出了一定的具身感知能力，但在精确控制与动态稳定方面仍存在挑战。",
+            "evidence": "Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "足式运动"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.07980",
+      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "abstract": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse failure modes during training, we construct a composite-task dataset in the RoboCasa simulation framework with denser object layouts and richer contact dynamics; however, these composite tasks lack expert trajectories. To enable training on this unannotated dataset, we propose Assisted On-Policy Self-Improvement (AOPSI), an iterative pipeline that collects successful rollouts without querying a human expert or a teacher model. In each round, we roll out the latest policy on the composite training tasks. For failed attempts, we use a predicate-language scene graph (SG) which encodes spatial relations and object states to diagnose the semantic failure and trigger an assistive action, after which the policy reattempts the task. Successful rollouts are appended to the training pool, increasing the diversity and exposing the model to states and physical interactions induced by its own execution. Under the same training budget as continued training on RoboCasa data, AOPSI improves success by 3.2 points on RoboCasa and 15.6 points on the first composite task, more than doubles full-composition success, and raises future-prediction PSNR by up to 3.56\\,dB. We will release all code, data, and model checkpoints.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-04",
+      "age_days": 5.0425385764236115,
+      "upvotes": 5,
+      "comments": 1,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.45839,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 5,
+        "comments": 1
+      },
+      "score": 5.128,
+      "rule_tags": [],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对世界动作模型（WAMs）在闭环执行中因动作曝光偏差导致任务失败的问题，本文提出了辅助在线策略自我改进（AOPSI）方法。该方法在缺乏专家轨迹的复合任务数据集上，通过场景图诊断语义失败并触发辅助动作来纠正执行，将成功的自主路径纳入训练集。实验表明，AOPSI显著提升了机器人在RoboCasa及其复合任务中的成功率与未来动作预测质量。",
+        "highlights": [
+          {
+            "text": "提出AOPSI迭代流水线，通过场景图诊断语义失败并触发辅助动作，实现无需人工专家或教师模型的自主数据收集。",
+            "evidence": "For failed attempts, we use a predicate-language scene graph (SG) which encodes spatial relations and object states to diagnose the semantic failure and trigger an assistive action, after which the policy reattempts the task."
+          },
+          {
+            "text": "AOPSI通过整合自主执行获得的成功路径，有效增加了训练数据的多样性，提升了机器人在复杂任务中的执行成功率。",
+            "evidence": "Successful rollouts are appended to the training pool, increasing the diversity and exposing the model to states and physical interactions induced by its own execution."
+          },
+          {
+            "text": "实验结果显示，AOPSI显著超越了基准训练方法，在复合任务成功率及未来预测精度方面均有提升。",
+            "evidence": "Under the same training budget as continued training on RoboCasa data, AOPSI improves success by 3.2 points on RoboCasa and 15.6 points on the first composite task, more than doubles full-composition success, and raises future-prediction PSNR by up to 3.56\\,dB."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "世界模型",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.02290",
+      "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+      "abstract": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated development, refinement, and reuse of robot controllers. The framework combines coding agents, rollout-driven program refinement, and quality-diversity search to evolve executable closed-loop controllers operating on RGB or RGB-D observations and proprioception. Evaluating each offspring and its parent on identical task configurations yields paired rollouts that reveal improvements and regressions and guide evolutionary selection. Experience accumulated during search is distilled into a persistent library of executable skills, textual insights, and complete planners, allowing subsequent searches to build upon previously developed solutions. We conduct an extensive evaluation of GigaEvo-Robotics on long-horizon mobile manipulation, with evolved planners achieving a mean task-level Q-score of 0.689 across the 14 reported BEHAVIOR-1K tasks and perform manipulation tasks in previously unseen RoboCasa365 kitchens without further adaptation. We also evaluate real-to-sim-to-real transfer across different robot embodiments and test the controllers on memory-intensive tabletop tasks, where they achieve 98.36% success across 90 MIKASA-Robo-VLA tasks and 99.63% on RoboMME Original. Project website: https://gigaevo-robotics.com/",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-07",
+      "age_days": 2.042538576423611,
+      "upvotes": 30,
+      "comments": 1,
+      "stars": 1,
+      "repo": "https://github.com/CognitiveAISystems/GigaEvo-Robotics",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.49918,
+      "growth": null,
+      "score": 5.094,
+      "rule_tags": [
+        "Sim-to-Real",
+        "视觉语言动作"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对长时程机器人操作任务，本文提出了一种名为GigaEvo-Robotics的智能体进化框架。该框架融合了编程智能体、基于试错反馈的程序优化及质量多样性搜索，通过评估成对试错结果来进化基于RGB/RGB-D观测的闭环控制器。该方法能够从搜索经验中总结出可复用的技能库和规划器，在BEHAVIOR-1K任务及多种仿真与真实机器人操作测试中表现出良好的任务完成能力与跨场景迁移效果。",
+        "highlights": [
+          {
+            "text": "提出了一种能够自动开发、优化并复用机器人控制器的智能体进化框架。",
+            "evidence": "We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated development, refinement, and reuse of robot controllers."
+          },
+          {
+            "text": "该方法通过存储搜索经验，构建了包含可执行技能、文本洞察和规划器的持久化库，有效支持了新任务的快速开发。",
+            "evidence": "Experience accumulated during search is distilled into a persistent library of executable skills, textual insights, and complete planners, allowing subsequent searches to build upon previously developed solutions."
+          },
+          {
+            "text": "实验结果显示该框架在多种复杂仿真环境及长时程操作任务中均达到了高成功率。",
+            "evidence": "We conduct an extensive evaluation of GigaEvo-Robotics on long-horizon mobile manipulation, with evolved planners achieving a mean task-level Q-score of 0.689 across the 14 reported BEHAVIOR-1K tasks and perform manipulation tasks in previously unseen RoboCasa365 kitchens without further adaptation."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2611.31098",
+      "title": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
+      "abstract": "Scaling robot manipulation learning remains challenging due to the high cost of collecting real-world interaction data. Real-to-Sim-to-Real (Real2Sim2Real) offers a promising route by enabling policy learning in simulation grounded in real-world observations, yet scaling this paradigm across diverse tasks and physical interactions remains difficult. We introduce Real2Worlds2Real, a self-improving agentic framework that integrates scalable simulation-world construction with policy development. Given limited visual observations and task descriptions, its tool-orchestration harness constructs faithful digital twins and expands them into diverse, physically executable digital cousins. The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback to refine geometry and physical behavior. Building on these worlds, the agent orchestrates policy development by coordinating data generation, policy learning, and refinement based on task requirements and simulation rollout feedback. Across both stages, the agent distills validated procedures into reusable skills that guide subsequent tasks. Experiments demonstrate improved world fidelity and successful real-world policy transfer, with performance gains from increasing world diversity and interaction-data volume. Skill reuse further improves world-building efficiency and long-horizon task success.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-11-23",
+      "age_days": 16.04253857642361,
+      "upvotes": 33,
+      "comments": 2,
+      "stars": 286,
+      "repo": "https://github.com/real2worlds2real/real2worlds2real",
+      "trending_rank": 72,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.51233,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 0,
+        "comments": 0,
+        "stars": 14
+      },
+      "score": 5.045,
+      "rule_tags": [
+        "Sim-to-Real"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对机器人操作学习中真实世界数据采集成本高的问题，作者提出了Real2Worlds2Real框架。该框架结合了可扩展的仿真环境构建与策略开发，利用代理通过视觉观测和任务描述构建数字孪生及多样的物理场景。代理基于反馈迭代优化构建决策并指导策略训练，最终将验证的流程提炼为可重用技能。实验表明该方法提升了环境保真度，有效支持了策略的真实世界迁移，并增强了长程任务表现。",
+        "highlights": [
+          {
+            "text": "该框架利用代理技术自动构建高保真数字孪生环境，并根据反馈迭代改进几何与物理特性，从而支持策略的有效学习。",
+            "evidence": "The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback to refine geometry and physical behavior."
+          },
+          {
+            "text": "通过引入技能重用机制，该框架能够有效提升环境构建效率并提高长程任务的执行成功率。",
+            "evidence": "Skill reuse further improves world-building efficiency and long-horizon task success."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.02442",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "abstract": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
+      "topics": [
+        "通用 AI"
+      ],
+      "published": "2026-12-01",
+      "age_days": 8.042538576423611,
+      "upvotes": 111,
+      "comments": 7,
+      "stars": 7927,
+      "repo": "https://github.com/microsoft/FreeHand",
+      "trending_rank": 1,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.32886,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 8,
+        "comments": 1,
+        "stars": 2464
+      },
+      "score": 4.94,
+      "rule_tags": [],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对主流智能体框架在任务执行前预设过多逻辑的问题，研究者提出了一种通用框架Freehand。该框架通过仅为模型提供 shell、内存和计量工具，使其能够自主决定任务处理方式。实验表明，对于前沿模型，这种最小化干预策略在五个领域内均表现出更高的性能、更低的成本及更快的执行速度。",
+        "highlights": [
+          {
+            "text": "提出Freehand框架，允许前沿模型自主决策执行逻辑，而非依赖预设的提示词、工具套件和超时限制。",
+            "evidence": "We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else."
+          },
+          {
+            "text": "实验证明Freehand在多个主流模型上均优于官方框架，在降低成本的同时提升了任务完成评分并缩短了运行时间。",
+            "evidence": "It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer."
+          }
+        ],
+        "tags": [
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.03411",
+      "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+      "abstract": "Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object its own physical model. Even with the right physical models, an asset often fails to simulate stably, and prior methods repair it by simulating each object separately, so a fix found for one object does not help the next. To address these limitations, we introduce USDCraft v2, which formulates everyday-object generation as self-improving physics-typed programmatic modeling with a coding agent. We build a self-improving loop that keeps every fix for a simulation failure in the harness system, where it improves the generation of all later objects. The loop improves three modules of this system, namely stability rules that set the solver parameters of each part from its material and geometry, simulation-free validation that statically checks the physical validity of each edit, and in-simulation validation, which the loop runs on development assets under a library of everyday actions. To represent everyday objects, the agent writes an executable part program in which every part is typed as a rigid body, rod, shell or volume, and the parts are joined by couplings. We further build DailyAct, a benchmark that tests the stability and function of generated assets under everyday actions. Experiments show that USDCraft v2 generates more stable and functional objects than prior generators, and that policies trained in simulation on our generated deformable objects transfer successfully to a real robot. We also test the self-improving loop on deformable objects and liquids, and show that the improvements the agent makes by itself carry over to objects it has not seen.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-02",
+      "age_days": 7.0425385764236115,
+      "upvotes": 48,
+      "comments": 3,
+      "stars": 283,
+      "repo": "https://github.com/NVlabs/USDCraft",
+      "trending_rank": 25,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.3962,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 2,
+        "comments": 0,
+        "stars": 13
+      },
+      "score": 4.915,
+      "rule_tags": [],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "USDCraft v2是一种通过编码智能体进行自我改进的物理类型程序化建模方法，旨在生成适用于机器人模拟的日常物体。该方法通过一个持续循环机制，记录对模拟故障的修复方案，从而优化后续物体的生成过程。系统包含稳定性规则设置、模拟前验证及在模拟中验证等模块，并利用DailyAct基准测试生成的物体。实验表明，该方法生成的物体更具稳定性与功能性，且能支持模拟训练的策略在真实机器人上成功迁移。",
+        "highlights": [
+          {
+            "text": "提出了一种自我改进的程序化建模框架，通过在循环中保留对模拟故障的修复经验，持续提升生成物体的质量。",
+            "evidence": "We build a self-improving loop that keeps every fix for a simulation failure in the harness system, where it improves the generation of all later objects."
+          },
+          {
+            "text": "USDCraft v2生成的物体在稳定性与功能性上优于现有生成器，且支持模拟训练的策略成功迁移至真实机器人。",
+            "evidence": "Experiments show that USDCraft v2 generates more stable and functional objects than prior generators, and that policies trained in simulation on our generated deformable objects transfer successfully to a real robot."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.06392",
+      "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
+      "abstract": "Code-as-Action enables video agents to gather evidence and perform computations through executable Python code. Small vision-language models offer faster inference and enable deployment on memory-constrained devices. However, small models often struggle to write reliable Python code for tasks such as extracting video clips and cropping frames, preventing them from obtaining the visual evidence needed for reasoning. We introduce VideoPkg to reduce the burden of writing code for video reasoning. It includes an importable Python package of video processing and perception helpers that agents can call while remaining free to write code beyond the provided functions. We develop the Code-as-Action Video Harness (CAVH) to connect isolated code execution with video and perception services, preserve task state, and return feedback and selected visual observations. Within CAVH, we collect teacher trajectories for video understanding and video deep research, filter them for answer correctness and evidence grounding, and train a 2B video agent through supervised fine-tuning followed by reinforcement learning. Our framework improves the performance of a large pretrained model without additional training, while SFT followed by RL enables a 2B model to outperform its base model on long-video understanding and video deep research. An ablation study over action spaces further shows that the small model learns code-based workflows more effectively with VideoPkg than with Python alone. We release our code, data, and model checkpoints at https://github.com/HKU-MMLab/VideoPkg.",
+      "topics": [
+        "强化学习"
+      ],
+      "published": "2026-12-03",
+      "age_days": 6.0425385764236115,
+      "upvotes": 22,
+      "comments": 2,
+      "stars": 21,
+      "repo": "https://github.com/HKU-MMLab/VideoPkg",
+      "trending_rank": 60,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.37306,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 3,
+        "comments": 1,
+        "stars": 5
+      },
+      "score": 4.78,
+      "rule_tags": [
+        "强化学习",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对小参数视觉语言模型在视频推理任务中编写可靠代码以获取视觉证据的困难，本文提出了VideoPkg框架。该方法通过引入预定义的视频处理与感知助手函数库，并结合Code-as-Action Video Harness环境来管理代码执行与状态反馈。作者声称，通过监督微调与强化学习训练，该方法显著提升了小参数模型在长视频理解及深度研究任务中的性能表现。",
+        "highlights": [
+          {
+            "text": "引入VideoPkg工具包简化了视频推理的代码编写负担，使小模型能够更有效地执行视频处理与感知任务。",
+            "evidence": "We introduce VideoPkg to reduce the burden of writing code for video reasoning. It includes an importable Python package of video processing and perception helpers that agents can call while remaining free to write code beyond the provided functions."
+          },
+          {
+            "text": "通过监督微调结合强化学习训练的2B视频智能体，在长视频理解和深度研究任务中超越了基础模型。",
+            "evidence": "SFT followed by RL enables a 2B model to outperform its base model on long-video understanding and video deep research."
+          }
+        ],
+        "tags": [
+          "推理",
+          "大模型后训练"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2611.38800",
+      "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+      "abstract": "As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed for spatial reasoning capability. However, evaluating generated games beyond runnability remains difficult: existing benchmarks rely mainly on programmatic checks or LLM-as-judges, overlooking the open-ended, subjective nature of player experience. We introduce AAAWorld, a human-grounded benchmark of 1,001 games across 15 primary and 42 secondary genres. Our play-before-judge protocol pairs synchronized gameplay recordings and inputs with human ratings to measure Reference Attainment (RA), the percentage of quality achieved relative to the reference game. We propose an Efficient Elimination Evaluation (EEE) mechanism to facilitate game generation evaluation across Easy, Medium, and Hard tasks, plus a 15-task challenge comparing five harnesses and four-round feedback strategies. In the main study, certified annotators contributed 11,794 qualified evaluations over 979 playable versions across eight models and five harnesses. GPT-6 Astra achieves the highest RA in all three OpenCode tiers and outperforms Opus 5.5 on Easy and Medium despite lower Auto checklist scores. Multi-round analysis shows player feedback outperforms Reward-driven Self-Improvement (RSI) guided by Auto reports across both playability bottlenecks and overall experience. Our trained Game Reviewer Agent (GRA) produces scores closer to human judgments than those of the frozen baselines, with DEV/TEST mean absolute errors of 6.92/7.45 when scoring shared human replays (GRA-35B) and 7.58/7.85 when playing and scoring its own trajectories (GRA-GRPO-9B).",
+      "topics": [
+        "强化学习"
+      ],
+      "published": "2026-11-28",
+      "age_days": 11.042538576423611,
+      "upvotes": 101,
+      "comments": 2,
+      "stars": 142,
+      "repo": "https://github.com/InfRec-Cardinal/AAAWorld",
+      "trending_rank": 82,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.30676,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 1,
+        "comments": 0,
+        "stars": 1
+      },
+      "score": 4.051,
+      "rule_tags": [
+        "强化学习",
+        "大模型后训练",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文针对大型语言模型在复杂游戏生成中的空间推理能力评估问题，提出了AAAWorld基准测试。该基准包含1,001个涵盖多种类型的游戏，引入“先游玩后评分”协议，通过参考达成率（RA）衡量生成质量。作者提出了高效消除评估（EEE）机制，并比较了多种模型、反馈策略。研究表明，玩家反馈优于基于自动报告的自我提升机制，且训练的Game Reviewer Agent（GRA）在评估游戏体验方面与人类评价表现出更高的一致性。",
+        "highlights": [
+          {
+            "text": "作者推出了AAAWorld基准测试，利用“先游玩后评分”协议和人类标注来量化生成游戏相对于参考对象的质量达成度。",
+            "evidence": "We introduce AAAWorld, a human-grounded benchmark of 1,001 games across 15 primary and 42 secondary genres. Our play-before-judge protocol pairs synchronized gameplay recordings and inputs with human ratings to measure Reference Attainment (RA), the percentage of quality achieved relative to the reference game."
+          },
+          {
+            "text": "研究发现，相比于基于自动报告的奖励驱动自我提升，引入玩家反馈能更有效地改善游戏的可玩性和整体用户体验。",
+            "evidence": "Multi-round analysis shows player feedback outperforms Reward-driven Self-Improvement (RSI) guided by Auto reports across both playability bottlenecks and overall experience."
+          },
+          {
+            "text": "通过训练的Game Reviewer Agent（GRA），评估得分与人类判断的相关性优于冻结基准模型。",
+            "evidence": "Our trained Game Reviewer Agent (GRA) produces scores closer to human judgments than those of the frozen baselines, with DEV/TEST mean absolute errors of 6.92/7.45 when scoring shared human replays (GRA-35B) and 7.58/7.85 when playing and scoring its own trajectories (GRA-GRPO-9B)."
+          }
+        ],
+        "tags": [
+          "大模型后训练",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.08572",
+      "title": "LuBan: Learned-Dynamics Unrolled Backpropagation with Adversarial Natural-Gait Priors for Quadruped Locomotion",
+      "abstract": "Quadruped robots adjust stride, frequency, and posture across speeds, heights, and terrains while preserving natural gaits, yet sparse demonstrations cover only fixed speeds and nominal heights on flat ground. Model-free reinforcement learning discovers initial multi-gait behaviors, but high-variance returns limit foot-impact, symmetry, and crouch refinement. Reference-tracking backpropagation through time (BPTT) follows time-aligned trajectories that penalize stride and height extrapolation. We present LuBan, a world-model BPTT framework that refines a multi-gait policy initialized from proximal policy optimization via short imagined rollouts in a learned residual world model. To resolve vanishing, conflicting, and discontinuous first-order gradients in contact-rich adversarial BPTT, we introduce continuous gradient conditioning (CGC), unifying an unclipped, height-modulated style prior and inverse-kinematics height resets with differentiable landing, smooth link-collision, and straight-through terrain gradients. Combined with soft survival weighting and commanded-adaptive latent alignment, LuBan transfers zero-shot to our low-cost quadruped Qua.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-08",
+      "date_label": "公告",
+      "age_days": 0.8342052430902779,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.59377,
+      "growth": null,
+      "score": 3.86,
+      "rule_tags": [
+        "强化学习",
+        "PPO",
+        "四足机器人",
+        "足式运动",
+        "世界模型"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文提出了LuBan框架，旨在提升四足机器人多步态运动控制的性能。针对无模型强化学习方差大以及传统反向传播在接触丰富环境中梯度不稳定的问题，LuBan结合了学习型残差世界模型与短期预测优化。作者声称，该方法通过引入连续梯度调节技术，有效改进了步态的对称性与稳定性，实现了在不同地形与速度下的零样本迁移。",
+        "highlights": [
+          {
+            "text": "LuBan框架通过学习型残差世界模型进行短期预测，优化由PPO初始化的多步态策略，以克服无模型强化学习中高方差导致的步态调整难题。",
+            "evidence": "We present LuBan, a world-model BPTT framework that refines a multi-gait policy initialized from proximal policy optimization via short imagined rollouts in a learned residual world model."
+          },
+          {
+            "text": "提出连续梯度调节（CGC）技术，通过引入可微分的着陆、平滑碰撞处理及高度调节，解决了在接触丰富环境中梯度消失与冲突的问题。",
+            "evidence": "To resolve vanishing, conflicting, and discontinuous first-order gradients in contact-rich adversarial BPTT, we introduce continuous gradient conditioning (CGC), unifying an unclipped, height-modulated style prior and inverse-kinematics height resets with differentiable landing, smooth link-collision, and straight-through terrain gradients."
+          }
+        ],
+        "tags": [
+          "强化学习",
+          "四足机器人",
+          "足式运动",
+          "世界模型",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    }
+  ],
+  "candidate_count": 1584,
+  "personalization_note": "已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。",
+  "html": "<h1>2026-12-09 热门论文 Top 10</h1>\n<p>机器人 · 强化学习 · 通用 AI</p>\n<p>生成时间：2026-12-09 09:01 CST。从 1584 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>\n<p>候选来源：<a href=\"https://huggingface.co/papers\">Hugging Face Papers</a> 和启用个性化时的 arXiv 新论文。热度分结合热榜位置、点赞、讨论、时间衰减及已观测到的增长；不代表学术质量，也不覆盖全部 arXiv 论文。</p>\n<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>\n<h2>1. Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-01 · 综合分 5.31</p>\n<p>Zotero 摘要相关性：0.507（相似度分数，不是概率）。</p>\n<p>HF 点赞 48 · 讨论 3 · 本次 HF 热榜第 32 位 · 仓库累计 Star 140（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +0 · 讨论 +0 · Star +5。</p>\n<p><strong>规则标签：</strong>强化学习 · 大模型后训练</p>\n<p><strong>中文概述：</strong>本文提出Neso系列机器人使用智能体（RUA），包含4B和27B版本，旨在实现闭环机器人操作。作者开发了Neso-RL方法，通过树状课程、可验证任务进度及阶段性上下文退火来提升训练效率。实验表明，Neso模型在LIBERO-Spatial基准测试中显著提升了成功率，并表现出一定的零样本泛化能力及对不同硬件配置的适应性，展示了大规模机器人智能体训练的可行性。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出Neso-RL训练框架，通过树状课程、可验证进度和上下文退火机制，有效解决了机器人强化学习中的稀疏奖励和长序列探索难题。<br><small>摘要依据：To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts.</small></li>\n<li>经强化学习微调后，Neso-27B和4B模型在LIBERO-Spatial任务上的成功率显著提高，并展现出良好的任务鲁棒性和跨平台泛化潜力。<br><small>摘要依据：On LIBERO-Spatial, post-training raises the success rate of Neso-27B from 0.2% to 70.6%, and the 4B model even reaches 71.6%.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>强化学习 · 机器人操作 · Sim-to-Real · 大模型后训练</p>\n<p><strong>原文摘要节选：</strong>We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts. We further distill the successful RL rollouts of Neso-27B into Neso-4B and refine it with RL to enable local deployment of RUA. On LIBERO-Spatial,…</p>\n<p><a href=\"https://arxiv.org/abs/2612.02557\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.02557\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.02557\">讨论与热度</a> · <a href=\"https://github.com/molinx-ai/Neso\">代码</a></p><hr>\n<h2>2. EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments</h2>\n<p><strong>机器人</strong> · 发表 2026-12-02 · 综合分 5.16</p>\n<p>Zotero 摘要相关性：0.423（相似度分数，不是概率）。</p>\n<p>HF 点赞 210 · 讨论 2 · 本次 HF 热榜第 42 位 · 仓库累计 Star 171（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +1 · 讨论 +0 · Star +40。</p>\n<p><strong>规则标签：</strong>足式运动</p>\n<p><strong>中文概述：</strong>针对现有物理人工智能基准在机器人平台和任务范围上的局限性，作者提出了EmbodiVerse，这是一个专注于开放世界具身智能的大规模基准测试。该项目包含基于真实场景构建的1000个任务，涵盖143种机器人形态。通过评估在传感器故障、执行器故障等现实扰动下的适应能力，该研究揭示了前沿基础模型在多样化形态操作与运动中的具身感知潜力，同时也指出在实现精确接触控制与动态稳定方面仍面临挑战。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>EmbodiVerse是首个专注于开放世界具身形态与任务场景的大规模基准，涵盖143种形态和1000个任务。<br><small>摘要依据：We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline.</small></li>\n<li>该基准通过模拟传感器和执行器故障等实际部署中的扰动，评估了模型在复杂环境下的适应能力。<br><small>摘要依据：Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults.</small></li>\n<li>实验表明前沿基础模型在不同形态下展现出了一定的具身感知能力，但在精确控制与动态稳定方面仍存在挑战。<br><small>摘要依据：Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 足式运动</p>\n<p><strong>原文摘要节选：</strong>Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and…</p>\n<p><a href=\"https://arxiv.org/abs/2612.04362\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.04362\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.04362\">讨论与热度</a> · <a href=\"https://github.com/MirroS-Lab/EmbodiVerse\">代码</a></p><hr>\n<h2>3. AOPSI: Assisted On-Policy Self-Improvement for World Action Models</h2>\n<p><strong>机器人</strong> · 发表 2026-12-04 · 综合分 5.13</p>\n<p>Zotero 摘要相关性：0.458（相似度分数，不是概率）。</p>\n<p>HF 点赞 5 · 讨论 1</p>\n<p>较上次观测（1.0 天前）：点赞 +5 · 讨论 +1。</p>\n<p><strong>中文概述：</strong>针对世界动作模型（WAMs）在闭环执行中因动作曝光偏差导致任务失败的问题，本文提出了辅助在线策略自我改进（AOPSI）方法。该方法在缺乏专家轨迹的复合任务数据集上，通过场景图诊断语义失败并触发辅助动作来纠正执行，将成功的自主路径纳入训练集。实验表明，AOPSI显著提升了机器人在RoboCasa及其复合任务中的成功率与未来动作预测质量。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出AOPSI迭代流水线，通过场景图诊断语义失败并触发辅助动作，实现无需人工专家或教师模型的自主数据收集。<br><small>摘要依据：For failed attempts, we use a predicate-language scene graph (SG) which encodes spatial relations and object states to diagnose the semantic failure and trigger an assistive action, after which the policy reattempts the task.</small></li>\n<li>AOPSI通过整合自主执行获得的成功路径，有效增加了训练数据的多样性，提升了机器人在复杂任务中的执行成功率。<br><small>摘要依据：Successful rollouts are appended to the training pool, increasing the diversity and exposing the model to states and physical interactions induced by its own execution.</small></li>\n<li>实验结果显示，AOPSI显著超越了基准训练方法，在复合任务成功率及未来预测精度方面均有提升。<br><small>摘要依据：Under the same training budget as continued training on RoboCasa data, AOPSI improves success by 3.2 points on RoboCasa and 15.6 points on the first composite task, more than doubles full-composition success, and raises future-prediction PSNR by up to 3.56\\,dB.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 世界模型 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse failure modes during training, we construct a composite-task dataset in the RoboCasa simulation framework with denser object layouts and richer contact dynamics; however, these composite tasks lack expert trajectories. To enable training on this unannotated dataset, we propose Assisted On-Policy…</p>\n<p><a href=\"https://arxiv.org/abs/2612.07980\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.07980\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.07980\">讨论与热度</a></p><hr>\n<h2>4. GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots</h2>\n<p><strong>机器人</strong> · 发表 2026-12-07 · 综合分 5.09</p>\n<p>Zotero 摘要相关性：0.499（相似度分数，不是概率）。</p>\n<p>HF 点赞 30 · 讨论 1 · 仓库累计 Star 1（仓库可能包含多篇论文）</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>Sim-to-Real · 视觉语言动作</p>\n<p><strong>中文概述：</strong>针对长时程机器人操作任务，本文提出了一种名为GigaEvo-Robotics的智能体进化框架。该框架融合了编程智能体、基于试错反馈的程序优化及质量多样性搜索，通过评估成对试错结果来进化基于RGB/RGB-D观测的闭环控制器。该方法能够从搜索经验中总结出可复用的技能库和规划器，在BEHAVIOR-1K任务及多种仿真与真实机器人操作测试中表现出良好的任务完成能力与跨场景迁移效果。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出了一种能够自动开发、优化并复用机器人控制器的智能体进化框架。<br><small>摘要依据：We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated development, refinement, and reuse of robot controllers.</small></li>\n<li>该方法通过存储搜索经验，构建了包含可执行技能、文本洞察和规划器的持久化库，有效支持了新任务的快速开发。<br><small>摘要依据：Experience accumulated during search is distilled into a persistent library of executable skills, textual insights, and complete planners, allowing subsequent searches to build upon previously developed solutions.</small></li>\n<li>实验结果显示该框架在多种复杂仿真环境及长时程操作任务中均达到了高成功率。<br><small>摘要依据：We conduct an extensive evaluation of GigaEvo-Robotics on long-horizon mobile manipulation, with evolved planners achieving a mean task-level Q-score of 0.689 across the 14 reported BEHAVIOR-1K tasks and perform manipulation tasks in previously unseen RoboCasa365 kitchens without further adaptation.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated development, refinement, and reuse of robot controllers. The framework combines coding agents, rollout-driven program refinement, and quality-diversity search to evolve executable closed-loop controllers operating on RGB or RGB-D observations and proprioception. Evaluating each offspring and its parent on identical task configurations yields paired rollouts that reveal improvements and regressions and guide evolutionary selection. Experience accumulated during search is distilled into a persistent library of executable skills, textual…</p>\n<p><a href=\"https://arxiv.org/abs/2612.02290\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.02290\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.02290\">讨论与热度</a> · <a href=\"https://github.com/CognitiveAISystems/GigaEvo-Robotics\">代码</a></p><hr>\n<h2>5. Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation</h2>\n<p><strong>机器人</strong> · 发表 2026-11-23 · 综合分 5.04</p>\n<p>Zotero 摘要相关性：0.512（相似度分数，不是概率）。</p>\n<p>HF 点赞 33 · 讨论 2 · 本次 HF 热榜第 72 位 · 仓库累计 Star 286（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +0 · 讨论 +0 · Star +14。</p>\n<p><strong>规则标签：</strong>Sim-to-Real</p>\n<p><strong>中文概述：</strong>针对机器人操作学习中真实世界数据采集成本高的问题，作者提出了Real2Worlds2Real框架。该框架结合了可扩展的仿真环境构建与策略开发，利用代理通过视觉观测和任务描述构建数字孪生及多样的物理场景。代理基于反馈迭代优化构建决策并指导策略训练，最终将验证的流程提炼为可重用技能。实验表明该方法提升了环境保真度，有效支持了策略的真实世界迁移，并增强了长程任务表现。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>该框架利用代理技术自动构建高保真数字孪生环境，并根据反馈迭代改进几何与物理特性，从而支持策略的有效学习。<br><small>摘要依据：The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback to refine geometry and physical behavior.</small></li>\n<li>通过引入技能重用机制，该框架能够有效提升环境构建效率并提高长程任务的执行成功率。<br><small>摘要依据：Skill reuse further improves world-building efficiency and long-horizon task success.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>Scaling robot manipulation learning remains challenging due to the high cost of collecting real-world interaction data. Real-to-Sim-to-Real (Real2Sim2Real) offers a promising route by enabling policy learning in simulation grounded in real-world observations, yet scaling this paradigm across diverse tasks and physical interactions remains difficult. We introduce Real2Worlds2Real, a self-improving agentic framework that integrates scalable simulation-world construction with policy development. Given limited visual observations and task descriptions, its tool-orchestration harness constructs faithful digital twins and expands them into diverse, physically executable digital cousins. The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback…</p>\n<p><a href=\"https://arxiv.org/abs/2611.31098\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2611.31098\">PDF</a> · <a href=\"https://huggingface.co/papers/2611.31098\">讨论与热度</a> · <a href=\"https://github.com/real2worlds2real/real2worlds2real\">代码</a></p><hr>\n<h2>6. Freehand: The Bitter Lesson Comes to Agent Harnesses</h2>\n<p><strong>通用 AI</strong> · 发表 2026-12-01 · 综合分 4.94</p>\n<p>Zotero 摘要相关性：0.329（相似度分数，不是概率）。</p>\n<p>HF 点赞 111 · 讨论 7 · 本次 HF 热榜第 1 位 · 仓库累计 Star 7927（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +8 · 讨论 +1 · Star +2464。</p>\n<p><strong>中文概述：</strong>针对主流智能体框架在任务执行前预设过多逻辑的问题，研究者提出了一种通用框架Freehand。该框架通过仅为模型提供 shell、内存和计量工具，使其能够自主决定任务处理方式。实验表明，对于前沿模型，这种最小化干预策略在五个领域内均表现出更高的性能、更低的成本及更快的执行速度。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出Freehand框架，允许前沿模型自主决策执行逻辑，而非依赖预设的提示词、工具套件和超时限制。<br><small>摘要依据：We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else.</small></li>\n<li>实验证明Freehand在多个主流模型上均优于官方框架，在降低成本的同时提升了任务完成评分并缩短了运行时间。<br><small>摘要依据：It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>推理</p>\n<p><strong>原文摘要节选：</strong>The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model&#x27;s behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at…</p>\n<p><a href=\"https://arxiv.org/abs/2612.02442\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.02442\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.02442\">讨论与热度</a> · <a href=\"https://github.com/microsoft/FreeHand\">代码</a></p><hr>\n<h2>7. USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation</h2>\n<p><strong>机器人</strong> · 发表 2026-12-02 · 综合分 4.92</p>\n<p>Zotero 摘要相关性：0.396（相似度分数，不是概率）。</p>\n<p>HF 点赞 48 · 讨论 3 · 本次 HF 热榜第 25 位 · 仓库累计 Star 283（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +2 · 讨论 +0 · Star +13。</p>\n<p><strong>中文概述：</strong>USDCraft v2是一种通过编码智能体进行自我改进的物理类型程序化建模方法，旨在生成适用于机器人模拟的日常物体。该方法通过一个持续循环机制，记录对模拟故障的修复方案，从而优化后续物体的生成过程。系统包含稳定性规则设置、模拟前验证及在模拟中验证等模块，并利用DailyAct基准测试生成的物体。实验表明，该方法生成的物体更具稳定性与功能性，且能支持模拟训练的策略在真实机器人上成功迁移。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出了一种自我改进的程序化建模框架，通过在循环中保留对模拟故障的修复经验，持续提升生成物体的质量。<br><small>摘要依据：We build a self-improving loop that keeps every fix for a simulation failure in the harness system, where it improves the generation of all later objects.</small></li>\n<li>USDCraft v2生成的物体在稳定性与功能性上优于现有生成器，且支持模拟训练的策略成功迁移至真实机器人。<br><small>摘要依据：Experiments show that USDCraft v2 generates more stable and functional objects than prior generators, and that policies trained in simulation on our generated deformable objects transfer successfully to a real robot.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object its own physical model. Even with the right physical models, an asset often fails to simulate stably, and prior methods repair it by simulating each object separately, so a fix found for one object does not help the next. To address these limitations, we introduce USDCraft v2, which formulates everyday-object generation as self-improving physics-typed programmatic modeling with a coding agent. We build a self-improving loop that keeps every fix for a simulation failure in the harness system, where it improves the generation of all later objects. The loop improves three modules…</p>\n<p><a href=\"https://arxiv.org/abs/2612.03411\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.03411\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.03411\">讨论与热度</a> · <a href=\"https://github.com/NVlabs/USDCraft\">代码</a></p><hr>\n<h2>8. VideoPkg: Bringing Code-as-Action to Small Video Agents</h2>\n<p><strong>强化学习</strong> · 发表 2026-12-03 · 综合分 4.78</p>\n<p>Zotero 摘要相关性：0.373（相似度分数，不是概率）。</p>\n<p>HF 点赞 22 · 讨论 2 · 本次 HF 热榜第 60 位 · 仓库累计 Star 21（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +3 · 讨论 +1 · Star +5。</p>\n<p><strong>规则标签：</strong>强化学习 · 推理</p>\n<p><strong>中文概述：</strong>针对小参数视觉语言模型在视频推理任务中编写可靠代码以获取视觉证据的困难，本文提出了VideoPkg框架。该方法通过引入预定义的视频处理与感知助手函数库，并结合Code-as-Action Video Harness环境来管理代码执行与状态反馈。作者声称，通过监督微调与强化学习训练，该方法显著提升了小参数模型在长视频理解及深度研究任务中的性能表现。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>引入VideoPkg工具包简化了视频推理的代码编写负担，使小模型能够更有效地执行视频处理与感知任务。<br><small>摘要依据：We introduce VideoPkg to reduce the burden of writing code for video reasoning. It includes an importable Python package of video processing and perception helpers that agents can call while remaining free to write code beyond the provided functions.</small></li>\n<li>通过监督微调结合强化学习训练的2B视频智能体，在长视频理解和深度研究任务中超越了基础模型。<br><small>摘要依据：SFT followed by RL enables a 2B model to outperform its base model on long-video understanding and video deep research.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>推理 · 大模型后训练</p>\n<p><strong>原文摘要节选：</strong>Code-as-Action enables video agents to gather evidence and perform computations through executable Python code. Small vision-language models offer faster inference and enable deployment on memory-constrained devices. However, small models often struggle to write reliable Python code for tasks such as extracting video clips and cropping frames, preventing them from obtaining the visual evidence needed for reasoning. We introduce VideoPkg to reduce the burden of writing code for video reasoning. It includes an importable Python package of video processing and perception helpers that agents can call while remaining free to write code beyond the provided functions. We develop the Code-as-Action Video Harness (CAVH) to connect isolated code execution with video and perception services,…</p>\n<p><a href=\"https://arxiv.org/abs/2612.06392\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.06392\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.06392\">讨论与热度</a> · <a href=\"https://github.com/HKU-MMLab/VideoPkg\">代码</a></p><hr>\n<h2>9. AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?</h2>\n<p><strong>强化学习</strong> · 发表 2026-11-28 · 综合分 4.05</p>\n<p>Zotero 摘要相关性：0.307（相似度分数，不是概率）。</p>\n<p>HF 点赞 101 · 讨论 2 · 本次 HF 热榜第 82 位 · 仓库累计 Star 142（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +1 · 讨论 +0 · Star +1。</p>\n<p><strong>规则标签：</strong>强化学习 · 大模型后训练 · 推理</p>\n<p><strong>中文概述：</strong>本文针对大型语言模型在复杂游戏生成中的空间推理能力评估问题，提出了AAAWorld基准测试。该基准包含1,001个涵盖多种类型的游戏，引入“先游玩后评分”协议，通过参考达成率（RA）衡量生成质量。作者提出了高效消除评估（EEE）机制，并比较了多种模型、反馈策略。研究表明，玩家反馈优于基于自动报告的自我提升机制，且训练的Game Reviewer Agent（GRA）在评估游戏体验方面与人类评价表现出更高的一致性。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>作者推出了AAAWorld基准测试，利用“先游玩后评分”协议和人类标注来量化生成游戏相对于参考对象的质量达成度。<br><small>摘要依据：We introduce AAAWorld, a human-grounded benchmark of 1,001 games across 15 primary and 42 secondary genres. Our play-before-judge protocol pairs synchronized gameplay recordings and inputs with human ratings to measure Reference Attainment (RA), the percentage of quality achieved relative to the reference game.</small></li>\n<li>研究发现，相比于基于自动报告的奖励驱动自我提升，引入玩家反馈能更有效地改善游戏的可玩性和整体用户体验。<br><small>摘要依据：Multi-round analysis shows player feedback outperforms Reward-driven Self-Improvement (RSI) guided by Auto reports across both playability bottlenecks and overall experience.</small></li>\n<li>通过训练的Game Reviewer Agent（GRA），评估得分与人类判断的相关性优于冻结基准模型。<br><small>摘要依据：Our trained Game Reviewer Agent (GRA) produces scores closer to human judgments than those of the frozen baselines, with DEV/TEST mean absolute errors of 6.92/7.45 when scoring shared human replays (GRA-35B) and 7.58/7.85 when playing and scoring its own trajectories (GRA-GRPO-9B).</small></li>\n</ul>\n<p><strong>AI 主题：</strong>大模型后训练 · 推理</p>\n<p><strong>原文摘要节选：</strong>As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed for spatial reasoning capability. However, evaluating generated games beyond runnability remains difficult: existing benchmarks rely mainly on programmatic checks or LLM-as-judges, overlooking the open-ended, subjective nature of player experience. We introduce AAAWorld, a human-grounded benchmark of 1,001 games across 15 primary and 42 secondary genres. Our play-before-judge protocol pairs synchronized gameplay recordings and inputs with human ratings to measure Reference Attainment (RA), the percentage of quality achieved relative to the reference game. We propose an Efficient Elimination Evaluation (EEE) mechanism to facilitate game generation evaluation across Easy,…</p>\n<p><a href=\"https://arxiv.org/abs/2611.38800\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2611.38800\">PDF</a> · <a href=\"https://huggingface.co/papers/2611.38800\">讨论与热度</a> · <a href=\"https://github.com/InfRec-Cardinal/AAAWorld\">代码</a></p><hr>\n<h2>10. LuBan: Learned-Dynamics Unrolled Backpropagation with Adversarial Natural-Gait Priors for Quadruped Locomotion</h2>\n<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-08 · 综合分 3.86</p>\n<p>Zotero 摘要相关性：0.594（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · PPO · 四足机器人 · 足式运动 · 世界模型</p>\n<p><strong>中文概述：</strong>本文提出了LuBan框架，旨在提升四足机器人多步态运动控制的性能。针对无模型强化学习方差大以及传统反向传播在接触丰富环境中梯度不稳定的问题，LuBan结合了学习型残差世界模型与短期预测优化。作者声称，该方法通过引入连续梯度调节技术，有效改进了步态的对称性与稳定性，实现了在不同地形与速度下的零样本迁移。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>LuBan框架通过学习型残差世界模型进行短期预测，优化由PPO初始化的多步态策略，以克服无模型强化学习中高方差导致的步态调整难题。<br><small>摘要依据：We present LuBan, a world-model BPTT framework that refines a multi-gait policy initialized from proximal policy optimization via short imagined rollouts in a learned residual world model.</small></li>\n<li>提出连续梯度调节（CGC）技术，通过引入可微分的着陆、平滑碰撞处理及高度调节，解决了在接触丰富环境中梯度消失与冲突的问题。<br><small>摘要依据：To resolve vanishing, conflicting, and discontinuous first-order gradients in contact-rich adversarial BPTT, we introduce continuous gradient conditioning (CGC), unifying an unclipped, height-modulated style prior and inverse-kinematics height resets with differentiable landing, smooth link-collision, and straight-through terrain gradients.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>强化学习 · 四足机器人 · 足式运动 · 世界模型 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>Quadruped robots adjust stride, frequency, and posture across speeds, heights, and terrains while preserving natural gaits, yet sparse demonstrations cover only fixed speeds and nominal heights on flat ground. Model-free reinforcement learning discovers initial multi-gait behaviors, but high-variance returns limit foot-impact, symmetry, and crouch refinement. Reference-tracking backpropagation through time (BPTT) follows time-aligned trajectories that penalize stride and height extrapolation. We present LuBan, a world-model BPTT framework that refines a multi-gait policy initialized from proximal policy optimization via short imagined rollouts in a learned residual world model. To resolve vanishing, conflicting, and discontinuous first-order gradients in contact-rich adversarial BPTT, we…</p>\n<p><a href=\"https://arxiv.org/abs/2612.08572\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.08572\">PDF</a></p><hr>"
+}

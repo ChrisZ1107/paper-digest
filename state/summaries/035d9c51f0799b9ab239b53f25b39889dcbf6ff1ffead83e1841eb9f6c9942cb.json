@@ -1,0 +1,22 @@
+{
+  "overview": "针对世界动作模型（WAMs）在闭环执行中因动作曝光偏差导致任务失败的问题，本文提出了辅助在线策略自我改进（AOPSI）方法。该方法在缺乏专家轨迹的复合任务数据集上，通过场景图诊断语义失败并触发辅助动作来纠正执行，将成功的自主路径纳入训练集。实验表明，AOPSI显著提升了机器人在RoboCasa及其复合任务中的成功率与未来动作预测质量。",
+  "highlights": [
+    {
+      "text": "提出AOPSI迭代流水线，通过场景图诊断语义失败并触发辅助动作，实现无需人工专家或教师模型的自主数据收集。",
+      "evidence": "For failed attempts, we use a predicate-language scene graph (SG) which encodes spatial relations and object states to diagnose the semantic failure and trigger an assistive action, after which the policy reattempts the task."
+    },
+    {
+      "text": "AOPSI通过整合自主执行获得的成功路径，有效增加了训练数据的多样性，提升了机器人在复杂任务中的执行成功率。",
+      "evidence": "Successful rollouts are appended to the training pool, increasing the diversity and exposing the model to states and physical interactions induced by its own execution."
+    },
+    {
+      "text": "实验结果显示，AOPSI显著超越了基准训练方法，在复合任务成功率及未来预测精度方面均有提升。",
+      "evidence": "Under the same training budget as continued training on RoboCasa data, AOPSI improves success by 3.2 points on RoboCasa and 15.6 points on the first composite task, more than doubles full-composition success, and raises future-prediction PSNR by up to 3.56\\,dB."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "世界模型",
+    "Sim-to-Real"
+  ]
+}

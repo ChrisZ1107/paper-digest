@@ -1,0 +1,21 @@
+{
+  "overview": "本文针对大型语言模型在复杂游戏生成中的空间推理能力评估问题，提出了AAAWorld基准测试。该基准包含1,001个涵盖多种类型的游戏，引入“先游玩后评分”协议，通过参考达成率（RA）衡量生成质量。作者提出了高效消除评估（EEE）机制，并比较了多种模型、反馈策略。研究表明，玩家反馈优于基于自动报告的自我提升机制，且训练的Game Reviewer Agent（GRA）在评估游戏体验方面与人类评价表现出更高的一致性。",
+  "highlights": [
+    {
+      "text": "作者推出了AAAWorld基准测试，利用“先游玩后评分”协议和人类标注来量化生成游戏相对于参考对象的质量达成度。",
+      "evidence": "We introduce AAAWorld, a human-grounded benchmark of 1,001 games across 15 primary and 42 secondary genres. Our play-before-judge protocol pairs synchronized gameplay recordings and inputs with human ratings to measure Reference Attainment (RA), the percentage of quality achieved relative to the reference game."
+    },
+    {
+      "text": "研究发现，相比于基于自动报告的奖励驱动自我提升，引入玩家反馈能更有效地改善游戏的可玩性和整体用户体验。",
+      "evidence": "Multi-round analysis shows player feedback outperforms Reward-driven Self-Improvement (RSI) guided by Auto reports across both playability bottlenecks and overall experience."
+    },
+    {
+      "text": "通过训练的Game Reviewer Agent（GRA），评估得分与人类判断的相关性优于冻结基准模型。",
+      "evidence": "Our trained Game Reviewer Agent (GRA) produces scores closer to human judgments than those of the frozen baselines, with DEV/TEST mean absolute errors of 6.92/7.45 when scoring shared human replays (GRA-35B) and 7.58/7.85 when playing and scoring its own trajectories (GRA-GRPO-9B)."
+    }
+  ],
+  "tags": [
+    "大模型后训练",
+    "推理"
+  ]
+}

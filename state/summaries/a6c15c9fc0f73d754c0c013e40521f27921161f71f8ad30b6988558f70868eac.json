@@ -1,0 +1,21 @@
+{
+  "overview": "针对长时程机器人操作任务，本文提出了一种名为GigaEvo-Robotics的智能体进化框架。该框架融合了编程智能体、基于试错反馈的程序优化及质量多样性搜索，通过评估成对试错结果来进化基于RGB/RGB-D观测的闭环控制器。该方法能够从搜索经验中总结出可复用的技能库和规划器，在BEHAVIOR-1K任务及多种仿真与真实机器人操作测试中表现出良好的任务完成能力与跨场景迁移效果。",
+  "highlights": [
+    {
+      "text": "提出了一种能够自动开发、优化并复用机器人控制器的智能体进化框架。",
+      "evidence": "We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated development, refinement, and reuse of robot controllers."
+    },
+    {
+      "text": "该方法通过存储搜索经验，构建了包含可执行技能、文本洞察和规划器的持久化库，有效支持了新任务的快速开发。",
+      "evidence": "Experience accumulated during search is distilled into a persistent library of executable skills, textual insights, and complete planners, allowing subsequent searches to build upon previously developed solutions."
+    },
+    {
+      "text": "实验结果显示该框架在多种复杂仿真环境及长时程操作任务中均达到了高成功率。",
+      "evidence": "We conduct an extensive evaluation of GigaEvo-Robotics on long-horizon mobile manipulation, with evolved planners achieving a mean task-level Q-score of 0.689 across the 14 reported BEHAVIOR-1K tasks and perform manipulation tasks in previously unseen RoboCasa365 kitchens without further adaptation."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "Sim-to-Real"
+  ]
+}

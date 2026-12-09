@@ -1,0 +1,19 @@
+{
+  "overview": "本文研究了人形机器人的自然行走与复杂地形运动。作者提出了一个基于强化学习的框架，针对不同形态的人形机器人（以Booster T1为例）探索了上肢协调性、能量效率与步态特征。通过引入交互网格运动重定向和速度索引参考运动，作者实现了更高效自然的行走步态。此外，通过融合基于高度图的感知策略，该系统在仿真中实现了高达25厘米的阶梯攀爬能力，并验证了其在不同物理引擎和形态下的有效性。",
+  "highlights": [
+    {
+      "text": "针对T1机器人开发的全身策略显著提高了能效，在三圈试验中，相较于官方控制器，平均绝对机械功率降低了41.2%，转矩速率RMS降低了29.5%。",
+      "evidence": "A whole-body policy deployed on the T1 reduces mean absolute mechanical power by 41.2% and torque-rate RMS by 29.5% relative to the official controller over a three-lap trial."
+    },
+    {
+      "text": "通过引入参考导向，T1机器人在硬件上实现了更对称、更挺拔的步态，并使训练步数减少了约65%。",
+      "evidence": "On the T1, reference guidance yields a less crouched, more symmetric gait on hardware and reaches the observed training-reward plateau in approximately 65% fewer steps."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "人形机器人",
+    "足式运动",
+    "Sim-to-Real"
+  ]
+}
