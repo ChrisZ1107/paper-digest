@@ -1,0 +1,16 @@
+{
+  "overview": "VLX-Decide是一款用于数字和物理环境的多模态代理决策模型。该模型采用系统1思维模式，通过单次前向传递将指令与多模态上下文映射为候选对象的概率分布。通过引入混合读取机制（MoR）并采用递归自我提升（RSI）训练方法，该模型在基准测试中表现出显著的决策性能提升。作者声称，VLX-Decide在MADI基准测试中超越了多种基准模型，有效处理了多样化的多模态决策任务。",
+  "highlights": [
+    {
+      "text": "VLX-Decide提出了一种混合读取机制（MoR），通过结合答案代码预测与学习门控机制，将多模态上下文中的指令映射到候选目标的概率分布。",
+      "evidence": "VLX-Decide introduces a Mixture of Readouts (MoR) that combines answer-code prediction with a learned gate for matching the query to each candidate's representation."
+    },
+    {
+      "text": "利用递归自我提升方法，VLX-Decide模型在性能上取得了显著改进，并在MADI基准测试中超越了所有对比基准模型。",
+      "evidence": "VLX-Decide-27B leads all 29 baselines across all six capabilities, achieving a MADI score of 85.9."
+    }
+  ],
+  "tags": [
+    "推理"
+  ]
+}

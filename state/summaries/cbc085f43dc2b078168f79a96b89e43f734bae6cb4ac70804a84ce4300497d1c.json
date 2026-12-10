@@ -1,0 +1,18 @@
+{
+  "overview": "针对通用灵巧操作策略学习中真实机器人演示数据获取困难的问题，本文提出DexWAM。该模型构建了一套数据处理流水线，将原始的第一视角人类数据转化为高质量的演示，并在超过5万小时的数据上进行预训练。通过引入多视角适配、腕部视角随机丢弃及训练时RTC等后训练策略，该模型实现了有效的Sim-to-Real迁移，在多种任务中展现了优于基准的泛化性能。",
+  "highlights": [
+    {
+      "text": "提出DexWAM框架，通过大规模第一视角人类数据预训练学习通用灵巧控制策略。",
+      "evidence": "Building on this dataset, we present DexWAM, a general world action model pretrained on over 50K hours of egocentric human data within a unified representation space and fine-tuned for downstream dexterous robot control."
+    },
+    {
+      "text": "设计了一系列后训练策略以缓解观测失配，并提升了模型在实时执行中的鲁棒性。",
+      "evidence": "We further introduce post-training strategies, including multi-view adaptation, random wrist-view dropout, and training-time RTC, to reduce the observation mismatch and enable smooth real-time execution."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "Sim-to-Real",
+    "世界模型"
+  ]
+}

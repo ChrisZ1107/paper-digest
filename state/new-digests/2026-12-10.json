@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-10",
+  "timestamp": "2026-12-10T09:01:27.933699+08:00",
+  "title": "2026-12-10 每日新论文 5",
+  "slug": "2026-12-10-new",
+  "papers": [
+    {
+      "id": "2612.12609",
+      "title": "HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning",
+      "abstract": "This article introduces HU2NUT, a hierarchical deep reinforcement learning (H-DRL) framework for HUman-aware HUmanoid Navigation over Uneven Terrain. Conventional humanoid navigation frameworks plan motions on simplified robot models, neglecting the low-level whole-body dynamics and the roughness of the terrain, while locomotion controllers trained with pure DRL tend to produce unnatural gaits. We propose a two-stage training framework comprising four learning pipelines. In the first stage, a low-level locomotion teacher policy is trained with imitation-based DRL, in which privileged terrain information and human motion primitives (MPs) guide the locomotion, and a student policy that uses only proprioceptive observation is distilled from it for real-world deployment; in parallel, a high-level navigation policy is trained directly on sequential LiDAR scans, which improves both its navigation performance and its sim-to-real transferability thanks to the simplified perception in the real world. In the second stage, we extend the navigation policy with the states of the student policy and train it on the full-body humanoid model in uneven, human-populated environments. Extensive benchmarks demonstrate the effectiveness of each policy, and hardware experiments on a Unitree G1 humanoid confirm the sim-to-real transferability.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-09",
+      "date_label": "公告",
+      "age_days": 0.8343510844791667,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.53819,
+      "growth": null,
+      "score": 3.498,
+      "rule_tags": [
+        "强化学习",
+        "人形机器人",
+        "足式运动",
+        "导航",
+        "Sim-to-Real"
+      ],
+      "summary_status": "Gemini 暂不可用，显示规则标签与原文摘要。"
+    },
+    {
+      "id": "2612.13002",
+      "title": "PIVOT: Policy Improvement via Trust-Region Optimization from Deployment Experience",
+      "abstract": "Post-training with real-world experience is critical for reliable deployment of robot foundation models, but heterogeneous data from demonstrations, human corrections, and autonomous rollouts are difficult to convert into stable policy updates. We present PIVOT, an iterative real-world post-training system built on Trust-Region Flow Matching Optimization (TRFO). TRFO provides a unified reinforcement-learning objective for heterogeneous deployment experience, using signed advantages to attract high-value transitions and repel low-value ones within a trust region while preserving the flow-matching training form. At each iteration, we first collect on-robot data using the current policy, estimate transition-level values via distributional TD learning, and then apply TRFO to update the policy. The updated policy is subsequently redeployed on the robot to gather the next round of experience, forming an iterative post-training procedure. On a suite of precise, contact-rich bimanual manipulation tasks, PIVOT yields consistent, monotonic gains over successive iterations, substantially improving success rates and throughput across all evaluated tasks. Project page: https://linshey.com/pivot/.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-09",
+      "date_label": "公告",
+      "age_days": 0.8343510844791667,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.53488,
+      "growth": null,
+      "score": 3.477,
+      "rule_tags": [
+        "大模型后训练"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文提出了PIVOT，一种针对机器人基础模型的迭代式真实环境后训练系统。该方法基于信任域流匹配优化（TRFO），提供了一个统一的强化学习目标函数，用以整合演示、人类修正和自主探索等异构部署数据。通过在信任域内利用符号优势函数更新策略，PIVOT在接触丰富的双臂操作任务中实现了性能的单调提升，有效增强了机器人的任务成功率和处理吞吐量。",
+        "highlights": [
+          {
+            "text": "提出了一种基于信任域流匹配优化（TRFO）的统一框架，能够处理来自机器人部署的各类异构数据。",
+            "evidence": "TRFO provides a unified reinforcement-learning objective for heterogeneous deployment experience, using signed advantages to attract high-value transitions and repel low-value ones within a trust region while preserving the flow-matching training form."
+          },
+          {
+            "text": "实验表明，在多种接触密集的双臂操作任务中，PIVOT通过迭代训练实现了性能的稳定提升。",
+            "evidence": "On a suite of precise, contact-rich bimanual manipulation tasks, PIVOT yields consistent, monotonic gains over successive iterations, substantially improving success rates and throughput across all evaluated tasks."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "大模型后训练"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.12774",
+      "title": "Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning",
+      "abstract": "Reinforcement Learning enables humanoids to learn agile whole-body skills directly from depth images. However, the real world is highly partially observable, so policies must be able to remember observations multiple seconds or even minutes ago. We propose Forget-Me-Not, an architecture that keeps a long-horizon visual memory for Reinforcement Learning policies in three ways. First, we build on Transformer-XL and let our policy attend over a context of past observation encodings, whose entries are managed not according to first-in-first-out but based on their attention scores. Second, we train an odometer network to estimate the robot's pose, which is used to tag each memory entry, and, in motion-tracking tasks, combined with the reference trajectory to reduce tracking drift. Third, we use auxiliary heads to predict height samples and other relevant privileged information to shape the memory representations. We apply Forget-Me-Not to challenging locomotion, loco-manipulation, and motion-tracking tasks that require long-horizon memory. Forget-Me-Not enables the Unitree G1, with a front-facing depth camera, to walk over stepping stones forward, wait for a specified time, and then walk back over the stones that are no longer visible or carry back a box that fully occludes the view. In a cluttered environment, Forget-Me-Not enables the G1 to follow motion trajectories accurately, while avoiding obstacles in front and behind it, and substantially reducing the tracking drift in the horizontal plane on chains of reference motions of up to 10 minutes.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-09",
+      "date_label": "公告",
+      "age_days": 0.8343510844791667,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.52606,
+      "growth": null,
+      "score": 3.419,
+      "rule_tags": [
+        "强化学习",
+        "人形机器人",
+        "足式运动"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "该论文提出了Forget-Me-Not架构，旨在提升人形机器人在长时程视觉记忆任务中的控制性能。该方法基于Transformer-XL，通过注意力评分机制管理视觉记忆，利用测程网络对记忆条目进行位姿标记，并结合辅助任务优化内存表征。实验表明，该架构能使Unitree G1机器人在行走、操作和运动追踪任务中有效利用历史视觉信息，解决遮挡问题并减少长期运动轨迹的漂移。",
+        "highlights": [
+          {
+            "text": "提出一种基于注意力机制的长时程视觉记忆管理方案，优于传统的先进先出策略。",
+            "evidence": "First, we build on Transformer-XL and let our policy attend over a context of past observation encodings, whose entries are managed not according to first-in-first-out but based on their attention scores."
+          },
+          {
+            "text": "通过测程网络进行位姿标注与辅助监督训练，增强了记忆表示的准确性并降低了运动漂移。",
+            "evidence": "Second, we train an odometer network to estimate the robot's pose, which is used to tag each memory entry, and, in motion-tracking tasks, combined with the reference trajectory to reduce tracking drift."
+          },
+          {
+            "text": "实现了在视觉遮挡场景下的长时程控制，支持人形机器人处理长达10分钟的复杂轨迹追踪任务。",
+            "evidence": "In a cluttered environment, Forget-Me-Not enables the G1 to follow motion trajectories accurately, while avoiding obstacles in front and behind it, and substantially reducing the tracking drift in the horizontal plane on chains of reference motions of up to 10 minutes."
+          }
+        ],
+        "tags": [
+          "强化学习",
+          "人形机器人",
+          "足式运动"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.12429",
+      "title": "Contact as a Unified World-Model Interface for Humanoid Whole-Body Interaction",
+      "abstract": "World models offer an efficient path to humanoid motion tracking compared to costly model-free reinforcement learning. However, existing humanoid world models observe only the robot state, or add local ground height and clearance, which describe static terrain but not movable objects. We introduce ContactWM, a world model that represents the environment through pairwise contact tokens. Our key insight is that diverse interactions share the same physical mechanism of local body-surface contact, enabling a uniform token representation across scenes and objects. At each imagined state, a differentiable geometry query finds the nearest body-surface pairs among robot links, objects, and the scene, and encodes each pair as a token, including surfaces that are close but not yet touched. The world model can therefore anticipate contact before impact, predict robot and object states from the same tokens, and pass policy gradients through the approaching geometry. We hypothesize that contact tokens serve as a unified world-model interface across terrain, static scenes, and movable objects, while achieving substantially higher training efficiency than model-free reinforcement learning. We train one policy per dataset from scratch, using 2,031 OmniRetarget clips, 3,185 GRAIL clips, and 201 multi-object clips adapted from OmniRetarget. On OmniRetarget platform climbing, tracking success reaches 56.0% with contact tokens, compared with 38.6% with foot and pelvis clearance, 18.4% with a height grid, and 3.5% with geometry omitted from the world-model input. Across the full OmniRetarget training set, ContactWM achieves 80.3% success versus 26.4% for PPO at equal simulator steps.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-09",
+      "date_label": "公告",
+      "age_days": 0.8343510844791667,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.50304,
+      "growth": null,
+      "score": 3.27,
+      "rule_tags": [
+        "强化学习",
+        "PPO",
+        "人形机器人",
+        "世界模型"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对现有类人机器人世界模型在处理动态环境与可移动物体时的不足，本文提出了ContactWM框架。该方法通过将环境交互转化为成对的接触标记（contact tokens）作为统一接口，利用可微几何查询来捕捉机器人、物体与场景间的接触关系，并预测接触发生前后的状态。作者声称该模型在多个交互场景中实现了更高的训练效率与动作跟踪成功率，优于传统免模型强化学习方法。",
+        "highlights": [
+          {
+            "text": "提出了一种基于接触标记的统一环境表达方式，使模型能够预测接触并统一处理静态地形与可移动物体。",
+            "evidence": "Our key insight is that diverse interactions share the same physical mechanism of local body-surface contact, enabling a uniform token representation across scenes and objects."
+          },
+          {
+            "text": "在多项评估中展现出优于现有基准的跟踪成功率和训练效率。",
+            "evidence": "Across the full OmniRetarget training set, ContactWM achieves 80.3% success versus 26.4% for PPO at equal simulator steps."
+          }
+        ],
+        "tags": [
+          "世界模型",
+          "人形机器人"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.12304",
+      "title": "Never Stop Learning: Test-Time Reinforcement Learning for Vision-Language-Action Models",
+      "abstract": "Test-time compute scaling offers a promising path for improving foundation models beyond training-time data and parameters. For Vision-Language-Action (VLA) models, however, applying this paradigm through online reinforcement learning remains challenging due to two coupled limitations. Candidate chunks are often biased toward the pretrained policy's high-likelihood regions, while sparse outcome-level feedback lacks process grounding, making reward signals weakly discriminative and exploration insufficiently guided. To address these challenges, we propose EXPLORE, a simulator-based test-time reinforcement learning framework that coordinates exploitation and exploration for action-chunk generation and drives policy optimization with physics-grounded process rewards. Through this joint design, EXPLORE broadens the effective action space while preserving the pretrained prior and derives faithful process rewards from dense physical interaction feedback to guide online policy improvement. Experiments on SimplerEnv-WidowX, DexMG, and RoboCasa validate the effectiveness of EXPLORE, with consistent improvements across autoregressive and diffusion-based VLA backbones.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-09",
+      "date_label": "公告",
+      "age_days": 0.8343510844791667,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.49335,
+      "growth": null,
+      "score": 3.207,
+      "rule_tags": [
+        "强化学习",
+        "视觉语言动作"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文针对视觉语言动作（VLA）模型在测试阶段通过在线强化学习进行扩展时，面临动作空间受限于预训练策略及奖励信号反馈稀疏的问题，提出了EXPLORE框架。该框架结合基于模拟器的动作序列生成与物理驱动的过程奖励机制，旨在通过平衡开发与探索，利用密集物理反馈引导模型实现在线策略优化，并在多项机器人控制基准测试中验证了其有效性。",
+        "highlights": [
+          {
+            "text": "提出EXPLORE框架，通过协同动作块生成与过程奖励机制，有效解决VLA模型测试时在线强化学习的探索不足与奖励稀疏问题。",
+            "evidence": "To address these challenges, we propose EXPLORE, a simulator-based test-time reinforcement learning framework that coordinates exploitation and exploration for action-chunk generation and drives policy optimization with physics-grounded process rewards."
+          },
+          {
+            "text": "实验证明EXPLORE在不同VLA主干网络（包括自回归模型和扩散模型）上均能实现性能的持续提升。",
+            "evidence": "Experiments on SimplerEnv-WidowX, DexMG, and RoboCasa validate the effectiveness of EXPLORE, with consistent improvements across autoregressive and diffusion-based VLA backbones."
+          }
+        ],
+        "tags": [
+          "强化学习",
+          "机器人操作",
+          "视觉语言动作"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    }
+  ],
+  "candidate_count": 841,
+  "personalization_note": "已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。",
+  "html": "<h1>2026-12-10 每日新论文 5</h1>\n<p>机器人 · 强化学习 · 通用 AI</p>\n<p>生成时间：2026-12-10 09:01 CST。从 841 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>\n<p>本栏优先收录最近发布且未出现在近期日报的 arXiv 论文，不按热度排序；相关性分用于结合你的 Zotero 收藏偏好。</p>\n<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>\n<p>本次合格候选不足 10 篇，实际收录 5 篇。</p>\n<h2>1. HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning</h2>\n<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-09 · 综合分 3.50</p>\n<p>Zotero 摘要相关性：0.538（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · 人形机器人 · 足式运动 · 导航 · Sim-to-Real</p>\n<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>\n<p><strong>原文摘要节选：</strong>This article introduces HU2NUT, a hierarchical deep reinforcement learning (H-DRL) framework for HUman-aware HUmanoid Navigation over Uneven Terrain. Conventional humanoid navigation frameworks plan motions on simplified robot models, neglecting the low-level whole-body dynamics and the roughness of the terrain, while locomotion controllers trained with pure DRL tend to produce unnatural gaits. We propose a two-stage training framework comprising four learning pipelines. In the first stage, a low-level locomotion teacher policy is trained with imitation-based DRL, in which privileged terrain information and human motion primitives (MPs) guide the locomotion, and a student policy that uses only proprioceptive observation is distilled from it for real-world deployment; in parallel, a…</p>\n<p><a href=\"https://arxiv.org/abs/2612.12609\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.12609\">PDF</a></p><hr>\n<h2>2. PIVOT: Policy Improvement via Trust-Region Optimization from Deployment Experience</h2>\n<p><strong>机器人</strong> · 公告 2026-12-09 · 综合分 3.48</p>\n<p>Zotero 摘要相关性：0.535（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>大模型后训练</p>\n<p><strong>中文概述：</strong>本文提出了PIVOT，一种针对机器人基础模型的迭代式真实环境后训练系统。该方法基于信任域流匹配优化（TRFO），提供了一个统一的强化学习目标函数，用以整合演示、人类修正和自主探索等异构部署数据。通过在信任域内利用符号优势函数更新策略，PIVOT在接触丰富的双臂操作任务中实现了性能的单调提升，有效增强了机器人的任务成功率和处理吞吐量。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出了一种基于信任域流匹配优化（TRFO）的统一框架，能够处理来自机器人部署的各类异构数据。<br><small>摘要依据：TRFO provides a unified reinforcement-learning objective for heterogeneous deployment experience, using signed advantages to attract high-value transitions and repel low-value ones within a trust region while preserving the flow-matching training form.</small></li>\n<li>实验表明，在多种接触密集的双臂操作任务中，PIVOT通过迭代训练实现了性能的稳定提升。<br><small>摘要依据：On a suite of precise, contact-rich bimanual manipulation tasks, PIVOT yields consistent, monotonic gains over successive iterations, substantially improving success rates and throughput across all evaluated tasks.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 大模型后训练</p>\n<p><strong>原文摘要节选：</strong>Post-training with real-world experience is critical for reliable deployment of robot foundation models, but heterogeneous data from demonstrations, human corrections, and autonomous rollouts are difficult to convert into stable policy updates. We present PIVOT, an iterative real-world post-training system built on Trust-Region Flow Matching Optimization (TRFO). TRFO provides a unified reinforcement-learning objective for heterogeneous deployment experience, using signed advantages to attract high-value transitions and repel low-value ones within a trust region while preserving the flow-matching training form. At each iteration, we first collect on-robot data using the current policy, estimate transition-level values via distributional TD learning, and then apply TRFO to update the…</p>\n<p><a href=\"https://arxiv.org/abs/2612.13002\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.13002\">PDF</a></p><hr>\n<h2>3. Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning</h2>\n<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-09 · 综合分 3.42</p>\n<p>Zotero 摘要相关性：0.526（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · 人形机器人 · 足式运动</p>\n<p><strong>中文概述：</strong>该论文提出了Forget-Me-Not架构，旨在提升人形机器人在长时程视觉记忆任务中的控制性能。该方法基于Transformer-XL，通过注意力评分机制管理视觉记忆，利用测程网络对记忆条目进行位姿标记，并结合辅助任务优化内存表征。实验表明，该架构能使Unitree G1机器人在行走、操作和运动追踪任务中有效利用历史视觉信息，解决遮挡问题并减少长期运动轨迹的漂移。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出一种基于注意力机制的长时程视觉记忆管理方案，优于传统的先进先出策略。<br><small>摘要依据：First, we build on Transformer-XL and let our policy attend over a context of past observation encodings, whose entries are managed not according to first-in-first-out but based on their attention scores.</small></li>\n<li>通过测程网络进行位姿标注与辅助监督训练，增强了记忆表示的准确性并降低了运动漂移。<br><small>摘要依据：Second, we train an odometer network to estimate the robot&#x27;s pose, which is used to tag each memory entry, and, in motion-tracking tasks, combined with the reference trajectory to reduce tracking drift.</small></li>\n<li>实现了在视觉遮挡场景下的长时程控制，支持人形机器人处理长达10分钟的复杂轨迹追踪任务。<br><small>摘要依据：In a cluttered environment, Forget-Me-Not enables the G1 to follow motion trajectories accurately, while avoiding obstacles in front and behind it, and substantially reducing the tracking drift in the horizontal plane on chains of reference motions of up to 10 minutes.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>强化学习 · 人形机器人 · 足式运动</p>\n<p><strong>原文摘要节选：</strong>Reinforcement Learning enables humanoids to learn agile whole-body skills directly from depth images. However, the real world is highly partially observable, so policies must be able to remember observations multiple seconds or even minutes ago. We propose Forget-Me-Not, an architecture that keeps a long-horizon visual memory for Reinforcement Learning policies in three ways. First, we build on Transformer-XL and let our policy attend over a context of past observation encodings, whose entries are managed not according to first-in-first-out but based on their attention scores. Second, we train an odometer network to estimate the robot&#x27;s pose, which is used to tag each memory entry, and, in motion-tracking tasks, combined with the reference trajectory to reduce tracking drift. Third, we…</p>\n<p><a href=\"https://arxiv.org/abs/2612.12774\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.12774\">PDF</a></p><hr>\n<h2>4. Contact as a Unified World-Model Interface for Humanoid Whole-Body Interaction</h2>\n<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-09 · 综合分 3.27</p>\n<p>Zotero 摘要相关性：0.503（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · PPO · 人形机器人 · 世界模型</p>\n<p><strong>中文概述：</strong>针对现有类人机器人世界模型在处理动态环境与可移动物体时的不足，本文提出了ContactWM框架。该方法通过将环境交互转化为成对的接触标记（contact tokens）作为统一接口，利用可微几何查询来捕捉机器人、物体与场景间的接触关系，并预测接触发生前后的状态。作者声称该模型在多个交互场景中实现了更高的训练效率与动作跟踪成功率，优于传统免模型强化学习方法。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出了一种基于接触标记的统一环境表达方式，使模型能够预测接触并统一处理静态地形与可移动物体。<br><small>摘要依据：Our key insight is that diverse interactions share the same physical mechanism of local body-surface contact, enabling a uniform token representation across scenes and objects.</small></li>\n<li>在多项评估中展现出优于现有基准的跟踪成功率和训练效率。<br><small>摘要依据：Across the full OmniRetarget training set, ContactWM achieves 80.3% success versus 26.4% for PPO at equal simulator steps.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>世界模型 · 人形机器人</p>\n<p><strong>原文摘要节选：</strong>World models offer an efficient path to humanoid motion tracking compared to costly model-free reinforcement learning. However, existing humanoid world models observe only the robot state, or add local ground height and clearance, which describe static terrain but not movable objects. We introduce ContactWM, a world model that represents the environment through pairwise contact tokens. Our key insight is that diverse interactions share the same physical mechanism of local body-surface contact, enabling a uniform token representation across scenes and objects. At each imagined state, a differentiable geometry query finds the nearest body-surface pairs among robot links, objects, and the scene, and encodes each pair as a token, including surfaces that are close but not yet touched. The…</p>\n<p><a href=\"https://arxiv.org/abs/2612.12429\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.12429\">PDF</a></p><hr>\n<h2>5. Never Stop Learning: Test-Time Reinforcement Learning for Vision-Language-Action Models</h2>\n<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-09 · 综合分 3.21</p>\n<p>Zotero 摘要相关性：0.493（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · 视觉语言动作</p>\n<p><strong>中文概述：</strong>本文针对视觉语言动作（VLA）模型在测试阶段通过在线强化学习进行扩展时，面临动作空间受限于预训练策略及奖励信号反馈稀疏的问题，提出了EXPLORE框架。该框架结合基于模拟器的动作序列生成与物理驱动的过程奖励机制，旨在通过平衡开发与探索，利用密集物理反馈引导模型实现在线策略优化，并在多项机器人控制基准测试中验证了其有效性。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出EXPLORE框架，通过协同动作块生成与过程奖励机制，有效解决VLA模型测试时在线强化学习的探索不足与奖励稀疏问题。<br><small>摘要依据：To address these challenges, we propose EXPLORE, a simulator-based test-time reinforcement learning framework that coordinates exploitation and exploration for action-chunk generation and drives policy optimization with physics-grounded process rewards.</small></li>\n<li>实验证明EXPLORE在不同VLA主干网络（包括自回归模型和扩散模型）上均能实现性能的持续提升。<br><small>摘要依据：Experiments on SimplerEnv-WidowX, DexMG, and RoboCasa validate the effectiveness of EXPLORE, with consistent improvements across autoregressive and diffusion-based VLA backbones.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>强化学习 · 机器人操作 · 视觉语言动作</p>\n<p><strong>原文摘要节选：</strong>Test-time compute scaling offers a promising path for improving foundation models beyond training-time data and parameters. For Vision-Language-Action (VLA) models, however, applying this paradigm through online reinforcement learning remains challenging due to two coupled limitations. Candidate chunks are often biased toward the pretrained policy&#x27;s high-likelihood regions, while sparse outcome-level feedback lacks process grounding, making reward signals weakly discriminative and exploration insufficiently guided. To address these challenges, we propose EXPLORE, a simulator-based test-time reinforcement learning framework that coordinates exploitation and exploration for action-chunk generation and drives policy optimization with physics-grounded process rewards. Through this joint…</p>\n<p><a href=\"https://arxiv.org/abs/2612.12304\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.12304\">PDF</a></p><hr>"
+}

@@ -1,0 +1,18 @@
+{
+  "overview": "本文针对视觉语言动作（VLA）模型在测试阶段通过在线强化学习进行扩展时，面临动作空间受限于预训练策略及奖励信号反馈稀疏的问题，提出了EXPLORE框架。该框架结合基于模拟器的动作序列生成与物理驱动的过程奖励机制，旨在通过平衡开发与探索，利用密集物理反馈引导模型实现在线策略优化，并在多项机器人控制基准测试中验证了其有效性。",
+  "highlights": [
+    {
+      "text": "提出EXPLORE框架，通过协同动作块生成与过程奖励机制，有效解决VLA模型测试时在线强化学习的探索不足与奖励稀疏问题。",
+      "evidence": "To address these challenges, we propose EXPLORE, a simulator-based test-time reinforcement learning framework that coordinates exploitation and exploration for action-chunk generation and drives policy optimization with physics-grounded process rewards."
+    },
+    {
+      "text": "实验证明EXPLORE在不同VLA主干网络（包括自回归模型和扩散模型）上均能实现性能的持续提升。",
+      "evidence": "Experiments on SimplerEnv-WidowX, DexMG, and RoboCasa validate the effectiveness of EXPLORE, with consistent improvements across autoregressive and diffusion-based VLA backbones."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "机器人操作",
+    "视觉语言动作"
+  ]
+}

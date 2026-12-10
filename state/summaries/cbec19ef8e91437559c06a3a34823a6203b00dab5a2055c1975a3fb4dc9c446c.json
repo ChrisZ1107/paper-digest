@@ -1,0 +1,18 @@
+{
+  "overview": "针对GRPO在长程多轮任务中奖励稀疏及On-policy蒸馏训练成本高的问题，本研究提出了Off-Policy Hindsight Distillation（OPHD）方法。该方法在单次GRPO运行中，利用已训练的未来检查点作为教师模型，通过重要性采样回放数据，为学生模型提供密集的逐token信号。实验表明，该方法在提升指令遵循、问答及工具使用任务性能的同时，显著降低了相比传统蒸馏方法的训练成本。",
+  "highlights": [
+    {
+      "text": "OPHD在单次GRPO训练过程中通过回放教师数据并进行重要性加权，实现了无需额外预训练教师即可提供密集奖励信号的目标。",
+      "evidence": "We propose Off-Policy Hindsight Distillation (OPHD), which obtains a dense signal within a single GRPO run. A teacher trains with GRPO as usual, while the student generates no rollouts of its own and instead replays the teacher's batches in order, with importance weighting to correct for the off-policy data."
+    },
+    {
+      "text": "在Qwen3-8B模型上，MOPHD方法在多领域任务中的平均准确率优于GRPO及多教师OPD，且训练效率显著高于多教师蒸馏方案。",
+      "evidence": "On Qwen3-8B across instruction following, search QA, and τ^2-bench, MOPHD improves mean accuracy by +3.2 points (9% relative) over GRPO and +2.0 points (5% relative) over multi-teacher OPD, at 1.15x GRPO's training time versus 1.99x for MOPD."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "大模型后训练",
+    "推理"
+  ]
+}

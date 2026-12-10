@@ -1,0 +1,20 @@
+{
+  "overview": "针对现有代理条件世界建模数据集规模不足、保真度单一及长时一致性差的问题，本文提出了包含多模态与多保真度的数据集WorldRender。该数据集将RGB视频与不同细节水平的代理（proxy）配对，并包含多种视觉辅助信息。作者开发了一种几何引导的记忆机制以增强长时一致性，实验表明，在WorldRender上训练的模型在重访一致性方面优于现有的闭源模型，同时作者还提供了一个用于评估跨场景外观记忆的基准测试。",
+  "highlights": [
+    {
+      "text": "构建了包含多模态与多保真度的WorldRender数据集，为代理条件下的世界建模提供了丰富的训练数据与长时轨迹支持。",
+      "evidence": "To address these limitations, we introduce WorldRender, a comprehensive dataset for proxy-conditioned world modeling. It pairs RGB videos with colored and white-box proxies at three levels of detail, covering diverse local revisits and long traversals in both first- and third-person views."
+    },
+    {
+      "text": "提出一种几何引导的记忆机制，通过检索历史视图增强生成过程中的长时轨迹一致性。",
+      "evidence": "To improve long-horizon consistency, we also develop a geometry-guided memory mechanism that retrieves complementary historical views as references for subsequent generation."
+    },
+    {
+      "text": "引入了针对外观记忆的评估基准，系统化对比了模型在代理控制下维持生成内容的能力。",
+      "evidence": "Finally, we introduce a benchmark to evaluate appearance memory across scenes and revisit intervals, enabling systematic comparisons of how well models retain generated content under proxy control."
+    }
+  ],
+  "tags": [
+    "世界模型"
+  ]
+}

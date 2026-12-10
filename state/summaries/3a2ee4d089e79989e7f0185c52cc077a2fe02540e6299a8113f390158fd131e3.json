@@ -1,0 +1,17 @@
+{
+  "overview": "针对现有类人机器人世界模型在处理动态环境与可移动物体时的不足，本文提出了ContactWM框架。该方法通过将环境交互转化为成对的接触标记（contact tokens）作为统一接口，利用可微几何查询来捕捉机器人、物体与场景间的接触关系，并预测接触发生前后的状态。作者声称该模型在多个交互场景中实现了更高的训练效率与动作跟踪成功率，优于传统免模型强化学习方法。",
+  "highlights": [
+    {
+      "text": "提出了一种基于接触标记的统一环境表达方式，使模型能够预测接触并统一处理静态地形与可移动物体。",
+      "evidence": "Our key insight is that diverse interactions share the same physical mechanism of local body-surface contact, enabling a uniform token representation across scenes and objects."
+    },
+    {
+      "text": "在多项评估中展现出优于现有基准的跟踪成功率和训练效率。",
+      "evidence": "Across the full OmniRetarget training set, ContactWM achieves 80.3% success versus 26.4% for PPO at equal simulator steps."
+    }
+  ],
+  "tags": [
+    "世界模型",
+    "人形机器人"
+  ]
+}

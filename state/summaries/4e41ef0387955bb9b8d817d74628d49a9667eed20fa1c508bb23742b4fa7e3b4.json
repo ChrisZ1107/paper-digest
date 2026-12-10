@@ -1,0 +1,14 @@
+{
+  "overview": "针对现有三维程序生成方法受限于机械CAD模型或推理成本高昂的问题，作者提出了Code-Any-Shape模型。该方法引入了统一的几何语言GeoFunc，并通过构建大规模数据集CAS-600K进行监督微调和强化学习训练。实验结果显示，该模型能通过单次前向传递生成三维程序，在保证几何准确性的同时大幅降低了计算成本，在多个基准测试中表现优于现有的前沿模型。",
+  "highlights": [
+    {
+      "text": "Code-Any-Shape通过单次前向传递即可生成与图像对齐的三维程序，显著降低了推理成本。",
+      "evidence": "we present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass."
+    },
+    {
+      "text": "该方法在保持几何精度的同时，推理成本较基于迭代渲染的智能体方法降低了约200倍。",
+      "evidence": "Extensive experiments show that it surpasses frontier proprietary models in geometric accuracy, matches agent-based methods at roughly 200x lower cost, and achieves state-of-the-art performance on CAS-Bench and three external benchmarks."
+    }
+  ],
+  "tags": []
+}

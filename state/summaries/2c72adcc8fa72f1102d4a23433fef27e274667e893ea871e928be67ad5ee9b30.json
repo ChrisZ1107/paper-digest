@@ -1,0 +1,22 @@
+{
+  "overview": "该论文提出了Forget-Me-Not架构，旨在提升人形机器人在长时程视觉记忆任务中的控制性能。该方法基于Transformer-XL，通过注意力评分机制管理视觉记忆，利用测程网络对记忆条目进行位姿标记，并结合辅助任务优化内存表征。实验表明，该架构能使Unitree G1机器人在行走、操作和运动追踪任务中有效利用历史视觉信息，解决遮挡问题并减少长期运动轨迹的漂移。",
+  "highlights": [
+    {
+      "text": "提出一种基于注意力机制的长时程视觉记忆管理方案，优于传统的先进先出策略。",
+      "evidence": "First, we build on Transformer-XL and let our policy attend over a context of past observation encodings, whose entries are managed not according to first-in-first-out but based on their attention scores."
+    },
+    {
+      "text": "通过测程网络进行位姿标注与辅助监督训练，增强了记忆表示的准确性并降低了运动漂移。",
+      "evidence": "Second, we train an odometer network to estimate the robot's pose, which is used to tag each memory entry, and, in motion-tracking tasks, combined with the reference trajectory to reduce tracking drift."
+    },
+    {
+      "text": "实现了在视觉遮挡场景下的长时程控制，支持人形机器人处理长达10分钟的复杂轨迹追踪任务。",
+      "evidence": "In a cluttered environment, Forget-Me-Not enables the G1 to follow motion trajectories accurately, while avoiding obstacles in front and behind it, and substantially reducing the tracking drift in the horizontal plane on chains of reference motions of up to 10 minutes."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "人形机器人",
+    "足式运动"
+  ]
+}

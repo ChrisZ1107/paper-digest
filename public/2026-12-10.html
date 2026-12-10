@@ -1,0 +1,146 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>2026-12-10 热门论文 Top 10｜机器人·强化学习·AI</title><body><h1>2026-12-10 热门论文 Top 10</h1>
+<p>机器人 · 强化学习 · 通用 AI</p>
+<p>生成时间：2026-12-10 09:01 CST。从 841 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>
+<p>候选来源：<a href="https://huggingface.co/papers">Hugging Face Papers</a> 和启用个性化时的 arXiv 新论文。热度分结合热榜位置、点赞、讨论、时间衰减及已观测到的增长；不代表学术质量，也不覆盖全部 arXiv 论文。</p>
+<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>
+<h2>1. DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data</h2>
+<p><strong>机器人</strong> · 发表 2026-12-06 · 综合分 5.72</p>
+<p>Zotero 摘要相关性：0.470（相似度分数，不是概率）。</p>
+<p>HF 点赞 27 · 讨论 2 · 本次 HF 热榜第 86 位 · 仓库累计 Star 14（仓库可能包含多篇论文）</p>
+<p>较上次观测（1.0 天前）：点赞 +27 · 讨论 +2。</p>
+<p><strong>规则标签：</strong>机器人操作 · 大模型后训练</p>
+<p><strong>中文概述：</strong>针对通用灵巧操作策略学习中真实机器人演示数据获取困难的问题，本文提出DexWAM。该模型构建了一套数据处理流水线，将原始的第一视角人类数据转化为高质量的演示，并在超过5万小时的数据上进行预训练。通过引入多视角适配、腕部视角随机丢弃及训练时RTC等后训练策略，该模型实现了有效的Sim-to-Real迁移，在多种任务中展现了优于基准的泛化性能。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>提出DexWAM框架，通过大规模第一视角人类数据预训练学习通用灵巧控制策略。<br><small>摘要依据：Building on this dataset, we present DexWAM, a general world action model pretrained on over 50K hours of egocentric human data within a unified representation space and fine-tuned for downstream dexterous robot control.</small></li>
+<li>设计了一系列后训练策略以缓解观测失配，并提升了模型在实时执行中的鲁棒性。<br><small>摘要依据：We further introduce post-training strategies, including multi-view adaptation, random wrist-view dropout, and training-time RTC, to reduce the observation mismatch and enable smooth real-time execution.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real · 世界模型</p>
+<p><strong>原文摘要节选：</strong>Learning generalist dexterous policies requires large and diverse manipulation data, yet collecting real-robot demonstrations at scale remains expensive and difficult. In contrast, egocentric human demonstrations offer a scalable source of supervision, but are often noisy and suboptimal for dexterous robot learning. To address this issue, we develop an efficient data curation pipeline that transforms raw human data into high-quality dexterous manipulation demonstrations through filtering, retargeting, alignment and hierarchical language annotation. Building on this dataset, we present DexWAM, a general world action model pretrained on over 50K hours of egocentric human data within a unified representation space and fine-tuned for downstream dexterous robot control. We further introduce…</p>
+<p><a href="https://arxiv.org/abs/2612.09718">论文原文</a> · <a href="https://arxiv.org/pdf/2612.09718">PDF</a> · <a href="https://huggingface.co/papers/2612.09718">讨论与热度</a> · <a href="https://github.com/zhaorw02/DexWAM">代码</a></p><hr>
+<h2>2. Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning</h2>
+<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-01 · 综合分 5.51</p>
+<p>Zotero 摘要相关性：0.507（相似度分数，不是概率）。</p>
+<p>HF 点赞 50 · 讨论 3 · 本次 HF 热榜第 49 位 · 仓库累计 Star 144（仓库可能包含多篇论文）</p>
+<p>较上次观测（1.0 天前）：点赞 +2 · 讨论 +0 · Star +4。</p>
+<p><strong>规则标签：</strong>强化学习 · 大模型后训练</p>
+<p><strong>中文概述：</strong>本文提出Neso系列机器人使用智能体（RUA），包含4B和27B版本，旨在实现闭环机器人操作。作者开发了Neso-RL方法，通过树状课程、可验证任务进度及阶段性上下文退火来提升训练效率。实验表明，Neso模型在LIBERO-Spatial基准测试中显著提升了成功率，并表现出一定的零样本泛化能力及对不同硬件配置的适应性，展示了大规模机器人智能体训练的可行性。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>提出Neso-RL训练框架，通过树状课程、可验证进度和上下文退火机制，有效解决了机器人强化学习中的稀疏奖励和长序列探索难题。<br><small>摘要依据：To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts.</small></li>
+<li>经强化学习微调后，Neso-27B和4B模型在LIBERO-Spatial任务上的成功率显著提高，并展现出良好的任务鲁棒性和跨平台泛化潜力。<br><small>摘要依据：On LIBERO-Spatial, post-training raises the success rate of Neso-27B from 0.2% to 70.6%, and the 4B model even reaches 71.6%.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>强化学习 · 机器人操作 · Sim-to-Real · 大模型后训练</p>
+<p><strong>原文摘要节选：</strong>We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts. We further distill the successful RL rollouts of Neso-27B into Neso-4B and refine it with RL to enable local deployment of RUA. On LIBERO-Spatial,…</p>
+<p><a href="https://arxiv.org/abs/2612.02557">论文原文</a> · <a href="https://arxiv.org/pdf/2612.02557">PDF</a> · <a href="https://huggingface.co/papers/2612.02557">讨论与热度</a> · <a href="https://github.com/molinx-ai/Neso">代码</a></p><hr>
+<h2>3. GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots</h2>
+<p><strong>机器人</strong> · 发表 2026-12-07 · 综合分 5.45</p>
+<p>Zotero 摘要相关性：0.499（相似度分数，不是概率）。</p>
+<p>HF 点赞 31 · 讨论 2 · 仓库累计 Star 1（仓库可能包含多篇论文）</p>
+<p>较上次观测（1.0 天前）：点赞 +1 · 讨论 +1 · Star +0。</p>
+<p><strong>规则标签：</strong>Sim-to-Real · 视觉语言动作</p>
+<p><strong>中文概述：</strong>针对长时程机器人操作任务，本文提出了一种名为GigaEvo-Robotics的智能体进化框架。该框架融合了编程智能体、基于试错反馈的程序优化及质量多样性搜索，通过评估成对试错结果来进化基于RGB/RGB-D观测的闭环控制器。该方法能够从搜索经验中总结出可复用的技能库和规划器，在BEHAVIOR-1K任务及多种仿真与真实机器人操作测试中表现出良好的任务完成能力与跨场景迁移效果。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>提出了一种能够自动开发、优化并复用机器人控制器的智能体进化框架。<br><small>摘要依据：We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated development, refinement, and reuse of robot controllers.</small></li>
+<li>该方法通过存储搜索经验，构建了包含可执行技能、文本洞察和规划器的持久化库，有效支持了新任务的快速开发。<br><small>摘要依据：Experience accumulated during search is distilled into a persistent library of executable skills, textual insights, and complete planners, allowing subsequent searches to build upon previously developed solutions.</small></li>
+<li>实验结果显示该框架在多种复杂仿真环境及长时程操作任务中均达到了高成功率。<br><small>摘要依据：We conduct an extensive evaluation of GigaEvo-Robotics on long-horizon mobile manipulation, with evolved planners achieving a mean task-level Q-score of 0.689 across the 14 reported BEHAVIOR-1K tasks and perform manipulation tasks in previously unseen RoboCasa365 kitchens without further adaptation.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real</p>
+<p><strong>原文摘要节选：</strong>Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated development, refinement, and reuse of robot controllers. The framework combines coding agents, rollout-driven program refinement, and quality-diversity search to evolve executable closed-loop controllers operating on RGB or RGB-D observations and proprioception. Evaluating each offspring and its parent on identical task configurations yields paired rollouts that reveal improvements and regressions and guide evolutionary selection. Experience accumulated during search is distilled into a persistent library of executable skills, textual…</p>
+<p><a href="https://arxiv.org/abs/2612.02290">论文原文</a> · <a href="https://arxiv.org/pdf/2612.02290">PDF</a> · <a href="https://huggingface.co/papers/2612.02290">讨论与热度</a> · <a href="https://github.com/CognitiveAISystems/GigaEvo-Robotics">代码</a></p><hr>
+<h2>4. WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling</h2>
+<p><strong>通用 AI</strong> · 发表 2026-12-07 · 综合分 5.19</p>
+<p>Zotero 摘要相关性：0.358（相似度分数，不是概率）。</p>
+<p>HF 点赞 79 · 讨论 1 · 本次 HF 热榜第 40 位 · 仓库累计 Star 109（仓库可能包含多篇论文）</p>
+<p>较上次观测（1.0 天前）：点赞 +74 · 讨论 +0 · Star +103。</p>
+<p><strong>规则标签：</strong>世界模型</p>
+<p><strong>中文概述：</strong>针对现有代理条件世界建模数据集规模不足、保真度单一及长时一致性差的问题，本文提出了包含多模态与多保真度的数据集WorldRender。该数据集将RGB视频与不同细节水平的代理（proxy）配对，并包含多种视觉辅助信息。作者开发了一种几何引导的记忆机制以增强长时一致性，实验表明，在WorldRender上训练的模型在重访一致性方面优于现有的闭源模型，同时作者还提供了一个用于评估跨场景外观记忆的基准测试。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>构建了包含多模态与多保真度的WorldRender数据集，为代理条件下的世界建模提供了丰富的训练数据与长时轨迹支持。<br><small>摘要依据：To address these limitations, we introduce WorldRender, a comprehensive dataset for proxy-conditioned world modeling. It pairs RGB videos with colored and white-box proxies at three levels of detail, covering diverse local revisits and long traversals in both first- and third-person views.</small></li>
+<li>提出一种几何引导的记忆机制，通过检索历史视图增强生成过程中的长时轨迹一致性。<br><small>摘要依据：To improve long-horizon consistency, we also develop a geometry-guided memory mechanism that retrieves complementary historical views as references for subsequent generation.</small></li>
+<li>引入了针对外观记忆的评估基准，系统化对比了模型在代理控制下维持生成内容的能力。<br><small>摘要依据：Finally, we introduce a benchmark to evaluate appearance memory across scenes and revisit intervals, enabling systematic comparisons of how well models retain generated content under proxy control.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>世界模型</p>
+<p><strong>原文摘要节选：</strong>Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajectories and repeated visits. However, existing datasets are limited in scale and cover a narrow range of proxy fidelities and modalities, with short trajectories that lack sufficient loop closures for learning long-term consistency. To address these limitations, we introduce WorldRender, a comprehensive dataset for proxy-conditioned world modeling. It pairs RGB videos with colored and white-box proxies at three levels of detail, covering…</p>
+<p><a href="https://arxiv.org/abs/2612.11702">论文原文</a> · <a href="https://arxiv.org/pdf/2612.11702">PDF</a> · <a href="https://huggingface.co/papers/2612.11702">讨论与热度</a> · <a href="https://github.com/TencentARC/WorldRender">代码</a></p><hr>
+<h2>5. VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments</h2>
+<p><strong>机器人</strong> · 发表 2026-12-07 · 综合分 5.08</p>
+<p>Zotero 摘要相关性：0.408（相似度分数，不是概率）。</p>
+<p>HF 点赞 10 · 讨论 1 · 仓库累计 Star 134（仓库可能包含多篇论文）</p>
+<p>较上次观测（1.0 天前）：点赞 +10 · 讨论 +1。</p>
+<p><strong>中文概述：</strong>VLX-Decide是一款用于数字和物理环境的多模态代理决策模型。该模型采用系统1思维模式，通过单次前向传递将指令与多模态上下文映射为候选对象的概率分布。通过引入混合读取机制（MoR）并采用递归自我提升（RSI）训练方法，该模型在基准测试中表现出显著的决策性能提升。作者声称，VLX-Decide在MADI基准测试中超越了多种基准模型，有效处理了多样化的多模态决策任务。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>VLX-Decide提出了一种混合读取机制（MoR），通过结合答案代码预测与学习门控机制，将多模态上下文中的指令映射到候选目标的概率分布。<br><small>摘要依据：VLX-Decide introduces a Mixture of Readouts (MoR) that combines answer-code prediction with a learned gate for matching the query to each candidate&#x27;s representation.</small></li>
+<li>利用递归自我提升方法，VLX-Decide模型在性能上取得了显著改进，并在MADI基准测试中超越了所有对比基准模型。<br><small>摘要依据：VLX-Decide-27B leads all 29 baselines across all six capabilities, achieving a MADI score of 85.9.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>推理</p>
+<p><strong>原文摘要节选：</strong>Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface elements on a screen to feasible robot trajectories. We introduce VLX-Decide, a System 1 decision model that maps an instruction and multimodal context to a probability distribution over supplied candidates in a single forward pass. VLX-Decide introduces a Mixture of Readouts (MoR) that combines answer-code prediction with a learned gate for matching the query to each candidate&#x27;s representation. We train 2B and 27B models using recursive self-improvement (RSI), with recurring evaluation errors guiding successive training runs. In a controlled three-seed text study, MoR improves in-domain accuracy by 1.0 percentage point overall and…</p>
+<p><a href="https://arxiv.org/abs/2612.11416">论文原文</a> · <a href="https://arxiv.org/pdf/2612.11416">PDF</a> · <a href="https://huggingface.co/papers/2612.11416">讨论与热度</a> · <a href="https://github.com/om-ai-lab/VLX-Decide">代码</a></p><hr>
+<h2>6. EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments</h2>
+<p><strong>机器人</strong> · 发表 2026-12-02 · 综合分 5.07</p>
+<p>Zotero 摘要相关性：0.423（相似度分数，不是概率）。</p>
+<p>HF 点赞 211 · 讨论 2 · 本次 HF 热榜第 55 位 · 仓库累计 Star 182（仓库可能包含多篇论文）</p>
+<p>较上次观测（1.0 天前）：点赞 +1 · 讨论 +0 · Star +11。</p>
+<p><strong>规则标签：</strong>足式运动</p>
+<p><strong>中文概述：</strong>针对现有物理人工智能基准在机器人平台和任务范围上的局限性，作者提出了EmbodiVerse，这是一个专注于开放世界具身智能的大规模基准测试。该项目包含基于真实场景构建的1000个任务，涵盖143种机器人形态。通过评估在传感器故障、执行器故障等现实扰动下的适应能力，该研究揭示了前沿基础模型在多样化形态操作与运动中的具身感知潜力，同时也指出在实现精确接触控制与动态稳定方面仍面临挑战。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>EmbodiVerse是首个专注于开放世界具身形态与任务场景的大规模基准，涵盖143种形态和1000个任务。<br><small>摘要依据：We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline.</small></li>
+<li>该基准通过模拟传感器和执行器故障等实际部署中的扰动，评估了模型在复杂环境下的适应能力。<br><small>摘要依据：Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults.</small></li>
+<li>实验表明前沿基础模型在不同形态下展现出了一定的具身感知能力，但在精确控制与动态稳定方面仍存在挑战。<br><small>摘要依据：Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · 足式运动</p>
+<p><strong>原文摘要节选：</strong>Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and…</p>
+<p><a href="https://arxiv.org/abs/2612.04362">论文原文</a> · <a href="https://arxiv.org/pdf/2612.04362">PDF</a> · <a href="https://huggingface.co/papers/2612.04362">讨论与热度</a> · <a href="https://github.com/MirroS-Lab/EmbodiVerse">代码</a></p><hr>
+<h2>7. Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation</h2>
+<p><strong>机器人</strong> · 发表 2026-11-23 · 综合分 5.01</p>
+<p>Zotero 摘要相关性：0.512（相似度分数，不是概率）。</p>
+<p>HF 点赞 33 · 讨论 2 · 本次 HF 热榜第 90 位 · 仓库累计 Star 299（仓库可能包含多篇论文）</p>
+<p>较上次观测（1.0 天前）：点赞 +0 · 讨论 +0 · Star +13。</p>
+<p><strong>规则标签：</strong>Sim-to-Real</p>
+<p><strong>中文概述：</strong>针对机器人操作学习中真实世界数据采集成本高的问题，作者提出了Real2Worlds2Real框架。该框架结合了可扩展的仿真环境构建与策略开发，利用代理通过视觉观测和任务描述构建数字孪生及多样的物理场景。代理基于反馈迭代优化构建决策并指导策略训练，最终将验证的流程提炼为可重用技能。实验表明该方法提升了环境保真度，有效支持了策略的真实世界迁移，并增强了长程任务表现。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>该框架利用代理技术自动构建高保真数字孪生环境，并根据反馈迭代改进几何与物理特性，从而支持策略的有效学习。<br><small>摘要依据：The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback to refine geometry and physical behavior.</small></li>
+<li>通过引入技能重用机制，该框架能够有效提升环境构建效率并提高长程任务的执行成功率。<br><small>摘要依据：Skill reuse further improves world-building efficiency and long-horizon task success.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real</p>
+<p><strong>原文摘要节选：</strong>Scaling robot manipulation learning remains challenging due to the high cost of collecting real-world interaction data. Real-to-Sim-to-Real (Real2Sim2Real) offers a promising route by enabling policy learning in simulation grounded in real-world observations, yet scaling this paradigm across diverse tasks and physical interactions remains difficult. We introduce Real2Worlds2Real, a self-improving agentic framework that integrates scalable simulation-world construction with policy development. Given limited visual observations and task descriptions, its tool-orchestration harness constructs faithful digital twins and expands them into diverse, physically executable digital cousins. The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback…</p>
+<p><a href="https://arxiv.org/abs/2611.31098">论文原文</a> · <a href="https://arxiv.org/pdf/2611.31098">PDF</a> · <a href="https://huggingface.co/papers/2611.31098">讨论与热度</a> · <a href="https://github.com/real2worlds2real/real2worlds2real">代码</a></p><hr>
+<h2>8. Code Any Shape: Feedforward 3D Program Generation from a Single Image</h2>
+<p><strong>强化学习</strong> · 发表 2026-12-07 · 综合分 4.92</p>
+<p>Zotero 摘要相关性：0.331（相似度分数，不是概率）。</p>
+<p>HF 点赞 50 · 讨论 1 · 本次 HF 热榜第 35 位 · 仓库累计 Star 65（仓库可能包含多篇论文）</p>
+<p>较上次观测（1.0 天前）：点赞 +50 · 讨论 +1。</p>
+<p><strong>规则标签：</strong>强化学习</p>
+<p><strong>中文概述：</strong>针对现有三维程序生成方法受限于机械CAD模型或推理成本高昂的问题，作者提出了Code-Any-Shape模型。该方法引入了统一的几何语言GeoFunc，并通过构建大规模数据集CAS-600K进行监督微调和强化学习训练。实验结果显示，该模型能通过单次前向传递生成三维程序，在保证几何准确性的同时大幅降低了计算成本，在多个基准测试中表现优于现有的前沿模型。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>Code-Any-Shape通过单次前向传递即可生成与图像对齐的三维程序，显著降低了推理成本。<br><small>摘要依据：we present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass.</small></li>
+<li>该方法在保持几何精度的同时，推理成本较基于迭代渲染的智能体方法降低了约200倍。<br><small>摘要依据：Extensive experiments show that it surpasses frontier proprietary models in geometric accuracy, matches agent-based methods at roughly 200x lower cost, and achieves state-of-the-art performance on CAS-Bench and three external benchmarks.</small></li>
+</ul>
+<p><strong>原文摘要节选：</strong>Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass. Specifically, we introduce GeoFunc, a unified general-purpose geometry language, and construct CAS-600K, a large-scale corpus of 617K image-3D-code triplets spanning…</p>
+<p><a href="https://arxiv.org/abs/2612.11712">论文原文</a> · <a href="https://arxiv.org/pdf/2612.11712">PDF</a> · <a href="https://huggingface.co/papers/2612.11712">讨论与热度</a> · <a href="https://github.com/dyfcalid/code-any-shape">代码</a></p><hr>
+<h2>9. Off-Policy Hindsight Distillation</h2>
+<p><strong>强化学习</strong> · 发表 2026-12-04 · 综合分 4.74</p>
+<p>Zotero 摘要相关性：0.390（相似度分数，不是概率）。</p>
+<p>HF 点赞 7 · 讨论 1</p>
+<p>较上次观测（1.0 天前）：点赞 +7 · 讨论 +1。</p>
+<p><strong>规则标签：</strong>强化学习 · 大模型后训练</p>
+<p><strong>中文概述：</strong>针对GRPO在长程多轮任务中奖励稀疏及On-policy蒸馏训练成本高的问题，本研究提出了Off-Policy Hindsight Distillation（OPHD）方法。该方法在单次GRPO运行中，利用已训练的未来检查点作为教师模型，通过重要性采样回放数据，为学生模型提供密集的逐token信号。实验表明，该方法在提升指令遵循、问答及工具使用任务性能的同时，显著降低了相比传统蒸馏方法的训练成本。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>OPHD在单次GRPO训练过程中通过回放教师数据并进行重要性加权，实现了无需额外预训练教师即可提供密集奖励信号的目标。<br><small>摘要依据：We propose Off-Policy Hindsight Distillation (OPHD), which obtains a dense signal within a single GRPO run. A teacher trains with GRPO as usual, while the student generates no rollouts of its own and instead replays the teacher&#x27;s batches in order, with importance weighting to correct for the off-policy data.</small></li>
+<li>在Qwen3-8B模型上，MOPHD方法在多领域任务中的平均准确率优于GRPO及多教师OPD，且训练效率显著高于多教师蒸馏方案。<br><small>摘要依据：On Qwen3-8B across instruction following, search QA, and τ^2-bench, MOPHD improves mean accuracy by +3.2 points (9% relative) over GRPO and +2.0 points (5% relative) over multi-teacher OPD, at 1.15x GRPO&#x27;s training time versus 1.99x for MOPD.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>强化学习 · 大模型后训练 · 推理</p>
+<p><strong>原文摘要节选：</strong>Reinforcement learning with outcome rewards, as in GRPO, assigns the same scalar reward to every token in a trajectory, which gives a sparse and increasingly weak learning signal on long, multi-turn agentic tasks. On-policy distillation (OPD) supplies a dense, per-token signal from a teacher&#x27;s log-probabilities. However, it requires a teacher trained in a separate run and a second set of student rollouts, roughly doubling training cost. We propose Off-Policy Hindsight Distillation (OPHD), which obtains a dense signal within a single GRPO run. A teacher trains with GRPO as usual, while the student generates no rollouts of its own and instead replays the teacher&#x27;s batches in order, with importance weighting to correct for the off-policy data. At fixed intervals, the teacher checkpoint is…</p>
+<p><a href="https://arxiv.org/abs/2612.08251">论文原文</a> · <a href="https://arxiv.org/pdf/2612.08251">PDF</a> · <a href="https://huggingface.co/papers/2612.08251">讨论与热度</a></p><hr>
+<h2>10. MiniMax-M4: Scaling Model Intelligence Under Compute Constraints</h2>
+<p><strong>强化学习</strong> · 发表 2026-12-07 · 综合分 4.45</p>
+<p>Zotero 摘要相关性：0.331（相似度分数，不是概率）。</p>
+<p>HF 点赞 13 · 讨论 1</p>
+<p>较上次观测（1.0 天前）：点赞 +6 · 讨论 +0。</p>
+<p><strong>规则标签：</strong>强化学习</p>
+<p><strong>中文概述：</strong>MiniMax-M4是一个具有2.74万亿总参数和660亿激活参数的多模态混合专家（MoE）模型，支持100万token上下文。该研究通过深度软硬件协同设计提升计算效率，引入MiniMax稀疏注意力机制（MSA2）和MFlashKV以缓解显存压力。同时，作者提出一种先横向扩展再纵向整合的策略，通过多教师在线策略蒸馏（MOPD）训练模型，在长序列编程和智能体任务中展现出较强的竞争力和推理效率。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>提出MSA2和MFlashKV技术，成功将运行时KV缓存卸载至固态硬盘，有效缓解了多硬件环境下的显存容量限制，且未造成额外的延迟影响。<br><small>摘要依据：To mitigate HBM capacity constraints across diverse hardware, we introduce MiniMax Sparse Attention 2 (MSA2) alongside MFlashKV, enabling runtime KV caches to be offloaded directly to SSDs without compromising latency.</small></li>
+<li>采用多教师在线策略蒸馏（MOPD）方法，将跨集群并行训练的多个领域专家模型整合为单一统一模型，以优化强化学习的计算资源利用。<br><small>摘要依据：we scale out across multiple clusters, collaborating with domain experts to train specialized models in parallel, and then scale in by consolidating their capabilities into a single unified model via multi-teacher on-policy distillation (MOPD).</small></li>
+</ul>
+<p><strong>AI 主题：</strong>大模型后训练 · 推理</p>
+<p><strong>原文摘要节选：</strong>We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To continue scaling model intelligence, we maximize compute efficiency through deep model-system co-design while expanding our usable compute capacity across a broader range of accelerators. Through hardware-aware model design, we push training and inference workloads to the hardware power wall, achieving high compute utilization. To mitigate HBM capacity constraints across diverse hardware, we introduce MiniMax Sparse Attention 2 (MSA2) alongside MFlashKV, enabling runtime KV caches to be offloaded directly to SSDs without compromising latency. Building on these foundations, we adopt a…</p>
+<p><a href="https://arxiv.org/abs/2612.11484">论文原文</a> · <a href="https://arxiv.org/pdf/2612.11484">PDF</a> · <a href="https://huggingface.co/papers/2612.11484">讨论与热度</a></p><hr></body></html>
