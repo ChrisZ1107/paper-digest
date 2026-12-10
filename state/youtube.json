@@ -6596,6 +6596,32 @@
           "abstract_zh": "频繁的压缩操作使长视距智能体在任务基准测试中保持准确，同时维持较短的上下文长度（arXiv:2611.05306）。我们衡量了这种短上下文在智能体自身过去经历方面的信息丢失情况。在四位工程师的编码智能体对话会话的实际压缩点上，压缩后的上下文仅包含6%的精确答案和40%的要点总结。仅使用该上下文的智能体在关于早期工作的问题上得分仅为22%-35%。针对50个问题，给定自上次压缩以来历史记录的基准模型得分为56%，而使用搜索功能则为90%。通过CtrlB Recall记录完整信息并配合一行搜索指令，两个系列中的四个模型得分达到81%-94%。使用grep搜索的纯文本记录文件得分为77%-94%，但在四个模型中的三个模型里，针对要点总结类问题的得分较低。在规模扩大至100倍的合成测试中，完成grep搜索需要数分钟，而CtrlB仍保持在1秒左右。若没有搜索指令，智能体通常不会主动搜索。CtrlB Recall还能回答关于团队早期会话的问题，这是任何总结都无法覆盖的。拥有可搜索的记录后，压缩过程可以更轻量化：在测试的配置中，移除总结部分在降低成本的同时，保留了所观察到的召回率。"
         }
       ]
+    },
+    "Csoz3J_UE1Y": {
+      "video_id": "Csoz3J_UE1Y",
+      "video_title": "Nanolize Code with Agents (Dec 2026)",
+      "published": "2026-12-10",
+      "video_url": "https://www.youtube.com/watch?v=Csoz3J_UE1Y",
+      "papers": [
+        {
+          "id": "2612.10354",
+          "title": "Nanolize Code with Agents (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.10354"
+        }
+      ]
+    },
+    "-QdhVRg3GiI": {
+      "video_id": "-QdhVRg3GiI",
+      "video_title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+      "published": "2026-12-10",
+      "video_url": "https://www.youtube.com/watch?v=-QdhVRg3GiI",
+      "papers": [
+        {
+          "id": "2612.06223",
+          "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.06223"
+        }
+      ]
     }
   }
 }
