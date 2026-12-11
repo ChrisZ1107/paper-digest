@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-12",
+  "timestamp": "2026-12-12T00:16:09.684389+08:00",
+  "title": "2026-12-12 每日新论文 5",
+  "slug": "2026-12-12-new",
+  "papers": [
+    {
+      "id": "2612.16265",
+      "title": "Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video",
+      "abstract": "Robot controllers are typically trained either in a high-fidelity physics simulator or through extensive online interaction with the physical system. We investigate a third approach in which a large language model (LLM) observes a short demonstration video and writes a compact, differentiable physical model of the robot as equations in code. The model's physical constants are identified from a few short trajectories on the target robot, after which standard controllers (reinforcement learning or sampling-based planning) are trained or run inside the resulting surrogate. Reusing initial equations and recordings from earlier tasks, the same framework also supports behavior extrapolation from a single-sentence description without a video. To isolate the effect of the dynamics model, every other component (reference trajectory, reward or planner, hyperparameters, and evaluation) is frozen per task and shared across all methods. Across 6 locomotion and manipulation tasks on a simulated Unitree Go2 quadruped and a Franka Panda arm, controllers using the LLM-written models achieve median scores of 0.80-1.00, compared to 0.86-1.00 for the same controllers trained in the true physics simulator. They require 3.0k-37.5k environment steps on the target robot, whereas model-free reinforcement learning in true physics requires 88M-610M steps to match those scores (16,521 to 65,132 times fewer steps). As an ablation, a neural-network dynamics ensemble fitted to the exact same recordings and paired with the same controllers scores at most 0.02. Although the neural network fits the recorded data more closely, its out-of-distribution (OOD) prediction error grows sharply on states visited during closed-loop execution, while the equation-based model degrades little.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-11",
+      "date_label": "公告",
+      "age_days": 0.4695565322800926,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.53634,
+      "growth": null,
+      "score": 3.486,
+      "rule_tags": [
+        "强化学习",
+        "四足机器人",
+        "足式运动"
+      ],
+      "summary_status": "Gemini 暂不可用，显示规则标签与原文摘要。"
+    },
+    {
+      "id": "2612.16279",
+      "title": "Informing the Base Policy with Manipulator State for Coordinated Quadrupedal Loco-Manipulation",
+      "abstract": "Loco-manipulation policy learning for quadrupedal manipulators is an important yet challenging problem that requires whole-body coordination. A common learning-based paradigm is hierarchical: a base policy is trained for locomotion and paired with an arm controller, on top of which a higher-level policy generates base and manipulator commands. Such a base policy tracks only its own motion command and has limited awareness of the manipulator state, which limits whole-body coordination. We propose to inform the base policy with the manipulator state from two complementary perspectives: (i) a compact five-dimensional arm-to-base message, comprising the remaining end-effector displacement, its magnitude, and the arm's manipulability, which tells the base what the arm still needs to do and how well it can do it; and (ii) a graded manipulability reward, defined relative to a fixed reference, which penalizes low-capability arm configurations and gives the base an incentive to act on this information. In command-tracking experiments, the informed base policy yields better whole-body coordination than existing methods, with substantially more accurate end-effector tracking and improved base command tracking. On the dynamic object grasping benchmark, replacing only the base policy of the state-of-the-art method DQ-Net with the informed one raises the grasp success rate of the vision-based policy by 17.68%, averaged over four difficulty levels. Ablation studies confirm that the two components are complementary, and real-world experiments validate the effectiveness of our method.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-11",
+      "date_label": "公告",
+      "age_days": 0.4695565322800926,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.51324,
+      "growth": null,
+      "score": 3.336,
+      "rule_tags": [
+        "四足机器人",
+        "足式运动",
+        "机器人操作"
+      ],
+      "summary_status": "Gemini 暂不可用，显示规则标签与原文摘要。"
+    },
+    {
+      "id": "2612.16946",
+      "title": "Learning When to Stiffen: Online Spine Impedance Scheduling for Quadrupedal Bounding",
+      "abstract": "A galloping cheetah arches its back as its legs gather under its body, then straightens it as they stretch out. The back acts as a spring and adds length to every stride. Some legged robots mimic this motion with a flexible spine, but its stiffness is not adjusted in real time. Here we show that adjusting spinal stiffness and damping within the stride makes a bounding quadruped robot faster. A learned policy sets the gains of a three-degree-of-freedom spine and leaves the gait generator and leg controller unchanged. The robot is about 10% faster in simulation than with the best fixed gains, and on hardware the improvement is even larger (42% in the best case). The policy keeps the spine stiff around each touchdown and softens it later in the stance phase. In simulation, the spine does almost all of its positive work while a leg pair is on the ground. Both the degree of stiffness and its timing affect bounding speed.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-11",
+      "date_label": "公告",
+      "age_days": 0.4695565322800926,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.50926,
+      "growth": null,
+      "score": 3.31,
+      "rule_tags": [
+        "四足机器人",
+        "足式运动"
+      ],
+      "summary_status": "Gemini 暂不可用，显示规则标签与原文摘要。"
+    },
+    {
+      "id": "2612.16126",
+      "title": "Live Imitation: Robot Learning in Minutes",
+      "abstract": "Learning a reliable policy for a new manipulation task still takes hours or days of wall-clock time. Prior research has made significant progress optimizing for sample-efficient rather than time-efficient learning, often by collecting offline demonstrations and then using online human interventions and experience to improve the policy with imitation or reinforcement learning (RL). We find that a strikingly simple algorithm, which we call live imitation, can improve both the time and sample efficiency of learning over more complex prior approaches. Its core principle is to update the policy as quickly as possible: performing gradient steps concurrently with intervention collection and deploying the latest weights at every policy query, even mid-episode. We start this process from a randomly initialized policy, bypassing offline demonstration collection and pretraining. When precise human corrections are hard to provide, the data collected during live imitation can also seed residual RL, again without offline data. Across nine real-world bimanual tasks, live imitation, with optional RL, reaches 88 to 100% success on seven tasks in 17 to 40 minutes from robot power-on, and 63 to 69% on the two hardest tasks within an hour. On three of the four tasks where we compare against prior methods, it reaches high success before they even begin online learning. With the same online learning time, live imitation, with optional RL, outperforms prior human-in-the-loop imitation and RL methods by 12 to 25 percentage points with comparable or fewer online samples, even though these past methods use significant offline data and training.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-11",
+      "date_label": "公告",
+      "age_days": 0.4695565322800926,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.50849,
+      "growth": null,
+      "score": 3.305,
+      "rule_tags": [
+        "强化学习"
+      ],
+      "summary_status": "Gemini 暂不可用，显示规则标签与原文摘要。"
+    },
+    {
+      "id": "2612.16077",
+      "title": "Soft impedance learning in musculoskeletal simulation enables versatile knee exoskeleton control",
+      "abstract": "Knee exoskeletons can reduce user effort, but scaling assistance across changing walking speeds and terrains currently requires extensive human testing, data collection, and controller tuning. Here, we present a musculoskeletal simulation framework that pairs an adversarially learned human motion prior with hybrid soft impedance control to develop bilateral knee assistance across level ground, ramps, and stairs without human trials during training. Guided by the motion prior to preserve versatile, human-like gait, the policy optimizes simulated physiological and mechanical objectives to generate compact impedance commands that are distilled into a wearable controller driven solely by onboard sensors. In nine healthy adults walking on 15 degree treadmill ramps, assistance reduced positive biological knee work by 29.1% and lowered vastus medialis activity by 13.4% during ascent and 17.6% during descent, compared with walking without the exoskeleton. Outdoors, the deployed controller scaled extension torque with self-selected walking speed across terrains while preserving the assistance profiles learned in simulation. These findings establish a scalable pathway from computational design to adaptive knee exoskeleton control that delivers measurable human benefits and operates beyond controlled laboratory settings.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-11",
+      "date_label": "公告",
+      "age_days": 0.4695565322800926,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.50806,
+      "growth": null,
+      "score": 3.302,
+      "rule_tags": [],
+      "summary_status": "Gemini 暂不可用，显示规则标签与原文摘要。"
+    }
+  ],
+  "candidate_count": 736,
+  "personalization_note": "已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。",
+  "html": "<h1>2026-12-12 每日新论文 5</h1>\n<p>机器人 · 强化学习 · 通用 AI</p>\n<p>生成时间：2026-12-12 00:16 CST。从 736 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>\n<p>本栏优先收录最近发布且未出现在近期日报的 arXiv 论文，不按热度排序；相关性分用于结合你的 Zotero 收藏偏好。</p>\n<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>\n<p>本次合格候选不足 10 篇，实际收录 5 篇。</p>\n<h2>1. Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video</h2>\n<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-11 · 综合分 3.49</p>\n<p>Zotero 摘要相关性：0.536（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · 四足机器人 · 足式运动</p>\n<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>\n<p><strong>原文摘要节选：</strong>Robot controllers are typically trained either in a high-fidelity physics simulator or through extensive online interaction with the physical system. We investigate a third approach in which a large language model (LLM) observes a short demonstration video and writes a compact, differentiable physical model of the robot as equations in code. The model&#x27;s physical constants are identified from a few short trajectories on the target robot, after which standard controllers (reinforcement learning or sampling-based planning) are trained or run inside the resulting surrogate. Reusing initial equations and recordings from earlier tasks, the same framework also supports behavior extrapolation from a single-sentence description without a video. To isolate the effect of the dynamics model, every…</p>\n<p><a href=\"https://arxiv.org/abs/2612.16265\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.16265\">PDF</a></p><hr>\n<h2>2. Informing the Base Policy with Manipulator State for Coordinated Quadrupedal Loco-Manipulation</h2>\n<p><strong>机器人</strong> · 公告 2026-12-11 · 综合分 3.34</p>\n<p>Zotero 摘要相关性：0.513（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>四足机器人 · 足式运动 · 机器人操作</p>\n<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>\n<p><strong>原文摘要节选：</strong>Loco-manipulation policy learning for quadrupedal manipulators is an important yet challenging problem that requires whole-body coordination. A common learning-based paradigm is hierarchical: a base policy is trained for locomotion and paired with an arm controller, on top of which a higher-level policy generates base and manipulator commands. Such a base policy tracks only its own motion command and has limited awareness of the manipulator state, which limits whole-body coordination. We propose to inform the base policy with the manipulator state from two complementary perspectives: (i) a compact five-dimensional arm-to-base message, comprising the remaining end-effector displacement, its magnitude, and the arm&#x27;s manipulability, which tells the base what the arm still needs to do and how…</p>\n<p><a href=\"https://arxiv.org/abs/2612.16279\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.16279\">PDF</a></p><hr>\n<h2>3. Learning When to Stiffen: Online Spine Impedance Scheduling for Quadrupedal Bounding</h2>\n<p><strong>机器人</strong> · 公告 2026-12-11 · 综合分 3.31</p>\n<p>Zotero 摘要相关性：0.509（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>四足机器人 · 足式运动</p>\n<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>\n<p><strong>原文摘要节选：</strong>A galloping cheetah arches its back as its legs gather under its body, then straightens it as they stretch out. The back acts as a spring and adds length to every stride. Some legged robots mimic this motion with a flexible spine, but its stiffness is not adjusted in real time. Here we show that adjusting spinal stiffness and damping within the stride makes a bounding quadruped robot faster. A learned policy sets the gains of a three-degree-of-freedom spine and leaves the gait generator and leg controller unchanged. The robot is about 10% faster in simulation than with the best fixed gains, and on hardware the improvement is even larger (42% in the best case). The policy keeps the spine stiff around each touchdown and softens it later in the stance phase. In simulation, the spine does…</p>\n<p><a href=\"https://arxiv.org/abs/2612.16946\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.16946\">PDF</a></p><hr>\n<h2>4. Live Imitation: Robot Learning in Minutes</h2>\n<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-11 · 综合分 3.31</p>\n<p>Zotero 摘要相关性：0.508（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习</p>\n<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>\n<p><strong>原文摘要节选：</strong>Learning a reliable policy for a new manipulation task still takes hours or days of wall-clock time. Prior research has made significant progress optimizing for sample-efficient rather than time-efficient learning, often by collecting offline demonstrations and then using online human interventions and experience to improve the policy with imitation or reinforcement learning (RL). We find that a strikingly simple algorithm, which we call live imitation, can improve both the time and sample efficiency of learning over more complex prior approaches. Its core principle is to update the policy as quickly as possible: performing gradient steps concurrently with intervention collection and deploying the latest weights at every policy query, even mid-episode. We start this process from a…</p>\n<p><a href=\"https://arxiv.org/abs/2612.16126\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.16126\">PDF</a></p><hr>\n<h2>5. Soft impedance learning in musculoskeletal simulation enables versatile knee exoskeleton control</h2>\n<p><strong>机器人</strong> · 公告 2026-12-11 · 综合分 3.30</p>\n<p>Zotero 摘要相关性：0.508（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>\n<p><strong>原文摘要节选：</strong>Knee exoskeletons can reduce user effort, but scaling assistance across changing walking speeds and terrains currently requires extensive human testing, data collection, and controller tuning. Here, we present a musculoskeletal simulation framework that pairs an adversarially learned human motion prior with hybrid soft impedance control to develop bilateral knee assistance across level ground, ramps, and stairs without human trials during training. Guided by the motion prior to preserve versatile, human-like gait, the policy optimizes simulated physiological and mechanical objectives to generate compact impedance commands that are distilled into a wearable controller driven solely by onboard sensors. In nine healthy adults walking on 15 degree treadmill ramps, assistance reduced positive…</p>\n<p><a href=\"https://arxiv.org/abs/2612.16077\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.16077\">PDF</a></p><hr>"
+}

@@ -1,0 +1,22 @@
+{
+  "overview": "针对机器人操作中视觉语言模型推理成本高且世界动作模型难以泛化的问题，本文提出了Steer-S1模型。该模型结合了外部VLM的任务指导与基于SteerData语料库的预训练动作先验。通过引导进度建模（GPM）同时预测动作与未来视觉状态，使模型能高效执行精确动作，在仿真和真实环境下展现出较强的任务理解与操作能力。",
+  "highlights": [
+    {
+      "text": "提出Steerability预训练方法，通过将异构机器人演示与任务指令、目标框及轨迹对齐，有效提升了模型对动作的控制能力。",
+      "evidence": "We enable this capability through Steerability Pretraining on our 6,500-hour SteerData corpus, which aligns heterogeneous robot demonstrations with subtask instructions, target boxes, and 2D end-effector trajectories."
+    },
+    {
+      "text": "引入引导进度建模（GPM）技术，使模型能够联合预测动作与未来视觉状态，从而捕捉场景动态及任务进度。",
+      "evidence": "We further propose Guidance Progress Modeling (GPM), which jointly predicts actions and future visual states to capture scene dynamics and progress toward the guided objective."
+    },
+    {
+      "text": "实验表明Steer-S1在保持高效性的同时显著降低了VLM的计算开销，并在复杂推理任务中表现出较高的成功率。",
+      "evidence": "In real-world experiments, it performs fine manipulation independently and achieves over 85% success on complex reasoning and in-context learning tasks with VLM guidance."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "世界模型",
+    "视觉语言动作"
+  ]
+}
