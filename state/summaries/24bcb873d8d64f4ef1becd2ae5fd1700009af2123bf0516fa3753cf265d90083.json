@@ -1,0 +1,21 @@
+{
+  "overview": "针对机器人世界动作模型在处理动作块预测任务时通常依赖复杂微调和推理机制的问题，本文提出了一种名为FAR（特征到动作回归）的简单且快速的方法。该方法直接利用冻结的预训练视觉特征，通过L1损失函数进行单次前向传递预测动作块，无需未来想象或视觉微调。在LIBERO、RoboTwin 2.0及真实环境抓取任务中的实验表明，FAR具备与主流模型相当的成功率，同时在推理延迟上表现出显著的速度优势。",
+  "highlights": [
+    {
+      "text": "FAR方法通过冻结视觉骨干网络并利用L1损失直接回归动作，实现了无需复杂微调和未来想象的动作块预测。",
+      "evidence": "It generates action chunks in one forward pass without future imagination and keeps the vision backbones fixed during training."
+    },
+    {
+      "text": "FAR在多个机器人基准测试中展现了极具竞争力的成功率，并在真实环境下的抓取任务中优于现有模型。",
+      "evidence": "On real-world conveyor grasping tasks, FAR achieves 60% success at 6.0 cm/s, compared with 0% for FastWAM and π_{0.5}."
+    },
+    {
+      "text": "得益于算法的简洁性与硬件加速，FAR在LIBERO和RoboTwin 2.0任务中实现了极低的推理延迟。",
+      "evidence": "Thanks to FAR's algorithmic simplicity and hardware acceleration, our fastest configurations achieve median H100 latencies of 5.70 ms on LIBERO and 5.72 ms on RoboTwin 2.0 (I/O excluded)."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "推理"
+  ]
+}

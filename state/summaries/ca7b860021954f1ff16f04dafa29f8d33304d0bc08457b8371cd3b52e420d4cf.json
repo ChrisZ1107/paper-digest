@@ -1,0 +1,17 @@
+{
+  "overview": "本文研究了世界动作模型中应采用何种视觉表征作为状态空间，以预测场景演变及动作决策。作者通过受控实验（VR4WAM）对比了多种视觉表征，发现预训练编码器的表征潜空间优于视频和图像生成模型的重构潜空间。此外，作者提出了一种通过Feature Forcing将表征潜空间与辅助空间对齐的配方。在约24,000小时机器人数据上预训练后，该模型在RoboTwin、RoboCasa及RoboDojo等基准测试中展现出优于单一表征模型的性能，并达到了最先进水平。",
+  "highlights": [
+    {
+      "text": "研究发现预训练编码器生成的表征潜空间作为状态表示时，在领域外任务中表现更优。",
+      "evidence": "representation latents provide a better state, predominantly out of domain."
+    },
+    {
+      "text": "通过Feature Forcing将表征潜空间与辅助空间对齐，结合了两种空间的优势，提升了模型的整体表现。",
+      "evidence": "These findings yield a simple yet effective recipe, a representation latent aligned to a second space by Feature Forcing."
+    }
+  ],
+  "tags": [
+    "世界模型",
+    "机器人操作"
+  ]
+}

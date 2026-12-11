@@ -1,0 +1,17 @@
+{
+  "overview": "针对足式机器人在复杂环境中因语义理解与底层控制脱节及高程图误差导致难以避开地面小型障碍物的问题，作者提出了SemLoco强化学习框架。该方法通过引入语义地图分配通行成本，并结合两阶段强化学习进行像素级的落脚点安全推理，在密集杂乱环境中实现了更精准的避障，显著降低了碰撞风险。",
+  "highlights": [
+    {
+      "text": "SemLoco通过融合语义地图与像素级落脚点安全推理，提升了机器人对复杂环境的避障能力。",
+      "evidence": "SemLoco uses a two-stage RL approach that combines both soft and hard constraints. It performs pixel-wise foothold safety inference, which enables more accurate foot placement. Additionally, SemLoco integrates semantic map, allowing it to assign traversability costs instead of relying only on geometric data."
+    },
+    {
+      "text": "实验结果显示该框架能有效降低碰撞，在处理敏感物体时表现出更高的可靠性。",
+      "evidence": "SemLoco greatly reduces collisions and improves safety around sensitive objects, enabling reliable navigation in situations where traditional controllers would likely cause damage."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "足式运动"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "overview": "针对视觉语言动作模型在监督微调后难以适应任务环境变化的问题，作者提出了一种名为DEPO的强化学习框架。该方法无需在目标环境中收集额外演示，而是通过重用现有演示数据预训练动力学模型和价值函数，并利用这些模型引导策略探索及提供基于模型的梯度。实验表明，该方法在接触丰富的复杂任务中显著提升了策略在分布外环境下的适应效率与成功率。",
+  "highlights": [
+    {
+      "text": "提出DEPO框架，通过重用预训练演示数据，实现对分布外目标环境中接触丰富任务的高效强化学习适应。",
+      "evidence": "Unlike most real-world RL methods, we collect no additional demonstrations in the OOD target environment, and instead reuse the demonstrations already collected for SFT. Our key insight is that the dynamics and the task progress captured by the demonstrations transfer to the OOD target environment even when the demonstrated actions do not."
+    },
+    {
+      "text": "DEPO方法在极低初始成功率的任务中表现出显著的性能优势，在75分钟内成功率达到96.7%。",
+      "evidence": "On two contact-rich real-world tasks where the SFT policy has a near-zero success rate, DEPO reaches a success rate of 96.7% within 75 minutes of wall-clock training time and 73.3% within 54 minutes, while the strongest baseline reaches 56.7% and 13.3% with the same number of training episodes."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "视觉语言动作",
+    "大模型后训练"
+  ]
+}

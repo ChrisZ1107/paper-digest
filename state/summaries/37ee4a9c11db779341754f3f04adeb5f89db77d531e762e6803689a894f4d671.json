@@ -1,0 +1,20 @@
+{
+  "overview": "AGX Cave是一个将基于物理的仿真与可配置机器人学习环境相结合的框架，旨在解决复杂物理环境中机器人学习涉及的耦合动力学、接触和材料变形模拟问题。该框架基于AGX Dynamics和OpenPLX，通过解耦物理模型、机器人资产与任务定义，支持强化学习和模仿学习。作者声称该框架能有效处理挖掘、操纵及足式运动等任务，并演示了土壤属性对挖掘行为的影响以及复杂地形下的步态适应性。",
+  "highlights": [
+    {
+      "text": "AGX Cave支持多样的机器人学习应用，包括在复杂物理环境下的操纵、运动、林业、空间机器人及挖掘任务。",
+      "evidence": "The framework supports articulated machines interacting with objects and deformable terrain, as illustrated through RL and imitation learning in applications ranging from robotic manipulation and locomotion to forestry, space robotics, and excavation."
+    },
+    {
+      "text": "通过在该框架中针对不同地形进行训练，人形机器人能够获得更适应地面变形的运动步态。",
+      "evidence": "For humanoid locomotion, training on yielding ground produces a gait better adapted to changes in support as the foot deforms the ground."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "人形机器人",
+    "足式运动",
+    "机器人操作",
+    "Sim-to-Real"
+  ]
+}

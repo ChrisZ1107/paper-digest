@@ -1,0 +1,16 @@
+{
+  "overview": "针对策略内自蒸馏（OPSD）中奖励外推导致训练不稳定的问题，作者提出了探索校准策略内自蒸馏（ECOS）方法。该方法通过评估外推目标对生成熵的影响，保留与教师模型熵缩减一致的目标，并校准过度降低熵的目标。在十五项任务上的实验表明，ECOS在保持训练跨种子稳定性的同时，提升了任务性能。",
+  "highlights": [
+    {
+      "text": "ECOS方法通过监测生成熵并校准外推目标，解决了自蒸馏训练中因奖励外推导致的模型输出退化与训练不稳定问题。",
+      "evidence": "ECOS estimates each extrapolated target's effect on generation entropy, preserves targets whose entropy reduction remains consistent with the teacher, and recalibrates those that would reduce entropy too aggressively."
+    },
+    {
+      "text": "实验证明ECOS在十五个任务规模设置中均实现了更好的任务性能，并显著改善了跨种子的训练稳定性。",
+      "evidence": "Experiments across fifteen task--scale settings show that ECOS achieves superior task performance with improved cross-seed stability."
+    }
+  ],
+  "tags": [
+    "大模型后训练"
+  ]
+}

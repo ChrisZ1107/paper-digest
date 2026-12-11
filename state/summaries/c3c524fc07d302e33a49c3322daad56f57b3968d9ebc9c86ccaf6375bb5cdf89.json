@@ -1,0 +1,16 @@
+{
+  "overview": "针对流式虚拟试穿中交互建模的挑战，作者提出了WearAct框架。该方法通过构建交互丰富的训练三元组、设计多任务训练范式，并利用事件引导的流式强化学习来优化交互响应，旨在实现高质量、高保真且具备交互能力的虚拟试穿效果。作者同时发布了WearAct-Bench基准以评估试穿保真度、长期一致性及交互准确性。",
+  "highlights": [
+    {
+      "text": "提出事件引导的流式强化学习方法，通过探索交互事件附近的路径分支并结合未来轨迹计算奖励，优化了虚拟试穿中的交互响应。",
+      "evidence": "to optimize interaction responses, we propose event-guided streaming reinforcement learning that explores forked rollouts near interaction events, and calculates rewards not only based on the current chunk but also considers future trajectories."
+    },
+    {
+      "text": "构建了包含交互内容的训练三元组并设计多任务训练范式，显著提升了视频虚拟试穿的效果。",
+      "evidence": "First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content. Second, we design a multi-task training paradigm that benefits video virtual try-on with other related tasks (image try-on, general video editing, etc.)."
+    }
+  ],
+  "tags": [
+    "强化学习"
+  ]
+}

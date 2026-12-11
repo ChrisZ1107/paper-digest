@@ -1,0 +1,20 @@
+{
+  "overview": "针对四足机器人复杂地形下足端接触动力学难以预测的问题，本文提出了多地形机器人世界模型（MT-RWM）。该模型通过地形几何编码器、基于动作查询的主世界模型及局部修正模块，实现对机器人状态、足端接触及地形潜变量的预测。结合PPO算法与师生学习框架，MT-RWM显著降低了策略训练所需的仿真器交互次数，在实机实验中实现了较传统PPO基线更优的控制性能。",
+  "highlights": [
+    {
+      "text": "MT-RWM通过整合地形编码与动作查询机制，并引入局部修正模块以提升足端接触约束的一致性，从而有效降低预测误差。",
+      "evidence": "AQPWM combines encoded terrain representation with recent state-action history through a causal Transformer encoder and an action-query decoder to predict the next robot state, foot contacts, and terrain latent. WMLC then corrects the initial predicted state to improve consistency with foot contact constraints."
+    },
+    {
+      "text": "在训练效率方面，MT-RWM显著减少了所需的仿真交互量，且在仅需400万次交互的情况下，其实机控制表现优于需要2亿次交互的传统PPO基线。",
+      "evidence": "In real-world experiments, the resulting policy, trained with only 4 million physics-simulator interactions, achieves better control performance than a PPO baseline trained with 200 million interactions."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "PPO",
+    "四足机器人",
+    "足式运动",
+    "世界模型"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "overview": "针对基础模型智能体在复杂交互任务中样本效率低的问题，本文提出了一种名为OSCP（有序状态变化预测）的辅助强化学习方法。该方法从成功轨迹中提取并排序任务相关的状态变化作为预测目标，通过多步状态演化监督策略模型的训练。实验表明，OSCP在ALFWorld、WebShop和ScienceWorld任务中均优于对比方法，且无需额外的环境交互、世界模型或推理成本。",
+  "highlights": [
+    {
+      "text": "OSCP通过利用成功轨迹中的有序状态变化作为辅助预测目标，提升了策略模型对任务执行的监督效果，且无需额外交互或增加推理成本。",
+      "evidence": "OSCP requires no additional environment interaction or separate world model, and it adds no inference-time cost."
+    },
+    {
+      "text": "在ALFWorld和WebShop任务中，OSCP相较于GRPO和PaW等基线方法在任务成功率上有显著提升。",
+      "evidence": "With Qwen2.5-7B-Instruct, OSCP reaches average task success rates of 84.6% on ALFWorld and 73.9% on WebShop, outperforming GRPO by 9.5 and 5.8 percentage points and PaW by 6.5 and 3.4 percentage points, respectively."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "大模型后训练"
+  ]
+}
