@@ -6659,7 +6659,9 @@
         {
           "id": "2509.24372",
           "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning (Sep 2025)",
-          "url": "https://arxiv.org/abs/2509.24372"
+          "url": "https://arxiv.org/abs/2509.24372",
+          "abstract": "Fine-tuning large language models (LLMs) for downstream tasks is an essential stage of modern AI deployment. Reinforcement learning (RL) has emerged as the dominant fine-tuning paradigm, underpinning many state-of-the-art LLMs. In contrast, evolution strategies (ES) has largely been overlooked due to the widespread belief that it does not scale to modern model sizes. This paper overturns this assumption by demonstrating the first successful application of ES to full-parameter fine-tuning of LLMs at the billion-parameter scale, without dimensionality reduction. ES can indeed search over extremely high-dimensional parameter spaces and outperform established RL implementations across multiple axes, including improved tolerance to long-horizon and delayed rewards, robustness across diverse base LLMs, reduced susceptibility to reward hacking, and improved training stability. These findings suggest that ES is not merely a viable alternative to RL, but a fundamentally different and powerful backpropagation-free post-training paradigm that opens a new direction for LLM fine-tuning beyond current RL-based approaches.",
+          "abstract_zh": "微调大语言模型（LLMs）以适应下游任务是现代人工智能部署的关键阶段。强化学习（RL）已成为主流的微调范式，支撑着许多最先进的LLM。相比之下，进化策略（ES）由于被普遍认为无法扩展到现代模型规模，因此在很大程度上被忽视了。本文通过展示ES在十亿参数规模下对LLM进行全参数微调的首次成功应用，且无需进行降维，推翻了这一假设。ES确实可以在极高维的参数空间中进行搜索，并在多个维度上优于现有的RL实现，包括对长跨度和延迟奖励的容忍度更高、在不同基础LLM上的鲁棒性更强、更不易受到奖励攻击，以及训练稳定性得到改善。这些研究结果表明，ES不仅是RL的可行替代方案，更是一种本质上不同且强大的无反向传播后训练范式，为超越当前基于RL方法的LLM微调开辟了新方向。"
         }
       ]
     },
@@ -6672,7 +6674,9 @@
         {
           "id": "2612.13385",
           "title": "Scaling Looped Language Models: Regularization and Efficiency in Depth (Dec 2026)",
-          "url": "https://arxiv.org/abs/2612.13385"
+          "url": "https://arxiv.org/abs/2612.13385",
+          "abstract": "Looped language models execute a block of layers more than once with shared weights, which adds computational depth without adding parameters. Controlled studies have so far stopped at tens of billions of parameters. We scale looping to a 700B-parameter mixture-of-experts (MoE) language model built on the HySparse2 architecture: we add a second pass over a 22-layer block of its self-decoder, fine-tune on agentic trajectories, and compare three loops with the unlooped model and depth upcycling, which gives the second pass its own copy of the block. The best of the three, the expert-tied loop, shares only the experts between its two passes; we call HySparse2 with this loop MiMiMo. At this scale, looping is parameter-efficient: this loop adds 0.74% to the parameter count, yet ends with the lowest validation and held-out losses of all models and matches depth upcycling, which adds 38%, on three agentic benchmarks. It is self-regularizing: on trajectories seen up to eight times, the looped model ends with a higher training loss than the unlooped model but an 11% lower validation loss, a gain that grows with repetition; under heavier training of a smaller model, where depth without shared weights overfits, the loop overtakes depth upcycling. And it is token-efficient: the looped model's pass rates are 8.5 to 20.9 points higher than the unlooped model's with 11% to 36% fewer generated tokens per rollout.",
+          "abstract_zh": "循环语言模型通过共享权重多次执行一个层块，这在不增加参数的情况下增加了计算深度。迄今为止，受控研究仅停留在数百亿参数规模。我们将循环扩展到基于HySparse2架构构建的700B参数混合专家（MoE）语言模型：我们对其自解码器中的22层块进行了第二次遍历，在智能体轨迹上进行微调，并将三种循环方式与未循环模型及深度升级（depth upcycling）进行了比较，后者为第二次遍历提供了该块的独立副本。在这三种方式中，效果最好的是专家绑定循环（expert-tied loop），它仅在两次遍历之间共享专家；我们将使用这种循环的HySparse2称为MiMiMo。在此规模下，循环具有参数高效性：这种循环仅增加了0.74%的参数量，但最终获得了所有模型中最低的验证损失和留存损失，并在三个智能体基准测试中与增加了38%参数的深度升级模型表现持平。它具有自我正则化能力：在最多重复八次的轨迹上，循环模型最终的训练损失高于未循环模型，但验证损失却降低了11%，这种增益随重复次数增加而扩大；在对较小模型进行更重强度的训练时，不共享权重的深度模型会出现过拟合，而循环模型则超越了深度升级。此外，它还具有Token高效性：循环模型的通过率比未循环模型高出8.5至20.9个百分点，且每次回放生成的Token数量减少了11%至36%。"
         }
       ]
     }
