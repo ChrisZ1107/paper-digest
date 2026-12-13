@@ -1,0 +1,19 @@
+{
+  "overview": "针对具身智能体训练中模拟器物理引擎与图形渲染耦合导致的并行度限制问题，作者提出了SpatialRT渲染引擎。该引擎采用纯CUDA架构，通过将物理模拟与视觉渲染解耦，并构建SpatialWorld交互环境，实现了大规模高保真模拟。实验表明，该系统能显著提升并发数及渲染速度，支持在大规模多GPU集群上加速在线强化学习与模仿学习任务，并实现了从模拟到虚幻引擎环境的零样本迁移。",
+  "highlights": [
+    {
+      "text": "SpatialRT通过纯CUDA架构将物理与渲染解耦，实现了超过200倍的渲染加速与极高的并发度。",
+      "evidence": "SpatialRT, a standalone pure-CUDA rendering engine that completely decouples physics from visual rendering, paired with SpatialWorld, a city-scale interactive world connecting streets and airspace to enterable two-story interiors."
+    },
+    {
+      "text": "该系统在多GPU环境下大幅提升了强化学习与模仿学习的训练效率，并支持在无头服务器上进行高效模型训练。",
+      "evidence": "Across multi-GPU clusters, SpatialRT delivers 342x-1,427x photorealistic simulation acceleration (378x on 48 GPUs; 397.7x on 1.1B OpenFlyV2 VLA rollouts), speeds up online RL and interactive imitation by 41.3x-140.9x"
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "导航",
+    "Sim-to-Real",
+    "大模型后训练"
+  ]
+}

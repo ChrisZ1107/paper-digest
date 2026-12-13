@@ -1,0 +1,17 @@
+{
+  "overview": "针对现有3D生成模型难以直接用于编辑、仿真和制造的问题，论文提出了3D编码这一领域，将空间及动态内容表示为可执行程序。文章对3D编码进行了统一的定义与分类，涵盖了从参数化CAD到交互式场景等多种表达形式，梳理了程序预训练、执行导向强化学习等生成方法，并通过建立基准与协议，旨在解决当前领域内评价标准不统一的问题，同时探讨了其在机器人、自动驾驶等领域的应用前景。",
+  "highlights": [
+    {
+      "text": "提出了一套涵盖草图、CAD、程序化几何及物理仿真等形式的统一3D编码分类体系。",
+      "evidence": "This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions."
+    },
+    {
+      "text": "识别了现有基准测试中导致性能评估难以比较的四个关键因素，并提出了反事实评估协议。",
+      "evidence": "We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "推理"
+  ]
+}

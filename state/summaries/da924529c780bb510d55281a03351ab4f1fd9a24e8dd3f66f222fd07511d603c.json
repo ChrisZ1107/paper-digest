@@ -1,0 +1,17 @@
+{
+  "overview": "针对视觉语言动作（VLA）模型依赖大规模遥操作数据的问题，本文提出了MiDiVLA框架，通过从无标签互联网视频中学习多尺度解耦的潜在动作进行预训练。该方法利用退化约束将关键动态集中在最粗尺度，并引入时间组合分支，将提取的潜在动作作为伪标签，从而提升模型在有限机器人数据下的适应能力。实验结果显示，该方法在SimplerEnv和真实Franka操作任务中均能提升任务成功率。",
+  "highlights": [
+    {
+      "text": "MiDiVLA通过退化约束将动态关键信息集中在最粗尺度，有效抑制了外观噪声，保留了动作相关转换。",
+      "evidence": "MiDiVLA therefore applies a degeneration constraint to concentrate temporally critical dynamics at the coarsest scale, where compression suppresses appearance-specific information while preserving action-relevant transitions."
+    },
+    {
+      "text": "在SimplerEnv和Franka真实机器人实验中，该方法显著提升了平均任务成功率。",
+      "evidence": "With EgoDex pretraining, it improves average success from 52.1\\% to 64.6\\% in SimplerEnv and from 38.7\\% to 61.7\\% on the Franka tasks."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "视觉语言动作"
+  ]
+}

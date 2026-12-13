@@ -1,0 +1,17 @@
+{
+  "overview": "针对家庭移动操作中跨房间搜索与双臂操作切换的挑战，本文提出了MobileRUA代理框架。该方法通过引入空间提示、离线语言先验和两级原语设计，结合可达性掩码投影、在线TSDF地图构建及目标与运动层级的配合，旨在解决多模态大模型在工作空间受限、推理延迟和全局上下文缺失方面的问题。实验结果显示，该框架在BEHAVIOR-1K和RobotAgentBench任务集上均表现出优于现有基准的性能。",
+  "highlights": [
+    {
+      "text": "MobileRUA通过引入空间提示和两级原语，解决了移动操作中视角受限、推理速度慢及上下文信息丢失的难题。",
+      "evidence": "MobileRUA projects single-arm reachability masks onto the head view for stance and arm choice, builds a truncated signed distance field (TSDF) map online via simultaneous localization and mapping (SLAM), and pairs goal-level and motion-level primitives to reduce queries while preserving low-level control."
+    },
+    {
+      "text": "在无需特定任务训练的情况下，MobileRUA在100项BEHAVIOR-1K任务中取得了42.00%的成功率，优于RoboHarness V2。",
+      "evidence": "Without per-task training or routing, MobileRUA (GPT-6.2-sol) achieves a 0.5485 Q-score and 42.00% success rate on 100 BEHAVIOR-1K tasks, exceeding RoboHarness V2 (0.4572, 26.00%)"
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "推理"
+  ]
+}

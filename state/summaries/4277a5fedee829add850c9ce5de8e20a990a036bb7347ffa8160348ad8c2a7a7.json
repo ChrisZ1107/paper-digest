@@ -1,0 +1,21 @@
+{
+  "overview": "针对机器人仿真与现实环境之间的视觉差异问题，作者提出了RobotDLSS。该方法借鉴游戏领域DLSS技术，利用单步扩散模型，根据仿真图像和少量真实参考图像，合成具有真实感且像素对齐的视频帧。实验表明，该方法在提升视觉逼真度、支持机器人策略训练数据生成以及实现机器人策略仿真评估方面优于现有方法。",
+  "highlights": [
+    {
+      "text": "RobotDLSS通过单步扩散渲染技术，在保持高生成效率的同时，实现了对仿真图像的真实感转换，其在单张H100 GPU上运行速度可达14.5 FPS。",
+      "evidence": "RobotDLSS outperforms existing image-editing, video-generation, and neural-rendering methods on image quality for static and moving cameras over diverse robots, while running at 14.5 FPS on a single H100."
+    },
+    {
+      "text": "该方法能够生成高质量的真实感训练数据，显著提升了扩散策略模型在真实机器人操作任务上的泛化能力，且优于传统的纹理交换增强方法。",
+      "evidence": "We train diffusion policy, π_{0.5} and MolmoBot entirely on simulated data. They generalize to real-robot manipulation tasks and improve significantly over ray-tracing with texture-swap augmentation."
+    },
+    {
+      "text": "RobotDLSS支持在仿真环境中对真实机器人策略进行更准确的评估，其性能优于SIMPLER中使用的手动视觉匹配方法。",
+      "evidence": "RobotDLSS enables accurate evaluation of real robot policies in simulation, outperforming hand-tuned visual matching in SIMPLER."
+    }
+  ],
+  "tags": [
+    "Sim-to-Real",
+    "机器人操作"
+  ]
+}
