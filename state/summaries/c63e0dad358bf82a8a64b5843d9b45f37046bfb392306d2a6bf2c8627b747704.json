@@ -1,0 +1,17 @@
+{
+  "overview": "针对现有机器人智能体（RUA）在实时控制与通用操作能力之间的权衡问题，本文提出了代理-机器人接口（ARI）的概念，并揭示了Minimal-Complete ARI（Min ARI）最优区域。研究引入了基于Qwen3.8-27B的Lento 1.0模型，通过纯仿真环境下的监督微调，无需强化学习或真实机器人数据，实现了在多类基准测试和物理机器人上的高效零样本迁移。作者声称该模型在保持通用知识的同时，能显著降低延迟并提升操作性能。",
+  "highlights": [
+    {
+      "text": "提出了Minimal-Complete ARI（Min ARI）设计框架，通过平衡近似偏差与学习方差，在模型表达能力饱和点实现高效机器人控制。",
+      "evidence": "Balancing both reveals an inverted-U effect of ARIs favoring a Minimal-Complete ARI (Min ARI) regime near expressivity saturation."
+    },
+    {
+      "text": "研发了Lento 1.0模型，仅利用仿真轨迹进行监督微调，实现了复杂的机器人操作任务，并在多个物理平台表现出显著的延迟优势。",
+      "evidence": "Guided by these findings, we introduce Lento 1.0, an open-weight RUA built on Qwen3.8-27B at a concrete Min ARI via pure-simulation closed-loop SFT on 6.6k trajectories without RL or real-robot data."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "Sim-to-Real"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "overview": "针对多阶段机器人操作中运动规划依赖轨迹数据或样本效率低的问题，该论文提出了一种神经运动生成器（NMG）。该方法仅利用机器人运动学模型，通过逆向任务生成构建可解的训练目标，并结合基于Transformer的主动目标模型与路径解析策略梯度进行优化。实验表明，NMG在无演示情况下即可实现高精度的多目标运动规划，并在计算效率和零样本泛化能力上表现优异。",
+  "highlights": [
+    {
+      "text": "NMG通过逆向任务生成构建训练目标，无需外部规划器或动作标签，实现了仅基于运动学模型的闭环策略训练。",
+      "evidence": "To construct feasible training tasks without an external planner, NMG reverses task generation by mapping bounded joint-space random walks through forward kinematics and discarding the paths, ensuring that every goal sequence is solvable with zero action labels."
+    },
+    {
+      "text": "在多目标精度表现上，NMG显著优于PPO算法，在相同训练预算下展现了更高的成功率。",
+      "evidence": "NMG then optimizes an active-goal Transformer via full-horizon pathwise analytic policy gradients (APG) across closed-loop rollouts, keeping per-step compute constant regardless of sequence length and satisfying strict multi-goal tolerances where PPO achieves less than 1% success under the same training budget."
+    },
+    {
+      "text": "NMG在多臂测试平台上实现了超过98%的自由空间到达率，且每步控制计算耗时仅为0.30毫秒。",
+      "evidence": "Evaluated zero-shot on unseen requests in our multi-arm benchmark (NMG-Bench) across 6- and 7-DoF arms, NMG exceeds 98% free-space arrival at 0.30 ms per control step"
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "机器人操作"
+  ]
+}
