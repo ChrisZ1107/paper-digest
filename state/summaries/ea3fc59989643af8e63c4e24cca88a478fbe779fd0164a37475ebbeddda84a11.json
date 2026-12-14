@@ -1,0 +1,18 @@
+{
+  "overview": "为解决机器人实时执行与开放世界泛化之间的矛盾，本文提出PyRUA-Coder 1.0。该智能体采用基于代码的动作表示，并引入残留上下文推理（RCR）方法，通过行级语义标注补充执行代码的上下文信息。通过残差上下文蒸馏和强化学习训练，该模型在模拟器基准测试和物理双臂机器人上表现出高效的零样本任务执行能力，并在推理延迟及计算资源占用方面优于传统推理智能体。",
+  "highlights": [
+    {
+      "text": "PyRUA-Coder引入了残差上下文推理（RCR），通过行级语义标注增强代码的上下文表达能力，从而实现高效的实时控制。",
+      "evidence": "This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses."
+    },
+    {
+      "text": "与同规模推理智能体相比，PyRUA-Coder在五个模拟基准测试中表现更优，推理速度更快且大幅降低了Token消耗。",
+      "evidence": "Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "推理",
+    "Sim-to-Real"
+  ]
+}

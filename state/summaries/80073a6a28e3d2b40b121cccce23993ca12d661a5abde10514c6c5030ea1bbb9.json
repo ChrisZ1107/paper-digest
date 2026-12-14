@@ -1,0 +1,17 @@
+{
+  "overview": "针对流模型在不可微奖励下的后训练问题，本文提出了FlowRDM框架。该方法将后训练建模为表征分布匹配（RDM）任务，通过在特征空间将样本与奖励加权分布进行对齐，无需利用奖励梯度即可实现高奖励样本对更新的引导。实验表明，该方法在视觉生成、机器人具身控制及运动追踪等任务中表现优异，显著提升了基准模型的性能。",
+  "highlights": [
+    {
+      "text": "FlowRDM通过在特征空间中将样本与其奖励加权分布进行匹配，实现了在没有奖励梯度的情况下利用高奖励样本引导模型更新。",
+      "evidence": "It matches samples to their reward-weighted distribution in feature space, letting high-reward samples guide updates without reward gradients."
+    },
+    {
+      "text": "该方法在多种视觉生成和具身控制任务中表现出色，在人形机器人运动追踪任务中以更少的环境步数超过了现有先进方法。",
+      "evidence": "In humanoid motion tracking from scratch, it surpasses FPO++ and Gaussian PPO on all seven motions with 33% fewer environment steps."
+    }
+  ],
+  "tags": [
+    "人形机器人",
+    "大模型后训练"
+  ]
+}

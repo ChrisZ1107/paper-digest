@@ -1,0 +1,17 @@
+{
+  "overview": "针对现有4D人机交互（HOI）数据集规模受限及依赖传感器的问题，本文提出FORM-HOI数据集及无标记处理流程。该数据集包含43.6小时的多视角视频，涵盖50名受试者与96种物体的交互。研究利用视觉基础模型自动获取人体动作与物体6-DoF轨迹，并验证其达到厘米级精度。此外，作者展示了利用该数据进行人形机器人 loco-manipulation 策略学习的可行性，并表明其有助于提升4D重构与动作预测的泛化能力。",
+  "highlights": [
+    {
+      "text": "提出了一个无需标记或可穿戴传感器的大规模4D人机交互数据集FORM-HOI，包含43.6小时的多视角视频。",
+      "evidence": "We introduce FORM-HOI, a large-scale 4D HOI dataset captured without markers or wearable sensors, with 43.6 hours of multiview stereo video of 50 subjects interacting with 96 everyday objects."
+    },
+    {
+      "text": "通过融合视觉基础模型的预测结果，实现了全自动的动作与物体轨迹标注，且精度达到厘米级。",
+      "evidence": "An automatic pipeline annotates the recordings by fusing per-view predictions of vision foundation models into whole-body motion and metric 6-DoF object trajectories. Automated checks and a lightweight human review then flag failure segments without changing any pose. Against marker-based motion capture, the annotations reach centimeter-level accuracy."
+    }
+  ],
+  "tags": [
+    "人形机器人",
+    "机器人操作"
+  ]
+}
