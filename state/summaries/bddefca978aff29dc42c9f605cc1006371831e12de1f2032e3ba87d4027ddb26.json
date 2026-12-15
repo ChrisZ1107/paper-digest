@@ -1,0 +1,21 @@
+{
+  "overview": "针对现有MLLM多为2D中心化、难以满足空间交互需求的问题，作者提出ArcheOne-3D。该模型通过引入3D原生架构，实现从自然语言指令到3D物体定位的映射。通过构建包含858K图像及大规模指令集的数据集，该模型在多种3D基础定位任务中表现出优于专用单目3D模型的性能，并能提升视觉语言动作模型的下游任务成功率。",
+  "highlights": [
+    {
+      "text": "提出ArcheOne-3D模型，能够根据自然语言指令直接输出结构化的3D包围盒，并利用深度信息增强空间感知能力。",
+      "evidence": "Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception."
+    },
+    {
+      "text": "构建了包含百万级数据规模的训练集，涵盖多种指令驱动的3D定位任务，支持语义推理与空间理解。",
+      "evidence": "We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image."
+    },
+    {
+      "text": "基于ArcheOne-3D构建的视觉语言动作模型在RoboTwin2.0任务中提升了成功率。",
+      "evidence": "Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential for downstream task transformation."
+    }
+  ],
+  "tags": [
+    "视觉语言动作",
+    "机器人操作"
+  ]
+}

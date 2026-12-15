@@ -1,0 +1,16 @@
+{
+  "overview": "针对深空探测着陆任务中控制策略鲁棒性不足的问题，本研究提出了一种基于种群的对抗性强化学习框架。通过构建一个非对称零和博弈环境，使着陆控制策略与一组不断演化的干扰智能体进行对抗，干扰智能体学习生成多种物理受限的状态相关扰动。实验结果表明，该方法能够通过发现并克服策略弱点，显著提升着陆器在面对外部负载和执行器故障时的鲁棒性，效果优于单一的域随机化方法。",
+  "highlights": [
+    {
+      "text": "提出了一种基于对抗性种群的强化学习方法，通过多轮博弈迭代增强着陆策略的鲁棒性。",
+      "evidence": "Round after round, the league moves from exposing general weak points to less common ones that are harder to find, iteratively hardening the policy while it retains its nominal landing accuracy."
+    },
+    {
+      "text": "通过引入干扰智能体，系统能够发现并应对复杂的、坐标化的干扰，弥补了传统域随机化方法的不足。",
+      "evidence": "By continually adapting the search for vulnerabilities to the evolving landing policy, the league pushes the robustness of learned landing controllers well beyond what domain randomization alone achieves."
+    }
+  ],
+  "tags": [
+    "强化学习"
+  ]
+}

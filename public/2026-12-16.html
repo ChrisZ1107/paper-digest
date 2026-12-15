@@ -1,0 +1,130 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>2026-12-16 热门论文 Top 10｜机器人·强化学习·AI</title><body><h1>2026-12-16 热门论文 Top 10</h1>
+<p>机器人 · 强化学习 · 通用 AI</p>
+<p>生成时间：2026-12-16 04:09 CST。从 1377 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>
+<p>候选来源：<a href="https://huggingface.co/papers">Hugging Face Papers</a> 和启用个性化时的 arXiv 新论文。热度分结合热榜位置、点赞、讨论、时间衰减及已观测到的增长；不代表学术质量，也不覆盖全部 arXiv 论文。</p>
+<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>
+<h2>1. Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces</h2>
+<p><strong>机器人</strong> · 发表 2026-12-11 · 综合分 5.60</p>
+<p>Zotero 摘要相关性：0.490（相似度分数，不是概率）。</p>
+<p>HF 点赞 56 · 讨论 2</p>
+<p>较上次观测（1.17 天前）：点赞 +6 · 讨论 +1。</p>
+<p><strong>中文概述：</strong>针对现有机器人智能体（RUA）在实时控制与通用操作能力之间的权衡问题，本文提出了代理-机器人接口（ARI）的概念，并揭示了Minimal-Complete ARI（Min ARI）最优区域。研究引入了基于Qwen3.8-27B的Lento 1.0模型，通过纯仿真环境下的监督微调，无需强化学习或真实机器人数据，实现了在多类基准测试和物理机器人上的高效零样本迁移。作者声称该模型在保持通用知识的同时，能显著降低延迟并提升操作性能。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>提出了Minimal-Complete ARI（Min ARI）设计框架，通过平衡近似偏差与学习方差，在模型表达能力饱和点实现高效机器人控制。<br><small>摘要依据：Balancing both reveals an inverted-U effect of ARIs favoring a Minimal-Complete ARI (Min ARI) regime near expressivity saturation.</small></li>
+<li>研发了Lento 1.0模型，仅利用仿真轨迹进行监督微调，实现了复杂的机器人操作任务，并在多个物理平台表现出显著的延迟优势。<br><small>摘要依据：Guided by these findings, we introduce Lento 1.0, an open-weight RUA built on Qwen3.8-27B at a concrete Min ARI via pure-simulation closed-loop SFT on 6.6k trajectories without RL or real-robot data.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real</p>
+<p><strong>原文摘要节选：</strong>Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot Interface (ARI), and uncover a bias-variance trade-off. Missing primitives or closed-loop feedback cause approximation bias, whereas redundant APIs and unconstrained coding inflate finite-data learning variance. Balancing both reveals an inverted-U effect of ARIs favoring a…</p>
+<p><a href="https://arxiv.org/abs/2612.18627">论文原文</a> · <a href="https://arxiv.org/pdf/2612.18627">PDF</a> · <a href="https://huggingface.co/papers/2612.18627">讨论与热度</a></p><hr>
+<h2>2. CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks</h2>
+<p><strong>强化学习</strong> · 发表 2026-12-11 · 综合分 5.45</p>
+<p>Zotero 摘要相关性：0.446（相似度分数，不是概率）。</p>
+<p>HF 点赞 23 · 讨论 1 · 本次 HF 热榜第 96 位 · 仓库累计 Star 14（仓库可能包含多篇论文）</p>
+<p>较上次观测（1.17 天前）：点赞 +23 · 讨论 +1。</p>
+<p><strong>规则标签：</strong>强化学习</p>
+<p><strong>中文概述：</strong>针对长程任务中高层规划器与底层控制器能力不匹配的问题，作者提出了CoGrow框架。该方法通过闭环任务执行实现规划器与控制器的协同进化。利用执行反馈识别瓶颈，通过定向在线强化学习改进控制器；当局部学习达到瓶颈时，优化规划器的技能分解策略，使双方能够相互适应并共同演化。实验证明，该方法在Minecraft、Craftax及RoboCasa等环境的长程任务中表现优于现有基线。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>CoGrow通过执行反馈识别任务中的性能瓶颈，并利用定向在线强化学习持续改进底层控制器。<br><small>摘要依据：CoGrow leverages execution feedback to identify bottleneck stages and improves the controllers through targeted online reinforcement learning.</small></li>
+<li>当控制器学习陷入停滞时，框架会自动调整规划器的技能分解方案，从而促进规划器与控制器的协同演化。<br><small>摘要依据：When local learning plateaus and failures persist, the planner&#x27;s harness is refined, and the affected controllers learn the new skills. This process allows the planner and the controller to adapt to each other and collaboratively evolve.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>强化学习 · 机器人操作</p>
+<p><strong>原文摘要节选：</strong>To solve long-horizon tasks, agentic approaches often leverage a high-level planner powered by a large pretrained model. The planner decomposes a task into skills and invokes low-level controllers to execute them. These controllers can be specialized deep models, code programs, or tools. However, the planner&#x27;s skill decomposition may not match the capabilities of its controllers. Coarse skills can be difficult to learn, while overly fine skills increase planning difficulty. To this end, we introduce CoGrow, a self-evolving framework that collaboratively evolves the planner and controller through closed-loop task execution. Specifically, the planner is formulated as an executable harness that uses a large pretrained model to organize skills, while the controller is an action policy that…</p>
+<p><a href="https://arxiv.org/abs/2612.18192">论文原文</a> · <a href="https://arxiv.org/pdf/2612.18192">PDF</a> · <a href="https://huggingface.co/papers/2612.18192">讨论与热度</a> · <a href="https://github.com/PKU-VaLuE-Lab/CoGrow">代码</a></p><hr>
+<h2>3. DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding</h2>
+<p><strong>机器人</strong> · 发表 2026-12-09 · 综合分 5.22</p>
+<p>Zotero 摘要相关性：0.483（相似度分数，不是概率）。</p>
+<p>HF 点赞 6 · 讨论 2</p>
+<p>较上次观测（1.17 天前）：点赞 +5 · 讨论 +1。</p>
+<p><strong>规则标签：</strong>世界模型</p>
+<p><strong>中文概述：</strong>针对异构机器人数据中动作含义不一致的问题，DejaWorld提出了一种基于上下文动力学对齐的动作条件视频世界模型训练与自适应框架。该方法在训练时从特定场景的视频动作样本中提取上下文，实现跨平台通用学习；在推理时无需参数更新即可快速适应未知环境。实验表明，该模型随部署经验积累提升预测质量，并能协助视觉语言模型策略进行动作预演，从而提高任务成功率。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>DejaWorld通过上下文动力学对齐，使单一世界模型能够处理来自不同机器人形态、相机配置和控制约定的异构数据。<br><small>摘要依据：DejaWorld learns to select relevant video-action examples from each query&#x27;s setup and use them as context for prediction, enabling a shared model to learn across heterogeneous robot data.</small></li>
+<li>该模型支持推理阶段的零样本自适应，且其预测准确性与机器人决策能力会随部署过程中经验的积累而提升。<br><small>摘要依据：At inference time, the same mechanism enables in-context adaptation to unseen setups without parameter updates or dedicated calibration. Experiments show that prediction quality improves as experience accumulates during deployment.</small></li>
+<li>通过提供动作执行后的视觉后果预演，DejaWorld显著增强了GPT驱动的视觉语言策略的任务执行成功率。<br><small>摘要依据：Policy experiments further show that DejaWorld improves task success by enabling a GPT-based vision-language policy to preview the visual consequences of candidate actions before deciding which to execute.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>世界模型 · 机器人操作 · 视觉语言动作</p>
+<p><strong>原文摘要节选：</strong>Scaling action-conditioned world models across robots and environments requires interpreting what actions mean in each setup. The same numerical command can produce different visual consequences across embodiments, camera configurations, and control conventions, complicating both learning from heterogeneous robot data and adaptation to unfamiliar setups. We introduce DejaWorld, a framework for training and adapting action-conditioned video world models through in-context dynamics grounding. During training, DejaWorld learns to select relevant video-action examples from each query&#x27;s setup and use them as context for prediction, enabling a shared model to learn across heterogeneous robot data. At inference time, the same mechanism enables in-context adaptation to unseen setups without…</p>
+<p><a href="https://arxiv.org/abs/2612.15199">论文原文</a> · <a href="https://arxiv.org/pdf/2612.15199">PDF</a> · <a href="https://huggingface.co/papers/2612.15199">讨论与热度</a></p><hr>
+<h2>4. From My Robot to Yours: Turning Local Experience into Transferable Robot Skills</h2>
+<p><strong>机器人</strong> · 发表 2026-12-11 · 综合分 5.07</p>
+<p>Zotero 摘要相关性：0.391（相似度分数，不是概率）。</p>
+<p>HF 点赞 74 · 讨论 2</p>
+<p>较上次观测（1.17 天前）：点赞 +12 · 讨论 +1。</p>
+<p><strong>规则标签：</strong>Sim-to-Real · 视觉语言动作</p>
+<p><strong>中文概述：</strong>本文针对机器人开发经验难以跨平台迁移的问题，提出了一种名为OpenSauce的框架。该框架通过将任务技能与平台接口解耦，使编码智能体能够将本地经验蒸馏为显式的任务技能。实验表明，该方法无需额外的训练数据或参数微调，即可在不同的仿真及真实机器人平台上实现任务迁移，并显著降低了适配时间和成本。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>OpenSauce框架通过将平台无关的任务技能与平台相关的环境接口分离，实现了无需重训练或新数据的技能跨平台迁移。<br><small>摘要依据：To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform).</small></li>
+<li>在多种仿真与现实机器人平台上，该方法有效提升了任务成功率并减少了适配时间与资源消耗。<br><small>摘要依据：Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real · 视觉语言动作</p>
+<p><strong>原文摘要节选：</strong>Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments.…</p>
+<p><a href="https://arxiv.org/abs/2612.17072">论文原文</a> · <a href="https://arxiv.org/pdf/2612.17072">PDF</a> · <a href="https://huggingface.co/papers/2612.17072">讨论与热度</a></p><hr>
+<h2>5. ArcheOne-3D: Grounding Any 3D Object in the Wild</h2>
+<p><strong>机器人</strong> · 发表 2026-12-11 · 综合分 5.05</p>
+<p>Zotero 摘要相关性：0.357（相似度分数，不是概率）。</p>
+<p>HF 点赞 68 · 讨论 1 · 本次 HF 热榜第 30 位 · 仓库累计 Star 61（仓库可能包含多篇论文）</p>
+<p>较上次观测（1.17 天前）：点赞 +68 · 讨论 +1。</p>
+<p><strong>规则标签：</strong>视觉语言动作 · 推理</p>
+<p><strong>中文概述：</strong>针对现有MLLM多为2D中心化、难以满足空间交互需求的问题，作者提出ArcheOne-3D。该模型通过引入3D原生架构，实现从自然语言指令到3D物体定位的映射。通过构建包含858K图像及大规模指令集的数据集，该模型在多种3D基础定位任务中表现出优于专用单目3D模型的性能，并能提升视觉语言动作模型的下游任务成功率。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>提出ArcheOne-3D模型，能够根据自然语言指令直接输出结构化的3D包围盒，并利用深度信息增强空间感知能力。<br><small>摘要依据：Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception.</small></li>
+<li>构建了包含百万级数据规模的训练集，涵盖多种指令驱动的3D定位任务，支持语义推理与空间理解。<br><small>摘要依据：We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image.</small></li>
+<li>基于ArcheOne-3D构建的视觉语言动作模型在RoboTwin2.0任务中提升了成功率。<br><small>摘要依据：Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential for downstream task transformation.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>视觉语言动作 · 机器人操作</p>
+<p><strong>原文摘要节选：</strong>Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception.…</p>
+<p><a href="https://arxiv.org/abs/2612.19038">论文原文</a> · <a href="https://arxiv.org/pdf/2612.19038">PDF</a> · <a href="https://huggingface.co/papers/2612.19038">讨论与热度</a> · <a href="https://github.com/ArcheOne-AI/ArcheOne-3D">代码</a></p><hr>
+<h2>6. Action-Conditioned Video World Model as a Generalist Robotic Data Platform</h2>
+<p><strong>机器人</strong> · 发表 2026-12-11 · 综合分 5.01</p>
+<p>Zotero 摘要相关性：0.393（相似度分数，不是概率）。</p>
+<p>HF 点赞 39 · 讨论 2 · 仓库累计 Star 11（仓库可能包含多篇论文）</p>
+<p>较上次观测（1.17 天前）：点赞 +5 · 讨论 +1 · Star +10。</p>
+<p><strong>规则标签：</strong>世界模型</p>
+<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>
+<p><strong>原文摘要节选：</strong>A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view to guide both arms. Each audited H-pack pairs the complete generated clip with its original commanded actions and source provenance, without assigning a task success label. On shared WorldArena scenes, Echo-RoboWorld achieves higher aesthetic quality (AQ) and lower FID and FVD than open baselines conditioned on text and an initial frame. In ERWBench&#x27;s motion-focused evaluation, it outperforms DreamDojo with an Overall score of 75.32 versus 58.79. To probe action following, we hold or reverse the…</p>
+<p><a href="https://arxiv.org/abs/2612.18985">论文原文</a> · <a href="https://arxiv.org/pdf/2612.18985">PDF</a> · <a href="https://huggingface.co/papers/2612.18985">讨论与热度</a> · <a href="https://github.com/WayneJin0918/Echo-RoboWorld">代码</a></p><hr>
+<h2>7. Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners</h2>
+<p><strong>机器人</strong> · 发表 2026-12-10 · 综合分 4.95</p>
+<p>Zotero 摘要相关性：0.388（相似度分数，不是概率）。</p>
+<p>HF 点赞 45 · 讨论 3 · 仓库累计 Star 4（仓库可能包含多篇论文）</p>
+<p>较上次观测（1.17 天前）：点赞 +6 · 讨论 +1 · Star +4。</p>
+<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>
+<p><strong>原文摘要节选：</strong>A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that of its demonstrations. To find out, we introduce CollaParte, a benchmark built from bimanual demonstrations in which the two arms no longer share one policy. The learned policy controls only the left arm, and the right arm moves on its own as the partner. The partner keeps its role and trajectory but changes its timing by pausing or by moving slower or faster. We find that the success rates of current policies drop sharply under these changes. When the partner takes a long pause at a point where the left arm must wait for it, as in a handover, the success…</p>
+<p><a href="https://arxiv.org/abs/2612.17541">论文原文</a> · <a href="https://arxiv.org/pdf/2612.17541">PDF</a> · <a href="https://huggingface.co/papers/2612.17541">讨论与热度</a> · <a href="https://github.com/worv-ai/collaparte">代码</a></p><hr>
+<h2>8. 3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications</h2>
+<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-10 · 综合分 4.95</p>
+<p>Zotero 摘要相关性：0.346（相似度分数，不是概率）。</p>
+<p>HF 点赞 116 · 讨论 4 · 本次 HF 热榜第 33 位 · 仓库累计 Star 260（仓库可能包含多篇论文）</p>
+<p>较上次观测（1.17 天前）：点赞 +28 · 讨论 +0 · Star +14。</p>
+<p><strong>规则标签：</strong>强化学习 · 世界模型</p>
+<p><strong>中文概述：</strong>针对现有3D生成模型难以直接用于编辑、仿真和制造的问题，论文提出了3D编码这一领域，将空间及动态内容表示为可执行程序。文章对3D编码进行了统一的定义与分类，涵盖了从参数化CAD到交互式场景等多种表达形式，梳理了程序预训练、执行导向强化学习等生成方法，并通过建立基准与协议，旨在解决当前领域内评价标准不统一的问题，同时探讨了其在机器人、自动驾驶等领域的应用前景。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>提出了一套涵盖草图、CAD、程序化几何及物理仿真等形式的统一3D编码分类体系。<br><small>摘要依据：This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions.</small></li>
+<li>识别了现有基准测试中导致性能评估难以比较的四个关键因素，并提出了反事实评估协议。<br><small>摘要依据：We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · 推理</p>
+<p><strong>原文摘要节选：</strong>Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning,…</p>
+<p><a href="https://arxiv.org/abs/2612.17181">论文原文</a> · <a href="https://arxiv.org/pdf/2612.17181">PDF</a> · <a href="https://huggingface.co/papers/2612.17181">讨论与热度</a> · <a href="https://github.com/Halley-Lab/Awesome-3D-Coding">代码</a></p><hr>
+<h2>9. RoMA: VLM as Universal Robot Policy via Environment Scaling</h2>
+<p><strong>机器人</strong> · 发表 2026-11-30 · 综合分 4.93</p>
+<p>Zotero 摘要相关性：0.509（相似度分数，不是概率）。</p>
+<p>HF 点赞 16 · 讨论 2 · 本次 HF 热榜第 77 位 · 仓库累计 Star 169（仓库可能包含多篇论文）</p>
+<p>较上次观测（1.17 天前）：点赞 +0 · 讨论 +0 · Star +18。</p>
+<p><strong>规则标签：</strong>世界模型 · 大模型后训练 · 推理</p>
+<p><strong>中文概述：</strong>该研究提出了RoMA框架，探索视觉语言模型（VLM）在机器人控制中的应用。作者利用VLM构建代理世界模型，通过自动合成5000个可执行仿真环境进行训练，无需外部机器人数据或人类示范。该模型作为端到端机器人策略，实现了闭环物理推理，能够处理复杂的视觉和数学输入。实验结果表明，该模型在多个基准测试及真实环境任务中表现优异，展现了其作为通用机器人策略的潜力。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>利用VLM作为代理世界模型自动合成了5000个仿真环境，实现了零外部数据或人类示范的训练。<br><small>摘要依据：a VLM coding agent synthesizes 5,000 executable simulation environments, each with an automatically verified success check, enabling RoMA-27B to train with zero external robot data or human demonstrations.</small></li>
+<li>RoMA-27B在LIBERO-Pro和RoboLab-120等基准测试中表现卓越，且具备从模拟器直接迁移到真实世界的能力。<br><small>摘要依据：Scaling the pool from 100 to 5,000 environments lifts LIBERO-Pro success from 11.07% to 56.07%, with Spatial reaching 70.8% and surpassing policies trained directly with RL on LIBERO. On RoboLab-120, RoMA-27B achieves the highest overall success at 39.3% and a 53.0 Score, outperforming both DROID-trained policies and Isaac Sim RL models.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real · 视觉语言动作 · 推理</p>
+<p><strong>原文摘要节选：</strong>Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images. We introduce RoMA, showing that VLMs can turn these native capabilities into both an agentic world model and an end-to-end robot policy. (i) VLM as agentic world model: a VLM coding agent synthesizes 5,000 executable simulation environments, each with an automatically verified success check, enabling RoMA-27B to train with zero external robot data or human demonstrations. (ii) VLM as robot policy: post-training Qwen3.8-27B inside these environments activates closed-loop physical reasoning, combining native 2D grounding, calibrated math over numerical camera and robot inputs, and iterative…</p>
+<p><a href="https://arxiv.org/abs/2611.41797">论文原文</a> · <a href="https://arxiv.org/pdf/2611.41797">PDF</a> · <a href="https://huggingface.co/papers/2611.41797">讨论与热度</a> · <a href="https://github.com/vlm-as-policy/RoMA">代码</a></p><hr>
+<h2>10. AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization</h2>
+<p><strong>强化学习</strong> · 发表 2026-12-08 · 综合分 4.72</p>
+<p>Zotero 摘要相关性：0.439（相似度分数，不是概率）。</p>
+<p>HF 点赞 7 · 讨论 2 · 仓库累计 Star 3（仓库可能包含多篇论文）</p>
+<p>较上次观测（1.17 天前）：点赞 +2 · 讨论 +1 · Star +0。</p>
+<p><strong>规则标签：</strong>强化学习 · 大模型后训练</p>
+<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>
+<p><strong>原文摘要节选：</strong>Adapting tool-using agents to new API ecosystems presents two challenges. First, the scarcity of demonstrations involving unfamiliar APIs limits the initial policy&#x27;s ability to generate successful trajectories. Under binary outcome rewards, GRPO assigns zero advantages when all rollouts in a group fail. Second, vanilla GRPO assigns a uniform trajectory-level advantage across generated tokens, overlooking differences among necessary, redundant, and erroneous API calls. We introduce AnyTool-Agent, a two-stage framework that leverages API specifications and sandbox execution to address these challenges. API-Guided Compositional Synthesis constructs tasks bottom-up from target API combinations and existing environment entities. Expert trajectories that pass semantic verification provide…</p>
+<p><a href="https://arxiv.org/abs/2612.12533">论文原文</a> · <a href="https://arxiv.org/pdf/2612.12533">PDF</a> · <a href="https://huggingface.co/papers/2612.12533">讨论与热度</a> · <a href="https://github.com/Siaaaaaa1/anytool-agent">代码</a></p><hr></body></html>

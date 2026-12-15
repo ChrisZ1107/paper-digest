@@ -1,0 +1,21 @@
+{
+  "overview": "针对复杂地形中高度受限环境下的四足机器人导航问题，本文提出了Navigate By Abstraction (NBA)方法。该方法通过结合地形感知的递归图神经网络进行全身动力学预测，并利用超网络实现跨运动策略的快速适配。作者声称，该方法能通过精细的碰撞检测和全身预测，有效降低复杂环境下的运动轨迹误差与碰撞率，在仿真及实机实验中均表现出优于基线方法的导航性能。",
+  "highlights": [
+    {
+      "text": "提出了一种基于全身抽象的导航方法，利用递归图神经网络预测动力学状态，并结合几何组件实现高风险部位的精准碰撞检测。",
+      "evidence": "NBA learns a whole-body abstraction of the robot under a given locomotion policy: a dynamics component predicts the base pose and joint angles with a terrain-conditioned recurrent graph neural network, and a geometric component reconstructs the robot's shape from these predictions and restricts fine collision checks to the highest-risk body parts."
+    },
+    {
+      "text": "引入超网络技术，使该抽象模型能够以少样本或零样本方式适配于不同的或未见的运动策略。",
+      "evidence": "Since learned abstractions are often specific to the underlying locomotion policy, a hypernetwork conditioned on a pretrained foundation model generates them for fine-tuned and unseen policies in a few-shot or zero-shot manner."
+    },
+    {
+      "text": "在仿真与Unitree Go2实机实验中，该方法显著降低了位置预测误差并提升了导航得分。",
+      "evidence": "In preliminary simulations, NBA reduces position prediction error by 32% and the collision rate by 55%, and improves the navigation score by 16% over the strongest baseline. Real-world experiments on the Unitree Go2 further show that NBA reduces position prediction error by 21% and achieves better navigation performance."
+    }
+  ],
+  "tags": [
+    "四足机器人",
+    "导航"
+  ]
+}

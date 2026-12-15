@@ -1,0 +1,18 @@
+{
+  "overview": "针对在线强化学习中由于缺乏仿真环境或机器人试错成本高导致的学习难点，本文提出EARN方法。该方法将策略对机器人的控制权限与任务执行效果挂钩，即通过成功完成任务来获取控制权，并在低权限期间约束策略与经典控制器保持相似，从而提升学习效率并减少硬件损坏。实验表明，EARN在真实四足机器人及多种仿真任务中均优于对比方法。",
+  "highlights": [
+    {
+      "text": "EARN通过任务执行结果来调节策略控制权，不仅提升了学习速度，还显著减少了机器人损坏。",
+      "evidence": "We hypothesize that a policy learns to outperform its controller fastest, and with the fewest hardware crashes, when it must earn control of the robot by completing the task."
+    },
+    {
+      "text": "在Boston Dynamics Spot机器人实验中，EARN仅需75轮练习即可使运行速度达到调优控制器的两倍。",
+      "evidence": "On a Boston Dynamics Spot, EARN doubles the speed of a tuned controller in 75 laps of practice, running at speeds where that controller crashes on every lap, and it is both faster and crashes less than prior online RL methods."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "四足机器人",
+    "机器人操作"
+  ]
+}

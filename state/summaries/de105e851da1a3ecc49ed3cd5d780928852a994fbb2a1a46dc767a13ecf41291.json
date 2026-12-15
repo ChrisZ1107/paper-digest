@@ -1,0 +1,17 @@
+{
+  "overview": "针对长程任务中高层规划器与底层控制器能力不匹配的问题，作者提出了CoGrow框架。该方法通过闭环任务执行实现规划器与控制器的协同进化。利用执行反馈识别瓶颈，通过定向在线强化学习改进控制器；当局部学习达到瓶颈时，优化规划器的技能分解策略，使双方能够相互适应并共同演化。实验证明，该方法在Minecraft、Craftax及RoboCasa等环境的长程任务中表现优于现有基线。",
+  "highlights": [
+    {
+      "text": "CoGrow通过执行反馈识别任务中的性能瓶颈，并利用定向在线强化学习持续改进底层控制器。",
+      "evidence": "CoGrow leverages execution feedback to identify bottleneck stages and improves the controllers through targeted online reinforcement learning."
+    },
+    {
+      "text": "当控制器学习陷入停滞时，框架会自动调整规划器的技能分解方案，从而促进规划器与控制器的协同演化。",
+      "evidence": "When local learning plateaus and failures persist, the planner's harness is refined, and the affected controllers learn the new skills. This process allows the planner and the controller to adapt to each other and collaboratively evolve."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "机器人操作"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "overview": "针对异构机器人数据中动作含义不一致的问题，DejaWorld提出了一种基于上下文动力学对齐的动作条件视频世界模型训练与自适应框架。该方法在训练时从特定场景的视频动作样本中提取上下文，实现跨平台通用学习；在推理时无需参数更新即可快速适应未知环境。实验表明，该模型随部署经验积累提升预测质量，并能协助视觉语言模型策略进行动作预演，从而提高任务成功率。",
+  "highlights": [
+    {
+      "text": "DejaWorld通过上下文动力学对齐，使单一世界模型能够处理来自不同机器人形态、相机配置和控制约定的异构数据。",
+      "evidence": "DejaWorld learns to select relevant video-action examples from each query's setup and use them as context for prediction, enabling a shared model to learn across heterogeneous robot data."
+    },
+    {
+      "text": "该模型支持推理阶段的零样本自适应，且其预测准确性与机器人决策能力会随部署过程中经验的积累而提升。",
+      "evidence": "At inference time, the same mechanism enables in-context adaptation to unseen setups without parameter updates or dedicated calibration. Experiments show that prediction quality improves as experience accumulates during deployment."
+    },
+    {
+      "text": "通过提供动作执行后的视觉后果预演，DejaWorld显著增强了GPT驱动的视觉语言策略的任务执行成功率。",
+      "evidence": "Policy experiments further show that DejaWorld improves task success by enabling a GPT-based vision-language policy to preview the visual consequences of candidate actions before deciding which to execute."
+    }
+  ],
+  "tags": [
+    "世界模型",
+    "机器人操作",
+    "视觉语言动作"
+  ]
+}

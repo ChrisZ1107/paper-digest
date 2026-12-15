@@ -1,0 +1,18 @@
+{
+  "overview": "本文针对机器人开发经验难以跨平台迁移的问题，提出了一种名为OpenSauce的框架。该框架通过将任务技能与平台接口解耦，使编码智能体能够将本地经验蒸馏为显式的任务技能。实验表明，该方法无需额外的训练数据或参数微调，即可在不同的仿真及真实机器人平台上实现任务迁移，并显著降低了适配时间和成本。",
+  "highlights": [
+    {
+      "text": "OpenSauce框架通过将平台无关的任务技能与平台相关的环境接口分离，实现了无需重训练或新数据的技能跨平台迁移。",
+      "evidence": "To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform)."
+    },
+    {
+      "text": "在多种仿真与现实机器人平台上，该方法有效提升了任务成功率并减少了适配时间与资源消耗。",
+      "evidence": "Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "Sim-to-Real",
+    "视觉语言动作"
+  ]
+}

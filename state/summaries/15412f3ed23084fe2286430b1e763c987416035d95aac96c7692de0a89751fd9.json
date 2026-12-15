@@ -1,0 +1,19 @@
+{
+  "overview": "针对轮足式机器人BENI的跑酷任务，本文研究了在混合障碍物环境下的感知与决策问题。通过使用80x60深度图像和本体状态，作者采用基于PPO训练的循环强化学习策略以及提示词驱动的大语言模型进行高层控制，负责调节移动速度、体态高度和跳跃时机。实验结果表明，强化学习策略在测试环境达到了68%的成功率，而Claude Opus 5.5大模型在处理相同任务时表现出相当的成功率，但存在运行效率瓶颈。",
+  "highlights": [
+    {
+      "text": "基于PPO训练的循环强化学习策略在训练轨迹上达到了78%的成功率，在未见过的测试轨迹上达到了68%的成功率。",
+      "evidence": "A recurrent RL policy, trained with PPO through a single-obstacle curriculum and then on mixed lanes, reaches the goal in 78% of the episodes on its training lanes and in 68% on held-out lanes."
+    },
+    {
+      "text": "提示词驱动的Claude Opus 5.5模型在实验中表现出与强化学习策略相当的成功率，但在推理速度上显著慢于实时要求。",
+      "evidence": "A prompted language model with the same observation and no training, Claude Opus 5.5, reaches the goal in 22 of 32 identical held-out episodes against 21 for the RL policy; however, the two fail in different places, the LLM controller runs about 12 times slower than real time"
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "PPO",
+    "足式运动",
+    "推理"
+  ]
+}

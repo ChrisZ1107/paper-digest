@@ -1,0 +1,20 @@
+{
+  "overview": "针对四足机器人移动操作在复杂地形（如楼梯和斜坡）中协调身体位姿与机械臂动作的挑战，本文提出了Cross-Terrain VLA框架。该方法利用深度和本体感受数据提取地形特征作为移动与操作的共享上下文，通过联合注意力和同步流预测实现语言条件下的任务执行。作者声称，该方法在仿真和真实场景的多种任务中显著提升了跨地形移动操作的成功率。",
+  "highlights": [
+    {
+      "text": "Cross-Terrain VLA在不平坦地形上的任务成功率显著优于MolmoAct2。",
+      "evidence": "Cross-Terrain VLA achieves 53.2% success on uneven terrain, compared with 18.3% for MolmoAct2."
+    },
+    {
+      "text": "提出包含多种四足机器人构型和丰富任务的评估基准QuadArmBench。",
+      "evidence": "We introduce QuadArmBench, spanning 86 simulated and physical tasks across eight quadruped-arm embodiments."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "足式运动",
+    "视觉语言动作",
+    "强化学习",
+    "Sim-to-Real"
+  ]
+}
