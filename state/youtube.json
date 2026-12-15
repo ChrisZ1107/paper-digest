@@ -6702,6 +6702,32 @@
     "VrtczWSEbi0": {
       "video_id": "VrtczWSEbi0",
       "papers": []
+    },
+    "VCLV31W3XRk": {
+      "video_id": "VCLV31W3XRk",
+      "video_title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "published": "2026-12-15",
+      "video_url": "https://www.youtube.com/watch?v=VCLV31W3XRk",
+      "papers": [
+        {
+          "id": "2612.17333",
+          "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch? (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.17333"
+        }
+      ]
+    },
+    "YMowl8Q6aDo": {
+      "video_id": "YMowl8Q6aDo",
+      "video_title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So (Dec 2026)",
+      "published": "2026-12-15",
+      "video_url": "https://www.youtube.com/watch?v=YMowl8Q6aDo",
+      "papers": [
+        {
+          "id": "2612.15466",
+          "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.15466"
+        }
+      ]
     }
   }
 }
