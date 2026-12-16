@@ -6732,6 +6732,32 @@
           "abstract_zh": "人工智能系统正开始解决超出人类能力范围的科学问题。然而，实现这些突破的相同能力也使得日益复杂的攻击成为可能。以Levent Alpöge和Claude最近提出的黎曼猜想证明候选为例：1700万行的Lean代码远远超出了人类审查的规模。这是证明还是黑客攻击，我们能否分辨出其中的区别？一个高度智能的系统可能会发现我们从未见过且可能无法预料的劫持验证器的方法。我们提出了$D^2$测试（演示与多样化），通过测量潜在攻击在不同任务中的可迁移性来检测它们。其动机基于两点观察：重用漏洞可能比发现漏洞需要更少的智能，且共享验证器的漏洞可能会在不相关的任务间迁移。以数学作为试验场，我们要求较弱的模型从候选证明中学习，并将其技术迁移到超出其自身解决能力的各种难题中。异常的验证器通过表明，迁移的是漏洞而非数学见解。单个被“篡改”的证明使较弱的模型能够在无法独立解决的难题上欺骗验证器，而正确的证明演示则不会产生这种效果。智能体群体进一步放大了这种效应：一个智能体发现的攻击可以迅速传播给处理不同问题的智能体。这些发现为审计超人类智能提供了一种新方法：与其要求AI裁判识别攻击，不如衡量其迁移带来的后果。攻击具有危险性的传染特性也使其变得可被检测。"
         }
       ]
+    },
+    "YXVEFvnoUL8": {
+      "video_id": "YXVEFvnoUL8",
+      "video_title": "Self-Awareness in Frontier Language Models (Dec 2026)",
+      "published": "2026-12-16",
+      "video_url": "https://www.youtube.com/watch?v=YXVEFvnoUL8",
+      "papers": [
+        {
+          "id": "2612.18003",
+          "title": "Self-Awareness in Frontier Language Models (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.18003"
+        }
+      ]
+    },
+    "hmQ0WrxmwLA": {
+      "video_id": "hmQ0WrxmwLA",
+      "video_title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems (Dec 2026)",
+      "published": "2026-12-16",
+      "video_url": "https://www.youtube.com/watch?v=hmQ0WrxmwLA",
+      "papers": [
+        {
+          "id": "2612.06455",
+          "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.06455"
+        }
+      ]
     }
   }
 }
