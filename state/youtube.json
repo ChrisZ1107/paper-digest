@@ -6762,6 +6762,32 @@
           "abstract_zh": "基于大语言模型（LLM）的多智能体系统日益依赖于协调者，即一个读取所有报告并发布所有指令的智能体，这导致其负载随团队规模扩大而增加，且一旦失效将导致整个系统停滞。而动物群体无需这种机制即可实现协调。本文衡量了LLM多智能体系统中中心化协调的局限性，并展示了无领袖动物群体的机制在何时表现更佳。在包含多达1,024个智能体的三个测试平台（动物群体集体决策、无人机救援及疫情响应）中，我们将中心化协调者与分别采用此类机制的设计进行了比较，并引入了NatureSwarm，这是一种自适应组织，根据任务采用相应机制，且仅在协调者能及时服务团队时才服从其指挥。随着团队规模增长，由较小模型驱动的协调者表现滞后：在包含128架无人机的森林火灾救援任务中，中心化协调者仅拯救了41%的受害者，而通过响应阈值（一种模拟社会性昆虫分工的模型）分配任务的无人机则拯救了79%。控制实验将这种性能衰减归因于单次回复中分配所有无人机任务的限制，且基于小规模团队拟合的控制跨度定律预测了七个模型中六个的性能下降趋势。在1,024架无人机的规模下，由较小模型驱动的NatureSwarm以不到前沿模型协调者三分之一的单次任务成本实现了相近的效果；当模型调用期间世界状态持续变化时，NatureSwarm在32和64架无人机的团队中甚至超过了中心化协调者。当通信范围受限或基地失联时，NatureSwarm拯救的受害者比我们测试的所有最强中心化设计多出9.9到46.9个百分点；在疫情响应中，其预防的感染数量也超过了由相同模型驱动的中心化协调者。当组织结构发生演化时，较小模型的群体倾向于放弃中心化协调者。中心化控制在每个智能体都能及时获得响应时有效；而在无法做到这一点时，在无领袖动物群体中演化出的机制能确保LLM多智能体系统持续运行。"
         }
       ]
+    },
+    "bfJEiRuT5Wc": {
+      "video_id": "bfJEiRuT5Wc",
+      "video_title": "Constant-Time Dynamic Dictionaries Need Randomness (Dec 2026)",
+      "published": "2026-12-17",
+      "video_url": "https://www.youtube.com/watch?v=bfJEiRuT5Wc",
+      "papers": [
+        {
+          "id": "2612.15100",
+          "title": "Constant-Time Dynamic Dictionaries Need Randomness (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.15100"
+        }
+      ]
+    },
+    "h-I6TMEX7Yg": {
+      "video_id": "h-I6TMEX7Yg",
+      "video_title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering (Dec 2026)",
+      "published": "2026-12-17",
+      "video_url": "https://www.youtube.com/watch?v=h-I6TMEX7Yg",
+      "papers": [
+        {
+          "id": "2612.19018",
+          "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.19018"
+        }
+      ]
     }
   }
 }
