@@ -1,0 +1,17 @@
+{
+  "overview": "针对测试时扩展（TTS）方法中独立采样与顺序采样各具优劣的问题，本文提出了Failure Logit Extrapolation（FLEx）方法。这是一种无需训练的对比解码算法，通过外推独立采样与顺序采样生成的token级Logit之间的差异，有效地结合了前者的多样性与后者的利用失败经验的能力。在多个数学、编码及指令遵循任务中的实验结果表明，FLEx提升了求解成功率与答案多样性，并能优化后训练阶段的拒绝采样效果。",
+  "highlights": [
+    {
+      "text": "提出FLEx方法，通过对比外推独立采样与顺序采样的token级Logit差异，实现了无需训练的推理增强。",
+      "evidence": "We propose Failure Logit Extrapolation (FLEx), a simple, training-free, contrastive decoding algorithm that extrapolates the difference between token-level logits generated independently and sequentially."
+    },
+    {
+      "text": "FLEx在多个基准测试中显著提升了求解成功率，并随采样预算增加而表现出持续增益。",
+      "evidence": "Across six math, coding, and instruction-following benchmarks, and eight models ranging from 4B to 235B parameters, FLEx improves solve@8 over independent sampling by 3.3pp and 11.5pp over sequential sampling on average."
+    }
+  ],
+  "tags": [
+    "大模型后训练",
+    "推理"
+  ]
+}

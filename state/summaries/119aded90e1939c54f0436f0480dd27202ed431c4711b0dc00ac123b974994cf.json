@@ -1,0 +1,17 @@
+{
+  "overview": "该论文提出了JiT-World，一种结合编码智能体与流式视频模型的代理世界模型。通过将世界构建任务拆解为编码智能体定义的空间意图（2D框）与视频模型生成的视觉细节，JiT-World能够按需构建环境，支持用户与非玩家角色的交互，并保持视图之外的动态演化。这种方法无需昂贵的3D标注，实现了可连续探索的交互式世界，优于单一的视频生成或编码智能体方案。",
+  "highlights": [
+    {
+      "text": "提出JiT-World，通过2D框接口连接编码智能体与流式视频模型，实现无需预先建模的即时世界构建。",
+      "evidence": "Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes."
+    },
+    {
+      "text": "实现了用户与NPC的持续交互以及视线之外的动态表现，克服了传统视频模型缺乏显式状态和编码智能体难以实时建模的局限。",
+      "evidence": "Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world, which neither video models nor coding agents achieve alone."
+    }
+  ],
+  "tags": [
+    "世界模型",
+    "机器人操作"
+  ]
+}

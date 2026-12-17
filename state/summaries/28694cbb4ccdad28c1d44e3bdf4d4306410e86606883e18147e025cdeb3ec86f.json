@@ -1,0 +1,21 @@
+{
+  "overview": "针对通用基础模型作为机器人代理时依赖专家演示的问题，本文提出了自拍上下文学习（Self-Shot）方法。该方法无需专家数据、奖励信号或权重更新，允许机器人在部署过程中通过执行与回顾循环，自行构建并优化交互轨迹作为演示，从而提升任务执行能力。实验表明，该方法在RoboDojo任务集上能显著改善零样本学习的性能，并接近单样本学习的效果。",
+  "highlights": [
+    {
+      "text": "Self-Shot方法通过在执行与回顾之间交替，使机器人能够无需专家数据即可自行构建交互演示。",
+      "evidence": "We propose self-shot in-context learning, in which a robot-use agent builds its own demonstration from experience during deployment."
+    },
+    {
+      "text": "该方法通过分析轨迹段和前后图像识别已完成步骤，即使是失败的实验片段也能转化为后续尝试的有用示例。",
+      "evidence": "In this way, even failed episodes can provide useful examples for later attempts, without expert data, reward, environment-provided success signals, simulator state, or weight updates."
+    },
+    {
+      "text": "在RoboDojo任务测试中，Self-Shot显著提升了零样本上下文学习的表现，并展现出接近单样本上下文学习的能力。",
+      "evidence": "With GPT-6.2 Astra (medium), on all 42 RoboDojo tasks, Self-Shot raises the mean progress score of zero-shot RoboICL from 40.9 to 53.8 and improves every task category, with the largest gain on Memory tasks (44.4 to 71.8)."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "推理"
+  ]
+}

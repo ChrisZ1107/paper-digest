@@ -1,0 +1,17 @@
+{
+  "overview": "该研究探讨了现实世界机器人强化学习中学习奖励（learned rewards）的可靠性问题。作者定义了“奖励压力”这一概念，通过对三种操作任务的在线RL实验、离线筛选和诊断评估，揭示了奖励塑造的完整性与物理任务目标之间的不匹配。研究表明，学习奖励的可靠性取决于代理不完整性、奖励压力与任务结构之间的交互，并提出离线筛选可有效降低在线验证负担。",
+  "highlights": [
+    {
+      "text": "研究定义了奖励压力概念，并发现随着任务完成关键谓词模糊性的增加，可接受的压力边界会相应降低。",
+      "evidence": "We find that acceptable pressure boundaries decrease as ambiguity in completion-critical predicates increases."
+    },
+    {
+      "text": "实验表明离线强化学习筛选能够通过剔除无效的压力配置，大幅减少在线机器人验证的工作量。",
+      "evidence": "Retrospectively, offline RL screening can substantially reduce online robot validation workload by pruning invalid pressure configurations."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "机器人操作"
+  ]
+}

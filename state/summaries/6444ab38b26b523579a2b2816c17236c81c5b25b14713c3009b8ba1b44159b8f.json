@@ -1,0 +1,18 @@
+{
+  "overview": "针对大语言模型长序列任务强化学习中固定任务难以提供有效学习信号导致性能瓶颈的问题，作者提出了ArtRL框架。该方法通过编码智能体实时在线调整任务难度，包括指令、环境及验证器的重写。ArtRL结合轨迹引导、双层记忆、解耦验证及异步刷新机制，在无需监督微调的情况下，显著提升了Qwen模型在Terminal-Bench等任务上的表现，并实现了递归自我改进的初步尝试。",
+  "highlights": [
+    {
+      "text": "ArtRL通过在线调整任务难度，使训练任务根据当前策略能力动态变化，有效克服了固定任务带来的性能瓶颈。",
+      "evidence": "We introduce ArtRL (Adaptively Rewriting Tasks Online for Agentic RL), a new paradigm in which every training task adapts its difficulty to the policy."
+    },
+    {
+      "text": "在仅使用1,235个种子任务的情况下，ArtRL大幅提升了Qwen系列模型的任务完成准确率，且优于基于固定任务的强化学习方法。",
+      "evidence": "With RL alone (no SFT) on only 1,235 seed tasks, ArtRL lifts Qwen3.5-9B from 22.2% to 40.2% on Terminal-Bench 2.1, more than doubling the gain of fixed-task RL (31.0%) and setting open-source SOTA at this scale"
+    }
+  ],
+  "tags": [
+    "大模型后训练",
+    "强化学习",
+    "推理"
+  ]
+}

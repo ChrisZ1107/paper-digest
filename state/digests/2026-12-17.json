@@ -1,0 +1,512 @@
+{
+  "date": "2026-12-17",
+  "timestamp": "2026-12-17T09:02:07.938884+08:00",
+  "title": "2026-12-17 热门论文 Top 10｜机器人·强化学习·AI",
+  "slug": "2026-12-17",
+  "papers": [
+    {
+      "id": "2612.21487",
+      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+      "abstract": "Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning. For rollout generation, TTS methods often comprise two primitives: independent sampling from a shared context, and sequential sampling conditioned on previous attempts. Recent work finds that independent sampling often outperforms sequential sampling, yet we observe that these two primitives have competing strengths. Independent sampling explores more diverse solutions, but cannot leverage prior failures. Sequential revision depends on prior failures, but becomes less diverse and is often trapped by failed reasoning. We systematically study four methods to combine the predictions of independent and sequential sampling strategies. We propose Failure Logit Extrapolation (FLEx), a simple, training-free, contrastive decoding algorithm that extrapolates the difference between token-level logits generated independently and sequentially. Across six math, coding, and instruction-following benchmarks, and eight models ranging from 4B to 235B parameters, FLEx improves solve@8 over independent sampling by 3.3pp and 11.5pp over sequential sampling on average. On the four mathematics benchmarks, it also increases answer diversity, measured by the fraction of unique answers, by 5.9pp; on problems that all three methods fail to solve, this diversity advantage grows to 7.3pp. Its gains consistently increase as more failed attempts are retained in its context and as more sampling budget is provided. Finally, FLEx directly benefits post-training pipelines. When used for rejection sampling, FLEx-collected trajectories result in higher downstream accuracy than independently sampled trajectories. Project page: https://zwcolin.github.io/flex/",
+      "topics": [
+        "强化学习"
+      ],
+      "published": "2026-12-14",
+      "age_days": 3.043147440787037,
+      "upvotes": 56,
+      "comments": 6,
+      "stars": 14,
+      "repo": "https://github.com/facebookresearch/flex",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.41047,
+      "growth": {
+        "days": 1.2,
+        "upvotes": 42,
+        "comments": 4,
+        "stars": 11
+      },
+      "score": 5.483,
+      "rule_tags": [
+        "强化学习",
+        "大模型后训练",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对测试时扩展（TTS）方法中独立采样与顺序采样各具优劣的问题，本文提出了Failure Logit Extrapolation（FLEx）方法。这是一种无需训练的对比解码算法，通过外推独立采样与顺序采样生成的token级Logit之间的差异，有效地结合了前者的多样性与后者的利用失败经验的能力。在多个数学、编码及指令遵循任务中的实验结果表明，FLEx提升了求解成功率与答案多样性，并能优化后训练阶段的拒绝采样效果。",
+        "highlights": [
+          {
+            "text": "提出FLEx方法，通过对比外推独立采样与顺序采样的token级Logit差异，实现了无需训练的推理增强。",
+            "evidence": "We propose Failure Logit Extrapolation (FLEx), a simple, training-free, contrastive decoding algorithm that extrapolates the difference between token-level logits generated independently and sequentially."
+          },
+          {
+            "text": "FLEx在多个基准测试中显著提升了求解成功率，并随采样预算增加而表现出持续增益。",
+            "evidence": "Across six math, coding, and instruction-following benchmarks, and eight models ranging from 4B to 235B parameters, FLEx improves solve@8 over independent sampling by 3.3pp and 11.5pp over sequential sampling on average."
+          }
+        ],
+        "tags": [
+          "大模型后训练",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.21970",
+      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+      "abstract": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides a learning signal, and performance plateaus. We introduce ArtRL (Adaptively Rewriting Tasks Online for Agentic RL), a new paradigm in which every training task adapts its difficulty to the policy. When a task gives no signal, a coding agent reads its rollouts and rewrites the task's instruction, environment, reference solution, and verifier. Yet doing this well online is hard: each rewrite must exercise a real skill, match the policy's ability, and stay correctly graded, without stalling training. ArtRL meets this with four designs: trace-guided rewriting adds scaffolding where attempts get stuck and real domain requirements where all pass; two-level task memory, spanning each task's history and results on other tasks, calibrates difficulty; decoupled verification has a second agent write the verifier blind to the reference solution, so it checks what is asked, not how; and asynchronous task refresh runs alongside RL, adding zero wall-clock time. With RL alone (no SFT) on only 1,235 seed tasks, ArtRL lifts Qwen3.5-9B from 22.2% to 40.2% on Terminal-Bench 2.1, more than doubling the gain of fixed-task RL (31.0%) and setting open-source SOTA at this scale, with over 4x the gain of Tmax-9B, trained on 15K tasks (26.5%). On 35B-A3B and 122B-A10B, it rises from 31.7% and 42.9% to 46.1% and 56.0%, while fixed-task RL stalls at 39.6% and 50.8%. Gains transfer to held-out coding, enterprise, and other benchmarks and unseen harnesses, with the least reward hacking on a reward-hacking benchmark. ArtRL turns training data from a fixed input into a living part of the loop: AI agents rewrite the tasks that train other agents, a concrete step toward recursive self-improvement (RSI).",
+      "topics": [
+        "强化学习"
+      ],
+      "published": "2026-12-14",
+      "age_days": 3.043147440787037,
+      "upvotes": 21,
+      "comments": 2,
+      "stars": 55,
+      "repo": "https://github.com/facebookresearch/ArtRL",
+      "trending_rank": 62,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.44123,
+      "growth": {
+        "days": 1.2,
+        "upvotes": 8,
+        "comments": 1,
+        "stars": 31
+      },
+      "score": 5.48,
+      "rule_tags": [
+        "强化学习"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对大语言模型长序列任务强化学习中固定任务难以提供有效学习信号导致性能瓶颈的问题，作者提出了ArtRL框架。该方法通过编码智能体实时在线调整任务难度，包括指令、环境及验证器的重写。ArtRL结合轨迹引导、双层记忆、解耦验证及异步刷新机制，在无需监督微调的情况下，显著提升了Qwen模型在Terminal-Bench等任务上的表现，并实现了递归自我改进的初步尝试。",
+        "highlights": [
+          {
+            "text": "ArtRL通过在线调整任务难度，使训练任务根据当前策略能力动态变化，有效克服了固定任务带来的性能瓶颈。",
+            "evidence": "We introduce ArtRL (Adaptively Rewriting Tasks Online for Agentic RL), a new paradigm in which every training task adapts its difficulty to the policy."
+          },
+          {
+            "text": "在仅使用1,235个种子任务的情况下，ArtRL大幅提升了Qwen系列模型的任务完成准确率，且优于基于固定任务的强化学习方法。",
+            "evidence": "With RL alone (no SFT) on only 1,235 seed tasks, ArtRL lifts Qwen3.5-9B from 22.2% to 40.2% on Terminal-Bench 2.1, more than doubling the gain of fixed-task RL (31.0%) and setting open-source SOTA at this scale"
+          }
+        ],
+        "tags": [
+          "大模型后训练",
+          "强化学习",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.18192",
+      "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
+      "abstract": "To solve long-horizon tasks, agentic approaches often leverage a high-level planner powered by a large pretrained model. The planner decomposes a task into skills and invokes low-level controllers to execute them. These controllers can be specialized deep models, code programs, or tools. However, the planner's skill decomposition may not match the capabilities of its controllers. Coarse skills can be difficult to learn, while overly fine skills increase planning difficulty. To this end, we introduce CoGrow, a self-evolving framework that collaboratively evolves the planner and controller through closed-loop task execution. Specifically, the planner is formulated as an executable harness that uses a large pretrained model to organize skills, while the controller is an action policy that follows skill instructions generated by the planner. CoGrow leverages execution feedback to identify bottleneck stages and improves the controllers through targeted online reinforcement learning. When local learning plateaus and failures persist, the planner's harness is refined, and the affected controllers learn the new skills. This process allows the planner and the controller to adapt to each other and collaboratively evolve. Across long-horizon tasks on a wide spectrum of environments including Minecraft, Craftax, and RoboCasa, CoGrow achieves relative gains of 9.3%, 76.9%, and 21.4%, respectively, against the strongest baselines. We hope that our work can provide a solid step towards agentic solutions where coding agents evolve together with parametric network learning. The project page is available at https://github.com/PKU-VaLuE-Lab/CoGrow",
+      "topics": [
+        "强化学习"
+      ],
+      "published": "2026-12-11",
+      "age_days": 6.043147440787037,
+      "upvotes": 29,
+      "comments": 2,
+      "stars": 18,
+      "repo": "https://github.com/PKU-VaLuE-Lab/CoGrow",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.44615,
+      "growth": {
+        "days": 1.2,
+        "upvotes": 6,
+        "comments": 1,
+        "stars": 4
+      },
+      "score": 5.267,
+      "rule_tags": [
+        "强化学习"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对长程任务中高层规划器与底层控制器能力不匹配的问题，作者提出了CoGrow框架。该方法通过闭环任务执行实现规划器与控制器的协同进化。利用执行反馈识别瓶颈，通过定向在线强化学习改进控制器；当局部学习达到瓶颈时，优化规划器的技能分解策略，使双方能够相互适应并共同演化。实验证明，该方法在Minecraft、Craftax及RoboCasa等环境的长程任务中表现优于现有基线。",
+        "highlights": [
+          {
+            "text": "CoGrow通过执行反馈识别任务中的性能瓶颈，并利用定向在线强化学习持续改进底层控制器。",
+            "evidence": "CoGrow leverages execution feedback to identify bottleneck stages and improves the controllers through targeted online reinforcement learning."
+          },
+          {
+            "text": "当控制器学习陷入停滞时，框架会自动调整规划器的技能分解方案，从而促进规划器与控制器的协同演化。",
+            "evidence": "When local learning plateaus and failures persist, the planner's harness is refined, and the affected controllers learn the new skills. This process allows the planner and the controller to adapt to each other and collaboratively evolve."
+          }
+        ],
+        "tags": [
+          "强化学习",
+          "机器人操作"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.22942",
+      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "abstract": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at task-relevant points to predict a complete sequence of robot poses and gripper commands. Trained only on synthetic data, TAM transfers zero-shot to real-world tasks with occlusion, distractors, and pouring, outperforming a video-generation pipeline and a simulation-trained VLM-based policy. With ten demonstrations, it learns new tasks and adapts to layouts where all baselines fail. Keeping dense track supervision during action learning improves both forecasting accuracy and task success.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-14",
+      "age_days": 3.043147440787037,
+      "upvotes": 36,
+      "comments": 1,
+      "stars": 6,
+      "repo": "https://github.com/cvlab-kaist/TAM",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.42569,
+      "growth": {
+        "days": 1.2,
+        "upvotes": 10,
+        "comments": 0,
+        "stars": 2
+      },
+      "score": 5.255,
+      "rule_tags": [],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "该论文提出了跟踪动作模型（TAM），这是一种将预训练的视频扩散3D点跟踪器转化为通用机器人操作策略的方法。TAM仅利用单帧RGB-D观测和任务指令预测场景动作，并据此生成机器人位姿和抓取指令。实验表明，该模型在仅经合成数据训练的情况下，可零样本迁移至真实场景，在包含遮挡和干扰项的任务中表现优于现有的视频生成和基于VLM的策略。",
+        "highlights": [
+          {
+            "text": "TAM利用预训练的3D点跟踪器实现跨任务的零样本迁移，能够有效应对真实世界中的遮挡和干扰物。",
+            "evidence": "Trained only on synthetic data, TAM transfers zero-shot to real-world tasks with occlusion, distractors, and pouring, outperforming a video-generation pipeline and a simulation-trained VLM-based policy."
+          },
+          {
+            "text": "在动作学习过程中保持稠密的跟踪监督能够提升预测精度与任务成功率。",
+            "evidence": "Keeping dense track supervision during action learning improves both forecasting accuracy and task success."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.21728",
+      "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+      "abstract": "World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object. Geometry can provide complementary supervision, but studying it through estimated targets can conflate the effect of supervision with reconstruction errors. We build on high-quality geometric supervision to study its contribution to policy learning while limiting the influence of estimation errors. In simulation, we construct these targets from ground-truth depth. Our method, AuxGeoWAM, adds an auxiliary geometry diffusion transformer that denoises current and future XYZ point maps conditioned on the backbone's visual features. Fixed asymmetric attention allows geometry to read visual features but prevents the policy from reading geometry tokens throughout training. Geometric gradients thereby supervise the backbone without creating a forward dependency on the auxiliary branch. Removing the branch at inference preserves the original inputs and inference architecture, avoiding additional requirements for accurate geometric observations at deployment. AuxGeoWAM achieves 99.25% success on LIBERO and 93.17% on RoboTwin 2.0. On LIBERO-Plus, the LIBERO-trained policy outperforms Fast-WAM-Joint by 6.35 percentage points without adaptation. With Clean-only training on RoboTwin, the gains over the same baseline are 6.80 points on Random and 6.46 on Clean. Across four real-world pick-and-place tasks, AuxGeoWAM achieves 75.0% success, 22.5 percentage points above the strongest evaluated baseline. Ablations compare ground-truth XYZ and teacher features under head-only and three-view supervision.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-14",
+      "age_days": 3.043147440787037,
+      "upvotes": 48,
+      "comments": 2,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.4161,
+      "growth": {
+        "days": 1.2,
+        "upvotes": 5,
+        "comments": 1
+      },
+      "score": 5.147,
+      "rule_tags": [
+        "机器人操作"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文提出了一种名为AuxGeoWAM的机器人操作方法，通过在世界动作模型中引入辅助几何去噪机制来解决3D位置感知不足的问题。作者通过在训练阶段引入辅助几何扩散Transformer，利用地面真值深度信息作为监督信号来优化视觉特征，同时确保几何信息仅在训练期间提供监督而不影响推理架构。实验结果表明，该方法在仿真环境和真实世界抓取任务中均显著提升了操作成功率。",
+        "highlights": [
+          {
+            "text": "提出了一种辅助几何去噪模型，通过在训练期间提供几何监督，有效增强了机器人模型对物体位置的感知精度，且不影响推理时的架构。",
+            "evidence": "Fixed asymmetric attention allows geometry to read visual features but prevents the policy from reading geometry tokens throughout training. Geometric gradients thereby supervise the backbone without creating a forward dependency on the auxiliary branch."
+          },
+          {
+            "text": "AuxGeoWAM在多个仿真平台及真实世界抓取任务中展现出卓越性能，显著优于基线模型。",
+            "evidence": "Across four real-world pick-and-place tasks, AuxGeoWAM achieves 75.0% success, 22.5 percentage points above the strongest evaluated baseline."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "世界模型"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.22951",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "abstract": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion to video priors. Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes. Agents build 3D boxes and programs for NPCs on demand, and a world engine executes them and projects the boxes into 2D under the user's camera. The video model generates each clip from these 2D boxes together with past clips retrieved by camera pose. Because 2D boxes can be tracked from in-the-wild videos, the video model learns this without expensive 3D annotations or scene reconstruction. Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world, which neither video models nor coding agents achieve alone. By delegating world construction and behavior to coding agents and visual realization to video models, JiT-World can directly benefit from future progress in both, with stronger agents building richer and more interactive worlds and stronger video models rendering them more realistically.",
+      "topics": [
+        "通用 AI"
+      ],
+      "published": "2026-12-14",
+      "age_days": 3.043147440787037,
+      "upvotes": 64,
+      "comments": 2,
+      "stars": 69,
+      "repo": "https://github.com/TencentARC/JiT-World",
+      "trending_rank": 14,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.3433,
+      "growth": {
+        "days": 1.2,
+        "upvotes": 64,
+        "comments": 2
+      },
+      "score": 5.04,
+      "rule_tags": [
+        "世界模型"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "该论文提出了JiT-World，一种结合编码智能体与流式视频模型的代理世界模型。通过将世界构建任务拆解为编码智能体定义的空间意图（2D框）与视频模型生成的视觉细节，JiT-World能够按需构建环境，支持用户与非玩家角色的交互，并保持视图之外的动态演化。这种方法无需昂贵的3D标注，实现了可连续探索的交互式世界，优于单一的视频生成或编码智能体方案。",
+        "highlights": [
+          {
+            "text": "提出JiT-World，通过2D框接口连接编码智能体与流式视频模型，实现无需预先建模的即时世界构建。",
+            "evidence": "Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes."
+          },
+          {
+            "text": "实现了用户与NPC的持续交互以及视线之外的动态表现，克服了传统视频模型缺乏显式状态和编码智能体难以实时建模的局限。",
+            "evidence": "Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world, which neither video models nor coding agents achieve alone."
+          }
+        ],
+        "tags": [
+          "世界模型",
+          "机器人操作"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.20074",
+      "title": "Self-Shot In-Context Learning for Robot-Use Agents",
+      "abstract": "General-purpose foundation models can act as robot-use agents that control robots through in-context demonstrations without task-specific training. However, expert demonstrations must be collected for each task and robot, limiting their use when such data are unavailable. We propose self-shot in-context learning, in which a robot-use agent builds its own demonstration from experience during deployment. We introduce Self-Shot, which starts without a demonstration and alternates between execution and review. After each episode, it segments the trajectory into gripper interactions and uses before-and-after images to identify completed steps. It then composes these interactions with their executed actions into a demonstration, which it updates or retires based on subsequent experience. In this way, even failed episodes can provide useful examples for later attempts, without expert data, reward, environment-provided success signals, simulator state, or weight updates. We evaluate Self-Shot in a streaming setting where every episode, including those before a demonstration is available, contributes to the reported score. With GPT-6.2 Astra (medium), on all 42 RoboDojo tasks, Self-Shot raises the mean progress score of zero-shot RoboICL from 40.9 to 53.8 and improves every task category, with the largest gain on Memory tasks (44.4 to 71.8). On the 34 tasks that have expert demonstrations, it reaches 51.0 without expert data, between zero-shot RoboICL (36.0) and one-shot RoboICL (56.4). With GPT-6 Astra (xhigh), it raises zero-shot RoboICL from 73.0 to 85.4 on six tasks without expert demonstrations and approaches one-shot RoboICL on 17 tasks with demonstrations (62.8 versus 63.6). Project page is available at https://ai-nuts.github.io/self-shot/",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-12",
+      "age_days": 5.043147440787037,
+      "upvotes": 6,
+      "comments": 2,
+      "stars": 6,
+      "repo": "https://github.com/ai-nuts/self-shot-code",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.4787,
+      "growth": {
+        "days": 1.2,
+        "upvotes": 1,
+        "comments": 1,
+        "stars": 1
+      },
+      "score": 4.989,
+      "rule_tags": [],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对通用基础模型作为机器人代理时依赖专家演示的问题，本文提出了自拍上下文学习（Self-Shot）方法。该方法无需专家数据、奖励信号或权重更新，允许机器人在部署过程中通过执行与回顾循环，自行构建并优化交互轨迹作为演示，从而提升任务执行能力。实验表明，该方法在RoboDojo任务集上能显著改善零样本学习的性能，并接近单样本学习的效果。",
+        "highlights": [
+          {
+            "text": "Self-Shot方法通过在执行与回顾之间交替，使机器人能够无需专家数据即可自行构建交互演示。",
+            "evidence": "We propose self-shot in-context learning, in which a robot-use agent builds its own demonstration from experience during deployment."
+          },
+          {
+            "text": "该方法通过分析轨迹段和前后图像识别已完成步骤，即使是失败的实验片段也能转化为后续尝试的有用示例。",
+            "evidence": "In this way, even failed episodes can provide useful examples for later attempts, without expert data, reward, environment-provided success signals, simulator state, or weight updates."
+          },
+          {
+            "text": "在RoboDojo任务测试中，Self-Shot显著提升了零样本上下文学习的表现，并展现出接近单样本上下文学习的能力。",
+            "evidence": "With GPT-6.2 Astra (medium), on all 42 RoboDojo tasks, Self-Shot raises the mean progress score of zero-shot RoboICL from 40.9 to 53.8 and improves every task category, with the largest gain on Memory tasks (44.4 to 71.8)."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.22746",
+      "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
+      "abstract": "World-action models (WAMs) learn future scene dynamics alongside actions for autonomous driving, yet how world representations affect planning remains unclear. We propose ReWAM, a unified framework for studying how world representations shape planning. Under a common architecture, ReWAM instantiates inverse dynamics model, world model, and world-action model across nine representations spanning VAE latents, visual foundation features, and driving-specific BEV features, while making even implicit foundation latents visually inspectable as videos. We evaluate these models progressively through action recovery, appearance-agnostic world-action consistency, and planning, revealing aligned representation trends and an advantage for visual foundation representations. Within the same framework, we further compare world-action interaction paradigms and introduce a new method that directs world-prediction supervision to action generation during training while retaining action-only inference. ReWAM achieves strong planning performance, reaching 91.6 PDMS on navtest and 39.3 EPDMS on navhard. Its efficient variant retains 91.6 PDMS on navtest at 59 ms, 3.6x faster than inference with future-world generation.",
+      "topics": [
+        "通用 AI"
+      ],
+      "published": "2026-12-14",
+      "age_days": 3.043147440787037,
+      "upvotes": 8,
+      "comments": 1,
+      "stars": 7,
+      "repo": "https://github.com/AFARI-Research/ReWAM",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.40536,
+      "growth": {
+        "days": 1.2,
+        "upvotes": 7,
+        "comments": 0,
+        "stars": 7
+      },
+      "score": 4.98,
+      "rule_tags": [
+        "世界模型"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对自动驾驶中世界-动作模型（WAMs）的决策机制不明晰问题，本文提出了ReWAM统一框架，用于系统研究世界表征如何影响规划。该框架涵盖了从VAE潜空间到视觉基础特征及BEV特征等九种表征类型，并支持对隐式潜空间的可视化分析。作者通过动作恢复、世界-动作一致性及规划性能测试，验证了视觉基础表征的优势，并提出了一种引导世界预测监督以优化动作生成的训练方法，实现了高性能且高效的规划能力。",
+        "highlights": [
+          {
+            "text": "ReWAM框架整合了九种不同的表征类型，支持从VAE潜空间到视觉基础特征的对比，并将隐式潜空间转化为可视化视频以辅助分析。",
+            "evidence": "ReWAM instantiates inverse dynamics model, world model, and world-action model across nine representations spanning VAE latents, visual foundation features, and driving-specific BEV features, while making even implicit foundation latents visually inspectable as videos."
+          },
+          {
+            "text": "提出了一种在训练阶段引入世界预测监督来优化动作生成的新方法，在保持动作推理的基础上提升了规划性能。",
+            "evidence": "Within the same framework, we further compare world-action interaction paradigms and introduce a new method that directs world-prediction supervision to action generation during training while retaining action-only inference."
+          },
+          {
+            "text": "该模型在导航任务中表现出强劲的规划性能，且高效变体在保持同等性能的前提下推理速度大幅提升。",
+            "evidence": "ReWAM achieves strong planning performance, reaching 91.6 PDMS on navtest and 39.3 EPDMS on navhard. Its efficient variant retains 91.6 PDMS on navtest at 59 ms, 3.6x faster than inference with future-world generation."
+          }
+        ],
+        "tags": [
+          "世界模型"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.21257",
+      "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+      "abstract": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora. The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment. Recursive self-improvement guides data scoring and retention-range search for continued pre-training. For supervised fine-tuning, failure-guided synthesis creates evidence-grounded instructions for problem types identified from development-set errors. Accepted synthetic examples are combined with original instructions before joint selection using the same curation procedure. Rank-based mixture optimisation then adapts MergeMix's model-merging proxy to select proportions for the retained data using within-benchmark ranks. For reinforcement learning, we introduce Visual Evidence-Calibrated Reinforcement Learning (VEC-RL), which applies Outcome-Conditioned Visual Credit (OVC) to redistribute sequence-level advantages across tokens. Across 22 benchmarks, InnovatorVL-v2 achieves average scores of 80.18, 59.71, and 61.56 in general, scientific, and spatial understanding, respectively, leading all compared baselines in every category. Relative to Qwen3.5-9B, InnovatorVL-v2 improves general and scientific averages by 3.32 and 17.70 points, respectively, and outperforms it on 21 of the 22 benchmarks.",
+      "topics": [
+        "强化学习"
+      ],
+      "published": "2026-12-14",
+      "age_days": 3.043147440787037,
+      "upvotes": 36,
+      "comments": 1,
+      "stars": 6,
+      "repo": "https://github.com/turturturturtur/InnovatorVL-v2-eval-harness",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.34828,
+      "growth": {
+        "days": 1.2,
+        "upvotes": 36,
+        "comments": 1
+      },
+      "score": 4.92,
+      "rule_tags": [
+        "强化学习"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "InnovatorVL-v2是一款基于Qwen3.5-9B-Base构建的9B参数多模态大模型，旨在增强通用及科学理解能力。该模型采用系统化的多模态语料库策划训练流程，结合递归自我改进、故障导向指令合成以及基于排名的混合优化。此外，研究引入了视觉证据校准强化学习（VEC-RL）方法，通过分配序列级优势来优化训练。实验结果显示，该模型在22个通用、科学及空间理解基准测试中均优于对比基准。",
+        "highlights": [
+          {
+            "text": "提出视觉证据校准强化学习方法，通过重新分配序列级优势优化模型训练。",
+            "evidence": "For reinforcement learning, we introduce Visual Evidence-Calibrated Reinforcement Learning (VEC-RL), which applies Outcome-Conditioned Visual Credit (OVC) to redistribute sequence-level advantages across tokens."
+          },
+          {
+            "text": "构建了包含数据选择、递归自我改进与故障导向指令合成的系统化训练流程。",
+            "evidence": "The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment. Recursive self-improvement guides data scoring and retention-range search for continued pre-training."
+          },
+          {
+            "text": "在通用、科学及空间理解等22个基准测试中表现优于对比基准模型。",
+            "evidence": "Across 22 benchmarks, InnovatorVL-v2 achieves average scores of 80.18, 59.71, and 61.56 in general, scientific, and spatial understanding, respectively, leading all compared baselines in every category."
+          }
+        ],
+        "tags": [
+          "大模型后训练",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2611.41797",
+      "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+      "abstract": "Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images. We introduce RoMA, showing that VLMs can turn these native capabilities into both an agentic world model and an end-to-end robot policy. (i) VLM as agentic world model: a VLM coding agent synthesizes 5,000 executable simulation environments, each with an automatically verified success check, enabling RoMA-27B to train with zero external robot data or human demonstrations. (ii) VLM as robot policy: post-training Qwen3.8-27B inside these environments activates closed-loop physical reasoning, combining native 2D grounding, calibrated math over numerical camera and robot inputs, and iterative feedback to plan primitive actions without external perception tools while preserving multimodal and mathematical reasoning on seven benchmarks. (iii) Zero-shot transfer: RoMA-27B transfers directly to unseen simulators, hardware setups, and the real world. Scaling the pool from 100 to 5,000 environments lifts LIBERO-Pro success from 11.07% to 56.07%, with Spatial reaching 70.8% and surpassing policies trained directly with RL on LIBERO. On RoboLab-120, RoMA-27B achieves the highest overall success at 39.3% and a 53.0 Score, outperforming both DROID-trained policies and Isaac Sim RL models. In the real world, it achieves 76.7% success across 30 trials on high-precision tasks including tight-clearance insertion, upright stacking, and multi-stage manipulation. These results show that VLMs can both model physical worlds and act zero-shot via environment scaling, offering a direct path toward universal robot policies.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-11-30",
+      "age_days": 17.04314744078704,
+      "upvotes": 16,
+      "comments": 2,
+      "stars": 191,
+      "repo": "https://github.com/vlm-as-policy/RoMA",
+      "trending_rank": 70,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.50943,
+      "growth": {
+        "days": 1.2,
+        "upvotes": 0,
+        "comments": 0,
+        "stars": 22
+      },
+      "score": 4.915,
+      "rule_tags": [
+        "世界模型",
+        "大模型后训练",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "该研究提出了RoMA框架，探索视觉语言模型（VLM）在机器人控制中的应用。作者利用VLM构建代理世界模型，通过自动合成5000个可执行仿真环境进行训练，无需外部机器人数据或人类示范。该模型作为端到端机器人策略，实现了闭环物理推理，能够处理复杂的视觉和数学输入。实验结果表明，该模型在多个基准测试及真实环境任务中表现优异，展现了其作为通用机器人策略的潜力。",
+        "highlights": [
+          {
+            "text": "利用VLM作为代理世界模型自动合成了5000个仿真环境，实现了零外部数据或人类示范的训练。",
+            "evidence": "a VLM coding agent synthesizes 5,000 executable simulation environments, each with an automatically verified success check, enabling RoMA-27B to train with zero external robot data or human demonstrations."
+          },
+          {
+            "text": "RoMA-27B在LIBERO-Pro和RoboLab-120等基准测试中表现卓越，且具备从模拟器直接迁移到真实世界的能力。",
+            "evidence": "Scaling the pool from 100 to 5,000 environments lifts LIBERO-Pro success from 11.07% to 56.07%, with Spatial reaching 70.8% and surpassing policies trained directly with RL on LIBERO. On RoboLab-120, RoMA-27B achieves the highest overall success at 39.3% and a 53.0 Score, outperforming both DROID-trained policies and Isaac Sim RL models."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real",
+          "视觉语言动作",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    }
+  ],
+  "candidate_count": 814,
+  "personalization_note": "已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。",
+  "html": "<h1>2026-12-17 热门论文 Top 10</h1>\n<p>机器人 · 强化学习 · 通用 AI</p>\n<p>生成时间：2026-12-17 09:02 CST。从 814 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>\n<p>候选来源：<a href=\"https://huggingface.co/papers\">Hugging Face Papers</a> 和启用个性化时的 arXiv 新论文。热度分结合热榜位置、点赞、讨论、时间衰减及已观测到的增长；不代表学术质量，也不覆盖全部 arXiv 论文。</p>\n<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>\n<h2>1. Thanks for Failing: Better Test-Time Search from Wrong Attempts</h2>\n<p><strong>强化学习</strong> · 发表 2026-12-14 · 综合分 5.48</p>\n<p>Zotero 摘要相关性：0.410（相似度分数，不是概率）。</p>\n<p>HF 点赞 56 · 讨论 6 · 仓库累计 Star 14（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.2 天前）：点赞 +42 · 讨论 +4 · Star +11。</p>\n<p><strong>规则标签：</strong>强化学习 · 大模型后训练 · 推理</p>\n<p><strong>中文概述：</strong>针对测试时扩展（TTS）方法中独立采样与顺序采样各具优劣的问题，本文提出了Failure Logit Extrapolation（FLEx）方法。这是一种无需训练的对比解码算法，通过外推独立采样与顺序采样生成的token级Logit之间的差异，有效地结合了前者的多样性与后者的利用失败经验的能力。在多个数学、编码及指令遵循任务中的实验结果表明，FLEx提升了求解成功率与答案多样性，并能优化后训练阶段的拒绝采样效果。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出FLEx方法，通过对比外推独立采样与顺序采样的token级Logit差异，实现了无需训练的推理增强。<br><small>摘要依据：We propose Failure Logit Extrapolation (FLEx), a simple, training-free, contrastive decoding algorithm that extrapolates the difference between token-level logits generated independently and sequentially.</small></li>\n<li>FLEx在多个基准测试中显著提升了求解成功率，并随采样预算增加而表现出持续增益。<br><small>摘要依据：Across six math, coding, and instruction-following benchmarks, and eight models ranging from 4B to 235B parameters, FLEx improves solve@8 over independent sampling by 3.3pp and 11.5pp over sequential sampling on average.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>大模型后训练 · 推理</p>\n<p><strong>原文摘要节选：</strong>Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning. For rollout generation, TTS methods often comprise two primitives: independent sampling from a shared context, and sequential sampling conditioned on previous attempts. Recent work finds that independent sampling often outperforms sequential sampling, yet we observe that these two primitives have competing strengths. Independent sampling explores more diverse solutions, but cannot leverage prior failures. Sequential revision depends on prior failures, but becomes less diverse and is often trapped by failed reasoning. We systematically…</p>\n<p><a href=\"https://arxiv.org/abs/2612.21487\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.21487\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.21487\">讨论与热度</a> · <a href=\"https://github.com/facebookresearch/flex\">代码</a></p><hr>\n<h2>2. ArtRL: Adaptively Rewriting Tasks Online for Agentic RL</h2>\n<p><strong>强化学习</strong> · 发表 2026-12-14 · 综合分 5.48</p>\n<p>Zotero 摘要相关性：0.441（相似度分数，不是概率）。</p>\n<p>HF 点赞 21 · 讨论 2 · 本次 HF 热榜第 62 位 · 仓库累计 Star 55（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.2 天前）：点赞 +8 · 讨论 +1 · Star +31。</p>\n<p><strong>规则标签：</strong>强化学习</p>\n<p><strong>中文概述：</strong>针对大语言模型长序列任务强化学习中固定任务难以提供有效学习信号导致性能瓶颈的问题，作者提出了ArtRL框架。该方法通过编码智能体实时在线调整任务难度，包括指令、环境及验证器的重写。ArtRL结合轨迹引导、双层记忆、解耦验证及异步刷新机制，在无需监督微调的情况下，显著提升了Qwen模型在Terminal-Bench等任务上的表现，并实现了递归自我改进的初步尝试。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>ArtRL通过在线调整任务难度，使训练任务根据当前策略能力动态变化，有效克服了固定任务带来的性能瓶颈。<br><small>摘要依据：We introduce ArtRL (Adaptively Rewriting Tasks Online for Agentic RL), a new paradigm in which every training task adapts its difficulty to the policy.</small></li>\n<li>在仅使用1,235个种子任务的情况下，ArtRL大幅提升了Qwen系列模型的任务完成准确率，且优于基于固定任务的强化学习方法。<br><small>摘要依据：With RL alone (no SFT) on only 1,235 seed tasks, ArtRL lifts Qwen3.5-9B from 22.2% to 40.2% on Terminal-Bench 2.1, more than doubling the gain of fixed-task RL (31.0%) and setting open-source SOTA at this scale</small></li>\n</ul>\n<p><strong>AI 主题：</strong>大模型后训练 · 强化学习 · 推理</p>\n<p><strong>原文摘要节选：</strong>Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides a learning signal, and performance plateaus. We introduce ArtRL (Adaptively Rewriting Tasks Online for Agentic RL), a new paradigm in which every training task adapts its difficulty to the policy. When a task gives no signal, a coding agent reads its rollouts and rewrites the task&#x27;s instruction, environment, reference solution, and verifier. Yet doing this well online is hard: each rewrite must exercise a real skill, match the policy&#x27;s ability, and stay correctly graded, without stalling training. ArtRL meets this with four designs: trace-guided rewriting adds scaffolding…</p>\n<p><a href=\"https://arxiv.org/abs/2612.21970\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.21970\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.21970\">讨论与热度</a> · <a href=\"https://github.com/facebookresearch/ArtRL\">代码</a></p><hr>\n<h2>3. CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks</h2>\n<p><strong>强化学习</strong> · 发表 2026-12-11 · 综合分 5.27</p>\n<p>Zotero 摘要相关性：0.446（相似度分数，不是概率）。</p>\n<p>HF 点赞 29 · 讨论 2 · 仓库累计 Star 18（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.2 天前）：点赞 +6 · 讨论 +1 · Star +4。</p>\n<p><strong>规则标签：</strong>强化学习</p>\n<p><strong>中文概述：</strong>针对长程任务中高层规划器与底层控制器能力不匹配的问题，作者提出了CoGrow框架。该方法通过闭环任务执行实现规划器与控制器的协同进化。利用执行反馈识别瓶颈，通过定向在线强化学习改进控制器；当局部学习达到瓶颈时，优化规划器的技能分解策略，使双方能够相互适应并共同演化。实验证明，该方法在Minecraft、Craftax及RoboCasa等环境的长程任务中表现优于现有基线。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>CoGrow通过执行反馈识别任务中的性能瓶颈，并利用定向在线强化学习持续改进底层控制器。<br><small>摘要依据：CoGrow leverages execution feedback to identify bottleneck stages and improves the controllers through targeted online reinforcement learning.</small></li>\n<li>当控制器学习陷入停滞时，框架会自动调整规划器的技能分解方案，从而促进规划器与控制器的协同演化。<br><small>摘要依据：When local learning plateaus and failures persist, the planner&#x27;s harness is refined, and the affected controllers learn the new skills. This process allows the planner and the controller to adapt to each other and collaboratively evolve.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>强化学习 · 机器人操作</p>\n<p><strong>原文摘要节选：</strong>To solve long-horizon tasks, agentic approaches often leverage a high-level planner powered by a large pretrained model. The planner decomposes a task into skills and invokes low-level controllers to execute them. These controllers can be specialized deep models, code programs, or tools. However, the planner&#x27;s skill decomposition may not match the capabilities of its controllers. Coarse skills can be difficult to learn, while overly fine skills increase planning difficulty. To this end, we introduce CoGrow, a self-evolving framework that collaboratively evolves the planner and controller through closed-loop task execution. Specifically, the planner is formulated as an executable harness that uses a large pretrained model to organize skills, while the controller is an action policy that…</p>\n<p><a href=\"https://arxiv.org/abs/2612.18192\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.18192\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.18192\">讨论与热度</a> · <a href=\"https://github.com/PKU-VaLuE-Lab/CoGrow\">代码</a></p><hr>\n<h2>4. Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy</h2>\n<p><strong>机器人</strong> · 发表 2026-12-14 · 综合分 5.25</p>\n<p>Zotero 摘要相关性：0.426（相似度分数，不是概率）。</p>\n<p>HF 点赞 36 · 讨论 1 · 仓库累计 Star 6（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.2 天前）：点赞 +10 · 讨论 +0 · Star +2。</p>\n<p><strong>中文概述：</strong>该论文提出了跟踪动作模型（TAM），这是一种将预训练的视频扩散3D点跟踪器转化为通用机器人操作策略的方法。TAM仅利用单帧RGB-D观测和任务指令预测场景动作，并据此生成机器人位姿和抓取指令。实验表明，该模型在仅经合成数据训练的情况下，可零样本迁移至真实场景，在包含遮挡和干扰项的任务中表现优于现有的视频生成和基于VLM的策略。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>TAM利用预训练的3D点跟踪器实现跨任务的零样本迁移，能够有效应对真实世界中的遮挡和干扰物。<br><small>摘要依据：Trained only on synthetic data, TAM transfers zero-shot to real-world tasks with occlusion, distractors, and pouring, outperforming a video-generation pipeline and a simulation-trained VLM-based policy.</small></li>\n<li>在动作学习过程中保持稠密的跟踪监督能够提升预测精度与任务成功率。<br><small>摘要依据：Keeping dense track supervision during action learning improves both forecasting accuracy and task success.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at task-relevant points to predict a complete sequence of robot poses and gripper commands. Trained only on synthetic data, TAM transfers zero-shot to real-world tasks with occlusion, distractors, and pouring, outperforming a video-generation pipeline and a simulation-trained VLM-based policy. With ten demonstrations, it learns new tasks and adapts to layouts where all baselines fail. Keeping dense track supervision during action learning improves both forecasting accuracy and task success.</p>\n<p><a href=\"https://arxiv.org/abs/2612.22942\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.22942\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.22942\">讨论与热度</a> · <a href=\"https://github.com/cvlab-kaist/TAM\">代码</a></p><hr>\n<h2>5. AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models</h2>\n<p><strong>机器人</strong> · 发表 2026-12-14 · 综合分 5.15</p>\n<p>Zotero 摘要相关性：0.416（相似度分数，不是概率）。</p>\n<p>HF 点赞 48 · 讨论 2</p>\n<p>较上次观测（1.2 天前）：点赞 +5 · 讨论 +1。</p>\n<p><strong>规则标签：</strong>机器人操作</p>\n<p><strong>中文概述：</strong>本文提出了一种名为AuxGeoWAM的机器人操作方法，通过在世界动作模型中引入辅助几何去噪机制来解决3D位置感知不足的问题。作者通过在训练阶段引入辅助几何扩散Transformer，利用地面真值深度信息作为监督信号来优化视觉特征，同时确保几何信息仅在训练期间提供监督而不影响推理架构。实验结果表明，该方法在仿真环境和真实世界抓取任务中均显著提升了操作成功率。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出了一种辅助几何去噪模型，通过在训练期间提供几何监督，有效增强了机器人模型对物体位置的感知精度，且不影响推理时的架构。<br><small>摘要依据：Fixed asymmetric attention allows geometry to read visual features but prevents the policy from reading geometry tokens throughout training. Geometric gradients thereby supervise the backbone without creating a forward dependency on the auxiliary branch.</small></li>\n<li>AuxGeoWAM在多个仿真平台及真实世界抓取任务中展现出卓越性能，显著优于基线模型。<br><small>摘要依据：Across four real-world pick-and-place tasks, AuxGeoWAM achieves 75.0% success, 22.5 percentage points above the strongest evaluated baseline.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 世界模型</p>\n<p><strong>原文摘要节选：</strong>World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object. Geometry can provide complementary supervision, but studying it through estimated targets can conflate the effect of supervision with reconstruction errors. We build on high-quality geometric supervision to study its contribution to policy learning while limiting the influence of estimation errors. In simulation, we construct these targets from ground-truth depth. Our method, AuxGeoWAM, adds an auxiliary geometry diffusion transformer that denoises…</p>\n<p><a href=\"https://arxiv.org/abs/2612.21728\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.21728\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.21728\">讨论与热度</a></p><hr>\n<h2>6. Just-in-Time Worlds: An Agentic World Model That Grows Where You Go</h2>\n<p><strong>通用 AI</strong> · 发表 2026-12-14 · 综合分 5.04</p>\n<p>Zotero 摘要相关性：0.343（相似度分数，不是概率）。</p>\n<p>HF 点赞 64 · 讨论 2 · 本次 HF 热榜第 14 位 · 仓库累计 Star 69（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.2 天前）：点赞 +64 · 讨论 +2。</p>\n<p><strong>规则标签：</strong>世界模型</p>\n<p><strong>中文概述：</strong>该论文提出了JiT-World，一种结合编码智能体与流式视频模型的代理世界模型。通过将世界构建任务拆解为编码智能体定义的空间意图（2D框）与视频模型生成的视觉细节，JiT-World能够按需构建环境，支持用户与非玩家角色的交互，并保持视图之外的动态演化。这种方法无需昂贵的3D标注，实现了可连续探索的交互式世界，优于单一的视频生成或编码智能体方案。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出JiT-World，通过2D框接口连接编码智能体与流式视频模型，实现无需预先建模的即时世界构建。<br><small>摘要依据：Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes.</small></li>\n<li>实现了用户与NPC的持续交互以及视线之外的动态表现，克服了传统视频模型缺乏显式状态和编码智能体难以实时建模的局限。<br><small>摘要依据：Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world, which neither video models nor coding agents achieve alone.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>世界模型 · 机器人操作</p>\n<p><strong>原文摘要节选：</strong>We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving…</p>\n<p><a href=\"https://arxiv.org/abs/2612.22951\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.22951\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.22951\">讨论与热度</a> · <a href=\"https://github.com/TencentARC/JiT-World\">代码</a></p><hr>\n<h2>7. Self-Shot In-Context Learning for Robot-Use Agents</h2>\n<p><strong>机器人</strong> · 发表 2026-12-12 · 综合分 4.99</p>\n<p>Zotero 摘要相关性：0.479（相似度分数，不是概率）。</p>\n<p>HF 点赞 6 · 讨论 2 · 仓库累计 Star 6（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.2 天前）：点赞 +1 · 讨论 +1 · Star +1。</p>\n<p><strong>中文概述：</strong>针对通用基础模型作为机器人代理时依赖专家演示的问题，本文提出了自拍上下文学习（Self-Shot）方法。该方法无需专家数据、奖励信号或权重更新，允许机器人在部署过程中通过执行与回顾循环，自行构建并优化交互轨迹作为演示，从而提升任务执行能力。实验表明，该方法在RoboDojo任务集上能显著改善零样本学习的性能，并接近单样本学习的效果。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>Self-Shot方法通过在执行与回顾之间交替，使机器人能够无需专家数据即可自行构建交互演示。<br><small>摘要依据：We propose self-shot in-context learning, in which a robot-use agent builds its own demonstration from experience during deployment.</small></li>\n<li>该方法通过分析轨迹段和前后图像识别已完成步骤，即使是失败的实验片段也能转化为后续尝试的有用示例。<br><small>摘要依据：In this way, even failed episodes can provide useful examples for later attempts, without expert data, reward, environment-provided success signals, simulator state, or weight updates.</small></li>\n<li>在RoboDojo任务测试中，Self-Shot显著提升了零样本上下文学习的表现，并展现出接近单样本上下文学习的能力。<br><small>摘要依据：With GPT-6.2 Astra (medium), on all 42 RoboDojo tasks, Self-Shot raises the mean progress score of zero-shot RoboICL from 40.9 to 53.8 and improves every task category, with the largest gain on Memory tasks (44.4 to 71.8).</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 推理</p>\n<p><strong>原文摘要节选：</strong>General-purpose foundation models can act as robot-use agents that control robots through in-context demonstrations without task-specific training. However, expert demonstrations must be collected for each task and robot, limiting their use when such data are unavailable. We propose self-shot in-context learning, in which a robot-use agent builds its own demonstration from experience during deployment. We introduce Self-Shot, which starts without a demonstration and alternates between execution and review. After each episode, it segments the trajectory into gripper interactions and uses before-and-after images to identify completed steps. It then composes these interactions with their executed actions into a demonstration, which it updates or retires based on subsequent experience. In…</p>\n<p><a href=\"https://arxiv.org/abs/2612.20074\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.20074\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.20074\">讨论与热度</a> · <a href=\"https://github.com/ai-nuts/self-shot-code\">代码</a></p><hr>\n<h2>8. ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling</h2>\n<p><strong>通用 AI</strong> · 发表 2026-12-14 · 综合分 4.98</p>\n<p>Zotero 摘要相关性：0.405（相似度分数，不是概率）。</p>\n<p>HF 点赞 8 · 讨论 1 · 仓库累计 Star 7（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.2 天前）：点赞 +7 · 讨论 +0 · Star +7。</p>\n<p><strong>规则标签：</strong>世界模型</p>\n<p><strong>中文概述：</strong>针对自动驾驶中世界-动作模型（WAMs）的决策机制不明晰问题，本文提出了ReWAM统一框架，用于系统研究世界表征如何影响规划。该框架涵盖了从VAE潜空间到视觉基础特征及BEV特征等九种表征类型，并支持对隐式潜空间的可视化分析。作者通过动作恢复、世界-动作一致性及规划性能测试，验证了视觉基础表征的优势，并提出了一种引导世界预测监督以优化动作生成的训练方法，实现了高性能且高效的规划能力。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>ReWAM框架整合了九种不同的表征类型，支持从VAE潜空间到视觉基础特征的对比，并将隐式潜空间转化为可视化视频以辅助分析。<br><small>摘要依据：ReWAM instantiates inverse dynamics model, world model, and world-action model across nine representations spanning VAE latents, visual foundation features, and driving-specific BEV features, while making even implicit foundation latents visually inspectable as videos.</small></li>\n<li>提出了一种在训练阶段引入世界预测监督来优化动作生成的新方法，在保持动作推理的基础上提升了规划性能。<br><small>摘要依据：Within the same framework, we further compare world-action interaction paradigms and introduce a new method that directs world-prediction supervision to action generation during training while retaining action-only inference.</small></li>\n<li>该模型在导航任务中表现出强劲的规划性能，且高效变体在保持同等性能的前提下推理速度大幅提升。<br><small>摘要依据：ReWAM achieves strong planning performance, reaching 91.6 PDMS on navtest and 39.3 EPDMS on navhard. Its efficient variant retains 91.6 PDMS on navtest at 59 ms, 3.6x faster than inference with future-world generation.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>世界模型</p>\n<p><strong>原文摘要节选：</strong>World-action models (WAMs) learn future scene dynamics alongside actions for autonomous driving, yet how world representations affect planning remains unclear. We propose ReWAM, a unified framework for studying how world representations shape planning. Under a common architecture, ReWAM instantiates inverse dynamics model, world model, and world-action model across nine representations spanning VAE latents, visual foundation features, and driving-specific BEV features, while making even implicit foundation latents visually inspectable as videos. We evaluate these models progressively through action recovery, appearance-agnostic world-action consistency, and planning, revealing aligned representation trends and an advantage for visual foundation representations. Within the same framework,…</p>\n<p><a href=\"https://arxiv.org/abs/2612.22746\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.22746\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.22746\">讨论与热度</a> · <a href=\"https://github.com/AFARI-Research/ReWAM\">代码</a></p><hr>\n<h2>9. InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry</h2>\n<p><strong>强化学习</strong> · 发表 2026-12-14 · 综合分 4.92</p>\n<p>Zotero 摘要相关性：0.348（相似度分数，不是概率）。</p>\n<p>HF 点赞 36 · 讨论 1 · 仓库累计 Star 6（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.2 天前）：点赞 +36 · 讨论 +1。</p>\n<p><strong>规则标签：</strong>强化学习</p>\n<p><strong>中文概述：</strong>InnovatorVL-v2是一款基于Qwen3.5-9B-Base构建的9B参数多模态大模型，旨在增强通用及科学理解能力。该模型采用系统化的多模态语料库策划训练流程，结合递归自我改进、故障导向指令合成以及基于排名的混合优化。此外，研究引入了视觉证据校准强化学习（VEC-RL）方法，通过分配序列级优势来优化训练。实验结果显示，该模型在22个通用、科学及空间理解基准测试中均优于对比基准。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出视觉证据校准强化学习方法，通过重新分配序列级优势优化模型训练。<br><small>摘要依据：For reinforcement learning, we introduce Visual Evidence-Calibrated Reinforcement Learning (VEC-RL), which applies Outcome-Conditioned Visual Credit (OVC) to redistribute sequence-level advantages across tokens.</small></li>\n<li>构建了包含数据选择、递归自我改进与故障导向指令合成的系统化训练流程。<br><small>摘要依据：The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment. Recursive self-improvement guides data scoring and retention-range search for continued pre-training.</small></li>\n<li>在通用、科学及空间理解等22个基准测试中表现优于对比基准模型。<br><small>摘要依据：Across 22 benchmarks, InnovatorVL-v2 achieves average scores of 80.18, 59.71, and 61.56 in general, scientific, and spatial understanding, respectively, leading all compared baselines in every category.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>大模型后训练 · 推理</p>\n<p><strong>原文摘要节选：</strong>We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora. The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment. Recursive self-improvement guides data scoring and retention-range search for continued pre-training. For supervised fine-tuning, failure-guided synthesis creates evidence-grounded instructions for problem types identified from development-set errors. Accepted synthetic examples are combined with original instructions before joint selection using the same curation procedure. Rank-based mixture optimisation then adapts MergeMix&#x27;s…</p>\n<p><a href=\"https://arxiv.org/abs/2612.21257\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.21257\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.21257\">讨论与热度</a> · <a href=\"https://github.com/turturturturtur/InnovatorVL-v2-eval-harness\">代码</a></p><hr>\n<h2>10. RoMA: VLM as Universal Robot Policy via Environment Scaling</h2>\n<p><strong>机器人</strong> · 发表 2026-11-30 · 综合分 4.92</p>\n<p>Zotero 摘要相关性：0.509（相似度分数，不是概率）。</p>\n<p>HF 点赞 16 · 讨论 2 · 本次 HF 热榜第 70 位 · 仓库累计 Star 191（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.2 天前）：点赞 +0 · 讨论 +0 · Star +22。</p>\n<p><strong>规则标签：</strong>世界模型 · 大模型后训练 · 推理</p>\n<p><strong>中文概述：</strong>该研究提出了RoMA框架，探索视觉语言模型（VLM）在机器人控制中的应用。作者利用VLM构建代理世界模型，通过自动合成5000个可执行仿真环境进行训练，无需外部机器人数据或人类示范。该模型作为端到端机器人策略，实现了闭环物理推理，能够处理复杂的视觉和数学输入。实验结果表明，该模型在多个基准测试及真实环境任务中表现优异，展现了其作为通用机器人策略的潜力。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>利用VLM作为代理世界模型自动合成了5000个仿真环境，实现了零外部数据或人类示范的训练。<br><small>摘要依据：a VLM coding agent synthesizes 5,000 executable simulation environments, each with an automatically verified success check, enabling RoMA-27B to train with zero external robot data or human demonstrations.</small></li>\n<li>RoMA-27B在LIBERO-Pro和RoboLab-120等基准测试中表现卓越，且具备从模拟器直接迁移到真实世界的能力。<br><small>摘要依据：Scaling the pool from 100 to 5,000 environments lifts LIBERO-Pro success from 11.07% to 56.07%, with Spatial reaching 70.8% and surpassing policies trained directly with RL on LIBERO. On RoboLab-120, RoMA-27B achieves the highest overall success at 39.3% and a 53.0 Score, outperforming both DROID-trained policies and Isaac Sim RL models.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real · 视觉语言动作 · 推理</p>\n<p><strong>原文摘要节选：</strong>Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images. We introduce RoMA, showing that VLMs can turn these native capabilities into both an agentic world model and an end-to-end robot policy. (i) VLM as agentic world model: a VLM coding agent synthesizes 5,000 executable simulation environments, each with an automatically verified success check, enabling RoMA-27B to train with zero external robot data or human demonstrations. (ii) VLM as robot policy: post-training Qwen3.8-27B inside these environments activates closed-loop physical reasoning, combining native 2D grounding, calibrated math over numerical camera and robot inputs, and iterative…</p>\n<p><a href=\"https://arxiv.org/abs/2611.41797\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2611.41797\">PDF</a> · <a href=\"https://huggingface.co/papers/2611.41797\">讨论与热度</a> · <a href=\"https://github.com/vlm-as-policy/RoMA\">代码</a></p><hr>"
+}

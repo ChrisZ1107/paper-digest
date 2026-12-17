@@ -1,0 +1,19 @@
+{
+  "overview": "本文提出了一种将双足机器人机械CAD装配图直接转化为行走控制器的流程。研究通过对CAD模型进行分割并建立MuJoCo仿真模型，利用Proximal Policy Optimization (PPO)算法训练步态策略。实验表明，该策略在仿真中实现了对速度指令的有效跟踪，并具备一定的抗干扰能力，最终部署在Jetson Orin平台上。",
+  "highlights": [
+    {
+      "text": "提出了一套从机器人CAD模型自动生成仿真环境并进行步态策略训练的自动化流程。",
+      "evidence": "We present a pipeline that turns a mechanical CAD assembly of a 1.32m bipedal robot directly into a learned walking controller."
+    },
+    {
+      "text": "利用高性能仿真环境MuJoCo MJX加速训练，可在约10分钟内完成1.5亿步的训练过程。",
+      "evidence": "Training for 150M environment steps took 10.4 min at about 370 000 steps per second."
+    }
+  ],
+  "tags": [
+    "PPO",
+    "人形机器人",
+    "足式运动",
+    "Sim-to-Real"
+  ]
+}

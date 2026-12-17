@@ -1,0 +1,17 @@
+{
+  "overview": "该论文提出了跟踪动作模型（TAM），这是一种将预训练的视频扩散3D点跟踪器转化为通用机器人操作策略的方法。TAM仅利用单帧RGB-D观测和任务指令预测场景动作，并据此生成机器人位姿和抓取指令。实验表明，该模型在仅经合成数据训练的情况下，可零样本迁移至真实场景，在包含遮挡和干扰项的任务中表现优于现有的视频生成和基于VLM的策略。",
+  "highlights": [
+    {
+      "text": "TAM利用预训练的3D点跟踪器实现跨任务的零样本迁移，能够有效应对真实世界中的遮挡和干扰物。",
+      "evidence": "Trained only on synthetic data, TAM transfers zero-shot to real-world tasks with occlusion, distractors, and pouring, outperforming a video-generation pipeline and a simulation-trained VLM-based policy."
+    },
+    {
+      "text": "在动作学习过程中保持稠密的跟踪监督能够提升预测精度与任务成功率。",
+      "evidence": "Keeping dense track supervision during action learning improves both forecasting accuracy and task success."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "Sim-to-Real"
+  ]
+}

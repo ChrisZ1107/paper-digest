@@ -1,0 +1,17 @@
+{
+  "overview": "本文提出了一种名为AuxGeoWAM的机器人操作方法，通过在世界动作模型中引入辅助几何去噪机制来解决3D位置感知不足的问题。作者通过在训练阶段引入辅助几何扩散Transformer，利用地面真值深度信息作为监督信号来优化视觉特征，同时确保几何信息仅在训练期间提供监督而不影响推理架构。实验结果表明，该方法在仿真环境和真实世界抓取任务中均显著提升了操作成功率。",
+  "highlights": [
+    {
+      "text": "提出了一种辅助几何去噪模型，通过在训练期间提供几何监督，有效增强了机器人模型对物体位置的感知精度，且不影响推理时的架构。",
+      "evidence": "Fixed asymmetric attention allows geometry to read visual features but prevents the policy from reading geometry tokens throughout training. Geometric gradients thereby supervise the backbone without creating a forward dependency on the auxiliary branch."
+    },
+    {
+      "text": "AuxGeoWAM在多个仿真平台及真实世界抓取任务中展现出卓越性能，显著优于基线模型。",
+      "evidence": "Across four real-world pick-and-place tasks, AuxGeoWAM achieves 75.0% success, 22.5 percentage points above the strongest evaluated baseline."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "世界模型"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "overview": "InnovatorVL-v2是一款基于Qwen3.5-9B-Base构建的9B参数多模态大模型，旨在增强通用及科学理解能力。该模型采用系统化的多模态语料库策划训练流程，结合递归自我改进、故障导向指令合成以及基于排名的混合优化。此外，研究引入了视觉证据校准强化学习（VEC-RL）方法，通过分配序列级优势来优化训练。实验结果显示，该模型在22个通用、科学及空间理解基准测试中均优于对比基准。",
+  "highlights": [
+    {
+      "text": "提出视觉证据校准强化学习方法，通过重新分配序列级优势优化模型训练。",
+      "evidence": "For reinforcement learning, we introduce Visual Evidence-Calibrated Reinforcement Learning (VEC-RL), which applies Outcome-Conditioned Visual Credit (OVC) to redistribute sequence-level advantages across tokens."
+    },
+    {
+      "text": "构建了包含数据选择、递归自我改进与故障导向指令合成的系统化训练流程。",
+      "evidence": "The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment. Recursive self-improvement guides data scoring and retention-range search for continued pre-training."
+    },
+    {
+      "text": "在通用、科学及空间理解等22个基准测试中表现优于对比基准模型。",
+      "evidence": "Across 22 benchmarks, InnovatorVL-v2 achieves average scores of 80.18, 59.71, and 61.56 in general, scientific, and spatial understanding, respectively, leading all compared baselines in every category."
+    }
+  ],
+  "tags": [
+    "大模型后训练",
+    "推理"
+  ]
+}

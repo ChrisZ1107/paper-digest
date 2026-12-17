@@ -1,0 +1,22 @@
+{
+  "overview": "针对四足机器人在复杂地形中因视觉噪声或遮挡导致运动性能下降的问题，本文提出了TrustLoco框架。该方法通过信任感知机制，融合本体感觉与视觉信息，并利用视觉信任估计模块屏蔽不可靠区域。实验结果表明，该策略在不同视觉退化程度下，能够有效支持机器人进行攀爬、跳跃及穿越复杂现实地形。",
+  "highlights": [
+    {
+      "text": "TrustLoco通过信任感知融合机制，显著提高了机器人应对视觉传感器噪声、遮挡等退化问题的鲁棒性。",
+      "evidence": "To address this challenge, we propose TrustLoco, a unified locomotion policy that uses trust-aware vision--proprioception fusion to remain robust under visual degradation."
+    },
+    {
+      "text": "该方法通过视觉信任估计模块实时识别并屏蔽视觉输入中的异常区域，从而保证了运动决策的可靠性。",
+      "evidence": "The Trust-Conditioned Fusion (TCF) module fuses proprioceptive observations with trusted visual observations within a unified actor policy, while the Visual Trust Estimator (VTE) module identifies and masks unreliable regions in the visual input."
+    },
+    {
+      "text": "在室外真实地形部署中，TrustLoco使机器人成功完成了高度达0.8米的攀爬和长度达0.9米的跳跃任务。",
+      "evidence": "Across visual degradation levels, TrustLoco enables robust locomotion for climbing (0.8 m, twice the standing height), leaping (0.9 m, twice the body length), and traversing heterogeneous real world terrain."
+    }
+  ],
+  "tags": [
+    "四足机器人",
+    "足式运动",
+    "Sim-to-Real"
+  ]
+}

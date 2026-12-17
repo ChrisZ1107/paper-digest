@@ -1,0 +1,23 @@
+{
+  "overview": "本文提出Super Visual Mimic框架，旨在解决人形机器人感知控制学习的高计算成本与多阶段流程问题。通过单阶段训练，该方法联合优化了地形感知可微世界模型、特权运动追踪器及共享运动解码器的视觉策略。实验表明，该方法在复杂跑酷任务中实现了高效学习，能够在数小时内训练出通用感知控制器，并表现出良好的地形泛化能力与Sim-to-Real迁移性能。",
+  "highlights": [
+    {
+      "text": "Super Visual Mimic能够在单阶段内完成视觉条件化人形机器人控制器训练，显著提升了训练效率。",
+      "evidence": "We introduce Super Visual Mimic, an efficient model-based learning framework that trains image-conditioned humanoid controllers over challenging terrains in a single stage."
+    },
+    {
+      "text": "该方法在复杂跑酷任务中仅需不到2个GPU小时即可超越耗时41小时的PHP基准线。",
+      "evidence": "On challenging parkour tasks, our method requires less than 2 GPU-hours to outperform the PHP baseline trained for 41 GPU-hours."
+    },
+    {
+      "text": "所学策略具备地形泛化能力，无需额外的运动生成器即可自主选择并组合多种动态全身动作。",
+      "evidence": "The learned policy generalizes to unseen terrains, autonomously selects and composes motor skills without a separate motion generator, and transfers zero-shot across multiple physics simulators."
+    }
+  ],
+  "tags": [
+    "人形机器人",
+    "足式运动",
+    "世界模型",
+    "Sim-to-Real"
+  ]
+}
