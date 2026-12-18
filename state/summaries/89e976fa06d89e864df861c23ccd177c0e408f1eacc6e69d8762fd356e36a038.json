@@ -1,0 +1,18 @@
+{
+  "overview": "针对世界动作模型依赖大型视频生成器导致训练昂贵且推理缓慢的问题，作者提出了Cosmos-Latent-Policy。该框架通过训练一个轻量级的潜在网关直接利用视频世界模型的潜在状态进行控制，无需生成视频。研究表明，该方法在保持与基准模型竞争力的同时，显著提升了训练效率和推理速度，并在多个仿真和真实世界任务中展现了优异性能。",
+  "highlights": [
+    {
+      "text": "提出了一种名为Cosmos-Latent-Policy的高效两阶段框架，通过世界模型的生成器训练轻量级潜在网关，实现了无需生成视频的策略学习。",
+      "evidence": "We therefore present Cosmos-Latent-Policy, an efficient two-stage framework that trains a lightweight latent gateway through the generator of the world model and learns to act through it, saving training resources while remaining competitive with WAMs."
+    },
+    {
+      "text": "该方法在资源占用更少的情况下，在多个仿真环境和真实世界任务中达到了领先的成功率，并显著降低了动作延迟。",
+      "evidence": "It also outperforms its 16B base WAM with 9B parameters, 2.7x/1.9x fewer post-training FLOPs/GPU-hours at matched SimplerEnv success, and up to 5x lower action-chunk latency."
+    }
+  ],
+  "tags": [
+    "世界模型",
+    "机器人操作",
+    "Sim-to-Real"
+  ]
+}

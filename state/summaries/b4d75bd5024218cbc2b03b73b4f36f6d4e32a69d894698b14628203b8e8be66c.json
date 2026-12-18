@@ -1,0 +1,16 @@
+{
+  "overview": "本文综述了多指灵巧手在通用具身操作中的应用现状与未来趋势。作者将灵巧操作系统划分为决策层（System 2）、运动生成层（System 1）和接触执行层（System 0），分析了强化学习、模仿学习及基础模型在各层的作用。文中指出灵巧操作的核心瓶颈正从任务理解转向接触执行，并强调了构建可复用的接触执行层及相关数据基础设施对推动领域进步的重要性。",
+  "highlights": [
+    {
+      "text": "提出将灵巧操作系统按责任与反馈循环结构分层，强调System 1与System 0由交互反馈循环分隔，而System 2与System 1由责任边界分隔。",
+      "evidence": "a dexterous manipulation system should be layered by responsibility and feedback-loop structure, with System~1 and System~0 separated by the interaction-feedback loop and System~2 and System~1 separated by responsibility"
+    },
+    {
+      "text": "指出当前灵巧操作的能力瓶颈正从上层的任务理解向下层的接触执行转移，接触数据将成为制约进一步发展的核心资源。",
+      "evidence": "the capability bottleneck of dexterous manipulation is moving down from task understanding at the upper layers to contact execution at the lowest layer; and contact data will become the key resource constraining further progress."
+    }
+  ],
+  "tags": [
+    "机器人操作"
+  ]
+}

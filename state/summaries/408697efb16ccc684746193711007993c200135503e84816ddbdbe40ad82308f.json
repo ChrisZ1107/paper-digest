@@ -1,0 +1,24 @@
+{
+  "overview": "针对视觉语言动作模型后训练中强化学习收敛慢及在线蒸馏限制性能的问题，本文提出强化在线蒸馏（ReOPD）方法。该方法动态调整教师指导与环境反馈的权重，在利用教师策略实现快速学习的同时，通过环境探索超越教师性能。实验表明，该方法在仿真基准和真实机器人任务中均优于监督微调及传统强化学习基准，并实现了更高的推理效率。",
+  "highlights": [
+    {
+      "text": "ReOPD方法通过动态分配教师指导与环境反馈的优先级，在实现快速初始学习的同时支持持续探索以超越教师。",
+      "evidence": "We propose Reinforced On-Policy Distillation (ReOPD), which dynamically shifts priority from teacher guidance to environmental feedback and retains secondary credits only when they favor the same policy update direction as the leading signal. This supports rapid initial learning by the student policy and continued exploration to surpass the teacher."
+    },
+    {
+      "text": "在LIBERO和RoboTwin 2.0基准测试中，1B参数的学生模型在性能上最终超过了相应的4B教师模型。",
+      "evidence": "On LIBERO and RoboTwin 2.0 benchmarks, both instantiations converge rapidly and outperform RL-only training, with the resulting 1B student policies ultimately surpassing their corresponding 4B teachers in task performance."
+    },
+    {
+      "text": "HIL-ReOPD在真实世界任务中提升了成功率与泛化能力，且学生模型推理速度比教师模型快2.1倍。",
+      "evidence": "Across four real-world tasks on two robot embodiments, HIL-ReOPD improves task success and generalization over supervised fine-tuning and RL baselines, while the trained student policies achieve a 2.1x inference speedup over their teachers."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "视觉语言动作",
+    "大模型后训练",
+    "强化学习",
+    "推理"
+  ]
+}

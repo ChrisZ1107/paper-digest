@@ -1,0 +1,78 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>2026-12-18 每日新论文 5</title><body><h1>2026-12-18 每日新论文 5</h1>
+<p>机器人 · 强化学习 · 通用 AI</p>
+<p>生成时间：2026-12-18 09:01 CST。从 727 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>
+<p>本栏优先收录最近发布且未出现在近期日报的 arXiv 论文，不按热度排序；相关性分用于结合你的 Zotero 收藏偏好。</p>
+<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>
+<p>本次合格候选不足 10 篇，实际收录 5 篇。</p>
+<h2>1. Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation</h2>
+<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-17 · 综合分 3.34</p>
+<p>Zotero 摘要相关性：0.513（相似度分数，不是概率）。</p>
+<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>强化学习 · 机器人操作 · 视觉语言动作 · 大模型后训练</p>
+<p><strong>中文概述：</strong>针对视觉语言动作模型后训练中强化学习收敛慢及在线蒸馏限制性能的问题，本文提出强化在线蒸馏（ReOPD）方法。该方法动态调整教师指导与环境反馈的权重，在利用教师策略实现快速学习的同时，通过环境探索超越教师性能。实验表明，该方法在仿真基准和真实机器人任务中均优于监督微调及传统强化学习基准，并实现了更高的推理效率。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>ReOPD方法通过动态分配教师指导与环境反馈的优先级，在实现快速初始学习的同时支持持续探索以超越教师。<br><small>摘要依据：We propose Reinforced On-Policy Distillation (ReOPD), which dynamically shifts priority from teacher guidance to environmental feedback and retains secondary credits only when they favor the same policy update direction as the leading signal. This supports rapid initial learning by the student policy and continued exploration to surpass the teacher.</small></li>
+<li>在LIBERO和RoboTwin 2.0基准测试中，1B参数的学生模型在性能上最终超过了相应的4B教师模型。<br><small>摘要依据：On LIBERO and RoboTwin 2.0 benchmarks, both instantiations converge rapidly and outperform RL-only training, with the resulting 1B student policies ultimately surpassing their corresponding 4B teachers in task performance.</small></li>
+<li>HIL-ReOPD在真实世界任务中提升了成功率与泛化能力，且学生模型推理速度比教师模型快2.1倍。<br><small>摘要依据：Across four real-world tasks on two robot embodiments, HIL-ReOPD improves task success and generalization over supervised fine-tuning and RL baselines, while the trained student policies achieve a 2.1x inference speedup over their teachers.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · 视觉语言动作 · 大模型后训练 · 强化学习 · 推理</p>
+<p><strong>原文摘要节选：</strong>In vision-language-action (VLA) post-training, reinforcement learning (RL) with sparse rewards can penalize valid intermediate actions in failed trajectories, slowing early convergence. On-policy distillation (OPD) provides dense teacher guidance but does not directly optimize task success and can constrain later improvements. We propose Reinforced On-Policy Distillation (ReOPD), which dynamically shifts priority from teacher guidance to environmental feedback and retains secondary credits only when they favor the same policy update direction as the leading signal. This supports rapid initial learning by the student policy and continued exploration to surpass the teacher. ReOPD supports both parallel discrete and flow-matching continuous action generation, instantiated as ReOPD-OFT and…</p>
+<p><a href="https://arxiv.org/abs/2612.26675">论文原文</a> · <a href="https://arxiv.org/pdf/2612.26675">PDF</a></p><hr>
+<h2>2. XR-Harness: Unified Embodiment Primitives for Physical Foundation Models</h2>
+<p><strong>机器人</strong> · 公告 2026-12-17 · 综合分 3.24</p>
+<p>Zotero 摘要相关性：0.498（相似度分数，不是概率）。</p>
+<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>推理</p>
+<p><strong>中文概述：</strong>针对通用物理智能需要模型在多表征间进行目标导向交互与推理的需求，本文提出了XR-Harness框架。该框架通过引入机器人代理协议（RAP），将具身性作为运行时可发现的上下文，并结合异步执行运行时实现推理、控制与验证的协调。作者声称该框架支持在无需修改代码的情况下跨异构模拟器和物理硬件运行，并能显著降低交互发现与推理成本。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>提出机器人代理协议（RAP），将具身性转变为运行时可发现的上下文，并为视觉语言模型和视觉运动策略提供统一的具身基元。<br><small>摘要依据：Its Robot Agent Protocol (RAP) makes embodiment a runtime-discoverable context rather than a hardcoded assumption, exposing unified embodiment primitives and physical contracts shared by deliberative VLMs and compatible visuomotor policies.</small></li>
+<li>XR-Harness框架支持在多种模拟器和真实多机械臂硬件上通用，且显著降低了相关计算开销与延迟。<br><small>摘要依据：Across heterogeneous simulators and real multi-arm hardware, the same upper-stack harness and RAP-compatible tools operate without code changes while substantially reducing discovery cost, token cost, and routine launch latency.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作</p>
+<p><strong>原文摘要节选：</strong>General-purpose physical intelligence requires more than learning direct mappings from observations and states to actions. It requires organizing sustained, goal-directed interaction across multiple representations of a continuously evolving physical world, where models reason, act, verify outcomes, and revise plans while linking decisions, physical consequences, and corrections. By relating actions to observed effects over time, models can learn the underlying structure, dynamics, and causal relationships of the physical world, enabling increasingly complex and compositional problem solving. We present XR-Harness, a unified framework for physical-world interaction and agentic experience generation that unlocks existing foundation models today while laying a learning-ready foundation for…</p>
+<p><a href="https://arxiv.org/abs/2612.26417">论文原文</a> · <a href="https://arxiv.org/pdf/2612.26417">PDF</a></p><hr>
+<h2>3. Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing</h2>
+<p><strong>机器人</strong> · 公告 2026-12-17 · 综合分 3.18</p>
+<p>Zotero 摘要相关性：0.490（相似度分数，不是概率）。</p>
+<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>视觉语言动作</p>
+<p><strong>中文概述：</strong>针对视觉语言动作（VLA）策略在环境配置变更后性能下降的问题，作者提出了一种无需演示的自适应方法ProBE。该方法通过执行简单的探索性动作记录观测对，利用任务无关的探测来学习逆动力学，并结合任务保留层正则化技术调整策略表示，从而在不改变原有操作专家模型的前提下适应新环境配置。实验显示该方法有效提升了策略的成功率。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>提出ProBE方法，通过任务无关的探测学习逆动力学并结合层正则化，无需额外演示即可实现VLA策略的自适应。<br><small>摘要依据：we propose Probing-Based Environment Adaptation for VLAs (ProBE), which combines policy-based inverse dynamics learning from task-agnostic probing with task-preserving layer regularization.</small></li>
+<li>在LIBERO模拟任务和真实UR10e机器人实验中，该方法显著提升了环境配置变更后的任务成功率。<br><small>摘要依据：Without demonstrations, ProBE improves average success rates of 54.0% -&gt; 87.7% across six configuration changes in LIBERO and 54.2% -&gt; 92.4% on a real UR10e robot.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>视觉语言动作 · 机器人操作</p>
+<p><strong>原文摘要节选：</strong>Vision-language-action (VLA) policies degrade under different deployment configurations such as repositioned cameras or reoriented robot bases even when tasks remain unchanged. Adapting to new configurations often requires new demonstrations. Some demonstration-free methods instead train auxiliary predictors that adapt the policy&#x27;s representations while leaving the task action expert unchanged. To address these, we propose Probing-Based Environment Adaptation for VLAs (ProBE), which combines policy-based inverse dynamics learning from task-agnostic probing with task-preserving layer regularization. A robot records its actions and resulting observations during simple motions in the new configuration. The policy then learns inverse dynamics by inferring executed actions from observation…</p>
+<p><a href="https://arxiv.org/abs/2612.25949">论文原文</a> · <a href="https://arxiv.org/pdf/2612.25949">PDF</a></p><hr>
+<h2>4. Sampling-based Model Predictive Control over Latent World Models for Interaction-Aware Planning</h2>
+<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-17 · 综合分 3.15</p>
+<p>Zotero 摘要相关性：0.485（相似度分数，不是概率）。</p>
+<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>强化学习 · 世界模型 · 离线强化学习</p>
+<p><strong>中文概述：</strong>针对机器人与交互环境中的动态预测难题，本文提出了一种结合离线训练潜空间世界模型与采样模型预测控制（MPPI）的运动规划框架。该方法通过潜空间进行自动回归轨迹预测，利用联合训练的解码器恢复物理状态以进行任务评估。作者声称，该框架无需针对每个下游任务重新训练动态模型，在移动机械臂推动物体的模拟任务中，表现优于IQL和TD3+BC等离线强化学习基线。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>提出了一种结合离线潜空间世界模型与采样模型预测控制的框架，实现了动态预测与任务执行的解耦。<br><small>摘要依据：We address this challenge with a motion-planning framework that combines an offline-trained latent world model, which decouples learning interaction dynamics from specifying downstream tasks, with sampling-based model predictive control, also referred to as Model Predictive Path Integral Control (MPPI).</small></li>
+<li>该方法在处理与专家数据集中不同目标的任务时，表现出比离线强化学习基线更高的成功率。<br><small>摘要依据：The proposed method achieves higher observed success than IQL and TD3+BC offline reinforcement learning baselines with the same encoder architecture and observation history, demonstrating its higher effectiveness even in tasks that are different from the ones of the expert in the dataset recording.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>离线强化学习 · 世界模型</p>
+<p><strong>原文摘要节选：</strong>Robots operating in interactive environments must anticipate how their actions affect both their own state and the surrounding world. We address this challenge with a motion-planning framework that combines an offline-trained latent world model, which decouples learning interaction dynamics from specifying downstream tasks, with sampling-based model predictive control, also referred to as Model Predictive Path Integral Control (MPPI). A history- and action-conditioned predictor generates autoregressive rollouts in latent space, while a jointly trained decoder recovers the physical state variables required for task-cost evaluation. MPPI uses these predictions to optimize actions in a receding-horizon loop, enabling task objectives to be changed without retraining the dynamics model. We…</p>
+<p><a href="https://arxiv.org/abs/2612.26579">论文原文</a> · <a href="https://arxiv.org/pdf/2612.26579">PDF</a></p><hr>
+<h2>5. DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation</h2>
+<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-17 · 综合分 3.13</p>
+<p>Zotero 摘要相关性：0.482（相似度分数，不是概率）。</p>
+<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>强化学习 · 机器人操作 · 模仿学习</p>
+<p><strong>中文概述：</strong>针对灵巧手操作领域中软硬件与算法碎片化的问题，本文提出了DextraVerse平台。该平台通过共享控制与数据接口，集成了远程操作、多模态感知、模仿学习和强化学习，支持在仿真与真实机器人上执行。作者通过触觉表示基准测试分析了感知输入对任务的影响，并展示了通过RL辅助数据采集、利用触觉奖励指导操作以及AI辅助开发地图来优化工作流的能力，旨在为灵巧操作研究提供统一的实验基础。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>DextraVerse通过集成多种感知与学习范式，实现了一套统一的灵巧操作研究平台，并揭示了不同触觉输入对任务性能的影响。<br><small>摘要依据：Tactile representation benchmarks across IL and RL reveal that compact force-based inputs can improve task performance, while deformation maps offer substantial benefits in selected evaluations but remain challenging to exploit consistently.</small></li>
+<li>该平台支持通过RL辅助实物演示采集，显著提高了模仿学习的数据收集效率。<br><small>摘要依据：To demonstrate component integration, we use simulation-trained RL hand skills to assist real-world demonstration collection for downstream IL, enabling a single operator to collect approximately 75 demonstrations per hour.</small></li>
+<li>集成AI辅助开发地图可有效优化研发流程，在七名参与者的研究中降低了代码仓库检查次数与Token使用量。<br><small>摘要依据：A seven-agent study reports average reductions of 51.3% in repository-inspection calls and 25.2% in token usage with these maps across the full sample.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · 模仿学习 · 强化学习 · Sim-to-Real</p>
+<p><strong>原文摘要节选：</strong>Diverse hardware, sensing modalities, and learning algorithms offer complementary capabilities for dexterous manipulation, but fragmented implementations hinder their systematic investigation and integration. We present DextraVerse, a unified and versatile research platform that addresses this fragmentation through shared control and data interfaces connecting teleoperation, multimodal sensing, imitation learning (IL), reinforcement learning (RL), and execution in simulation and on real robots. These interfaces support two complementary capabilities: identifying common patterns across learning paradigms and combining platform components into new manipulation workflows. Tactile representation benchmarks across IL and RL reveal that compact force-based inputs can improve task performance,…</p>
+<p><a href="https://arxiv.org/abs/2612.25982">论文原文</a> · <a href="https://arxiv.org/pdf/2612.25982">PDF</a></p><hr></body></html>

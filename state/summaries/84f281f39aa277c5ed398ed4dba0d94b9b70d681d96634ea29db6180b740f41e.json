@@ -1,0 +1,17 @@
+{
+  "overview": "本文研究了视觉语言动作（VLA）模型中上下文条件设定的有效性。作者将上下文分为感知、知识、记忆和预测四个层次，通过控制变量实验评估不同上下文对VLA性能的影响。研究发现，仅提供模型无法感知或推断的非观察性信息对提升性能最有效。实验表明，使用大参数规划器生成的完整输出进行训练，可显著提升机器人任务的成功率，强调了训练与推理阶段上下文匹配的重要性。",
+  "highlights": [
+    {
+      "text": "研究发现，在VLA训练中，提供模型无法直接观察到的补充信息有助于提升性能，而可见的细节信息往往无效。",
+      "evidence": "visible details fail and only unobserved information helps when trained in"
+    },
+    {
+      "text": "使用大参数规划器的完整输出对VLA进行训练，在RoboMME基准测试中显著提升了任务成功率。",
+      "evidence": "training VLAs on full outputs from 9B and 27B planners improves success by 15 to 35 points over instruction only."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "视觉语言动作"
+  ]
+}

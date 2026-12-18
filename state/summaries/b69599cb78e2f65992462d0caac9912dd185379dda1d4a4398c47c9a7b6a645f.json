@@ -1,0 +1,18 @@
+{
+  "overview": "针对世界动作模型（WAMs）在复杂灵巧手操作中难以捕捉视频与动作对应关系的问题，本文提出Sage-DexMan模型。该方法通过将灵巧手的交互过程分解为3D点流、运动学定义的拓扑结构及机器人动作，利用相机投影、局部3D运动和正向运动学约束建立物理关联。实验表明，该模型在模拟和真实灵巧操作任务中优于现有的视觉语言动作模型与WAMs。",
+  "highlights": [
+    {
+      "text": "Sage-DexMan通过联合预测视频、手物交互的3D点流、运动学手部拓扑及机器人动作，实现了物理基础上的动作与视频对应。",
+      "evidence": "We present Sage-DexMan, a physically grounded world action model for dexterous manipulation that jointly predicts the chain mediating this correspondence: video, 3D point flow of hand-object interaction, kinematically defined hand topology, and robot actions."
+    },
+    {
+      "text": "在模拟环境和真实世界的灵巧操作任务中，Sage-DexMan的平均成功率较基准模型有显著提升。",
+      "evidence": "On 22 simulated and six real-world dexterous manipulation tasks, Sage-DexMan outperforms state-of-the-art VLAs and WAMs, with absolute gains in average success rate over the strongest baseline of 5.6 percentage points in simulation and 16.7 percentage points in real-world experiments."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "世界模型",
+    "视觉语言动作"
+  ]
+}

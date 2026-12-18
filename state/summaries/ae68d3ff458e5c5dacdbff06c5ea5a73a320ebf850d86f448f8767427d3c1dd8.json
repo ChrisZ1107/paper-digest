@@ -1,0 +1,16 @@
+{
+  "overview": "针对通用物理智能需要模型在多表征间进行目标导向交互与推理的需求，本文提出了XR-Harness框架。该框架通过引入机器人代理协议（RAP），将具身性作为运行时可发现的上下文，并结合异步执行运行时实现推理、控制与验证的协调。作者声称该框架支持在无需修改代码的情况下跨异构模拟器和物理硬件运行，并能显著降低交互发现与推理成本。",
+  "highlights": [
+    {
+      "text": "提出机器人代理协议（RAP），将具身性转变为运行时可发现的上下文，并为视觉语言模型和视觉运动策略提供统一的具身基元。",
+      "evidence": "Its Robot Agent Protocol (RAP) makes embodiment a runtime-discoverable context rather than a hardcoded assumption, exposing unified embodiment primitives and physical contracts shared by deliberative VLMs and compatible visuomotor policies."
+    },
+    {
+      "text": "XR-Harness框架支持在多种模拟器和真实多机械臂硬件上通用，且显著降低了相关计算开销与延迟。",
+      "evidence": "Across heterogeneous simulators and real multi-arm hardware, the same upper-stack harness and RAP-compatible tools operate without code changes while substantially reducing discovery cost, token cost, and routine launch latency."
+    }
+  ],
+  "tags": [
+    "机器人操作"
+  ]
+}

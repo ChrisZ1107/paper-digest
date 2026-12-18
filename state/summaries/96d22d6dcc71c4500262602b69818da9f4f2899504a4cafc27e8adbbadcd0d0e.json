@@ -1,0 +1,17 @@
+{
+  "overview": "针对机器人与交互环境中的动态预测难题，本文提出了一种结合离线训练潜空间世界模型与采样模型预测控制（MPPI）的运动规划框架。该方法通过潜空间进行自动回归轨迹预测，利用联合训练的解码器恢复物理状态以进行任务评估。作者声称，该框架无需针对每个下游任务重新训练动态模型，在移动机械臂推动物体的模拟任务中，表现优于IQL和TD3+BC等离线强化学习基线。",
+  "highlights": [
+    {
+      "text": "提出了一种结合离线潜空间世界模型与采样模型预测控制的框架，实现了动态预测与任务执行的解耦。",
+      "evidence": "We address this challenge with a motion-planning framework that combines an offline-trained latent world model, which decouples learning interaction dynamics from specifying downstream tasks, with sampling-based model predictive control, also referred to as Model Predictive Path Integral Control (MPPI)."
+    },
+    {
+      "text": "该方法在处理与专家数据集中不同目标的任务时，表现出比离线强化学习基线更高的成功率。",
+      "evidence": "The proposed method achieves higher observed success than IQL and TD3+BC offline reinforcement learning baselines with the same encoder architecture and observation history, demonstrating its higher effectiveness even in tasks that are different from the ones of the expert in the dataset recording."
+    }
+  ],
+  "tags": [
+    "离线强化学习",
+    "世界模型"
+  ]
+}

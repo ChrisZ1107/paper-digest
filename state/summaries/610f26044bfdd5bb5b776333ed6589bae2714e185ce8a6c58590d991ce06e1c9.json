@@ -1,0 +1,23 @@
+{
+  "overview": "针对灵巧手操作领域中软硬件与算法碎片化的问题，本文提出了DextraVerse平台。该平台通过共享控制与数据接口，集成了远程操作、多模态感知、模仿学习和强化学习，支持在仿真与真实机器人上执行。作者通过触觉表示基准测试分析了感知输入对任务的影响，并展示了通过RL辅助数据采集、利用触觉奖励指导操作以及AI辅助开发地图来优化工作流的能力，旨在为灵巧操作研究提供统一的实验基础。",
+  "highlights": [
+    {
+      "text": "DextraVerse通过集成多种感知与学习范式，实现了一套统一的灵巧操作研究平台，并揭示了不同触觉输入对任务性能的影响。",
+      "evidence": "Tactile representation benchmarks across IL and RL reveal that compact force-based inputs can improve task performance, while deformation maps offer substantial benefits in selected evaluations but remain challenging to exploit consistently."
+    },
+    {
+      "text": "该平台支持通过RL辅助实物演示采集，显著提高了模仿学习的数据收集效率。",
+      "evidence": "To demonstrate component integration, we use simulation-trained RL hand skills to assist real-world demonstration collection for downstream IL, enabling a single operator to collect approximately 75 demonstrations per hour."
+    },
+    {
+      "text": "集成AI辅助开发地图可有效优化研发流程，在七名参与者的研究中降低了代码仓库检查次数与Token使用量。",
+      "evidence": "A seven-agent study reports average reductions of 51.3% in repository-inspection calls and 25.2% in token usage with these maps across the full sample."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "模仿学习",
+    "强化学习",
+    "Sim-to-Real"
+  ]
+}

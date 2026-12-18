@@ -1,0 +1,17 @@
+{
+  "overview": "针对世界动作模型（WAMs）在机器人操作中因像素级预测导致控制脆弱的问题，本文提出了DRAWAM框架。该方法通过动态表征对齐技术，利用可学习的动作查询预测由预训练UniLAM模型提供的潜在动作目标，从而将物理动态从视觉外观中解耦。实验表明，该方法在LIBERO基准测试中表现优异，并在分布外（OOD）场景和真实机器人部署中展现了良好的泛化能力。",
+  "highlights": [
+    {
+      "text": "DRAWAM通过引入动态表征对齐技术，有效实现了物理动态与视觉外观的解耦，提升了控制的鲁棒性。",
+      "evidence": "We propose DRAWAM, which disentangles physical dynamics from visual appearance through Dynamic Representation Alignment."
+    },
+    {
+      "text": "该方法在LIBERO-Plus基准测试中达到了83.7%的平均成功率，相比基线模型提升了9.7%。",
+      "evidence": "In particular, DRAWAM attains an 83.7% average success rate on LIBERO-Plus, improving over the Fast-WAM-Joint baseline by 9.7%."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "世界模型"
+  ]
+}

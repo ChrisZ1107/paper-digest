@@ -1,0 +1,17 @@
+{
+  "overview": "针对视觉语言动作（VLA）策略在环境配置变更后性能下降的问题，作者提出了一种无需演示的自适应方法ProBE。该方法通过执行简单的探索性动作记录观测对，利用任务无关的探测来学习逆动力学，并结合任务保留层正则化技术调整策略表示，从而在不改变原有操作专家模型的前提下适应新环境配置。实验显示该方法有效提升了策略的成功率。",
+  "highlights": [
+    {
+      "text": "提出ProBE方法，通过任务无关的探测学习逆动力学并结合层正则化，无需额外演示即可实现VLA策略的自适应。",
+      "evidence": "we propose Probing-Based Environment Adaptation for VLAs (ProBE), which combines policy-based inverse dynamics learning from task-agnostic probing with task-preserving layer regularization."
+    },
+    {
+      "text": "在LIBERO模拟任务和真实UR10e机器人实验中，该方法显著提升了环境配置变更后的任务成功率。",
+      "evidence": "Without demonstrations, ProBE improves average success rates of 54.0% -> 87.7% across six configuration changes in LIBERO and 54.2% -> 92.4% on a real UR10e robot."
+    }
+  ],
+  "tags": [
+    "视觉语言动作",
+    "机器人操作"
+  ]
+}
