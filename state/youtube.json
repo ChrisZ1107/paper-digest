@@ -6822,6 +6822,53 @@
           "abstract_zh": "加载器（或动态链接器）在程序运行前构建进程的内存镜像。其工作包括将共享库映射到内存中、解析符号并应用重定位。在类Unix系统上，加载器与C标准库（libc）紧密耦合。因此，使用自定义加载器的程序必须同时引入自己的libc来替代系统libc，这对大多数开发者而言维护负担过重，阻碍了加载器领域的创新。本文展示了加载器与libc可以实现分离。我们定义了两者之间的一套小型公共接口：其中，加载器负责加载、链接和线程局部存储，而libc负责其他所有功能。我们围绕该接口重新组织了glibc、musl和FreeBSD的libc，且未改变其ABI，并通过各自的测试套件进行了验证。为了演示这种分离带来的能力，我们从零编写了一个能够适配上述三种C标准库的加载器，并为其添加了三项特性，例如在加载时执行全程序分析以增强控制流保护。每项特性仅需对加载器进行少量修改，而无需更改libc。通过这种分离，以往需要修改系统libc才能实现的加载器构想，现在任何人都能在自己的程序中进行探索。"
         }
       ]
+    },
+    "ewQA5rPkbSQ": {
+      "video_id": "ewQA5rPkbSQ",
+      "papers": []
+    },
+    "A4IeDVNSqC4": {
+      "video_id": "A4IeDVNSqC4",
+      "video_title": "What Should Students of Machine Learning Still Learn? (Dec 2026)",
+      "published": "2026-12-19",
+      "video_url": "https://www.youtube.com/watch?v=A4IeDVNSqC4",
+      "papers": [
+        {
+          "id": "2612.28743",
+          "title": "What Should Students of Machine Learning Still Learn? (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.28743"
+        }
+      ]
+    },
+    "V1XV9CuKSN0": {
+      "video_id": "V1XV9CuKSN0",
+      "video_title": "Formally Verifying Signal's Security at the Machine-Code Level (Dec 2026)",
+      "published": "2026-12-19",
+      "video_url": "https://www.youtube.com/watch?v=V1XV9CuKSN0",
+      "papers": [
+        {
+          "id": "2612.26424",
+          "title": "Formally Verifying Signal's Security at the Machine-Code Level (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.26424"
+        }
+      ]
+    },
+    "bZ0bf_jMX8w": {
+      "video_id": "bZ0bf_jMX8w",
+      "papers": []
+    },
+    "IGy9yd4vDco": {
+      "video_id": "IGy9yd4vDco",
+      "video_title": "AI in Science: Early Insights (Sep 2026)",
+      "published": "2026-12-19",
+      "video_url": "https://www.youtube.com/watch?v=IGy9yd4vDco",
+      "papers": [
+        {
+          "id": "2609.28504",
+          "title": "AI in Science: Early Insights (Sep 2026)",
+          "url": "https://arxiv.org/abs/2609.28504"
+        }
+      ]
     }
   }
 }
