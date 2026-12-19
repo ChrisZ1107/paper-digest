@@ -1,0 +1,18 @@
+{
+  "overview": "针对现有代理系统依赖大语言模型生成思维链导致响应延迟的问题，本文提出了JevAgent。该方法引入Jev模型模拟人类系统1的快速决策模式，通过单次前向传递直接选择动作。作者利用预训练视觉语言模型，通过微调决策头和专家轨迹训练，结合基于任务奖励的强化学习进行优化。实验表明，JevAgent在BALROG游戏、AndroidControl及AndroidWorld等任务中表现出色。",
+  "highlights": [
+    {
+      "text": "提出JevAgent系统，通过模仿系统1的决策模式，仅需单次前向传递即可在交互式环境中选择动作，有效解决了现有代理系统因思维链生成带来的高延迟问题。",
+      "evidence": "we propose JevAgent, which for the first time introduces Jev to select the next action in an interactive environment through a single forward pass, emulating System 1 decision-making."
+    },
+    {
+      "text": "JevAgent在多项基准测试中展现出优势，在BALROG游戏及Android移动GUI任务中取得了领先的步准确率和任务成功率。",
+      "evidence": "Extensive experiments show that JevAgent ranks first in four of the six BALROG games, and also outperforms leading mobile GUI agents in step accuracy on AndroidControl and task success rate on AndroidWorld."
+    }
+  ],
+  "tags": [
+    "大模型后训练",
+    "机器人操作",
+    "推理"
+  ]
+}

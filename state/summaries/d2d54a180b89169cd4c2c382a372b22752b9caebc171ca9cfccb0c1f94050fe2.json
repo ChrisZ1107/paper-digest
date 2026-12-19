@@ -1,0 +1,16 @@
+{
+  "overview": "ARC-AGI-3D是一个基于物理仿真的基准测试，旨在评估智能体从抽象目标出发在3D环境中的任务执行能力。该基准涵盖12个场景、5个领域及48个不同层级的任务，包含两种指令抽象水平和两种机器人控制方式。实验结果显示，在认知决策评估中，表现最好的智能体能够解决45.8%的独立变体任务，但仍远低于人类水平，且在应对紧急情况时表现不佳，此外该基准也为自主视觉运动控制提供了标准化评估平台。",
+  "highlights": [
+    {
+      "text": "ARC-AGI-3D通过设置指令抽象和机器人控制两个轴线，对智能体的规则发现、规划、记忆及应急处理能力进行全面评估。",
+      "evidence": "Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies."
+    },
+    {
+      "text": "实验评估表明，当前顶尖智能体在高级认知任务中的完成率约为45.8%，与人类88.1%的成绩相比仍存在显著差距。",
+      "evidence": "In High-Level evaluations across ten configurations and 20 humans, the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960)"
+    }
+  ],
+  "tags": [
+    "机器人操作"
+  ]
+}

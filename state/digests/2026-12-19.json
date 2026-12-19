@@ -1,0 +1,513 @@
+{
+  "date": "2026-12-19",
+  "timestamp": "2026-12-19T09:01:37.012404+08:00",
+  "title": "2026-12-19 热门论文 Top 10｜机器人·强化学习·AI",
+  "slug": "2026-12-19",
+  "papers": [
+    {
+      "id": "2612.23913",
+      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+      "abstract": "World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis. Our key insight is that the latent states that condition the generator of a video world model carry the motion priors it needs from the prompt, so a policy can exploit these states without generating videos. We therefore present Cosmos-Latent-Policy, an efficient two-stage framework that trains a lightweight latent gateway through the generator of the world model and learns to act through it, saving training resources while remaining competitive with WAMs. First, learnable queries with only about 1M parameters form the sole conditioning interface between the frozen vision-language reasoner and video generator of Cosmos3-Nano. Trained with the generator's native denoising objective on curated web, egocentric, and robot videos, this gateway matches the original model in video quality and caption following. Second, a lightweight action expert reads task semantics from the query states and spatial details from the visual states without attending to the text, and is midtrained across embodiments with action supervision alone. As a result, Cosmos-Latent-Policy is the most robust to perturbed robot initial states on LIBERO-Plus (88.1%), surpasses all compared WAMs on SimplerEnv, and is on par with the best on LIBERO (99.1%) and RoboTwin 2.0 (90.8%). It also outperforms its 16B base WAM with 9B parameters, 2.7x/1.9x fewer post-training FLOPs/GPU-hours at matched SimplerEnv success, and up to 5x lower action-chunk latency. On five real-world tasks, it reaches 81.0% average success versus 54.5% for the best baseline.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-15",
+      "age_days": 4.042789495416667,
+      "upvotes": 37,
+      "comments": 2,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.43988,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 5,
+        "comments": 1
+      },
+      "score": 5.271,
+      "rule_tags": [
+        "世界模型",
+        "大模型后训练"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对世界动作模型依赖大型视频生成器导致训练昂贵且推理缓慢的问题，作者提出了Cosmos-Latent-Policy。该框架通过训练一个轻量级的潜在网关直接利用视频世界模型的潜在状态进行控制，无需生成视频。研究表明，该方法在保持与基准模型竞争力的同时，显著提升了训练效率和推理速度，并在多个仿真和真实世界任务中展现了优异性能。",
+        "highlights": [
+          {
+            "text": "提出了一种名为Cosmos-Latent-Policy的高效两阶段框架，通过世界模型的生成器训练轻量级潜在网关，实现了无需生成视频的策略学习。",
+            "evidence": "We therefore present Cosmos-Latent-Policy, an efficient two-stage framework that trains a lightweight latent gateway through the generator of the world model and learns to act through it, saving training resources while remaining competitive with WAMs."
+          },
+          {
+            "text": "该方法在资源占用更少的情况下，在多个仿真环境和真实世界任务中达到了领先的成功率，并显著降低了动作延迟。",
+            "evidence": "It also outperforms its 16B base WAM with 9B parameters, 2.7x/1.9x fewer post-training FLOPs/GPU-hours at matched SimplerEnv success, and up to 5x lower action-chunk latency."
+          }
+        ],
+        "tags": [
+          "世界模型",
+          "机器人操作",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.29072",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "abstract": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs. Specifically, Atomic-Task Training addresses the first limitation by splitting demonstrations into short and verifiable tasks. The Thinking Allowance Reward addresses the second by discounting a success only for thinking beyond a per-turn allowance. At inference, we propose Action-aware Context Dropping to keep the context short by removing the reasoning and images of finished subtasks. On LIBERO, PEAR-Go reduces training costs by over 80% and inference token costs by 78%, while improving success rates from 73.4% to 76.5%. On the zero-shot RoboLab benchmark, it reduces inference token costs by 80% while improving success rates from 20.4% to 26.8%.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-17",
+      "age_days": 1.3576390324537035,
+      "upvotes": 40,
+      "comments": 2,
+      "stars": 50,
+      "repo": "https://github.com/czg1225/PEAR-Go",
+      "trending_rank": 15,
+      "sources": [
+        "Hugging Face",
+        "arXiv"
+      ],
+      "date_label": "发表",
+      "relevance": 0.45476,
+      "growth": null,
+      "score": 5.126,
+      "rule_tags": [
+        "强化学习",
+        "大模型后训练",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对机器人使用智能体（RUA）在二进制成功奖励下训练成本高昂的问题，本文提出了PEAR-Go后训练方法。通过原子任务分解、引入思维余量奖励以及动作感知上下文剪裁技术，该方法旨在优化训练效率并降低推理开销。实验结果表明，该方法在保持或提升任务成功率的同时，显著降低了训练和推理的计算成本。",
+        "highlights": [
+          {
+            "text": "PEAR-Go通过原子任务训练和思维余量奖励机制，在显著降低训练成本的同时提升了RUA的能力。",
+            "evidence": "To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs."
+          },
+          {
+            "text": "该方法通过动作感知上下文剪裁技术有效减少了推理过程中的冗余信息，大幅降低了推理令牌成本。",
+            "evidence": "At inference, we propose Action-aware Context Dropping to keep the context short by removing the reasoning and images of finished subtasks."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "大模型后训练",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.28817",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "abstract": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs dual views, discrete navigation, and pose-conditioned interact under an energy budget to isolate cognitive decision-making, whereas the Native track provides a standardized open interface exposing base, joint, gripper, and sensor control across five simulated robots under contact-rich physics. In High-Level evaluations across ten configurations and 20 humans, the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960); visual exploration narrows the initial abstraction gap yet leaves execution loss for stronger agents, transfer varies across harnesses, and emergencies remain largely unsolved (4/240). For the Native track, privileged-state replay on Quanta X1 Pro/G confirms 48/48 fixed-start task solvability, stability, and deformable-mesh soundness, leaving autonomous visuomotor benchmarking as an open track.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-17",
+      "age_days": 1.4310302361574074,
+      "upvotes": 69,
+      "comments": 1,
+      "stars": 2,
+      "repo": "https://github.com/Tulirous/ARC-AGI-3D",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face",
+        "arXiv"
+      ],
+      "date_label": "发表",
+      "relevance": 0.46693,
+      "growth": null,
+      "score": 5.083,
+      "rule_tags": [
+        "导航"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "ARC-AGI-3D是一个基于物理仿真的基准测试，旨在评估智能体从抽象目标出发在3D环境中的任务执行能力。该基准涵盖12个场景、5个领域及48个不同层级的任务，包含两种指令抽象水平和两种机器人控制方式。实验结果显示，在认知决策评估中，表现最好的智能体能够解决45.8%的独立变体任务，但仍远低于人类水平，且在应对紧急情况时表现不佳，此外该基准也为自主视觉运动控制提供了标准化评估平台。",
+        "highlights": [
+          {
+            "text": "ARC-AGI-3D通过设置指令抽象和机器人控制两个轴线，对智能体的规则发现、规划、记忆及应急处理能力进行全面评估。",
+            "evidence": "Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies."
+          },
+          {
+            "text": "实验评估表明，当前顶尖智能体在高级认知任务中的完成率约为45.8%，与人类88.1%的成绩相比仍存在显著差距。",
+            "evidence": "In High-Level evaluations across ten configurations and 20 humans, the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960)"
+          }
+        ],
+        "tags": [
+          "机器人操作"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.26255",
+      "title": "JevAgent: Bringing Decision Models into Agent Systems",
+      "abstract": "Existing agent systems typically make decisions in a System 2-like manner, relying on Large Language Models to generate a chain of thought before predicting the next action, and the latency of sequential token generation restricts their applicability to tasks that demand rapid responses. To investigate whether agents can respond quickly while performing long-horizon tasks effectively, we propose JevAgent, which for the first time introduces Jev to select the next action in an interactive environment through a single forward pass, emulating System 1 decision-making. We first build Jev by replacing the vocabulary prediction head of a pretrained Vision-Language Model with a linear decision head. Then the Jev model is fine-tuned on general vision-language understanding tasks to develop preliminary decision-making capabilities, and further trained on single step decisions from expert trajectories to adapt interactive tasks. Finally, reinforcement learning is applied using task-level rewards to improve long-horizon sequential action selection, with importance sampling over decision steps to reduce the computational cost of policy updates. Extensive experiments show that JevAgent ranks first in four of the six BALROG games, and also outperforms leading mobile GUI agents in step accuracy on AndroidControl and task success rate on AndroidWorld. These results highlight the potential of Jev-based agent systems for interactive tasks.",
+      "topics": [
+        "强化学习"
+      ],
+      "published": "2026-12-16",
+      "age_days": 3.0427894954166663,
+      "upvotes": 7,
+      "comments": 3,
+      "stars": 5,
+      "repo": "https://github.com/taoszhang/JevAgent",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.46059,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 1,
+        "comments": 1,
+        "stars": 1
+      },
+      "score": 5.072,
+      "rule_tags": [
+        "强化学习"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对现有代理系统依赖大语言模型生成思维链导致响应延迟的问题，本文提出了JevAgent。该方法引入Jev模型模拟人类系统1的快速决策模式，通过单次前向传递直接选择动作。作者利用预训练视觉语言模型，通过微调决策头和专家轨迹训练，结合基于任务奖励的强化学习进行优化。实验表明，JevAgent在BALROG游戏、AndroidControl及AndroidWorld等任务中表现出色。",
+        "highlights": [
+          {
+            "text": "提出JevAgent系统，通过模仿系统1的决策模式，仅需单次前向传递即可在交互式环境中选择动作，有效解决了现有代理系统因思维链生成带来的高延迟问题。",
+            "evidence": "we propose JevAgent, which for the first time introduces Jev to select the next action in an interactive environment through a single forward pass, emulating System 1 decision-making."
+          },
+          {
+            "text": "JevAgent在多项基准测试中展现出优势，在BALROG游戏及Android移动GUI任务中取得了领先的步准确率和任务成功率。",
+            "evidence": "Extensive experiments show that JevAgent ranks first in four of the six BALROG games, and also outperforms leading mobile GUI agents in step accuracy on AndroidControl and task success rate on AndroidWorld."
+          }
+        ],
+        "tags": [
+          "大模型后训练",
+          "机器人操作",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.26425",
+      "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+      "abstract": "Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates. Yet prior work scores open-loop replay by video fidelity and closed-loop rollouts by aggregate correlation, leaving unclear whether individual verdicts agree with the real robot and which imagined rollouts can be trusted. We introduce TwinTrial, a paired protocol on a Franka DROID setup in which open-loop replay and closed-loop rollouts start from the initial frames of the same 419 real trials of three policies and are scored by one judge calibrated on real video (97.1% agreement with human labels). To study what makes such an evaluator reliable, we design Ego-100k, a world model pretrained on egocentric human video that needs no camera calibration. With its controlled variants and Ctrl-World as an external reference, it separates the effects of human-video pretraining, post-training length, and real policy rollouts. We find that correlation is not agreement: a world model can rank policies in the exact real order (τ=1) while getting 46% of its verdicts wrong and underestimating success rates by 43 points. Even on measured motion, world models reproduce only 39-61% of real verdicts, and almost all errors are real successes rendered as clean failures, contrary to the optimism reported in prior work. In closed loop, agreement is only 48-52%, well below the 71% between repeated real trials. Human-video pretraining and longer post-training reduce these false failures, and real policy rollouts improve agreement in the setting they come from. Finally, single-rollout trust signals catch degraded videos and hesitant verdicts but miss the clean false failures on which the judge is most confident, so they must be validated against real outcomes for each world model.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-16",
+      "age_days": 3.0427894954166663,
+      "upvotes": 12,
+      "comments": 1,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.38264,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 12,
+        "comments": 1
+      },
+      "score": 4.961,
+      "rule_tags": [
+        "世界模型",
+        "大模型后训练"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "该研究探讨了基于行动条件的世界模型在评估机器人策略时的局限性。作者通过TwinTrial协议对比了开环回放与闭环仿真结果，揭示了模型虽能实现策略排序的高相关性，但在单次判决准确率和成功率估计上表现较差。研究表明，仅依靠相关性评估不足以代表真实的一致性，且世界模型往往将真实成功判定为失败，需结合真实结果进行验证。",
+        "highlights": [
+          {
+            "text": "研究指出相关性不等同于一致性，世界模型在保持策略排序正确的同时，可能在实际判决上存在大量错误并显著低估成功率。",
+            "evidence": "We find that correlation is not agreement: a world model can rank policies in the exact real order (τ=1) while getting 46% of its verdicts wrong and underestimating success rates by 43 points."
+          },
+          {
+            "text": "世界模型在闭环评估中的判定一致性远低于真实试验间的重复性，且存在明显的“假失败”倾向。",
+            "evidence": "In closed loop, agreement is only 48-52%, well below the 71% between repeated real trials. Human-video pretraining and longer post-training reduce these false failures, and real policy rollouts improve agreement in the setting they come from."
+          }
+        ],
+        "tags": [
+          "世界模型",
+          "机器人操作"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.24998",
+      "title": "Grounding Dexterous World Action Models in Physical Representations",
+      "abstract": "World action models (WAMs) learn robot policies from the physical priors of video generators by jointly predicting future videos and actions, yet leave the correspondence between the two to be learned implicitly. This suffices for parallel grippers, whose actions translate almost directly into visible motion, but breaks down for dexterous hands, where pixels reflect an action only through hand-object interaction and finger articulation, two processes that images expose only partially. Our key insight is that dexterous video-action correspondence can be physically factorized along these two processes, rather than inferred from underdetermined pixel observations. We present Sage-DexMan, a physically grounded world action model for dexterous manipulation that jointly predicts the chain mediating this correspondence: video, 3D point flow of hand-object interaction, kinematically defined hand topology, and robot actions. Camera projection, local 3D motion, and forward kinematics constrain the three adjacent links, respectively, holding every joint command accountable for the hand and object motion it produces. On 22 simulated and six real-world dexterous manipulation tasks, Sage-DexMan outperforms state-of-the-art VLAs and WAMs, with absolute gains in average success rate over the strongest baseline of 5.6 percentage points in simulation and 16.7 percentage points in real-world experiments.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-15",
+      "age_days": 4.042789495416667,
+      "upvotes": 10,
+      "comments": 2,
+      "stars": 6,
+      "repo": "https://github.com/Sage-PhysicalAI/Sage-DexMan",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.44707,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 1,
+        "comments": 1,
+        "stars": 1
+      },
+      "score": 4.959,
+      "rule_tags": [
+        "机器人操作"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对世界动作模型（WAMs）在复杂灵巧手操作中难以捕捉视频与动作对应关系的问题，本文提出Sage-DexMan模型。该方法通过将灵巧手的交互过程分解为3D点流、运动学定义的拓扑结构及机器人动作，利用相机投影、局部3D运动和正向运动学约束建立物理关联。实验表明，该模型在模拟和真实灵巧操作任务中优于现有的视觉语言动作模型与WAMs。",
+        "highlights": [
+          {
+            "text": "Sage-DexMan通过联合预测视频、手物交互的3D点流、运动学手部拓扑及机器人动作，实现了物理基础上的动作与视频对应。",
+            "evidence": "We present Sage-DexMan, a physically grounded world action model for dexterous manipulation that jointly predicts the chain mediating this correspondence: video, 3D point flow of hand-object interaction, kinematically defined hand topology, and robot actions."
+          },
+          {
+            "text": "在模拟环境和真实世界的灵巧操作任务中，Sage-DexMan的平均成功率较基准模型有显著提升。",
+            "evidence": "On 22 simulated and six real-world dexterous manipulation tasks, Sage-DexMan outperforms state-of-the-art VLAs and WAMs, with absolute gains in average success rate over the strongest baseline of 5.6 percentage points in simulation and 16.7 percentage points in real-world experiments."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "世界模型",
+          "视觉语言动作"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.19034",
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "abstract": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual summaries to assess progress and diagnose failures. When execution fails, the agent decides whether to retry the policy or make targeted corrections through direct control. This enables our approach to exploit efficient learned motor skills while selectively engaging more costly agent-driven manipulation. All decisions rely solely on robot-accessible information, without privileged environment state or task success signals. We evaluate PLAMI on RoboCasa365, RoboVoLo, and a real UR5 robot. Our approach achieves state-of-the-art performance, with particularly strong gains on long-horizon tasks. On RoboCasa365, PLAMI improves task success by 16.7 points while reducing inference cost by a factor of 3.6 compared with an agent using basic observation and control tools. Extensive ablations demonstrate the benefits of execution feedback for monitoring and selective intervention.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-11",
+      "age_days": 8.042789495416667,
+      "upvotes": 6,
+      "comments": 3,
+      "stars": 10,
+      "repo": "https://github.com/sarapieri/plami",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.51333,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 0,
+        "comments": 1,
+        "stars": 1
+      },
+      "score": 4.901,
+      "rule_tags": [
+        "视觉语言动作",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对视觉语言动作模型（VLA）在长程推理和故障恢复方面的不足，以及通用智能体推理成本高的问题，本文提出了PLAMI框架。该框架结合了VLA策略与智能体决策，通过监控执行过程并根据反馈进行故障评估与选择性干预，在无需特权环境状态的情况下实现了高效的长程操作任务，在RoboCasa365等基准测试中展现了较好的性能提升与推理成本优化。",
+        "highlights": [
+          {
+            "text": "PLAMI框架通过监控任务进度并根据反馈进行决策，实现了高效的运动技能利用与选择性的智能体控制干预。",
+            "evidence": "We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy."
+          },
+          {
+            "text": "实验结果表明，PLAMI在RoboCasa365基准测试中提升了任务成功率，并显著降低了推理成本。",
+            "evidence": "On RoboCasa365, PLAMI improves task success by 16.7 points while reducing inference cost by a factor of 3.6 compared with an agent using basic observation and control tools."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "视觉语言动作",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.26079",
+      "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+      "abstract": "Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically. Existing benchmarks either test passive perception without manipulation or entangle basic actions with domain knowledge, long-horizon planning, and robot embodiments, leaving basic action abilities largely undiagnosed. Grounded in early-childhood play, we separate Information Use -- recognizing visible properties (L1: Perception) and executing precise movements (L2: Control) -- from Information Acquisition -- uncovering hidden states (L3: Exploration) and inferring reusable rules from feedback (L4: Induction). We operationalize this taxonomy in Toy Challenge, 107 interactive tasks derived from real children's toys under pure visual feedback with zero textual state or reward hints. Evaluating 10 frontier models across 22 reasoning configurations initially looks strong on static cues, yet collapses once active discovery is required: even GPT-6.2 Astra drops from 100.0% on L1 to 60.5% on L4, while six of ten models score below 15% on L4. Moreover, scaling test-time reasoning improves Information Use far more than Information Acquisition, and solved L4 tasks remain fragile across identical repeats. Together, these results pinpoint closing the perception-action loop as the central bottleneck -- frontier agents reason strongly over given scenes, yet still struggle to seek missing evidence, verify physical outcomes, and adapt reliably from feedback.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-16",
+      "age_days": 3.0427894954166663,
+      "upvotes": 18,
+      "comments": 2,
+      "stars": 12,
+      "repo": "https://github.com/bijiaxihh/Toy-Challenge",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.40923,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 2,
+        "comments": 1,
+        "stars": 0
+      },
+      "score": 4.9,
+      "rule_tags": [
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文针对前沿AI智能体在基础物理交互能力上的不足进行研究。作者提出了Toy Challenge基准，包含107项源自儿童玩具的交互式任务，将智能体能力分解为信息使用（感知与控制）和信息获取（探索与归纳）两个维度。评估结果显示，现有模型在静态感知上表现良好，但在需要主动发现和从反馈中学习的任务上性能显著下降，表明闭合感知-动作循环是当前AI智能体的主要瓶颈。",
+        "highlights": [
+          {
+            "text": "作者提出了Toy Challenge基准，通过107项无文本提示的交互式任务，评估智能体在感知、控制、探索及归纳方面的基本动作能力。",
+            "evidence": "We operationalize this taxonomy in Toy Challenge, 107 interactive tasks derived from real children's toys under pure visual feedback with zero textual state or reward hints."
+          },
+          {
+            "text": "实验表明，前沿模型在静态视觉线索任务中表现稳健，但涉及主动探索和归纳推理时性能严重下滑。",
+            "evidence": "Evaluating 10 frontier models across 22 reasoning configurations initially looks strong on static cues, yet collapses once active discovery is required"
+          },
+          {
+            "text": "研究指出，目前智能体的核心瓶颈在于感知-动作循环的闭合，即在寻找缺失证据和根据反馈进行可靠调整方面存在困难。",
+            "evidence": "Together, these results pinpoint closing the perception-action loop as the central bottleneck -- frontier agents reason strongly over given scenes, yet still struggle to seek missing evidence, verify physical outcomes, and adapt reliably from feedback."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.17766",
+      "title": "Rethinking Exploration in Online RL with Diffusion-Based Robot Policies",
+      "abstract": "Reinforcement learning (RL) offers a promising approach to post-training diffusion-based generalist robot policies through interaction. However, exploration spans a high-dimensional space across denoising steps, action chunks, and task episodes, making useful behavioral variations difficult to discover. Guided by an inference-time study of pretrained policies, we propose PACE-GRPO (Persistent Action perturbations for Concentrated Exploration), a GRPO-based framework that structures exploration along three dimensions. Output-space perturbation injects noise into the final action output while keeping denoising deterministic. Temporally coherent perturbation applies one action offset to all the actions of a chunk and carries it over to the following chunks. Windowed exploration confines perturbations to a short interval within each episode. We evaluate PACE-GRPO with both a world action model and a vision-language-action model. It outperforms state-of-the-art methods across three simulation benchmarks (RoboCasa, LIBERO-Plus, and DexSuite) and on a real robot, with evaluations spanning grippers and dexterous hands. Ablations show contributions from each exploration component. Compared with prior RL methods, PACE-GRPO achieves larger gains over imitation learning baselines.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-10",
+      "age_days": 8.074270976898148,
+      "upvotes": 5,
+      "comments": 2,
+      "stars": 9,
+      "repo": "https://github.com/zeeshank95/PACE-GRPO",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.5085,
+      "growth": null,
+      "score": 4.5,
+      "rule_tags": [
+        "强化学习",
+        "机器人操作",
+        "模仿学习",
+        "视觉语言动作",
+        "大模型后训练"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文针对基于扩散模型的通用机器人策略在在线强化学习中探索困难的问题，提出了PACE-GRPO框架。该方法通过在输出空间添加扰动、保持时间一致性以及窗口化探索策略，在三个维度上对探索进行结构化处理。实验表明，该方法在模拟环境和真实机器人操作任务中均优于现有的基准方法。",
+        "highlights": [
+          {
+            "text": "提出PACE-GRPO框架，通过输出空间扰动、时间一致性扰动和窗口化探索三个维度来优化扩散策略的探索过程。",
+            "evidence": "Guided by an inference-time study of pretrained policies, we propose PACE-GRPO (Persistent Action perturbations for Concentrated Exploration), a GRPO-based framework that structures exploration along three dimensions."
+          },
+          {
+            "text": "在模拟基准测试及真实机器人任务中，该方法表现优于现有最优方法，并能有效提升模仿学习基准的性能。",
+            "evidence": "It outperforms state-of-the-art methods across three simulation benchmarks (RoboCasa, LIBERO-Plus, and DexSuite) and on a real robot, with evaluations spanning grippers and dexterous hands."
+          }
+        ],
+        "tags": [
+          "强化学习",
+          "机器人操作",
+          "Sim-to-Real",
+          "视觉语言动作"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.14607",
+      "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+      "abstract": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy graphics pipelines, creating a visual concurrency wall: opening photorealistic cameras collapses single-GPU concurrency to ~1,000 worlds and stalls online training on headless compute clusters. We present SpatialRT, a standalone pure-CUDA rendering engine that completely decouples physics from visual rendering, paired with SpatialWorld, a city-scale interactive world connecting streets and airspace to enterable two-story interiors. SpatialRT compiles static geometry and global illumination in seconds into one shared O(1) GPU scene cache, fusing it in CUDA registers by metric depth with dynamic robots, objects, and peer agents stepped by any physics backend. Compatible with Unreal Engine 5, Isaac Lab, RoboLab, and MuJoCo in two lines of Python, SpatialRT unlocks 65,535 concurrent worlds (64x over workstation peaks) at 1.01M FPS (208x-2,466x over complex-scene simulators) across datacenter and desktop GPUs. SpatialWorld unites 17,288 indoor venues, 50,202 automatic doors, and 2.07M+ graspable objects with Matterport3D, InternScenes, OpenFlyV2, and SpatialWorld-Bench. Across multi-GPU clusters, SpatialRT delivers 342x-1,427x photorealistic simulation acceleration (378x on 48 GPUs; 397.7x on 1.1B OpenFlyV2 VLA rollouts), speeds up online RL and interactive imitation by 41.3x-140.9x, and enables co-resident 6B world-action model post-training on headless 80 GiB GPUs (5.6x render, 3.3x coupled speedup) with zero-shot transfer to live Unreal Engine 5.8.2.See the code and project page: https://github.com/xkqin/SpatialRT",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-09",
+      "age_days": 10.042789495416667,
+      "upvotes": 22,
+      "comments": 6,
+      "stars": 202,
+      "repo": "https://github.com/xkqin/SpatialRT",
+      "trending_rank": 72,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.36988,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 0,
+        "comments": 0,
+        "stars": 16
+      },
+      "score": 4.339,
+      "rule_tags": [
+        "足式运动",
+        "导航",
+        "视觉语言动作",
+        "大模型后训练"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对具身智能体训练中模拟器物理引擎与图形渲染耦合导致的并行度限制问题，作者提出了SpatialRT渲染引擎。该引擎采用纯CUDA架构，通过将物理模拟与视觉渲染解耦，并构建SpatialWorld交互环境，实现了大规模高保真模拟。实验表明，该系统能显著提升并发数及渲染速度，支持在大规模多GPU集群上加速在线强化学习与模仿学习任务，并实现了从模拟到虚幻引擎环境的零样本迁移。",
+        "highlights": [
+          {
+            "text": "SpatialRT通过纯CUDA架构将物理与渲染解耦，实现了超过200倍的渲染加速与极高的并发度。",
+            "evidence": "SpatialRT, a standalone pure-CUDA rendering engine that completely decouples physics from visual rendering, paired with SpatialWorld, a city-scale interactive world connecting streets and airspace to enterable two-story interiors."
+          },
+          {
+            "text": "该系统在多GPU环境下大幅提升了强化学习与模仿学习的训练效率，并支持在无头服务器上进行高效模型训练。",
+            "evidence": "Across multi-GPU clusters, SpatialRT delivers 342x-1,427x photorealistic simulation acceleration (378x on 48 GPUs; 397.7x on 1.1B OpenFlyV2 VLA rollouts), speeds up online RL and interactive imitation by 41.3x-140.9x"
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "导航",
+          "Sim-to-Real",
+          "大模型后训练"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    }
+  ],
+  "candidate_count": 826,
+  "personalization_note": "已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。",
+  "html": "<h1>2026-12-19 热门论文 Top 10</h1>\n<p>机器人 · 强化学习 · 通用 AI</p>\n<p>生成时间：2026-12-19 09:01 CST。从 826 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>\n<p>候选来源：<a href=\"https://huggingface.co/papers\">Hugging Face Papers</a> 和启用个性化时的 arXiv 新论文。热度分结合热榜位置、点赞、讨论、时间衰减及已观测到的增长；不代表学术质量，也不覆盖全部 arXiv 论文。</p>\n<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>\n<h2>1. Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space</h2>\n<p><strong>机器人</strong> · 发表 2026-12-15 · 综合分 5.27</p>\n<p>Zotero 摘要相关性：0.440（相似度分数，不是概率）。</p>\n<p>HF 点赞 37 · 讨论 2</p>\n<p>较上次观测（1.0 天前）：点赞 +5 · 讨论 +1。</p>\n<p><strong>规则标签：</strong>世界模型 · 大模型后训练</p>\n<p><strong>中文概述：</strong>针对世界动作模型依赖大型视频生成器导致训练昂贵且推理缓慢的问题，作者提出了Cosmos-Latent-Policy。该框架通过训练一个轻量级的潜在网关直接利用视频世界模型的潜在状态进行控制，无需生成视频。研究表明，该方法在保持与基准模型竞争力的同时，显著提升了训练效率和推理速度，并在多个仿真和真实世界任务中展现了优异性能。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出了一种名为Cosmos-Latent-Policy的高效两阶段框架，通过世界模型的生成器训练轻量级潜在网关，实现了无需生成视频的策略学习。<br><small>摘要依据：We therefore present Cosmos-Latent-Policy, an efficient two-stage framework that trains a lightweight latent gateway through the generator of the world model and learns to act through it, saving training resources while remaining competitive with WAMs.</small></li>\n<li>该方法在资源占用更少的情况下，在多个仿真环境和真实世界任务中达到了领先的成功率，并显著降低了动作延迟。<br><small>摘要依据：It also outperforms its 16B base WAM with 9B parameters, 2.7x/1.9x fewer post-training FLOPs/GPU-hours at matched SimplerEnv success, and up to 5x lower action-chunk latency.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>世界模型 · 机器人操作 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis. Our key insight is that the latent states that condition the generator of a video world model carry the motion priors it needs from the prompt, so a policy can exploit these states without generating videos. We therefore present Cosmos-Latent-Policy, an efficient two-stage framework that trains a lightweight latent gateway through the generator of the world model and learns to act through it, saving training resources while remaining competitive with WAMs. First, learnable queries with only about 1M parameters form the sole conditioning interface between the frozen vision-language reasoner and…</p>\n<p><a href=\"https://arxiv.org/abs/2612.23913\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.23913\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.23913\">讨论与热度</a></p><hr>\n<h2>2. PEAR-Go: Learning to Use Robots Efficiently</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-17 · 综合分 5.13</p>\n<p>Zotero 摘要相关性：0.455（相似度分数，不是概率）。</p>\n<p>HF 点赞 40 · 讨论 2 · 本次 HF 热榜第 15 位 · 仓库累计 Star 50（仓库可能包含多篇论文）</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · 大模型后训练 · 推理</p>\n<p><strong>中文概述：</strong>针对机器人使用智能体（RUA）在二进制成功奖励下训练成本高昂的问题，本文提出了PEAR-Go后训练方法。通过原子任务分解、引入思维余量奖励以及动作感知上下文剪裁技术，该方法旨在优化训练效率并降低推理开销。实验结果表明，该方法在保持或提升任务成功率的同时，显著降低了训练和推理的计算成本。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>PEAR-Go通过原子任务训练和思维余量奖励机制，在显著降低训练成本的同时提升了RUA的能力。<br><small>摘要依据：To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs.</small></li>\n<li>该方法通过动作感知上下文剪裁技术有效减少了推理过程中的冗余信息，大幅降低了推理令牌成本。<br><small>摘要依据：At inference, we propose Action-aware Context Dropping to keep the context short by removing the reasoning and images of finished subtasks.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 大模型后训练 · 推理</p>\n<p><strong>原文摘要节选：</strong>Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs. Specifically, Atomic-Task Training addresses the first limitation by splitting demonstrations into short and verifiable tasks. The Thinking Allowance Reward addresses the second by discounting a success only for thinking beyond a per-turn…</p>\n<p><a href=\"https://arxiv.org/abs/2612.29072\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.29072\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.29072\">讨论与热度</a> · <a href=\"https://github.com/czg1225/PEAR-Go\">代码</a></p><hr>\n<h2>3. ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments</h2>\n<p><strong>机器人</strong> · 发表 2026-12-17 · 综合分 5.08</p>\n<p>Zotero 摘要相关性：0.467（相似度分数，不是概率）。</p>\n<p>HF 点赞 69 · 讨论 1 · 仓库累计 Star 2（仓库可能包含多篇论文）</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>导航</p>\n<p><strong>中文概述：</strong>ARC-AGI-3D是一个基于物理仿真的基准测试，旨在评估智能体从抽象目标出发在3D环境中的任务执行能力。该基准涵盖12个场景、5个领域及48个不同层级的任务，包含两种指令抽象水平和两种机器人控制方式。实验结果显示，在认知决策评估中，表现最好的智能体能够解决45.8%的独立变体任务，但仍远低于人类水平，且在应对紧急情况时表现不佳，此外该基准也为自主视觉运动控制提供了标准化评估平台。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>ARC-AGI-3D通过设置指令抽象和机器人控制两个轴线，对智能体的规则发现、规划、记忆及应急处理能力进行全面评估。<br><small>摘要依据：Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies.</small></li>\n<li>实验评估表明，当前顶尖智能体在高级认知任务中的完成率约为45.8%，与人类88.1%的成绩相比仍存在显著差距。<br><small>摘要依据：In High-Level evaluations across ten configurations and 20 humans, the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960)</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作</p>\n<p><strong>原文摘要节选：</strong>How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs dual views, discrete navigation, and pose-conditioned interact under an energy budget to isolate cognitive decision-making, whereas the Native track provides a standardized open interface exposing base, joint, gripper, and sensor control across five simulated robots under…</p>\n<p><a href=\"https://arxiv.org/abs/2612.28817\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.28817\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.28817\">讨论与热度</a> · <a href=\"https://github.com/Tulirous/ARC-AGI-3D\">代码</a></p><hr>\n<h2>4. JevAgent: Bringing Decision Models into Agent Systems</h2>\n<p><strong>强化学习</strong> · 发表 2026-12-16 · 综合分 5.07</p>\n<p>Zotero 摘要相关性：0.461（相似度分数，不是概率）。</p>\n<p>HF 点赞 7 · 讨论 3 · 仓库累计 Star 5（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +1 · 讨论 +1 · Star +1。</p>\n<p><strong>规则标签：</strong>强化学习</p>\n<p><strong>中文概述：</strong>针对现有代理系统依赖大语言模型生成思维链导致响应延迟的问题，本文提出了JevAgent。该方法引入Jev模型模拟人类系统1的快速决策模式，通过单次前向传递直接选择动作。作者利用预训练视觉语言模型，通过微调决策头和专家轨迹训练，结合基于任务奖励的强化学习进行优化。实验表明，JevAgent在BALROG游戏、AndroidControl及AndroidWorld等任务中表现出色。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出JevAgent系统，通过模仿系统1的决策模式，仅需单次前向传递即可在交互式环境中选择动作，有效解决了现有代理系统因思维链生成带来的高延迟问题。<br><small>摘要依据：we propose JevAgent, which for the first time introduces Jev to select the next action in an interactive environment through a single forward pass, emulating System 1 decision-making.</small></li>\n<li>JevAgent在多项基准测试中展现出优势，在BALROG游戏及Android移动GUI任务中取得了领先的步准确率和任务成功率。<br><small>摘要依据：Extensive experiments show that JevAgent ranks first in four of the six BALROG games, and also outperforms leading mobile GUI agents in step accuracy on AndroidControl and task success rate on AndroidWorld.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>大模型后训练 · 机器人操作 · 推理</p>\n<p><strong>原文摘要节选：</strong>Existing agent systems typically make decisions in a System 2-like manner, relying on Large Language Models to generate a chain of thought before predicting the next action, and the latency of sequential token generation restricts their applicability to tasks that demand rapid responses. To investigate whether agents can respond quickly while performing long-horizon tasks effectively, we propose JevAgent, which for the first time introduces Jev to select the next action in an interactive environment through a single forward pass, emulating System 1 decision-making. We first build Jev by replacing the vocabulary prediction head of a pretrained Vision-Language Model with a linear decision head. Then the Jev model is fine-tuned on general vision-language understanding tasks to develop…</p>\n<p><a href=\"https://arxiv.org/abs/2612.26255\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.26255\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.26255\">讨论与热度</a> · <a href=\"https://github.com/taoszhang/JevAgent\">代码</a></p><hr>\n<h2>5. Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators</h2>\n<p><strong>机器人</strong> · 发表 2026-12-16 · 综合分 4.96</p>\n<p>Zotero 摘要相关性：0.383（相似度分数，不是概率）。</p>\n<p>HF 点赞 12 · 讨论 1</p>\n<p>较上次观测（1.0 天前）：点赞 +12 · 讨论 +1。</p>\n<p><strong>规则标签：</strong>世界模型 · 大模型后训练</p>\n<p><strong>中文概述：</strong>该研究探讨了基于行动条件的世界模型在评估机器人策略时的局限性。作者通过TwinTrial协议对比了开环回放与闭环仿真结果，揭示了模型虽能实现策略排序的高相关性，但在单次判决准确率和成功率估计上表现较差。研究表明，仅依靠相关性评估不足以代表真实的一致性，且世界模型往往将真实成功判定为失败，需结合真实结果进行验证。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>研究指出相关性不等同于一致性，世界模型在保持策略排序正确的同时，可能在实际判决上存在大量错误并显著低估成功率。<br><small>摘要依据：We find that correlation is not agreement: a world model can rank policies in the exact real order (τ=1) while getting 46% of its verdicts wrong and underestimating success rates by 43 points.</small></li>\n<li>世界模型在闭环评估中的判定一致性远低于真实试验间的重复性，且存在明显的“假失败”倾向。<br><small>摘要依据：In closed loop, agreement is only 48-52%, well below the 71% between repeated real trials. Human-video pretraining and longer post-training reduce these false failures, and real policy rollouts improve agreement in the setting they come from.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>世界模型 · 机器人操作</p>\n<p><strong>原文摘要节选：</strong>Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates. Yet prior work scores open-loop replay by video fidelity and closed-loop rollouts by aggregate correlation, leaving unclear whether individual verdicts agree with the real robot and which imagined rollouts can be trusted. We introduce TwinTrial, a paired protocol on a Franka DROID setup in which open-loop replay and closed-loop rollouts start from the initial frames of the same 419 real trials of three policies and are scored by one judge calibrated on real video (97.1% agreement with human labels). To study what makes such an evaluator reliable, we design Ego-100k, a world model pretrained on…</p>\n<p><a href=\"https://arxiv.org/abs/2612.26425\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.26425\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.26425\">讨论与热度</a></p><hr>\n<h2>6. Grounding Dexterous World Action Models in Physical Representations</h2>\n<p><strong>机器人</strong> · 发表 2026-12-15 · 综合分 4.96</p>\n<p>Zotero 摘要相关性：0.447（相似度分数，不是概率）。</p>\n<p>HF 点赞 10 · 讨论 2 · 仓库累计 Star 6（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +1 · 讨论 +1 · Star +1。</p>\n<p><strong>规则标签：</strong>机器人操作</p>\n<p><strong>中文概述：</strong>针对世界动作模型（WAMs）在复杂灵巧手操作中难以捕捉视频与动作对应关系的问题，本文提出Sage-DexMan模型。该方法通过将灵巧手的交互过程分解为3D点流、运动学定义的拓扑结构及机器人动作，利用相机投影、局部3D运动和正向运动学约束建立物理关联。实验表明，该模型在模拟和真实灵巧操作任务中优于现有的视觉语言动作模型与WAMs。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>Sage-DexMan通过联合预测视频、手物交互的3D点流、运动学手部拓扑及机器人动作，实现了物理基础上的动作与视频对应。<br><small>摘要依据：We present Sage-DexMan, a physically grounded world action model for dexterous manipulation that jointly predicts the chain mediating this correspondence: video, 3D point flow of hand-object interaction, kinematically defined hand topology, and robot actions.</small></li>\n<li>在模拟环境和真实世界的灵巧操作任务中，Sage-DexMan的平均成功率较基准模型有显著提升。<br><small>摘要依据：On 22 simulated and six real-world dexterous manipulation tasks, Sage-DexMan outperforms state-of-the-art VLAs and WAMs, with absolute gains in average success rate over the strongest baseline of 5.6 percentage points in simulation and 16.7 percentage points in real-world experiments.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 世界模型 · 视觉语言动作</p>\n<p><strong>原文摘要节选：</strong>World action models (WAMs) learn robot policies from the physical priors of video generators by jointly predicting future videos and actions, yet leave the correspondence between the two to be learned implicitly. This suffices for parallel grippers, whose actions translate almost directly into visible motion, but breaks down for dexterous hands, where pixels reflect an action only through hand-object interaction and finger articulation, two processes that images expose only partially. Our key insight is that dexterous video-action correspondence can be physically factorized along these two processes, rather than inferred from underdetermined pixel observations. We present Sage-DexMan, a physically grounded world action model for dexterous manipulation that jointly predicts the chain…</p>\n<p><a href=\"https://arxiv.org/abs/2612.24998\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.24998\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.24998\">讨论与热度</a> · <a href=\"https://github.com/Sage-PhysicalAI/Sage-DexMan\">代码</a></p><hr>\n<h2>7. PLAMI: Efficient Robot Agents for Long-Horizon Manipulation</h2>\n<p><strong>机器人</strong> · 发表 2026-12-11 · 综合分 4.90</p>\n<p>Zotero 摘要相关性：0.513（相似度分数，不是概率）。</p>\n<p>HF 点赞 6 · 讨论 3 · 仓库累计 Star 10（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +0 · 讨论 +1 · Star +1。</p>\n<p><strong>规则标签：</strong>视觉语言动作 · 推理</p>\n<p><strong>中文概述：</strong>针对视觉语言动作模型（VLA）在长程推理和故障恢复方面的不足，以及通用智能体推理成本高的问题，本文提出了PLAMI框架。该框架结合了VLA策略与智能体决策，通过监控执行过程并根据反馈进行故障评估与选择性干预，在无需特权环境状态的情况下实现了高效的长程操作任务，在RoboCasa365等基准测试中展现了较好的性能提升与推理成本优化。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>PLAMI框架通过监控任务进度并根据反馈进行决策，实现了高效的运动技能利用与选择性的智能体控制干预。<br><small>摘要依据：We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy.</small></li>\n<li>实验结果表明，PLAMI在RoboCasa365基准测试中提升了任务成功率，并显著降低了推理成本。<br><small>摘要依据：On RoboCasa365, PLAMI improves task success by 16.7 points while reducing inference cost by a factor of 3.6 compared with an agent using basic observation and control tools.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 视觉语言动作 · 推理</p>\n<p><strong>原文摘要节选：</strong>Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual summaries to assess progress and diagnose failures. When execution fails, the agent decides whether to retry the policy or make targeted corrections through direct control. This enables our approach…</p>\n<p><a href=\"https://arxiv.org/abs/2612.19034\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.19034\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.19034\">讨论与热度</a> · <a href=\"https://github.com/sarapieri/plami\">代码</a></p><hr>\n<h2>8. Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?</h2>\n<p><strong>机器人</strong> · 发表 2026-12-16 · 综合分 4.90</p>\n<p>Zotero 摘要相关性：0.409（相似度分数，不是概率）。</p>\n<p>HF 点赞 18 · 讨论 2 · 仓库累计 Star 12（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +2 · 讨论 +1 · Star +0。</p>\n<p><strong>规则标签：</strong>推理</p>\n<p><strong>中文概述：</strong>本文针对前沿AI智能体在基础物理交互能力上的不足进行研究。作者提出了Toy Challenge基准，包含107项源自儿童玩具的交互式任务，将智能体能力分解为信息使用（感知与控制）和信息获取（探索与归纳）两个维度。评估结果显示，现有模型在静态感知上表现良好，但在需要主动发现和从反馈中学习的任务上性能显著下降，表明闭合感知-动作循环是当前AI智能体的主要瓶颈。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>作者提出了Toy Challenge基准，通过107项无文本提示的交互式任务，评估智能体在感知、控制、探索及归纳方面的基本动作能力。<br><small>摘要依据：We operationalize this taxonomy in Toy Challenge, 107 interactive tasks derived from real children&#x27;s toys under pure visual feedback with zero textual state or reward hints.</small></li>\n<li>实验表明，前沿模型在静态视觉线索任务中表现稳健，但涉及主动探索和归纳推理时性能严重下滑。<br><small>摘要依据：Evaluating 10 frontier models across 22 reasoning configurations initially looks strong on static cues, yet collapses once active discovery is required</small></li>\n<li>研究指出，目前智能体的核心瓶颈在于感知-动作循环的闭合，即在寻找缺失证据和根据反馈进行可靠调整方面存在困难。<br><small>摘要依据：Together, these results pinpoint closing the perception-action loop as the central bottleneck -- frontier agents reason strongly over given scenes, yet still struggle to seek missing evidence, verify physical outcomes, and adapt reliably from feedback.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 推理</p>\n<p><strong>原文摘要节选：</strong>Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically. Existing benchmarks either test passive perception without manipulation or entangle basic actions with domain knowledge, long-horizon planning, and robot embodiments, leaving basic action abilities largely undiagnosed. Grounded in early-childhood play, we separate Information Use -- recognizing visible properties (L1: Perception) and executing precise movements (L2: Control) -- from Information Acquisition -- uncovering hidden states (L3: Exploration) and inferring reusable rules from feedback (L4: Induction). We operationalize this taxonomy in Toy Challenge, 107 interactive tasks derived…</p>\n<p><a href=\"https://arxiv.org/abs/2612.26079\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.26079\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.26079\">讨论与热度</a> · <a href=\"https://github.com/bijiaxihh/Toy-Challenge\">代码</a></p><hr>\n<h2>9. Rethinking Exploration in Online RL with Diffusion-Based Robot Policies</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-10 · 综合分 4.50</p>\n<p>Zotero 摘要相关性：0.508（相似度分数，不是概率）。</p>\n<p>HF 点赞 5 · 讨论 2 · 仓库累计 Star 9（仓库可能包含多篇论文）</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · 机器人操作 · 模仿学习 · 视觉语言动作 · 大模型后训练</p>\n<p><strong>中文概述：</strong>本文针对基于扩散模型的通用机器人策略在在线强化学习中探索困难的问题，提出了PACE-GRPO框架。该方法通过在输出空间添加扰动、保持时间一致性以及窗口化探索策略，在三个维度上对探索进行结构化处理。实验表明，该方法在模拟环境和真实机器人操作任务中均优于现有的基准方法。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出PACE-GRPO框架，通过输出空间扰动、时间一致性扰动和窗口化探索三个维度来优化扩散策略的探索过程。<br><small>摘要依据：Guided by an inference-time study of pretrained policies, we propose PACE-GRPO (Persistent Action perturbations for Concentrated Exploration), a GRPO-based framework that structures exploration along three dimensions.</small></li>\n<li>在模拟基准测试及真实机器人任务中，该方法表现优于现有最优方法，并能有效提升模仿学习基准的性能。<br><small>摘要依据：It outperforms state-of-the-art methods across three simulation benchmarks (RoboCasa, LIBERO-Plus, and DexSuite) and on a real robot, with evaluations spanning grippers and dexterous hands.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>强化学习 · 机器人操作 · Sim-to-Real · 视觉语言动作</p>\n<p><strong>原文摘要节选：</strong>Reinforcement learning (RL) offers a promising approach to post-training diffusion-based generalist robot policies through interaction. However, exploration spans a high-dimensional space across denoising steps, action chunks, and task episodes, making useful behavioral variations difficult to discover. Guided by an inference-time study of pretrained policies, we propose PACE-GRPO (Persistent Action perturbations for Concentrated Exploration), a GRPO-based framework that structures exploration along three dimensions. Output-space perturbation injects noise into the final action output while keeping denoising deterministic. Temporally coherent perturbation applies one action offset to all the actions of a chunk and carries it over to the following chunks. Windowed exploration confines…</p>\n<p><a href=\"https://arxiv.org/abs/2612.17766\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.17766\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.17766\">讨论与热度</a> · <a href=\"https://github.com/zeeshank95/PACE-GRPO\">代码</a></p><hr>\n<h2>10. SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-09 · 综合分 4.34</p>\n<p>Zotero 摘要相关性：0.370（相似度分数，不是概率）。</p>\n<p>HF 点赞 22 · 讨论 6 · 本次 HF 热榜第 72 位 · 仓库累计 Star 202（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +0 · 讨论 +0 · Star +16。</p>\n<p><strong>规则标签：</strong>足式运动 · 导航 · 视觉语言动作 · 大模型后训练</p>\n<p><strong>中文概述：</strong>针对具身智能体训练中模拟器物理引擎与图形渲染耦合导致的并行度限制问题，作者提出了SpatialRT渲染引擎。该引擎采用纯CUDA架构，通过将物理模拟与视觉渲染解耦，并构建SpatialWorld交互环境，实现了大规模高保真模拟。实验表明，该系统能显著提升并发数及渲染速度，支持在大规模多GPU集群上加速在线强化学习与模仿学习任务，并实现了从模拟到虚幻引擎环境的零样本迁移。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>SpatialRT通过纯CUDA架构将物理与渲染解耦，实现了超过200倍的渲染加速与极高的并发度。<br><small>摘要依据：SpatialRT, a standalone pure-CUDA rendering engine that completely decouples physics from visual rendering, paired with SpatialWorld, a city-scale interactive world connecting streets and airspace to enterable two-story interiors.</small></li>\n<li>该系统在多GPU环境下大幅提升了强化学习与模仿学习的训练效率，并支持在无头服务器上进行高效模型训练。<br><small>摘要依据：Across multi-GPU clusters, SpatialRT delivers 342x-1,427x photorealistic simulation acceleration (378x on 48 GPUs; 397.7x on 1.1B OpenFlyV2 VLA rollouts), speeds up online RL and interactive imitation by 41.3x-140.9x</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 导航 · Sim-to-Real · 大模型后训练</p>\n<p><strong>原文摘要节选：</strong>Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy graphics pipelines, creating a visual concurrency wall: opening photorealistic cameras collapses single-GPU concurrency to ~1,000 worlds and stalls online training on headless compute clusters. We present SpatialRT, a standalone pure-CUDA rendering engine that completely decouples physics from visual rendering, paired with SpatialWorld, a city-scale interactive world connecting streets and airspace to enterable two-story interiors. SpatialRT compiles static geometry and global illumination in seconds into one shared O(1) GPU scene cache, fusing it in CUDA registers by…</p>\n<p><a href=\"https://arxiv.org/abs/2612.14607\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.14607\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.14607\">讨论与热度</a> · <a href=\"https://github.com/xkqin/SpatialRT\">代码</a></p><hr>"
+}

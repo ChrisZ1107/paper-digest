@@ -1,0 +1,19 @@
+{
+  "overview": "本文针对基于扩散模型的通用机器人策略在在线强化学习中探索困难的问题，提出了PACE-GRPO框架。该方法通过在输出空间添加扰动、保持时间一致性以及窗口化探索策略，在三个维度上对探索进行结构化处理。实验表明，该方法在模拟环境和真实机器人操作任务中均优于现有的基准方法。",
+  "highlights": [
+    {
+      "text": "提出PACE-GRPO框架，通过输出空间扰动、时间一致性扰动和窗口化探索三个维度来优化扩散策略的探索过程。",
+      "evidence": "Guided by an inference-time study of pretrained policies, we propose PACE-GRPO (Persistent Action perturbations for Concentrated Exploration), a GRPO-based framework that structures exploration along three dimensions."
+    },
+    {
+      "text": "在模拟基准测试及真实机器人任务中，该方法表现优于现有最优方法，并能有效提升模仿学习基准的性能。",
+      "evidence": "It outperforms state-of-the-art methods across three simulation benchmarks (RoboCasa, LIBERO-Plus, and DexSuite) and on a real robot, with evaluations spanning grippers and dexterous hands."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "机器人操作",
+    "Sim-to-Real",
+    "视觉语言动作"
+  ]
+}

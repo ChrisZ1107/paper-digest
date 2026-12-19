@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-19",
+  "timestamp": "2026-12-19T09:01:37.012404+08:00",
+  "title": "2026-12-19 每日新论文 5",
+  "slug": "2026-12-19-new",
+  "papers": [
+    {
+      "id": "2612.28005",
+      "title": "Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL",
+      "abstract": "Pretrained robot policies typically acquire their competence from demonstrations, so adapting such policies to specific tasks by supervised fine-tuning remains bounded in performance by demonstration data, which is expensive to collect. Reinforcement learning (RL) from task rewards removes such dependence on demonstrations, but training robot policies with RL is computationally expensive and unstable, particularly for those based on generative models. Recent approaches circumvent this difficulty by keeping a given policy frozen and training a separate module with RL. However, the current methods are restricted to the distribution the base policy has learned, yielding limited performance improvement. In this paper, we propose Steer, Refine, and Select (SRS), a new online RL framework for robot policies, which leaves the base policy intact and improves it with supporting modules. SRS adopts not only steering, as in previous methods, but also refinement and selection to further enhance performance, where refinement generates an action beyond those that the base policy can produce, and selection chooses the more suitable action from two candidate actions: the action the base policy proposes and a refined action built from it. We demonstrate that SRS consistently outperforms prior RL methods for improving a pretrained policy across standard simulation benchmarks and real-world manipulation tasks.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-18",
+      "date_label": "公告",
+      "age_days": 0.8344561620833333,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.52914,
+      "growth": null,
+      "score": 3.439,
+      "rule_tags": [
+        "强化学习"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对预训练机器人策略微调受限于示范数据及传统强化学习计算成本高、不稳定等问题，本文提出了一种名为SRS的在线强化学习框架。该方法在保持基础策略不变的前提下，通过转向、优化和选择模块对策略进行改进。优化模块生成超越基础策略动作范围的候选动作，选择模块则从中选取更优者，在仿真基准和真实世界操作任务中均表现出优于现有方法的性能。",
+        "highlights": [
+          {
+            "text": "SRS框架通过转向、优化和选择三种机制，在不改变基础策略的情况下实现对其性能的有效提升。",
+            "evidence": "SRS adopts not only steering, as in previous methods, but also refinement and selection to further enhance performance, where refinement generates an action beyond those that the base policy can produce, and selection chooses the more suitable action from two candidate actions: the action the base policy proposes and a refined action built from it."
+          },
+          {
+            "text": "实验表明SRS在机器人操作任务中表现优于现有的强化学习微调方法。",
+            "evidence": "We demonstrate that SRS consistently outperforms prior RL methods for improving a pretrained policy across standard simulation benchmarks and real-world manipulation tasks."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "离线强化学习"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.27860",
+      "title": "Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents",
+      "abstract": "Adapting robotic policies to unfamiliar tasks through fine tuning requires additional training and task-specific robot data collection. Agentic robot policies can avoid task-specific training by using frozen foundation models to generate ac tions or executable control programs at inference time. How ever, adaptation through self-exploration can still require re peated robot-environment interactions. These challenges mo tivate learning mechanisms that reuse past experience to as sist decisions on new tasks. In this work, we introduce an experience-driven learning framework that develops gen eralizable strategies and accumulates reusable knowledge through task-directed self-exploration and self-reflection. Us ing a frozen vision-language model, our framework enables the agent to reflect on past observations, actions, and out comes, extract high-level insights from successes and fail ures and consolidate them to guide future decision-making, action selection and recovery. We further investigate in context learning from video demonstrations to reduce the robot-environment interactions required for adaptation to new tasks. On RoboDojo, our framework improves weighted av erage task score by 5.8 points over PyRUA-Lean. Task per formance improves as experience accumulates through itera tive interaction, with video demonstrations providing an addi tional gain of 10.15 points after five in-context learning iter ations compared with learning from interaction alone, while model parameters remain fixed.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-18",
+      "date_label": "公告",
+      "age_days": 0.8344561620833333,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.52704,
+      "growth": null,
+      "score": 3.426,
+      "rule_tags": [],
+      "summary_status": "Gemini 暂不可用，显示规则标签与原文摘要。"
+    },
+    {
+      "id": "2612.28265",
+      "title": "Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation",
+      "abstract": "How can robots learn to manipulate complex deformable objects through scalable physical experimentation? Real-world trials are costly and difficult to reproduce, while simulation requires accurate predictions of object responses to new actions. Our key insight is that object dynamics connects physical world modeling and manipulation policy learning. We introduce Act, Observe, Evolve (AOE), a dynamics-grounded Real2Sim2Real framework that enables AI agents to conduct physical experiments across both learning processes. AOE combines structural priors with action-conditioned 4D supervision from real interactions to build reusable simulation assets. Agents test modeling assumptions through recorded action replay and conduct parallel experiments from shared simulation states to refine executable skills and manipulation policies. Real-world feedback drives the co-evolution of models and policies. Measured object responses guide model refinement, while agents revisit challenging decisions in simulation to improve policies. In turn, policy experiments reveal which physical predictions matter most for subsequent decisions, guiding model calibration. In simulated rope routing, agents with physical experimentation tools solve 7 or 8 of 8 development layouts after one revision, while those without solve none. Across four real-world manipulation tasks, one round of deployment feedback raises overall success from 69.2% to 84.6%.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-18",
+      "date_label": "公告",
+      "age_days": 0.8344561620833333,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.51205,
+      "growth": null,
+      "score": 3.328,
+      "rule_tags": [
+        "世界模型"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文针对复杂可变形物体操作的泛化难题，提出了一种名为“Act, Observe, Evolve (AOE)”的动力学基础Real2Sim2Real框架。该方法通过将真实世界的物理交互与仿真建模相结合，利用结构化先验和动作条件下的4D监督构建可重用的仿真资产。通过在仿真中进行并行实验和策略迭代，使模型与策略实现协同进化。实验表明，该方法在仿真绳索路由和真实世界操作任务中均能有效提升任务成功率。",
+        "highlights": [
+          {
+            "text": "AOE框架利用动力学基础的Real2Sim2Real流程，通过整合真实世界的交互反馈与仿真实验，实现了模型与策略的协同进化。",
+            "evidence": "AOE combines structural priors with action-conditioned 4D supervision from real interactions to build reusable simulation assets."
+          },
+          {
+            "text": "在仿真绳索路由任务中，配备物理实验工具的智能体在进行一次修订后展现出显著的任务解决能力提升。",
+            "evidence": "In simulated rope routing, agents with physical experimentation tools solve 7 or 8 of 8 development layouts after one revision, while those without solve none."
+          },
+          {
+            "text": "在四项真实世界操作任务中，通过一轮部署反馈，整体任务成功率从69.2%提升至84.6%。",
+            "evidence": "Across four real-world manipulation tasks, one round of deployment feedback raises overall success from 69.2% to 84.6%."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.28879",
+      "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+      "abstract": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language models (VLMs) to multi-turn control, often delegating perception and grasping to external modules or producing step-level actions with limited access to calibrated 3D geometry. We present \\textbf{Native-RUA}, an open-weight VLM post-trained to write executable Python subgoals from RGB views and robot state. The VLM localizes targets in 2D, and calibrated camera geometry lifts those points to 3D anchors for object-relative motion. Guarded execution returns fresh observations and structured receipts at subgoal completion or motion anomalies. State-versioned memory carries forward usable 3D anchors and marks older observations for refresh after the scene changes. We curate robot trajectories and train the VLM to use general robot primitives through continual pre-training, supervised fine-tuning (SFT), and iterative online reinforcement learning with consolidation SFT. Native-RUA-9B achieves 51.3\\% success on RoboDojo, 55.6\\% on randomized RoboTwin~2.0 scenes after clean-only training, and 84.4\\% mean success across LIBERO, LIBERO-PRO, and LIBERO-Plus. Physical dual-arm demonstrations show the runtime operating on calibrated hardware. Keywords: Robot-use-agent, Agentic embodied intelligence.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-18",
+      "date_label": "公告",
+      "age_days": 0.8344561620833333,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.50799,
+      "growth": null,
+      "score": 3.302,
+      "rule_tags": [
+        "强化学习",
+        "机器人操作",
+        "视觉语言动作"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对机器人操作中长程规划与环境适应性不足的问题，作者提出了Native-RUA模型。该方法通过对视觉语言模型进行后训练，使其能够直接根据RGB图像与机器人状态生成可执行的Python子目标代码。结合校准的相机几何信息实现3D锚点定位，并利用带有版本管理的状态记忆和受保护的执行机制处理运动异常。实验结果显示，该模型在多个基准测试任务中表现出较高的成功率，并能应用于双臂机器人系统。",
+        "highlights": [
+          {
+            "text": "Native-RUA通过视觉语言模型直接生成可执行的Python代码以规划子目标，并集成相机校准几何实现3D锚点定位与物体相对运动控制。",
+            "evidence": "We present \\textbf{Native-RUA}, an open-weight VLM post-trained to write executable Python subgoals from RGB views and robot state. The VLM localizes targets in 2D, and calibrated camera geometry lifts those points to 3D anchors for object-relative motion."
+          },
+          {
+            "text": "模型采用包含持续预训练、监督微调及迭代在线强化学习的训练流程，能够有效处理环境变化并提升任务成功率。",
+            "evidence": "We curate robot trajectories and train the VLM to use general robot primitives through continual pre-training, supervised fine-tuning (SFT), and iterative online reinforcement learning with consolidation SFT."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "大模型后训练",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.28589",
+      "title": "ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement",
+      "abstract": "Humanoid soccer skills are usually learned on top of a motion prior built from human motion capture, or one skill per run and then combined, and widening them to the full range of initial conditions stays manual and costly -- published systems report 158-192 GPU hours for one such skill -- because each redesign needs a mechanism built for the knowledge it reuses. We propose a human-in-the-loop recursive improvement loop built on parallel offline-to-online Q-learning that needs no motion-capture dataset and can converge in a few GPU hours. Each version starts from fresh weights and an offline dataset of rollouts from a locomotion policy, scripted experts and all earlier versions, so every prior enters as data. An LLM coding agent designs each version from the previous score, feedback on its rollouts, and an experience library of what earlier versions taught; on the three K1 chains a human gave feedback on some of the versions. On the Booster K1 the chains reach their full range without a motion dataset, in 5.1, 16.2 and 10.1 GPU hours along their main paths: kicking a ball at +-80 degrees and 0.5-1.5m succeeds in 98.1% of episodes, omnidirectional dribbling in 98.0% (77.3% with a direction change), and stopping a rolling ball in 84.8%. Trained online without the inherited data, the same final designs fail to kick or stop the ball. Given the same prior on a Unitree G1 kick, the solver reaches 90% success with 44-57% fewer GPU hours than PPO. Without any human feedback, agents that read the library need fewer GPU hours on a new robot and on a new skill. On the real K1, our kick takes less than half the time of the manufacturer's default kick; in simulation the two succeed equally often. Project page: https://rsi-humanoid-soccer.github.io/rsi_humanoid_soccer/",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-18",
+      "date_label": "公告",
+      "age_days": 0.8344561620833333,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.48962,
+      "growth": null,
+      "score": 3.183,
+      "rule_tags": [
+        "强化学习",
+        "PPO",
+        "人形机器人",
+        "足式运动"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对人形机器人足球技能学习成本高及依赖动作捕捉数据的问题，本文提出了一种基于人机协作递归改进的并行离线到在线Q学习框架。该方法利用大语言模型编码代理，通过迭代整合历史版本的经验与离线数据，无需人工标注数据即可在数小时内完成技能训练。实验表明，该方法在仿真环境中显著提升了足球踢球、带球及停球的成功率，并能有效缩短训练时间，同时在真实K1机器人上验证了其性能优于厂商默认配置。",
+        "highlights": [
+          {
+            "text": "提出一种无需动作捕捉数据的递归改进循环，仅需数小时GPU计算即可完成复杂足球技能的训练。",
+            "evidence": "We propose a human-in-the-loop recursive improvement loop built on parallel offline-to-online Q-learning that needs no motion-capture dataset and can converge in a few GPU hours."
+          },
+          {
+            "text": "该方法通过利用历史版本的数据经验，在多种足球任务中实现了高成功率，且在踢球任务中比PPO算法效率更高。",
+            "evidence": "Given the same prior on a Unitree G1 kick, the solver reaches 90% success with 44-57% fewer GPU hours than PPO."
+          },
+          {
+            "text": "在真实K1机器人上实现了高效的踢球技能，其执行时间不到厂商默认设置的一半。",
+            "evidence": "On the real K1, our kick takes less than half the time of the manufacturer's default kick; in simulation the two succeed equally often."
+          }
+        ],
+        "tags": [
+          "人形机器人",
+          "足式运动",
+          "离线强化学习"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    }
+  ],
+  "candidate_count": 826,
+  "personalization_note": "已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。",
+  "html": "<h1>2026-12-19 每日新论文 5</h1>\n<p>机器人 · 强化学习 · 通用 AI</p>\n<p>生成时间：2026-12-19 09:01 CST。从 826 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>\n<p>本栏优先收录最近发布且未出现在近期日报的 arXiv 论文，不按热度排序；相关性分用于结合你的 Zotero 收藏偏好。</p>\n<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>\n<p>本次合格候选不足 10 篇，实际收录 5 篇。</p>\n<h2>1. Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL</h2>\n<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-18 · 综合分 3.44</p>\n<p>Zotero 摘要相关性：0.529（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习</p>\n<p><strong>中文概述：</strong>针对预训练机器人策略微调受限于示范数据及传统强化学习计算成本高、不稳定等问题，本文提出了一种名为SRS的在线强化学习框架。该方法在保持基础策略不变的前提下，通过转向、优化和选择模块对策略进行改进。优化模块生成超越基础策略动作范围的候选动作，选择模块则从中选取更优者，在仿真基准和真实世界操作任务中均表现出优于现有方法的性能。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>SRS框架通过转向、优化和选择三种机制，在不改变基础策略的情况下实现对其性能的有效提升。<br><small>摘要依据：SRS adopts not only steering, as in previous methods, but also refinement and selection to further enhance performance, where refinement generates an action beyond those that the base policy can produce, and selection chooses the more suitable action from two candidate actions: the action the base policy proposes and a refined action built from it.</small></li>\n<li>实验表明SRS在机器人操作任务中表现优于现有的强化学习微调方法。<br><small>摘要依据：We demonstrate that SRS consistently outperforms prior RL methods for improving a pretrained policy across standard simulation benchmarks and real-world manipulation tasks.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 离线强化学习</p>\n<p><strong>原文摘要节选：</strong>Pretrained robot policies typically acquire their competence from demonstrations, so adapting such policies to specific tasks by supervised fine-tuning remains bounded in performance by demonstration data, which is expensive to collect. Reinforcement learning (RL) from task rewards removes such dependence on demonstrations, but training robot policies with RL is computationally expensive and unstable, particularly for those based on generative models. Recent approaches circumvent this difficulty by keeping a given policy frozen and training a separate module with RL. However, the current methods are restricted to the distribution the base policy has learned, yielding limited performance improvement. In this paper, we propose Steer, Refine, and Select (SRS), a new online RL framework for…</p>\n<p><a href=\"https://arxiv.org/abs/2612.28005\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.28005\">PDF</a></p><hr>\n<h2>2. Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents</h2>\n<p><strong>机器人</strong> · 公告 2026-12-18 · 综合分 3.43</p>\n<p>Zotero 摘要相关性：0.527（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>\n<p><strong>原文摘要节选：</strong>Adapting robotic policies to unfamiliar tasks through fine tuning requires additional training and task-specific robot data collection. Agentic robot policies can avoid task-specific training by using frozen foundation models to generate ac tions or executable control programs at inference time. How ever, adaptation through self-exploration can still require re peated robot-environment interactions. These challenges mo tivate learning mechanisms that reuse past experience to as sist decisions on new tasks. In this work, we introduce an experience-driven learning framework that develops gen eralizable strategies and accumulates reusable knowledge through task-directed self-exploration and self-reflection. Us ing a frozen vision-language model, our framework enables the agent to reflect on…</p>\n<p><a href=\"https://arxiv.org/abs/2612.27860\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.27860\">PDF</a></p><hr>\n<h2>3. Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation</h2>\n<p><strong>机器人</strong> · 公告 2026-12-18 · 综合分 3.33</p>\n<p>Zotero 摘要相关性：0.512（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>世界模型</p>\n<p><strong>中文概述：</strong>本文针对复杂可变形物体操作的泛化难题，提出了一种名为“Act, Observe, Evolve (AOE)”的动力学基础Real2Sim2Real框架。该方法通过将真实世界的物理交互与仿真建模相结合，利用结构化先验和动作条件下的4D监督构建可重用的仿真资产。通过在仿真中进行并行实验和策略迭代，使模型与策略实现协同进化。实验表明，该方法在仿真绳索路由和真实世界操作任务中均能有效提升任务成功率。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>AOE框架利用动力学基础的Real2Sim2Real流程，通过整合真实世界的交互反馈与仿真实验，实现了模型与策略的协同进化。<br><small>摘要依据：AOE combines structural priors with action-conditioned 4D supervision from real interactions to build reusable simulation assets.</small></li>\n<li>在仿真绳索路由任务中，配备物理实验工具的智能体在进行一次修订后展现出显著的任务解决能力提升。<br><small>摘要依据：In simulated rope routing, agents with physical experimentation tools solve 7 or 8 of 8 development layouts after one revision, while those without solve none.</small></li>\n<li>在四项真实世界操作任务中，通过一轮部署反馈，整体任务成功率从69.2%提升至84.6%。<br><small>摘要依据：Across four real-world manipulation tasks, one round of deployment feedback raises overall success from 69.2% to 84.6%.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>How can robots learn to manipulate complex deformable objects through scalable physical experimentation? Real-world trials are costly and difficult to reproduce, while simulation requires accurate predictions of object responses to new actions. Our key insight is that object dynamics connects physical world modeling and manipulation policy learning. We introduce Act, Observe, Evolve (AOE), a dynamics-grounded Real2Sim2Real framework that enables AI agents to conduct physical experiments across both learning processes. AOE combines structural priors with action-conditioned 4D supervision from real interactions to build reusable simulation assets. Agents test modeling assumptions through recorded action replay and conduct parallel experiments from shared simulation states to refine…</p>\n<p><a href=\"https://arxiv.org/abs/2612.28265\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.28265\">PDF</a></p><hr>\n<h2>4. Native-RUA: Learning to Use Robots Beyond Action Policies</h2>\n<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-18 · 综合分 3.30</p>\n<p>Zotero 摘要相关性：0.508（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · 机器人操作 · 视觉语言动作</p>\n<p><strong>中文概述：</strong>针对机器人操作中长程规划与环境适应性不足的问题，作者提出了Native-RUA模型。该方法通过对视觉语言模型进行后训练，使其能够直接根据RGB图像与机器人状态生成可执行的Python子目标代码。结合校准的相机几何信息实现3D锚点定位，并利用带有版本管理的状态记忆和受保护的执行机制处理运动异常。实验结果显示，该模型在多个基准测试任务中表现出较高的成功率，并能应用于双臂机器人系统。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>Native-RUA通过视觉语言模型直接生成可执行的Python代码以规划子目标，并集成相机校准几何实现3D锚点定位与物体相对运动控制。<br><small>摘要依据：We present \\textbf{Native-RUA}, an open-weight VLM post-trained to write executable Python subgoals from RGB views and robot state. The VLM localizes targets in 2D, and calibrated camera geometry lifts those points to 3D anchors for object-relative motion.</small></li>\n<li>模型采用包含持续预训练、监督微调及迭代在线强化学习的训练流程，能够有效处理环境变化并提升任务成功率。<br><small>摘要依据：We curate robot trajectories and train the VLM to use general robot primitives through continual pre-training, supervised fine-tuning (SFT), and iterative online reinforcement learning with consolidation SFT.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 大模型后训练 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language models (VLMs) to multi-turn control, often delegating perception and grasping to external modules or producing step-level actions with limited access to calibrated 3D geometry. We present \\textbf{Native-RUA}, an open-weight VLM post-trained to write executable Python subgoals from RGB views and robot state. The VLM localizes targets in 2D, and calibrated camera geometry lifts those points to 3D anchors for object-relative motion. Guarded execution returns fresh observations and structured receipts at subgoal completion or motion…</p>\n<p><a href=\"https://arxiv.org/abs/2612.28879\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.28879\">PDF</a></p><hr>\n<h2>5. ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement</h2>\n<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-18 · 综合分 3.18</p>\n<p>Zotero 摘要相关性：0.490（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · PPO · 人形机器人 · 足式运动</p>\n<p><strong>中文概述：</strong>针对人形机器人足球技能学习成本高及依赖动作捕捉数据的问题，本文提出了一种基于人机协作递归改进的并行离线到在线Q学习框架。该方法利用大语言模型编码代理，通过迭代整合历史版本的经验与离线数据，无需人工标注数据即可在数小时内完成技能训练。实验表明，该方法在仿真环境中显著提升了足球踢球、带球及停球的成功率，并能有效缩短训练时间，同时在真实K1机器人上验证了其性能优于厂商默认配置。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出一种无需动作捕捉数据的递归改进循环，仅需数小时GPU计算即可完成复杂足球技能的训练。<br><small>摘要依据：We propose a human-in-the-loop recursive improvement loop built on parallel offline-to-online Q-learning that needs no motion-capture dataset and can converge in a few GPU hours.</small></li>\n<li>该方法通过利用历史版本的数据经验，在多种足球任务中实现了高成功率，且在踢球任务中比PPO算法效率更高。<br><small>摘要依据：Given the same prior on a Unitree G1 kick, the solver reaches 90% success with 44-57% fewer GPU hours than PPO.</small></li>\n<li>在真实K1机器人上实现了高效的踢球技能，其执行时间不到厂商默认设置的一半。<br><small>摘要依据：On the real K1, our kick takes less than half the time of the manufacturer&#x27;s default kick; in simulation the two succeed equally often.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>人形机器人 · 足式运动 · 离线强化学习</p>\n<p><strong>原文摘要节选：</strong>Humanoid soccer skills are usually learned on top of a motion prior built from human motion capture, or one skill per run and then combined, and widening them to the full range of initial conditions stays manual and costly -- published systems report 158-192 GPU hours for one such skill -- because each redesign needs a mechanism built for the knowledge it reuses. We propose a human-in-the-loop recursive improvement loop built on parallel offline-to-online Q-learning that needs no motion-capture dataset and can converge in a few GPU hours. Each version starts from fresh weights and an offline dataset of rollouts from a locomotion policy, scripted experts and all earlier versions, so every prior enters as data. An LLM coding agent designs each version from the previous score, feedback on…</p>\n<p><a href=\"https://arxiv.org/abs/2612.28589\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.28589\">PDF</a></p><hr>"
+}

@@ -1,0 +1,17 @@
+{
+  "overview": "针对预训练机器人策略微调受限于示范数据及传统强化学习计算成本高、不稳定等问题，本文提出了一种名为SRS的在线强化学习框架。该方法在保持基础策略不变的前提下，通过转向、优化和选择模块对策略进行改进。优化模块生成超越基础策略动作范围的候选动作，选择模块则从中选取更优者，在仿真基准和真实世界操作任务中均表现出优于现有方法的性能。",
+  "highlights": [
+    {
+      "text": "SRS框架通过转向、优化和选择三种机制，在不改变基础策略的情况下实现对其性能的有效提升。",
+      "evidence": "SRS adopts not only steering, as in previous methods, but also refinement and selection to further enhance performance, where refinement generates an action beyond those that the base policy can produce, and selection chooses the more suitable action from two candidate actions: the action the base policy proposes and a refined action built from it."
+    },
+    {
+      "text": "实验表明SRS在机器人操作任务中表现优于现有的强化学习微调方法。",
+      "evidence": "We demonstrate that SRS consistently outperforms prior RL methods for improving a pretrained policy across standard simulation benchmarks and real-world manipulation tasks."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "离线强化学习"
+  ]
+}

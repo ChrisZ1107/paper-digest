@@ -1,0 +1,21 @@
+{
+  "overview": "本文针对前沿AI智能体在基础物理交互能力上的不足进行研究。作者提出了Toy Challenge基准，包含107项源自儿童玩具的交互式任务，将智能体能力分解为信息使用（感知与控制）和信息获取（探索与归纳）两个维度。评估结果显示，现有模型在静态感知上表现良好，但在需要主动发现和从反馈中学习的任务上性能显著下降，表明闭合感知-动作循环是当前AI智能体的主要瓶颈。",
+  "highlights": [
+    {
+      "text": "作者提出了Toy Challenge基准，通过107项无文本提示的交互式任务，评估智能体在感知、控制、探索及归纳方面的基本动作能力。",
+      "evidence": "We operationalize this taxonomy in Toy Challenge, 107 interactive tasks derived from real children's toys under pure visual feedback with zero textual state or reward hints."
+    },
+    {
+      "text": "实验表明，前沿模型在静态视觉线索任务中表现稳健，但涉及主动探索和归纳推理时性能严重下滑。",
+      "evidence": "Evaluating 10 frontier models across 22 reasoning configurations initially looks strong on static cues, yet collapses once active discovery is required"
+    },
+    {
+      "text": "研究指出，目前智能体的核心瓶颈在于感知-动作循环的闭合，即在寻找缺失证据和根据反馈进行可靠调整方面存在困难。",
+      "evidence": "Together, these results pinpoint closing the perception-action loop as the central bottleneck -- frontier agents reason strongly over given scenes, yet still struggle to seek missing evidence, verify physical outcomes, and adapt reliably from feedback."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "推理"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "overview": "针对机器人操作中长程规划与环境适应性不足的问题，作者提出了Native-RUA模型。该方法通过对视觉语言模型进行后训练，使其能够直接根据RGB图像与机器人状态生成可执行的Python子目标代码。结合校准的相机几何信息实现3D锚点定位，并利用带有版本管理的状态记忆和受保护的执行机制处理运动异常。实验结果显示，该模型在多个基准测试任务中表现出较高的成功率，并能应用于双臂机器人系统。",
+  "highlights": [
+    {
+      "text": "Native-RUA通过视觉语言模型直接生成可执行的Python代码以规划子目标，并集成相机校准几何实现3D锚点定位与物体相对运动控制。",
+      "evidence": "We present \\textbf{Native-RUA}, an open-weight VLM post-trained to write executable Python subgoals from RGB views and robot state. The VLM localizes targets in 2D, and calibrated camera geometry lifts those points to 3D anchors for object-relative motion."
+    },
+    {
+      "text": "模型采用包含持续预训练、监督微调及迭代在线强化学习的训练流程，能够有效处理环境变化并提升任务成功率。",
+      "evidence": "We curate robot trajectories and train the VLM to use general robot primitives through continual pre-training, supervised fine-tuning (SFT), and iterative online reinforcement learning with consolidation SFT."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "大模型后训练",
+    "Sim-to-Real"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "overview": "针对机器人使用智能体（RUA）在二进制成功奖励下训练成本高昂的问题，本文提出了PEAR-Go后训练方法。通过原子任务分解、引入思维余量奖励以及动作感知上下文剪裁技术，该方法旨在优化训练效率并降低推理开销。实验结果表明，该方法在保持或提升任务成功率的同时，显著降低了训练和推理的计算成本。",
+  "highlights": [
+    {
+      "text": "PEAR-Go通过原子任务训练和思维余量奖励机制，在显著降低训练成本的同时提升了RUA的能力。",
+      "evidence": "To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs."
+    },
+    {
+      "text": "该方法通过动作感知上下文剪裁技术有效减少了推理过程中的冗余信息，大幅降低了推理令牌成本。",
+      "evidence": "At inference, we propose Action-aware Context Dropping to keep the context short by removing the reasoning and images of finished subtasks."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "大模型后训练",
+    "推理"
+  ]
+}

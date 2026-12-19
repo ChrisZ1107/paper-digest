@@ -1,0 +1,17 @@
+{
+  "overview": "该研究探讨了基于行动条件的世界模型在评估机器人策略时的局限性。作者通过TwinTrial协议对比了开环回放与闭环仿真结果，揭示了模型虽能实现策略排序的高相关性，但在单次判决准确率和成功率估计上表现较差。研究表明，仅依靠相关性评估不足以代表真实的一致性，且世界模型往往将真实成功判定为失败，需结合真实结果进行验证。",
+  "highlights": [
+    {
+      "text": "研究指出相关性不等同于一致性，世界模型在保持策略排序正确的同时，可能在实际判决上存在大量错误并显著低估成功率。",
+      "evidence": "We find that correlation is not agreement: a world model can rank policies in the exact real order (τ=1) while getting 46% of its verdicts wrong and underestimating success rates by 43 points."
+    },
+    {
+      "text": "世界模型在闭环评估中的判定一致性远低于真实试验间的重复性，且存在明显的“假失败”倾向。",
+      "evidence": "In closed loop, agreement is only 48-52%, well below the 71% between repeated real trials. Human-video pretraining and longer post-training reduce these false failures, and real policy rollouts improve agreement in the setting they come from."
+    }
+  ],
+  "tags": [
+    "世界模型",
+    "机器人操作"
+  ]
+}

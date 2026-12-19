@@ -6836,7 +6836,9 @@
         {
           "id": "2612.28743",
           "title": "What Should Students of Machine Learning Still Learn? (Dec 2026)",
-          "url": "https://arxiv.org/abs/2612.28743"
+          "url": "https://arxiv.org/abs/2612.28743",
+          "abstract": "Introductory courses in machine learning were designed for a time in which students applied, and in part implemented, methods themselves. Since 2025, AI agents can carry out this work on their own. We argue that understanding stays, producing shrinks and judging grows, where judging comprises setting the goal of an analysis, checking its result and answering for it. To see where courses start from, we carried out a census of 224 introductory modules on machine learning and artificial intelligence at 134 public institutions in Germany, as an example of the European Higher Education Area, as their handbooks described them before agents became available. In 59% of the modules that state a product as an aim, no outcome asks for evaluating or interpreting a result. The comparison with a naive baseline is named as an outcome in no module, and deriving the goal of an analysis in 15% of the programmes. A quarter of the modules require no practical work that students have to pass. For practical work we derive five principles, among them that the university provides the same agent to all students and that passing depends on a discussion without it.",
+          "abstract_zh": "机器学习入门课程的设计初衷是让学生亲自应用并部分实现相关方法。自2025年以来，人工智能智能体已经能够独立完成这项工作。我们认为，理解依然重要，产出（即代码实现）的需求在缩减，而评判的重要性在提升；其中评判包括设定分析目标、检查分析结果并对其负责。为了了解现有课程的起点，我们以欧洲高等教育区为例，对德国134所公立机构的224门机器学习和人工智能入门模块进行了普查，这些普查基于智能体普及前各课程手册的描述。在明确以“产出”为目标的模块中，有59%的课程没有要求学生对结果进行评估或解释。没有一个模块将“与朴素基准（naive baseline）进行对比”列为学习成果，仅有15%的课程将“推导分析目标”作为学习成果。四分之一的模块没有要求学生必须通过实践作业。针对实践作业，我们提出了五项原则，其中包括大学应为所有学生提供相同的智能体，并且考核应基于脱离智能体辅助的讨论进行。"
         }
       ]
     },
@@ -6849,7 +6851,9 @@
         {
           "id": "2612.26424",
           "title": "Formally Verifying Signal's Security at the Machine-Code Level (Dec 2026)",
-          "url": "https://arxiv.org/abs/2612.26424"
+          "url": "https://arxiv.org/abs/2612.26424",
+          "abstract": "Formal verification is an approach to software correctness in which one mathematically proves that a program satisfies a logical specification. While the method provides rigorous guarantees, it has historically been difficult to scale to real-world software. Here we show that advances in AI-based mathematical reasoning can help overcome this barrier. We introduce AlphaProof Code, a framework in which humans and AI agents collaborate on writing mathematical specifications in the Lean proof assistant, and autonomous agents write machine-checked proofs. We used AlphaProof Code to verify key security properties of the compiled machine code of libsignal, the reference implementation of the Signal messaging protocol. The proofs comprise about 4.0 million lines of Lean and rest on about 15,000 lines of human-vetted, Signal-specific specifications, alongside a reusable 15,000-line formalization of Arm machine-code semantics. These are the first security proofs for the unmodified compiled code of a widely deployed cryptographic implementation, and show that contemporary AI agents can verify real-world software down to machine code.",
+          "abstract_zh": "形式化验证是一种确保软件正确性的方法，通过数学证明程序满足逻辑规范。尽管该方法能提供严谨的保证，但长期以来在扩展至实际软件应用方面一直面临困难。本文展示了基于人工智能的数学推理进展如何帮助克服这一障碍。我们介绍了AlphaProof Code，这是一个人类与人工智能智能体在Lean证明助手上协作编写数学规范，并由自主智能体编写机器校验证明的框架。我们利用AlphaProof Code验证了Signal消息协议参考实现libsignal编译后的机器代码的关键安全属性。这些证明包含约400万行Lean代码，并基于约15,000行经人工审核的Signal特定规范，以及15,000行可复用的Arm机器代码语义形式化定义。这是针对广泛部署的加密实现中未经修改的编译代码首次进行的安全性证明，表明当代人工智能智能体能够将实际软件验证到机器代码层面。"
         }
       ]
     },
@@ -6866,7 +6870,9 @@
         {
           "id": "2609.28504",
           "title": "AI in Science: Early Insights (Sep 2026)",
-          "url": "https://arxiv.org/abs/2609.28504"
+          "url": "https://arxiv.org/abs/2609.28504",
+          "abstract": "Scientific progress is a key driver of economic growth and prosperity. There is great excitement - but also concerns - about how science could be transformed by AI, but, so far, limited data. We seek to address this with insights from four large data sources: about 1 million scientific interactions from Gemini (Gemini App, Google AI Mode and Gemini API), over 185,000 agentic LLM trajectories from Google Antigravity, a new database of over 22,000 specialized AI models and tools, and surveys of over 1,600 scientists. We map these data, using privacy-preserving methods, to two taxonomies of scientific fields and tasks to study how AI is changing science. Four main findings emerge. First, we find broad adoption: AI is used in a majority of scientific tasks and in almost all scientific subfields. Second, we find complementarity between AI types. At a granular level, there is little overlap between the tasks performed by LLMs, agents and specialized tools; in addition, we find evidence that they could mutually reinforce each other: over one in ten coding agent trajectories mention specialized AI tools. Third, scientists report large productivity gains from using AI: a saving of about 8 hours per week for AI users; most importantly, two thirds of them also say they can now answer questions that were impractical or impossible before. Finally, we show that AI is already changing the scientific process. As some stages of scientific research become easier, bottlenecks shift downstream and lead to increased demand for verification. Our findings suggest that AI holds significant potential to increase scientific productivity and innovation. However, its ultimate impact will be governed by the development of new workflows and the elimination of emerging bottlenecks.",
+          "abstract_zh": "科学进步是经济增长和繁荣的关键驱动力。人们对人工智能如何变革科学既感到兴奋又存有顾虑，但目前相关数据仍然有限。我们通过四个大型数据源的洞察来解决这一问题：约100万次来自Gemini（Gemini应用、Google AI模式和Gemini API）的科学互动、超过185,000条来自Google Antigravity的代理式LLM轨迹、一个包含超过22,000个专业AI模型和工具的新数据库，以及针对超过1,600名科学家的调查。我们使用保护隐私的方法将这些数据映射到科学领域和任务的两个分类法中，以研究AI如何改变科学。研究得出四个主要结论。首先，我们发现AI得到了广泛应用：AI被用于大多数科学任务和几乎所有的科学子领域。其次，我们发现不同类型的AI之间存在互补性。在细粒度层面，LLM、代理和专业工具所执行的任务几乎没有重叠；此外，我们发现证据表明它们可以相互促进：超过十分之一的编程代理轨迹提到了专业AI工具。第三，科学家报告称使用AI带来了巨大的生产力提升：AI用户每周可节省约8小时；最重要的是，三分之二的受访者表示，他们现在能够回答以前不切实际或不可能回答的问题。最后，我们表明AI已经在改变科学研究过程。随着科学研究的某些阶段变得更容易，瓶颈转移到了下游，导致对验证的需求增加。我们的研究结果表明，AI在提高科学生产力和促进创新方面具有巨大潜力。然而，其最终影响将取决于新工作流程的开发以及新兴瓶颈的消除。"
         }
       ]
     }

@@ -1,0 +1,18 @@
+{
+  "overview": "针对视觉语言动作模型（VLA）在长程推理和故障恢复方面的不足，以及通用智能体推理成本高的问题，本文提出了PLAMI框架。该框架结合了VLA策略与智能体决策，通过监控执行过程并根据反馈进行故障评估与选择性干预，在无需特权环境状态的情况下实现了高效的长程操作任务，在RoboCasa365等基准测试中展现了较好的性能提升与推理成本优化。",
+  "highlights": [
+    {
+      "text": "PLAMI框架通过监控任务进度并根据反馈进行决策，实现了高效的运动技能利用与选择性的智能体控制干预。",
+      "evidence": "We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy."
+    },
+    {
+      "text": "实验结果表明，PLAMI在RoboCasa365基准测试中提升了任务成功率，并显著降低了推理成本。",
+      "evidence": "On RoboCasa365, PLAMI improves task success by 16.7 points while reducing inference cost by a factor of 3.6 compared with an agent using basic observation and control tools."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "视觉语言动作",
+    "推理"
+  ]
+}

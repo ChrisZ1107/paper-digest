@@ -1,0 +1,21 @@
+{
+  "overview": "本文针对复杂可变形物体操作的泛化难题，提出了一种名为“Act, Observe, Evolve (AOE)”的动力学基础Real2Sim2Real框架。该方法通过将真实世界的物理交互与仿真建模相结合，利用结构化先验和动作条件下的4D监督构建可重用的仿真资产。通过在仿真中进行并行实验和策略迭代，使模型与策略实现协同进化。实验表明，该方法在仿真绳索路由和真实世界操作任务中均能有效提升任务成功率。",
+  "highlights": [
+    {
+      "text": "AOE框架利用动力学基础的Real2Sim2Real流程，通过整合真实世界的交互反馈与仿真实验，实现了模型与策略的协同进化。",
+      "evidence": "AOE combines structural priors with action-conditioned 4D supervision from real interactions to build reusable simulation assets."
+    },
+    {
+      "text": "在仿真绳索路由任务中，配备物理实验工具的智能体在进行一次修订后展现出显著的任务解决能力提升。",
+      "evidence": "In simulated rope routing, agents with physical experimentation tools solve 7 or 8 of 8 development layouts after one revision, while those without solve none."
+    },
+    {
+      "text": "在四项真实世界操作任务中，通过一轮部署反馈，整体任务成功率从69.2%提升至84.6%。",
+      "evidence": "Across four real-world manipulation tasks, one round of deployment feedback raises overall success from 69.2% to 84.6%."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "Sim-to-Real"
+  ]
+}

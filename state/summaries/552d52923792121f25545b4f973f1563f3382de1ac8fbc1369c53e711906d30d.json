@@ -1,0 +1,22 @@
+{
+  "overview": "针对人形机器人足球技能学习成本高及依赖动作捕捉数据的问题，本文提出了一种基于人机协作递归改进的并行离线到在线Q学习框架。该方法利用大语言模型编码代理，通过迭代整合历史版本的经验与离线数据，无需人工标注数据即可在数小时内完成技能训练。实验表明，该方法在仿真环境中显著提升了足球踢球、带球及停球的成功率，并能有效缩短训练时间，同时在真实K1机器人上验证了其性能优于厂商默认配置。",
+  "highlights": [
+    {
+      "text": "提出一种无需动作捕捉数据的递归改进循环，仅需数小时GPU计算即可完成复杂足球技能的训练。",
+      "evidence": "We propose a human-in-the-loop recursive improvement loop built on parallel offline-to-online Q-learning that needs no motion-capture dataset and can converge in a few GPU hours."
+    },
+    {
+      "text": "该方法通过利用历史版本的数据经验，在多种足球任务中实现了高成功率，且在踢球任务中比PPO算法效率更高。",
+      "evidence": "Given the same prior on a Unitree G1 kick, the solver reaches 90% success with 44-57% fewer GPU hours than PPO."
+    },
+    {
+      "text": "在真实K1机器人上实现了高效的踢球技能，其执行时间不到厂商默认设置的一半。",
+      "evidence": "On the real K1, our kick takes less than half the time of the manufacturer's default kick; in simulation the two succeed equally often."
+    }
+  ],
+  "tags": [
+    "人形机器人",
+    "足式运动",
+    "离线强化学习"
+  ]
+}
