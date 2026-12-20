@@ -1,0 +1,17 @@
+{
+  "overview": "针对异步强化学习中由于权重滞后和数值核差异导致的策略不匹配问题，作者提出了REINFORCE-K算法。该方法保留了未裁剪的重要性采样，并通过引入前向KL散度惩罚项约束学习者与生成引擎的概率差异。理论分析表明该惩罚项可有效限制重要性权重的方差并保持奖励更新的无偏性。实验表明，该方法在工具调用及推理任务中表现出优于对比策略的稳定性和训练效果。",
+  "highlights": [
+    {
+      "text": "REINFORCE-K通过引入前向KL散度惩罚项，在保持重要性采样无偏性的同时有效限制了其方差。",
+      "evidence": "it keeps unclipped IS and adds one loss term, a forward-KL penalty that keeps the learner close to the probabilities the engine recorded, whichever source the mismatch comes from. The penalty targets what makes IS unstable: we prove that, for bounded ratios, it bounds the variance of the importance weights, while the reward update of each token stays unbiased."
+    },
+    {
+      "text": "在复杂工具调用任务与推理任务中，REINFORCE-K在不进行特殊核工程的情况下展现出比传统掩码方法更强的训练稳定性。",
+      "evidence": "In a controlled comparison on a reasoning task, with no kernel engineering, it trains as stably and as accurately as IS with TII where token caps and masks collapse and a sample mask degrades, and it remains stable at larger policy lags."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "推理"
+  ]
+}

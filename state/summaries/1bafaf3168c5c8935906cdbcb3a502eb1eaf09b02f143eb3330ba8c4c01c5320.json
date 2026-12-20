@@ -1,0 +1,20 @@
+{
+  "overview": "针对互联智能体在执行多项感知任务时面临的带宽压力，本文提出了一种名为EMCoP的高效多任务协作感知框架。该方法通过训练单一强化学习策略，根据任务需求动态决策共享信息的量，并利用路径规划误差作为反馈，在保持感知性能的同时显著降低了通信开销。作者声称该框架在V2X-Sim模拟器上的实验中，可将通信量最高减少73%。",
+  "highlights": [
+    {
+      "text": "EMCoP框架通过强化学习策略平衡多任务感知性能与通信带宽，实现了对协作感知信息的选择性共享。",
+      "evidence": "we introduce EMCoP, an Efficient Multi-task Cooperative Perception framework that trains a single reinforcement-learning policy to consider all tasks together when deciding how much information each task should share in the current scene."
+    },
+    {
+      "text": "该方法通过分析共享信息对路径规划的影响，在保障安全决策的同时有效地减少了通信冗余。",
+      "evidence": "By evaluating the decision space through its effect on the agent's planned path, the policy learns which combinations keep path errors and collisions low while minimizing communication."
+    },
+    {
+      "text": "在V2X-Sim数据集上的实验结果表明，与全量共享方案相比，该框架最高可降低73%的通信负载。",
+      "evidence": "Extensive experiments demonstrate that EMCoP is able to reduce communication volume by up to 73% relative to full sharing, where every agent broadcasts all task information without selection."
+    }
+  ],
+  "tags": [
+    "强化学习"
+  ]
+}

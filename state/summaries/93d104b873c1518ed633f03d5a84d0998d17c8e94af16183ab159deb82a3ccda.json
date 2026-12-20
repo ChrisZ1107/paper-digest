@@ -1,0 +1,18 @@
+{
+  "overview": "针对现有世界行动模型和视觉语言行动模型通常依赖迭代去噪生成动作块的现状，该论文提出了DirectAct方法。该方法通过直接监督全动作块，去除了噪声采样和迭代过程，实现了确定性的直接动作预测。实验表明，该方法在保持模型控制性能的同时，显著提高了推理效率。",
+  "highlights": [
+    {
+      "text": "DirectAct通过直接监督全动作块替代了迭代去噪，能够在无需噪声采样的情况下仅通过单次前向传递完成动作预测。",
+      "evidence": "DirectAct requires a single forward pass, with no noise sampling, velocity integration, or teacher distillation."
+    },
+    {
+      "text": "实验结果显示，该方法在多个机器人任务中实现了与十步去噪基线相当的成功率，同时大幅提升了推理速度。",
+      "evidence": "Relative to ten-step flow matching, DirectAct speeds up the action expert by 7.74 to 9.47times and the full policy by 1.19 to 1.98times at a similar cost per training update."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "视觉语言动作",
+    "推理"
+  ]
+}

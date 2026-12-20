@@ -1,0 +1,17 @@
+{
+  "overview": "本文针对现有机器人策略在人机协作（HRC）评估中缺乏真实性与全面性的问题，提出了COOK-E基准测试。该基准包含五个长程厨房任务，涵盖序列协作、精细操作及时间资源约束等挑战。通过集成视觉语言模型的自适应伙伴进行评估，作者发现当前前沿具身模型在协作中表现不佳，主要受制于操作精度、规划能力及高推理延迟的累积效应，为协作性能评估提供了多维指标。",
+  "highlights": [
+    {
+      "text": "推出了包含五个复杂长程厨房任务的HRC基准测试，能够有效捕捉现实世界人机协作中的多种核心挑战。",
+      "evidence": "We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints."
+    },
+    {
+      "text": "研究表明，当前主流具身智能模型在与人类协作时表现逊于人类独立工作，其瓶颈在于多因素的复合影响。",
+      "evidence": "Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable 5.2, as well as vision-language-action (VLA) models, show that, on average, human-robot teams perform worse than humans working alone in both simulation and the real world."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "推理"
+  ]
+}
