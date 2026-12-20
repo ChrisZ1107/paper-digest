@@ -6875,6 +6875,32 @@
           "abstract_zh": "科学进步是经济增长和繁荣的关键驱动力。人们对人工智能如何变革科学既感到兴奋又存有顾虑，但目前相关数据仍然有限。我们通过四个大型数据源的洞察来解决这一问题：约100万次来自Gemini（Gemini应用、Google AI模式和Gemini API）的科学互动、超过185,000条来自Google Antigravity的代理式LLM轨迹、一个包含超过22,000个专业AI模型和工具的新数据库，以及针对超过1,600名科学家的调查。我们使用保护隐私的方法将这些数据映射到科学领域和任务的两个分类法中，以研究AI如何改变科学。研究得出四个主要结论。首先，我们发现AI得到了广泛应用：AI被用于大多数科学任务和几乎所有的科学子领域。其次，我们发现不同类型的AI之间存在互补性。在细粒度层面，LLM、代理和专业工具所执行的任务几乎没有重叠；此外，我们发现证据表明它们可以相互促进：超过十分之一的编程代理轨迹提到了专业AI工具。第三，科学家报告称使用AI带来了巨大的生产力提升：AI用户每周可节省约8小时；最重要的是，三分之二的受访者表示，他们现在能够回答以前不切实际或不可能回答的问题。最后，我们表明AI已经在改变科学研究过程。随着科学研究的某些阶段变得更容易，瓶颈转移到了下游，导致对验证的需求增加。我们的研究结果表明，AI在提高科学生产力和促进创新方面具有巨大潜力。然而，其最终影响将取决于新工作流程的开发以及新兴瓶颈的消除。"
         }
       ]
+    },
+    "RUQcssDV8s4": {
+      "video_id": "RUQcssDV8s4",
+      "video_title": "Accuracy within a Millisecond: Hybrid Memory-Based and Neural Next-Token Prediction on One CPU Core",
+      "published": "2026-12-20",
+      "video_url": "https://www.youtube.com/watch?v=RUQcssDV8s4",
+      "papers": [
+        {
+          "id": "2612.28930",
+          "title": "Accuracy within a Millisecond: Hybrid Memory-Based and Neural Next-Token Prediction on One CPU Core (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.28930"
+        }
+      ]
+    },
+    "vvXQWfbciJU": {
+      "video_id": "vvXQWfbciJU",
+      "video_title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement (Nov 2026)",
+      "published": "2026-12-20",
+      "video_url": "https://www.youtube.com/watch?v=vvXQWfbciJU",
+      "papers": [
+        {
+          "id": "2611.29513",
+          "title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement (Nov 2026)",
+          "url": "https://arxiv.org/abs/2611.29513"
+        }
+      ]
     }
   }
 }
