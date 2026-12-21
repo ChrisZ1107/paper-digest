@@ -6905,6 +6905,32 @@
           "abstract_zh": "递归自我改进要求系统改进那个负责改进自身的系统。现今的语言模型通过数据、训练策略或脚手架来提升自我。每当它们的权重发生变化时，更新是由梯度下降算法而非模型本身完成的。我们让模型自主修改其权重。在SELFWRITE中，每一代模型都会研究其在新的训练问题上的推理过程，在持续的Python会话中检查自身的权重和激活值，并编写一个程序，利用白盒原语（奇异方向、正确与错误答案之间的激活对比、秩一投影、张量计算）为自身构建低秩权重编辑，而无需任何训练或梯度工具。每个候选编辑都在一个隐藏的门控集上针对当前模型进行一次评分；将表现最好的严格改进编辑合并到权重中，经过编辑的模型随后编写下一次编辑。在Qwen3.8-27B和DAPO-Math的数学问题上，五代SELFWRITE将门控准确率从73.95%提升至76.45%，在循环从未见过的留出测试集上的准确率从76.30%提升至77.75%（avg@4），从82.60%提升至84.80%（pass@4），且过程中没有使用任何梯度步骤。结果表明，语言模型可以在没有梯度的情况下对其自身权重进行有效的修改，且编辑后的模型能够持续编写出有用的更新。"
         }
       ]
+    },
+    "2rB-A5yUmSU": {
+      "video_id": "2rB-A5yUmSU",
+      "video_title": "Faster Program Loading on Linux (Dec 2026)",
+      "published": "2026-12-21",
+      "video_url": "https://www.youtube.com/watch?v=2rB-A5yUmSU",
+      "papers": [
+        {
+          "id": "2612.23814",
+          "title": "Faster Program Loading on Linux (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.23814"
+        }
+      ]
+    },
+    "GDQcNNDFuvk": {
+      "video_id": "GDQcNNDFuvk",
+      "video_title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels (Dec 2026)",
+      "published": "2026-12-21",
+      "video_url": "https://www.youtube.com/watch?v=GDQcNNDFuvk",
+      "papers": [
+        {
+          "id": "2612.14168",
+          "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.14168"
+        }
+      ]
     }
   }
 }
