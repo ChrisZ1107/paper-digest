@@ -1,0 +1,14 @@
+{
+  "overview": "本文提出了一种名为Unlimited SVG的30亿参数混合专家模型，旨在将复杂视觉场景转化为结构化的SVG表示。该模型具备细粒度视觉感知和显式视觉逻辑能力，通过渲染验证、反馈学习与强化学习框架进行训练。作者声称该模型在自定义的SVG基准测试中表现优于Claude Opus 5.5和Qwen4 Max等模型。",
+  "highlights": [
+    {
+      "text": "Unlimited SVG具备细粒度视觉感知与显式视觉逻辑，能准确提取视觉元素并将其组织为可解释的图元与分层结构。",
+      "evidence": "Through fine-grained visual perception, Unlimited SVG accurately localizes visual elements even in crowded scenes, capturing shapes, colors, text, and fine lines across the canvas. Building on this perception, explicit visual logic organizes visual elements into interpretable graphical primitives and compositional layers, making their attributes and spatial relationships explicit."
+    },
+    {
+      "text": "作者开发了一套质量导向的递归改进框架，整合了渲染验证、正负反馈学习及强化学习机制。",
+      "evidence": "To develop these capabilities, we employ a quality-guided recursive improvement framework that combines rendering-based verification, positive-negative feedback learning, and reinforcement learning."
+    }
+  ],
+  "tags": []
+}
