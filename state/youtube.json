@@ -6935,6 +6935,36 @@
           "abstract_zh": "尽管自定义的TPU Pallas内核被广泛部署以推动大规模机器学习工作负载的性能，但它们容易受到块平铺、输出块重访、异步直接内存访问（DMA）同步或与JAX引用不一致等细微缺陷的影响。我们提出了LePallas，这是一个Lean 4形式化验证框架，它通过两个互补的工作流，直接在其Mosaic MLIR上验证TPU Pallas内核以防范这些缺陷。首先，为了确保独立执行的安全性，LePallas将降低后的IR解析为抽象语法树（AST），并针对TPU网格、VMEM内存和异步DMA的Lean 4执行模型进行证明，确保内核遵循平铺和片上内存规则，且其DMA传输不存在竞态条件。其次，为了实现与JAX引用的功能等效性，LePallas通过两个独立的转换器将内核的Mosaic MLIR和引用程序编码为统一的Lean 4值模型，并证明它们在功能和数值上是一致的。在执行安全工作流方面，该框架在所支持的202个开源TPU Pallas内核中，认证了138个内核实现的可靠性。在未获LePallas认证的64个内核中，有26个被确认存在违规。在JAX等效性工作流方面，该框架在所支持的240个开源TPU Pallas内核中，认证了155个内核实现的可靠性。在未获LePallas认证的85个内核中，有39个被确认存在违规。"
         }
       ]
+    },
+    "b6lTaC-ClDM": {
+      "video_id": "b6lTaC-ClDM",
+      "papers": []
+    },
+    "1Ri5IASsLkI": {
+      "video_id": "1Ri5IASsLkI",
+      "video_title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+      "published": "2026-12-22",
+      "video_url": "https://www.youtube.com/watch?v=1Ri5IASsLkI",
+      "papers": [
+        {
+          "id": "2612.25599",
+          "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.25599"
+        }
+      ]
+    },
+    "kfo2iUR0H6s": {
+      "video_id": "kfo2iUR0H6s",
+      "video_title": "The Three-Body Problem is Computationally Hard (Dec 2026)",
+      "published": "2026-12-22",
+      "video_url": "https://www.youtube.com/watch?v=kfo2iUR0H6s",
+      "papers": [
+        {
+          "id": "2612.22767",
+          "title": "The Three-Body Problem is Computationally Hard (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.22767"
+        }
+      ]
     }
   }
 }
