@@ -1,0 +1,17 @@
+{
+  "overview": "针对窄廊或杂乱环境等受限地形下的自主导航问题，手动设计代价函数往往难以扩展。本文提出了一种结合可微分前向动力学模型与迭代预期模型（I2G）的梯度优化规划器。该方法通过利用优化过程自动生成的自监督信号，优化动作序列，从而在无需手动调整代价函数的情况下，有效减少局部极小值困扰，提升了足式机器人在复杂受限环境中的导航成功率。",
+  "highlights": [
+    {
+      "text": "提出一种名为I2G的神经网络模型，通过预测收敛所需的剩余迭代次数，为轨迹规划提供几何条件下的优化信号，从而减少对局部极小值的敏感性。",
+      "evidence": "To reduce sensitivity to local minima without manual cost design, we introduce an Iterations-to-go (I2G) model, a small neural network that predicts the number of solver iterations remaining until successful convergence, given the initial trajectory, a height scan, and the goal."
+    },
+    {
+      "text": "基于优化器的自监督方法实现了性能提升，在模拟与真实实验中，该规划器在受限目标导航任务上的表现优于MPPI和iCEM等现有算法。",
+      "evidence": "On simulation and real-world datasets, our method improves open-loop success on hard-to-reach goals by up to 54% over Model Predictive Path Integral Control (MPPI) and up to 26% over the improved Cross Entropy Method (iCEM) at a 250-iteration budget."
+    }
+  ],
+  "tags": [
+    "足式运动",
+    "导航"
+  ]
+}

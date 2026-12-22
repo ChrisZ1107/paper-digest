@@ -6949,7 +6949,9 @@
         {
           "id": "2612.25599",
           "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models (Dec 2026)",
-          "url": "https://arxiv.org/abs/2612.25599"
+          "url": "https://arxiv.org/abs/2612.25599",
+          "abstract": "Looped language models scale test-time computation by repeatedly applying a shared block of Transformer layers. What does each loop compute in a pretrained language model? We examine the next-token predictions and hidden states of open-weight models after each loop and intervene on the hidden states. We find that loops do not generally correspond one-to-one to reasoning steps. A later loop refines an existing prediction far more often than it changes it: in every model it keeps the top-ranked token and raises its probability for 42\\% to 68\\% of generated tokens and replaces it for 3\\% to 22\\%. Gains in reasoning accuracy saturate near the default loop count, and the most likely next token stabilizes whether the hidden state converges, drifts, or cycles. Late loops still build representations for later tokens, which non-looped models build in their early layers. In our experiments, extending a chain of thought (CoT) raises reasoning accuracy more than adding loops at matched compute. Recurrence remains effective when reasoning length is constrained, and it allows the model to generate fewer tokens without losing accuracy. As predictions stabilize early, speculative decoding from early loops reduces latency, and cross-loop KV sharing increases throughput under a memory limit.",
+          "abstract_zh": "循环语言模型通过重复应用一组共享的Transformer层来扩展推理时计算。预训练语言模型中的每个循环到底计算了什么？我们检查了模型在每个循环后的下一个token预测和隐藏状态，并对隐藏状态进行了干预。研究发现，循环并不普遍对应于推理步骤。后续循环更多是优化现有预测而非改变预测：在所有模型中，对于42%到68%的生成token，循环保留了排名最高的token并提高了其概率，而仅在3%到22%的情况下将其替换。推理精度的提升在默认循环次数附近趋于饱和，且无论隐藏状态是收敛、漂移还是循环，最可能的下一个token都会趋于稳定。后期的循环仍在为后续token构建表征，这与非循环模型在早期层中所做的工作一致。实验表明，在匹配计算量的情况下，扩展思维链（CoT）比增加循环次数更能提高推理精度。当推理长度受限时，循环仍然有效，并允许模型在不损失精度的情况下减少生成的token数量。由于预测在早期就会趋于稳定，利用早期循环进行的投机解码可以降低延迟，而跨循环KV共享则能在内存限制下提高吞吐量。"
         }
       ]
     },

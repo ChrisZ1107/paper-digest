@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-22",
+  "timestamp": "2026-12-22T09:01:21.576849+08:00",
+  "title": "2026-12-22 每日新论文 5",
+  "slug": "2026-12-22-new",
+  "papers": [
+    {
+      "id": "2612.31010",
+      "title": "Learning-Based Cost Functions for Improved Autonomous Navigation in Confined Terrains",
+      "abstract": "Navigation through confined terrains, such as narrow corridors or cluttered environments, poses a significant challenge for trajectory planners. Both gradient- and sampling-based planners depend on carefully tuned, terrain-aware cost functions to avoid local minima. However, designing such terms manually is brittle, environment-specific, and hard to scale. In this work, we present a gradient-based planner that backpropagates through a learned, differentiable Forward Dynamics Model (FDM) to optimize finite-horizon action sequences for a legged robot. To reduce sensitivity to local minima without manual cost design, we introduce an Iterations-to-go (I2G) model, a small neural network that predicts the number of solver iterations remaining until successful convergence, given the initial trajectory, a height scan, and the goal. We use I2G as an auxiliary objective and differentiate it with respect to the action sequence, providing a geometry-conditioned optimization signal. I2G is trained without manual labels, but rather, they are automatically derived from the planner's optimization traces. On simulation and real-world datasets, our method improves open-loop success on hard-to-reach goals by up to 54% over Model Predictive Path Integral Control (MPPI) and up to 26% over the improved Cross Entropy Method (iCEM) at a 250-iteration budget. In closed-loop simulation deployment in confined scenarios, the GradPlanner with I2G outperforms MPPI. We additionally verify this behavior on a real robot in two example scenarios. Our results suggest that optimizer-derived self-supervision is a viable and principled alternative to hand-crafted cost engineering in confined terrain navigation. Project page: https://acpoll.github.io/research/learning-based-cost-functions/",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-21",
+      "date_label": "公告",
+      "age_days": 0.8342775098263889,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.58973,
+      "growth": null,
+      "score": 3.833,
+      "rule_tags": [
+        "足式运动",
+        "导航"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对窄廊或杂乱环境等受限地形下的自主导航问题，手动设计代价函数往往难以扩展。本文提出了一种结合可微分前向动力学模型与迭代预期模型（I2G）的梯度优化规划器。该方法通过利用优化过程自动生成的自监督信号，优化动作序列，从而在无需手动调整代价函数的情况下，有效减少局部极小值困扰，提升了足式机器人在复杂受限环境中的导航成功率。",
+        "highlights": [
+          {
+            "text": "提出一种名为I2G的神经网络模型，通过预测收敛所需的剩余迭代次数，为轨迹规划提供几何条件下的优化信号，从而减少对局部极小值的敏感性。",
+            "evidence": "To reduce sensitivity to local minima without manual cost design, we introduce an Iterations-to-go (I2G) model, a small neural network that predicts the number of solver iterations remaining until successful convergence, given the initial trajectory, a height scan, and the goal."
+          },
+          {
+            "text": "基于优化器的自监督方法实现了性能提升，在模拟与真实实验中，该规划器在受限目标导航任务上的表现优于MPPI和iCEM等现有算法。",
+            "evidence": "On simulation and real-world datasets, our method improves open-loop success on hard-to-reach goals by up to 54% over Model Predictive Path Integral Control (MPPI) and up to 26% over the improved Cross Entropy Method (iCEM) at a 250-iteration budget."
+          }
+        ],
+        "tags": [
+          "足式运动",
+          "导航"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.31359",
+      "title": "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
+      "abstract": "Learning humanoid loco-manipulation often relies on task-specific motion references and imitation-based training. Collecting or generating these references is costly, and generalizing to diverse start and goal configurations may require strategies beyond those demonstrated. Initializing reinforcement learning from diverse intermediate task states offers a way to explore alternative strategies in simulation. We hypothesize that when learning contact-rich skills on high-degree-of-freedom robots, the benefit of diverse resets depends on the range of intermediate interactions the robot can sustain as the policy takes control. We propose ResetBot, an agentic approach to learning goal-conditioned whole-body skills without task-specific motion references. At its core, agentic reset synthesis uses a coding agent to generate and validate forceful resets across the task's operating envelope. Each reset restores actuator targets and low-level controller history alongside the physical state of the robot and scene, preserving the effort needed to sustain load-bearing contacts. From these states, the policy explores in Cartesian space using a frozen behavior foundation model as a balance prior. Across diverse humanoid loco-manipulation tasks, we train policies with a shared reward. We evaluate ResetBot against baselines and study its learning dynamics. We further assessed sim-to-real transfer of the learned policy on a physical humanoid.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-21",
+      "date_label": "公告",
+      "age_days": 0.8342775098263889,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.51476,
+      "growth": null,
+      "score": 3.346,
+      "rule_tags": [
+        "强化学习",
+        "人形机器人",
+        "Sim-to-Real"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对人形机器人全身运动操作任务中依赖模仿学习和动作参考的局限性，作者提出了一种名为ResetBot的智能体复位合成方法。该方法通过编码智能体自动生成并验证多样化的任务中间状态复位，结合预训练行为基础模型作为平衡先验，实现了在无需特定运动参考的情况下学习目标条件下的全身技能，并验证了其Sim-to-Real迁移能力。",
+        "highlights": [
+          {
+            "text": "提出ResetBot方法，通过智能体复位合成技术生成多样化复位状态，无需人工采集任务特定的运动参考数据。",
+            "evidence": "We propose ResetBot, an agentic approach to learning goal-conditioned whole-body skills without task-specific motion references."
+          },
+          {
+            "text": "复位机制能够有效保留负载接触所需的物理状态，并利用冻结的行为基础模型作为平衡先验引导策略探索。",
+            "evidence": "Each reset restores actuator targets and low-level controller history alongside the physical state of the robot and scene, preserving the effort needed to sustain load-bearing contacts. From these states, the policy explores in Cartesian space using a frozen behavior foundation model as a balance prior."
+          }
+        ],
+        "tags": [
+          "人形机器人",
+          "机器人操作",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.29497",
+      "title": "Targeted Reinforcement Learning via Agentic Programmatic Exploration",
+      "abstract": "Long-horizon robot tasks demand diverse skills. Equipping LLM-based coding agents with deep reinforcement learning (RL) could enable hybrid skill libraries that combine modular programs with end-to-end learned policies. However, we observe that agents can overestimate the effectiveness and necessity of RL, invoking it prematurely for overly difficult or trivial tasks, resulting in prolonged training. We present EdgeRunner, an agentic system that uses programmatic exploration to inform task decomposition and RL allocation. Our key insight is that synthesizing and testing programmatic skills reveals task structure that helps agents revise their initial judgments before committing to RL. EdgeRunner first constructs a graph of candidate sub-MDPs through programmatic exploration. If no complete solution emerges within budget, the agent ranks unresolved gaps and generates RL training environments to learn end-to-end bridge policies. The resulting skills are composed to execute the full task. We evaluate EdgeRunner on two simulated tasks across a tabletop arm and a Unitree G1 humanoid, where it achieves performance comparable to or better than that achieved by a human expert. Our experiments show that programmatic exploration guides agents toward targeted RL subproblems. We further demonstrate sim-to-real transfer of the learned skills in a long-horizon whole-body loco-manipulation task.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-21",
+      "date_label": "公告",
+      "age_days": 0.8342775098263889,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.50874,
+      "growth": null,
+      "score": 3.307,
+      "rule_tags": [
+        "强化学习",
+        "人形机器人",
+        "Sim-to-Real"
+      ],
+      "summary_status": "Gemini 暂不可用，显示规则标签与原文摘要。"
+    },
+    {
+      "id": "2612.30343",
+      "title": "Factored Q-Chunking",
+      "abstract": "Reinforcement learning (RL) from demonstrations can teach robots long-horizon manipulation skills despite sparse rewards. Q-chunking, a simple and effective recipe for this setting, has the policy output a short sequence (a chunk) of future actions and scores the whole chunk with one critic. However, it commits every joint of the robot to the same chunk, even though many robots combine parts that act on different time scales, such as a mobile base carrying two arms, or an arm carrying a dexterous hand. Letting some joints re-plan mid-chunk breaks value learning, because a critic over the full chunk then scores actions that are never executed. We propose Factored Q-Chunking (FQC), which commits a slow part of the action for the full chunk, re-plans a fast part halfway through, and gives each part its own critic that scores exactly the actions that part executes. FQC selects actions by ranking candidates with these critics; since ranking is itself the largest single step over released Q-chunking, we compare with a single critic that ranks the same candidates. Against it, FQC improves online fine-tuning on DexJoCo (arm and hand; pooled success 0.231 to 0.327), is on par on BiGym (base and two arms; 0.440 and 0.480), and succeeds in 40 of 60 episodes against 28 on a real humanoid arm with a dexterous hand. Ablations show that matching each critic to what is actually executed is essential.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-21",
+      "date_label": "公告",
+      "age_days": 0.8342775098263889,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.4986,
+      "growth": null,
+      "score": 3.241,
+      "rule_tags": [
+        "强化学习",
+        "人形机器人",
+        "机器人操作"
+      ],
+      "summary_status": "Gemini 暂不可用，显示规则标签与原文摘要。"
+    },
+    {
+      "id": "2612.30624",
+      "title": "CrossTTT: Cross-Embodiment Adaptation via Task-Agnostic Test-Time Training",
+      "abstract": "Replacing an arm or gripper can change both the policy's view of the scene and the motion produced by a command. Yet, observations and commands recorded during a robot's own movements reveal how its hardware looks and moves, even if they are task agnostic. We introduce CrossTTT, which uses these records to adapt a pretrained robot policy without downstream task demonstrations. The policy conditions perception and action on a low-dimensional representation of the embodiment. We meta-train the update rule across tasks. For each training robot, we update its embodiment representation by predicting recorded commands from observed transitions. The adapted policy's action-prediction error on separate data from the same robot supervises the update rule. At deployment, we optimize the new robot's representation with all network weights frozen, then hold it fixed during task execution. We evaluate on CrossTTT-Bench, a new benchmark covering 60 pairings of ten arms and six grippers across 11 simulated manipulation tasks. Four updates take 1.14 seconds for eight instances on 8 RTX 5090 GPUs. With an unseen arm and a familiar gripper, closed-loop success rises from 47.73% to 62.12%. Project page: https://crossttt.github.io/",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-21",
+      "date_label": "公告",
+      "age_days": 0.8342775098263889,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.49232,
+      "growth": null,
+      "score": 3.2,
+      "rule_tags": [],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对机器人硬件更换导致的视觉与运动特征变化问题，作者提出了CrossTTT方法，旨在无需下游任务演示的情况下实现跨形态策略自适应。该方法通过元学习更新规则，利用机器人自身的无任务操作记录来优化体现特征，使策略能够基于低维形态表示调整感知与动作。在模拟环境测试中，该方法显著提升了新硬件配置下机器人操作任务的成功率。",
+        "highlights": [
+          {
+            "text": "CrossTTT通过利用机器人自身的无任务动作记录，在不依赖下游任务演示的前提下，实现了预训练策略的跨形态自适应。",
+            "evidence": "We introduce CrossTTT, which uses these records to adapt a pretrained robot policy without downstream task demonstrations."
+          },
+          {
+            "text": "实验结果表明，该方法在未见过的机械臂与已知夹爪配置下，能够有效提升闭环控制任务的成功率。",
+            "evidence": "With an unseen arm and a familiar gripper, closed-loop success rises from 47.73% to 62.12%."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    }
+  ],
+  "candidate_count": 770,
+  "personalization_note": "已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。",
+  "html": "<h1>2026-12-22 每日新论文 5</h1>\n<p>机器人 · 强化学习 · 通用 AI</p>\n<p>生成时间：2026-12-22 09:01 CST。从 770 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>\n<p>本栏优先收录最近发布且未出现在近期日报的 arXiv 论文，不按热度排序；相关性分用于结合你的 Zotero 收藏偏好。</p>\n<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>\n<p>本次合格候选不足 10 篇，实际收录 5 篇。</p>\n<h2>1. Learning-Based Cost Functions for Improved Autonomous Navigation in Confined Terrains</h2>\n<p><strong>机器人</strong> · 公告 2026-12-21 · 综合分 3.83</p>\n<p>Zotero 摘要相关性：0.590（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>足式运动 · 导航</p>\n<p><strong>中文概述：</strong>针对窄廊或杂乱环境等受限地形下的自主导航问题，手动设计代价函数往往难以扩展。本文提出了一种结合可微分前向动力学模型与迭代预期模型（I2G）的梯度优化规划器。该方法通过利用优化过程自动生成的自监督信号，优化动作序列，从而在无需手动调整代价函数的情况下，有效减少局部极小值困扰，提升了足式机器人在复杂受限环境中的导航成功率。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出一种名为I2G的神经网络模型，通过预测收敛所需的剩余迭代次数，为轨迹规划提供几何条件下的优化信号，从而减少对局部极小值的敏感性。<br><small>摘要依据：To reduce sensitivity to local minima without manual cost design, we introduce an Iterations-to-go (I2G) model, a small neural network that predicts the number of solver iterations remaining until successful convergence, given the initial trajectory, a height scan, and the goal.</small></li>\n<li>基于优化器的自监督方法实现了性能提升，在模拟与真实实验中，该规划器在受限目标导航任务上的表现优于MPPI和iCEM等现有算法。<br><small>摘要依据：On simulation and real-world datasets, our method improves open-loop success on hard-to-reach goals by up to 54% over Model Predictive Path Integral Control (MPPI) and up to 26% over the improved Cross Entropy Method (iCEM) at a 250-iteration budget.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>足式运动 · 导航</p>\n<p><strong>原文摘要节选：</strong>Navigation through confined terrains, such as narrow corridors or cluttered environments, poses a significant challenge for trajectory planners. Both gradient- and sampling-based planners depend on carefully tuned, terrain-aware cost functions to avoid local minima. However, designing such terms manually is brittle, environment-specific, and hard to scale. In this work, we present a gradient-based planner that backpropagates through a learned, differentiable Forward Dynamics Model (FDM) to optimize finite-horizon action sequences for a legged robot. To reduce sensitivity to local minima without manual cost design, we introduce an Iterations-to-go (I2G) model, a small neural network that predicts the number of solver iterations remaining until successful convergence, given the initial…</p>\n<p><a href=\"https://arxiv.org/abs/2612.31010\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.31010\">PDF</a></p><hr>\n<h2>2. Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis</h2>\n<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-21 · 综合分 3.35</p>\n<p>Zotero 摘要相关性：0.515（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · 人形机器人 · Sim-to-Real</p>\n<p><strong>中文概述：</strong>针对人形机器人全身运动操作任务中依赖模仿学习和动作参考的局限性，作者提出了一种名为ResetBot的智能体复位合成方法。该方法通过编码智能体自动生成并验证多样化的任务中间状态复位，结合预训练行为基础模型作为平衡先验，实现了在无需特定运动参考的情况下学习目标条件下的全身技能，并验证了其Sim-to-Real迁移能力。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出ResetBot方法，通过智能体复位合成技术生成多样化复位状态，无需人工采集任务特定的运动参考数据。<br><small>摘要依据：We propose ResetBot, an agentic approach to learning goal-conditioned whole-body skills without task-specific motion references.</small></li>\n<li>复位机制能够有效保留负载接触所需的物理状态，并利用冻结的行为基础模型作为平衡先验引导策略探索。<br><small>摘要依据：Each reset restores actuator targets and low-level controller history alongside the physical state of the robot and scene, preserving the effort needed to sustain load-bearing contacts. From these states, the policy explores in Cartesian space using a frozen behavior foundation model as a balance prior.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>人形机器人 · 机器人操作 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>Learning humanoid loco-manipulation often relies on task-specific motion references and imitation-based training. Collecting or generating these references is costly, and generalizing to diverse start and goal configurations may require strategies beyond those demonstrated. Initializing reinforcement learning from diverse intermediate task states offers a way to explore alternative strategies in simulation. We hypothesize that when learning contact-rich skills on high-degree-of-freedom robots, the benefit of diverse resets depends on the range of intermediate interactions the robot can sustain as the policy takes control. We propose ResetBot, an agentic approach to learning goal-conditioned whole-body skills without task-specific motion references. At its core, agentic reset synthesis…</p>\n<p><a href=\"https://arxiv.org/abs/2612.31359\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.31359\">PDF</a></p><hr>\n<h2>3. Targeted Reinforcement Learning via Agentic Programmatic Exploration</h2>\n<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-21 · 综合分 3.31</p>\n<p>Zotero 摘要相关性：0.509（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · 人形机器人 · Sim-to-Real</p>\n<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>\n<p><strong>原文摘要节选：</strong>Long-horizon robot tasks demand diverse skills. Equipping LLM-based coding agents with deep reinforcement learning (RL) could enable hybrid skill libraries that combine modular programs with end-to-end learned policies. However, we observe that agents can overestimate the effectiveness and necessity of RL, invoking it prematurely for overly difficult or trivial tasks, resulting in prolonged training. We present EdgeRunner, an agentic system that uses programmatic exploration to inform task decomposition and RL allocation. Our key insight is that synthesizing and testing programmatic skills reveals task structure that helps agents revise their initial judgments before committing to RL. EdgeRunner first constructs a graph of candidate sub-MDPs through programmatic exploration. If no…</p>\n<p><a href=\"https://arxiv.org/abs/2612.29497\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.29497\">PDF</a></p><hr>\n<h2>4. Factored Q-Chunking</h2>\n<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-21 · 综合分 3.24</p>\n<p>Zotero 摘要相关性：0.499（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · 人形机器人 · 机器人操作</p>\n<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>\n<p><strong>原文摘要节选：</strong>Reinforcement learning (RL) from demonstrations can teach robots long-horizon manipulation skills despite sparse rewards. Q-chunking, a simple and effective recipe for this setting, has the policy output a short sequence (a chunk) of future actions and scores the whole chunk with one critic. However, it commits every joint of the robot to the same chunk, even though many robots combine parts that act on different time scales, such as a mobile base carrying two arms, or an arm carrying a dexterous hand. Letting some joints re-plan mid-chunk breaks value learning, because a critic over the full chunk then scores actions that are never executed. We propose Factored Q-Chunking (FQC), which commits a slow part of the action for the full chunk, re-plans a fast part halfway through, and gives…</p>\n<p><a href=\"https://arxiv.org/abs/2612.30343\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.30343\">PDF</a></p><hr>\n<h2>5. CrossTTT: Cross-Embodiment Adaptation via Task-Agnostic Test-Time Training</h2>\n<p><strong>机器人</strong> · 公告 2026-12-21 · 综合分 3.20</p>\n<p>Zotero 摘要相关性：0.492（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>中文概述：</strong>针对机器人硬件更换导致的视觉与运动特征变化问题，作者提出了CrossTTT方法，旨在无需下游任务演示的情况下实现跨形态策略自适应。该方法通过元学习更新规则，利用机器人自身的无任务操作记录来优化体现特征，使策略能够基于低维形态表示调整感知与动作。在模拟环境测试中，该方法显著提升了新硬件配置下机器人操作任务的成功率。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>CrossTTT通过利用机器人自身的无任务动作记录，在不依赖下游任务演示的前提下，实现了预训练策略的跨形态自适应。<br><small>摘要依据：We introduce CrossTTT, which uses these records to adapt a pretrained robot policy without downstream task demonstrations.</small></li>\n<li>实验结果表明，该方法在未见过的机械臂与已知夹爪配置下，能够有效提升闭环控制任务的成功率。<br><small>摘要依据：With an unseen arm and a familiar gripper, closed-loop success rises from 47.73% to 62.12%.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>Replacing an arm or gripper can change both the policy&#x27;s view of the scene and the motion produced by a command. Yet, observations and commands recorded during a robot&#x27;s own movements reveal how its hardware looks and moves, even if they are task agnostic. We introduce CrossTTT, which uses these records to adapt a pretrained robot policy without downstream task demonstrations. The policy conditions perception and action on a low-dimensional representation of the embodiment. We meta-train the update rule across tasks. For each training robot, we update its embodiment representation by predicting recorded commands from observed transitions. The adapted policy&#x27;s action-prediction error on separate data from the same robot supervises the update rule. At deployment, we optimize the new robot&#x27;s…</p>\n<p><a href=\"https://arxiv.org/abs/2612.30624\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.30624\">PDF</a></p><hr>"
+}

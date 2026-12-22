@@ -1,0 +1,18 @@
+{
+  "overview": "针对人形机器人全身运动操作任务中依赖模仿学习和动作参考的局限性，作者提出了一种名为ResetBot的智能体复位合成方法。该方法通过编码智能体自动生成并验证多样化的任务中间状态复位，结合预训练行为基础模型作为平衡先验，实现了在无需特定运动参考的情况下学习目标条件下的全身技能，并验证了其Sim-to-Real迁移能力。",
+  "highlights": [
+    {
+      "text": "提出ResetBot方法，通过智能体复位合成技术生成多样化复位状态，无需人工采集任务特定的运动参考数据。",
+      "evidence": "We propose ResetBot, an agentic approach to learning goal-conditioned whole-body skills without task-specific motion references."
+    },
+    {
+      "text": "复位机制能够有效保留负载接触所需的物理状态，并利用冻结的行为基础模型作为平衡先验引导策略探索。",
+      "evidence": "Each reset restores actuator targets and low-level controller history alongside the physical state of the robot and scene, preserving the effort needed to sustain load-bearing contacts. From these states, the policy explores in Cartesian space using a frozen behavior foundation model as a balance prior."
+    }
+  ],
+  "tags": [
+    "人形机器人",
+    "机器人操作",
+    "Sim-to-Real"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "overview": "针对机器人硬件更换导致的视觉与运动特征变化问题，作者提出了CrossTTT方法，旨在无需下游任务演示的情况下实现跨形态策略自适应。该方法通过元学习更新规则，利用机器人自身的无任务操作记录来优化体现特征，使策略能够基于低维形态表示调整感知与动作。在模拟环境测试中，该方法显著提升了新硬件配置下机器人操作任务的成功率。",
+  "highlights": [
+    {
+      "text": "CrossTTT通过利用机器人自身的无任务动作记录，在不依赖下游任务演示的前提下，实现了预训练策略的跨形态自适应。",
+      "evidence": "We introduce CrossTTT, which uses these records to adapt a pretrained robot policy without downstream task demonstrations."
+    },
+    {
+      "text": "实验结果表明，该方法在未见过的机械臂与已知夹爪配置下，能够有效提升闭环控制任务的成功率。",
+      "evidence": "With an unseen arm and a familiar gripper, closed-loop success rises from 47.73% to 62.12%."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "Sim-to-Real"
+  ]
+}
