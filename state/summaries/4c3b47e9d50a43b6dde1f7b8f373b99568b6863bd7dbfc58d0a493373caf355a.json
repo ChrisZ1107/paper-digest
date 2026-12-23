@@ -1,0 +1,23 @@
+{
+  "overview": "针对通用具身智能学习规模化受限的问题，本文提出了名为Rehearsal的离线基于世界模型的强化学习框架。该框架集成了Saros统一动作条件世界模型与RIMPO策略优化算法，通过自定义工作流和分布式执行实现高效训练。作者声称该框架能将多样化的离线机器人经验转化为策略能力的持续提升，实验显示其具备良好的算力扩展性，并在200项真实操作任务中显著提高了成功率。",
+  "highlights": [
+    {
+      "text": "提出了Rehearsal框架，通过灵活的工作流和高效的分布式执行，支持大规模离线基于世界模型的强化学习。",
+      "evidence": "To this end, we introduce Rehearsal, a flexible and high-performance framework for large-scale offline MBRL that combines customizable learning workflows with efficient distributed execution."
+    },
+    {
+      "text": "RIMPO算法利用短片段模拟和任务评估准则进行策略优化，有效利用离线经验提升机器人任务表现。",
+      "evidence": "RIMPO explores alternative actions in Saros through short rollouts branched from critical decision points and uses task-specific rubrics to assess task progress and execution quality."
+    },
+    {
+      "text": "大规模实验证明，该方法能实现计算资源随吞吐量近线性扩展，并在200项真实操作任务中将平均成功率从62.3%提升至87.4%。",
+      "evidence": "In our performance experiment at scale, RIMPO leverages 2,000 hours of robot experience to improve average task success from 62.3% to 87.4% across 200 real-world manipulation tasks and 3 embodiments."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "世界模型",
+    "离线强化学习",
+    "视觉语言动作"
+  ]
+}

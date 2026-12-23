@@ -1,0 +1,18 @@
+{
+  "overview": "该论文提出了一种名为PRIME的框架，旨在将通用编程智能体的灵活性引入机器人控制。PRIME通过多轮强化学习，使智能体能自主编写并执行Python代码来处理视觉观测、计算轨迹及执行动作。系统通过程序化生成环境规模化训练目标，在无需演示、监督微调或外部感知模型的情况下，利用仅有的二元成功奖励训练27B视觉语言模型。实验表明，该方法在多个模拟基准及真实机械臂操作任务中显著提升了成功率与执行效率。",
+  "highlights": [
+    {
+      "text": "PRIME框架通过多轮强化学习，使智能体能够编写Python代码自主决策并完成复杂操作，在无需外部监督的情况下显著提升了模型性能。",
+      "evidence": "Using only binary success rewards in simulation, we train an open-weight 27B vision-language model without demonstrations, supervised fine-tuning, or external learned perception models."
+    },
+    {
+      "text": "该方法实现了良好的Sim-to-Real迁移能力，在真实xArm7机械臂上取得了92%的任务成功率。",
+      "evidence": "Across 25 matched trials spanning five tasks on a real xArm7, PRIME achieves 92% success, compared with 28% for the base model."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "机器人操作",
+    "Sim-to-Real"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "overview": "针对通用具身导航任务，本文提出了Etak方法。该方法结合现有的视觉语言模型与视觉语言导航模型，引入演化关联记忆模块，通过存储轨迹、原始帧及任务结果，利用语义区域关联来推断未知路径。同时，构建了代理导航框架，由视觉语言模型负责整体监管，视觉语言导航模型执行局部目标，并在执行中进行多级校验。实验表明，该方法在多个基准测试中优于现有的对比方法。",
+  "highlights": [
+    {
+      "text": "Etak利用演化关联记忆模块，通过将不同轨迹的片段按语义区域进行关联，从而推断出机器人从未完整走过的路径。",
+      "evidence": "It associates fragments from different trajectories by semantic region to infer routes the robot has never traveled in full, and each new task confirms or corrects these associations."
+    },
+    {
+      "text": "该方法通过代理导航框架实现了视觉语言模型对整体任务的监管，并配合多级验证机制纠正执行过程中的错误。",
+      "evidence": "An agentic navigation harness lets the VLM supervise the whole task while the VLN model executes local goals, and multi-level verification catches and corrects errors during execution."
+    },
+    {
+      "text": "实验结果显示，在无需额外训练的情况下，Etak在HM3D-OVON、A-EQA及MMI-Nav三个基准测试中均超越了现有基线方法。",
+      "evidence": "Despite requiring no training, Etak outperforms all baselines on every metric across the three benchmarks."
+    }
+  ],
+  "tags": [
+    "导航"
+  ]
+}

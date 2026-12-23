@@ -1,0 +1,18 @@
+{
+  "overview": "针对视觉语言模型在复杂长程导航及通用任务中表现受限的问题，本文提出了WorldWalker方法。该方法通过构建WorldWalker-Harness将导航能力集成到通用编码智能体中，结合监督微调与大规模闭环强化学习进行训练。作者声称，该方法在多个导航基准测试中显著提升了智能体的导航成功率，超越了基础模型及特定对比模型。",
+  "highlights": [
+    {
+      "text": "WorldWalker通过整合导航能力与通用智能体数据，显著提升了模型在导航任务中的表现，成功率从基础模型的42.7%提升至83.4%。",
+      "evidence": "Across four navigation benchmarks, WorldWalker-122B achieves an average success rate (SR) of 83.4%, up from 42.7% for its Qwen3.5-122B-A10B base model and surpassing GPT-6 Astra (79.2%)."
+    },
+    {
+      "text": "研究采用了监督微调与大规模闭环强化学习相结合的训练策略，并在训练后引入策略蒸馏以提升较小规模模型的效率。",
+      "evidence": "We use supervised fine-tuning (SFT) on interleaved image-text navigation trajectories and general-purpose agent data, then apply large-scale closed-loop reinforcement learning (RL) in simulation."
+    }
+  ],
+  "tags": [
+    "导航",
+    "强化学习",
+    "大模型后训练"
+  ]
+}

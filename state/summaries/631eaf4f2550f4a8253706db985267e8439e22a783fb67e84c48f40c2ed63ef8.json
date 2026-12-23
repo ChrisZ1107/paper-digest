@@ -1,0 +1,17 @@
+{
+  "overview": "针对机器人真实环境试错成本高的问题，作者提出CoSiT框架。该方法通过视觉语言模型根据真实场景观测构建3D模拟环境，利用物理引擎生成交互视频，并结合视频扩散模型实现逼真渲染。通过在模拟中积累试错经验，再将其作为辅助信息用于真实机器人任务执行。作者声称该框架能有效缩短机器人的实际操作时间与动作片段数量。",
+  "highlights": [
+    {
+      "text": "提出一种通过构建模拟场景并利用视频扩散模型实现逼真渲染的框架，在视频预测任务中表现优于基准方法。",
+      "evidence": "On the test set of 191 episodes, CoSiT outperforms all four baselines on all six metrics for autoregressive rollouts."
+    },
+    {
+      "text": "利用模拟产生的试错经验辅助真实机器人任务，可显著提升操作效率。",
+      "evidence": "Using the record reduced the total number of action segments by 62.0% and total active execution time by 39.7%."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "Sim-to-Real"
+  ]
+}

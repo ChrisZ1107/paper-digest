@@ -1,0 +1,22 @@
+{
+  "overview": "针对在线强化学习中环境构建困难的问题，本文提出了SOLO框架。该方法利用离线交互轨迹构建自监督任务，训练智能体预测环境中的动作反馈。作者声称，SOLO在代理任务基准上优于行为克隆和世界模型基线，在面对训练集之外的难题时具有更好的泛化性能，并能避免序列学习中的遗忘问题。",
+  "highlights": [
+    {
+      "text": "SOLO通过将离线轨迹转换为自监督任务，使智能体能够学习推理环境动态，从而在代理基准任务中超越了行为克隆和世界模型基线。",
+      "evidence": "Across agent benchmarks, SOLO outperforms behavior cloning and world modeling baselines and provides an effective initialization for online RL."
+    },
+    {
+      "text": "该方法在训练集外的任务上展现了较强的泛化能力，并在相同的环境迁移任务中表现优于行为克隆。",
+      "evidence": "More importantly, SOLO achieves large gains on tasks harder than those seen in training and transfers to a new task in the same environment, where behavior cloning collapses"
+    },
+    {
+      "text": "由于采用在线策略学习，SOLO在处理序列化任务时避免了传统行为克隆容易出现的遗忘问题。",
+      "evidence": "Finally, being on-policy, SOLO avoids the forgetting of behavior cloning when learning new domains sequentially."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "离线强化学习",
+    "推理"
+  ]
+}

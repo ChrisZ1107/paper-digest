@@ -1,0 +1,23 @@
+{
+  "overview": "针对机器人操作中长程规划及场景变化适应性差的问题，本文提出了Native-RUA。该方法通过对预训练视觉语言模型进行持续预训练、监督微调及迭代在线强化学习，使其能够从RGB图像和机器人状态中生成可执行的Python子目标。Native-RUA引入了基于校准相机几何的3D锚点技术及状态版本化记忆机制，实现了闭环的视觉反馈与异常处理。实验结果显示，该方法在多个模拟基准测试中表现出显著的成功率，并在双臂机器人物理平台上验证了其运行能力。",
+  "highlights": [
+    {
+      "text": "Native-RUA通过视觉语言模型的后训练，实现了基于RGB图像和机器人状态生成可执行Python子目标的能力，并利用3D锚点进行对象相对运动控制。",
+      "evidence": "We present Native-RUA, an open-weight VLM post-trained to write executable Python subgoals from RGB views and robot state. The VLM localizes targets in 2D, and calibrated camera geometry lifts those points to 3D anchors for object-relative motion."
+    },
+    {
+      "text": "该方法通过引入状态版本化记忆与被动式执行反馈机制，能够有效处理运动异常及场景变化带来的规划调整需求。",
+      "evidence": "Guarded execution returns fresh observations and structured receipts at subgoal completion or motion anomalies. State-versioned memory carries forward usable 3D anchors and marks older observations for refresh after the scene changes."
+    },
+    {
+      "text": "Native-RUA在RoboDojo、RoboTwin 2.0以及LIBERO系列基准测试中均取得了较高的任务成功率。",
+      "evidence": "Native-RUA-9B achieves 51.3\\% success on RoboDojo, 55.6\\% on randomized RoboTwin~2.0 scenes after clean-only training, and 84.4\\% mean success across LIBERO, LIBERO-PRO, and LIBERO-Plus."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "大模型后训练",
+    "强化学习",
+    "推理"
+  ]
+}

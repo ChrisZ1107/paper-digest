@@ -1,0 +1,17 @@
+{
+  "overview": "本文旨在探究多模态模型中“图像思维”（TWI）机制的有效性。作者通过在监督微调和强化学习阶段对三个代表性框架进行系统性消融实验，评估了其在多项基准测试及不同分辨率图像下的表现。研究结果表明，TWI并非通用的推理辅助工具，而是一种通过补偿输入分辨率缺口来提升性能的习得性策略，在大多数通用任务中其必要性有限。",
+  "highlights": [
+    {
+      "text": "研究发现TWI在通用基准测试中对准确率的提升作用有限，其主要价值在于作为一种解决输入图像与模型焦点处理能力之间分辨率差异的策略。",
+      "evidence": "Together, these findings recast TWI as a learned resolution gap-filling strategy rather than a general reasoning scaffold."
+    },
+    {
+      "text": "实验分析显示，当前的训练模型倾向于在无需额外视觉细节的问题上过度使用定位功能。",
+      "evidence": "Current models use grounding regardless of need, with most grounding done on questions that they already answer correctly."
+    }
+  ],
+  "tags": [
+    "大模型后训练",
+    "推理"
+  ]
+}

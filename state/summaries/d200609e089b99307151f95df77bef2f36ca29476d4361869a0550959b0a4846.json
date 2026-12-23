@@ -1,0 +1,17 @@
+{
+  "overview": "针对机器人导航中难以区分地形可通行性的问题，TerraPlan框架通过从经验中学习穿越成本，保留局部坡度特征并支持对不确定地面进行探测。该框架适用于轮式车辆、四足机器人及铰接式履带机器人（ATR），并利用路径翻转策略（PF-Policy）优化运动规划，实现更有效的地形适应。",
+  "highlights": [
+    {
+      "text": "TerraPlan框架能够通过学习获取穿越成本，结合局部坡度信息，并在探测不确定地面后进行重新规划。",
+      "evidence": "TerraPlan learns crossing costs from experience, preserves local slopes and can replan after probing uncertain ground."
+    },
+    {
+      "text": "在针对ATR的测试中，PF-Policy在模拟任务中实现了93.75%的成功率，优于传统的几何规划和强化学习方法。",
+      "evidence": "On 272 simulated goals used for model selection, PF-Policy achieves 93.75% success, versus 87.50% for geometric planning and 92.28% for reinforcement learning."
+    }
+  ],
+  "tags": [
+    "四足机器人",
+    "导航"
+  ]
+}

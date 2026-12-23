@@ -1,0 +1,533 @@
+{
+  "date": "2026-12-23",
+  "timestamp": "2026-12-23T09:01:15.059962+08:00",
+  "title": "2026-12-23 热门论文 Top 10｜机器人·强化学习·AI",
+  "slug": "2026-12-23",
+  "papers": [
+    {
+      "id": "2612.30215",
+      "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+      "abstract": "Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon navigation and to general-purpose tasks beyond navigation. Even with a harness designed to help them complete navigation tasks, frontier VLMs still exhibit failures such as losing their bearings during extended exploration or stopping prematurely after mistaking a visually similar candidate for the intended target. We introduce WorldWalker, an approach for equipping general-purpose agents with embodied navigation capabilities. We build WorldWalker-Harness (WWH) by extending a general coding agent with navigation capabilities to support interaction with both the physical and digital worlds. We use supervised fine-tuning (SFT) on interleaved image-text navigation trajectories and general-purpose agent data, then apply large-scale closed-loop reinforcement learning (RL) in simulation. Across four navigation benchmarks, WorldWalker-122B achieves an average success rate (SR) of 83.4%, up from 42.7% for its Qwen3.5-122B-A10B base model and surpassing GPT-6 Astra (79.2%). The more efficient WorldWalker-35B achieves 81.7% mean SR after on-policy distillation (OPD) from WorldWalker-122B followed by closed-loop RL.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-18",
+      "age_days": 5.042535416226852,
+      "upvotes": 6,
+      "comments": 2,
+      "stars": 5,
+      "repo": "https://github.com/ZYT-AIM/WorldWalker",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.49687,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 4,
+        "comments": 1,
+        "stars": 3
+      },
+      "score": 5.465,
+      "rule_tags": [
+        "强化学习",
+        "导航"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对视觉语言模型在复杂长程导航及通用任务中表现受限的问题，本文提出了WorldWalker方法。该方法通过构建WorldWalker-Harness将导航能力集成到通用编码智能体中，结合监督微调与大规模闭环强化学习进行训练。作者声称，该方法在多个导航基准测试中显著提升了智能体的导航成功率，超越了基础模型及特定对比模型。",
+        "highlights": [
+          {
+            "text": "WorldWalker通过整合导航能力与通用智能体数据，显著提升了模型在导航任务中的表现，成功率从基础模型的42.7%提升至83.4%。",
+            "evidence": "Across four navigation benchmarks, WorldWalker-122B achieves an average success rate (SR) of 83.4%, up from 42.7% for its Qwen3.5-122B-A10B base model and surpassing GPT-6 Astra (79.2%)."
+          },
+          {
+            "text": "研究采用了监督微调与大规模闭环强化学习相结合的训练策略，并在训练后引入策略蒸馏以提升较小规模模型的效率。",
+            "evidence": "We use supervised fine-tuning (SFT) on interleaved image-text navigation trajectories and general-purpose agent data, then apply large-scale closed-loop reinforcement learning (RL) in simulation."
+          }
+        ],
+        "tags": [
+          "导航",
+          "强化学习",
+          "大模型后训练"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.28879",
+      "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+      "abstract": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language models (VLMs) to multi-turn control, often delegating perception and grasping to external modules or producing step-level actions with limited access to calibrated 3D geometry. We present Native-RUA, an open-weight VLM post-trained to write executable Python subgoals from RGB views and robot state. The VLM localizes targets in 2D, and calibrated camera geometry lifts those points to 3D anchors for object-relative motion. Guarded execution returns fresh observations and structured receipts at subgoal completion or motion anomalies. State-versioned memory carries forward usable 3D anchors and marks older observations for refresh after the scene changes. We curate robot trajectories and train the VLM to use general robot primitives through continual pre-training, supervised fine-tuning (SFT), and iterative online reinforcement learning with consolidation SFT. Native-RUA-9B achieves 51.3\\% success on RoboDojo, 55.6\\% on randomized RoboTwin~2.0 scenes after clean-only training, and 84.4\\% mean success across LIBERO, LIBERO-PRO, and LIBERO-Plus. Physical dual-arm demonstrations show the runtime operating on calibrated hardware. Keywords: Robot-use-agent, Agentic embodied intelligence.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-17",
+      "age_days": 6.042535416226852,
+      "upvotes": 21,
+      "comments": 2,
+      "stars": 13,
+      "repo": "https://github.com/WZDTHU/NativeRUA",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.51509,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 0,
+        "comments": 1,
+        "stars": 2
+      },
+      "score": 5.229,
+      "rule_tags": [
+        "强化学习",
+        "机器人操作",
+        "视觉语言动作"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对机器人操作中长程规划及场景变化适应性差的问题，本文提出了Native-RUA。该方法通过对预训练视觉语言模型进行持续预训练、监督微调及迭代在线强化学习，使其能够从RGB图像和机器人状态中生成可执行的Python子目标。Native-RUA引入了基于校准相机几何的3D锚点技术及状态版本化记忆机制，实现了闭环的视觉反馈与异常处理。实验结果显示，该方法在多个模拟基准测试中表现出显著的成功率，并在双臂机器人物理平台上验证了其运行能力。",
+        "highlights": [
+          {
+            "text": "Native-RUA通过视觉语言模型的后训练，实现了基于RGB图像和机器人状态生成可执行Python子目标的能力，并利用3D锚点进行对象相对运动控制。",
+            "evidence": "We present Native-RUA, an open-weight VLM post-trained to write executable Python subgoals from RGB views and robot state. The VLM localizes targets in 2D, and calibrated camera geometry lifts those points to 3D anchors for object-relative motion."
+          },
+          {
+            "text": "该方法通过引入状态版本化记忆与被动式执行反馈机制，能够有效处理运动异常及场景变化带来的规划调整需求。",
+            "evidence": "Guarded execution returns fresh observations and structured receipts at subgoal completion or motion anomalies. State-versioned memory carries forward usable 3D anchors and marks older observations for refresh after the scene changes."
+          },
+          {
+            "text": "Native-RUA在RoboDojo、RoboTwin 2.0以及LIBERO系列基准测试中均取得了较高的任务成功率。",
+            "evidence": "Native-RUA-9B achieves 51.3\\% success on RoboDojo, 55.6\\% on randomized RoboTwin~2.0 scenes after clean-only training, and 84.4\\% mean success across LIBERO, LIBERO-PRO, and LIBERO-Plus."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "大模型后训练",
+          "强化学习",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.35146",
+      "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+      "abstract": "We study how to post-train open-weight vision-language models as native robot-use agents (RUAs) that generate text commands directly from images, robot state, and instructions. PEAR trained a 27B vision-language model using online reinforcement learning (RL) in simulation and demonstrated zero-shot transfer to real robots. However, when we applied the same approach to Qwen3.5-4B on LIBERO, the model succeeded in only 4 of 1,952 attempts, too few for a single policy update. To address this cold-start problem, we introduce Datum, a simple approach to supervised fine-tuning (SFT) that requires neither human demonstrations nor a stronger teacher model. Datum uses simulator state to generate scripted demonstrations that provide supervision for both reasoning and actions. We augment these demonstrations to help the agent generalize across action representations and recover from execution errors. Surprisingly, SFT alone enabled Datum-4B to match PEAR-27B on LIBERO (74.3% vs. 74.4% success) using about 1/880 of PEAR's estimated training compute on this benchmark. Datum-4B also transferred zero-shot to a real robot while largely retaining its general capabilities. Further online RL raised LIBERO success to 80.6%, with the largest gains on multi-stage tasks that combined familiar skills. Our findings suggest that online RL can improve the reliability of skills learned from demonstrations, while acquiring new skills from task rewards alone remains challenging.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-21",
+      "age_days": 2.0425354162268516,
+      "upvotes": 15,
+      "comments": 1,
+      "stars": 19,
+      "repo": "https://github.com/bennidict23/Datum-4B",
+      "trending_rank": 38,
+      "sources": [
+        "Hugging Face",
+        "arXiv"
+      ],
+      "date_label": "发表",
+      "relevance": 0.4943,
+      "growth": null,
+      "score": 5.083,
+      "rule_tags": [
+        "强化学习",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文研究如何将开放权重视觉语言模型训练为原生机器人使用代理（RUA）。针对在线强化学习在冷启动阶段表现不佳的问题，作者提出了Datum，一种基于监督微调的方法。通过利用模拟器状态生成脚本式演示，并对数据进行增强以提升泛化能力，Datum-4B模型在LIBERO基准测试中仅用极少算力即达到了与大模型相当的性能，并具备实机零样本迁移能力，后续在线强化学习进一步提升了其多阶段任务的成功率。",
+        "highlights": [
+          {
+            "text": "Datum通过监督微调提升了数据效率，在LIBERO基准上仅用极少算力即达到与大规模模型相当的成功率。",
+            "evidence": "Surprisingly, SFT alone enabled Datum-4B to match PEAR-27B on LIBERO (74.3% vs. 74.4% success) using about 1/880 of PEAR's estimated training compute on this benchmark."
+          },
+          {
+            "text": "Datum方法实现了从模拟环境到真实机器人平台的零样本迁移，同时保留了基础的通用功能。",
+            "evidence": "Datum-4B also transferred zero-shot to a real robot while largely retaining its general capabilities."
+          },
+          {
+            "text": "结合在线强化学习可进一步提升技能可靠性，尤其在整合已知技能的多阶段任务中表现显著。",
+            "evidence": "Further online RL raised LIBERO success to 80.6%, with the largest gains on multi-stage tasks that combined familiar skills."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real",
+          "大模型后训练"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.29072",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "abstract": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs. Specifically, Atomic-Task Training addresses the first limitation by splitting demonstrations into short and verifiable tasks. The Thinking Allowance Reward addresses the second by discounting a success only for thinking beyond a per-turn allowance. At inference, we propose Action-aware Context Dropping to keep the context short by removing the reasoning and images of finished subtasks. On LIBERO, PEAR-Go reduces training costs by over 80% and inference token costs by 78%, while improving success rates from 73.4% to 76.5%. On the zero-shot RoboLab benchmark, it reduces inference token costs by 80% while improving success rates from 20.4% to 26.8%.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-17",
+      "age_days": 5.357384953263889,
+      "upvotes": 49,
+      "comments": 3,
+      "stars": 78,
+      "repo": "https://github.com/czg1225/PEAR-Go",
+      "trending_rank": 53,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.45476,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 0,
+        "comments": 0,
+        "stars": 2
+      },
+      "score": 5.024,
+      "rule_tags": [
+        "强化学习",
+        "大模型后训练",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对机器人使用智能体（RUA）在二进制成功奖励下训练成本高昂的问题，本文提出了PEAR-Go后训练方法。通过原子任务分解、引入思维余量奖励以及动作感知上下文剪裁技术，该方法旨在优化训练效率并降低推理开销。实验结果表明，该方法在保持或提升任务成功率的同时，显著降低了训练和推理的计算成本。",
+        "highlights": [
+          {
+            "text": "PEAR-Go通过原子任务训练和思维余量奖励机制，在显著降低训练成本的同时提升了RUA的能力。",
+            "evidence": "To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs."
+          },
+          {
+            "text": "该方法通过动作感知上下文剪裁技术有效减少了推理过程中的冗余信息，大幅降低了推理令牌成本。",
+            "evidence": "At inference, we propose Action-aware Context Dropping to keep the context short by removing the reasoning and images of finished subtasks."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "大模型后训练",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.12272",
+      "title": "Demystifying Thinking With Images",
+      "abstract": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating each of its components at test time, during SFT and during RL across three representative frameworks (Thyme SFT, DeepEyes and Chain-of-Focus), on thirteen benchmarks and on a set of images evaluated at controlled resolutions, and further examine the reduced-input RL recipe of HART. Our findings narrow the scope of this paradigm. (i) On general benchmarks a trained model is on average at least as accurate without TWI, and on high-resolution images it retains most of the gain from grounding alone, without depending on the content of focus. (ii) Given a minimum input resolution to locate grounding, the performance gain of TWI grows with the resolution gap between the input image and the maximum pixels the focus step can provide. (iii) Proper crop feedback after grounding during training is required to improve grounding ability and retain the comparative advantage of TWI on high-resolution benchmarks. (iv) Current models use grounding regardless of need, with most grounding done on questions that they already answer correctly. Finally, controlled changes to training, made one level at a time in Thyme SFT and in RL with a reduced input, show that training the model to use grounding only where the input lacks detail reduces grounding with little or no loss of accuracy. Together, these findings recast TWI as a learned resolution gap-filling strategy rather than a general reasoning scaffold.",
+      "topics": [
+        "强化学习"
+      ],
+      "published": "2026-12-08",
+      "age_days": 15.042535416226851,
+      "upvotes": 151,
+      "comments": 4,
+      "stars": 2,
+      "repo": "https://github.com/Irisicy4/DemystifyingTWI",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.3994,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 15,
+        "comments": 1,
+        "stars": 2
+      },
+      "score": 4.95,
+      "rule_tags": [
+        "强化学习",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文旨在探究多模态模型中“图像思维”（TWI）机制的有效性。作者通过在监督微调和强化学习阶段对三个代表性框架进行系统性消融实验，评估了其在多项基准测试及不同分辨率图像下的表现。研究结果表明，TWI并非通用的推理辅助工具，而是一种通过补偿输入分辨率缺口来提升性能的习得性策略，在大多数通用任务中其必要性有限。",
+        "highlights": [
+          {
+            "text": "研究发现TWI在通用基准测试中对准确率的提升作用有限，其主要价值在于作为一种解决输入图像与模型焦点处理能力之间分辨率差异的策略。",
+            "evidence": "Together, these findings recast TWI as a learned resolution gap-filling strategy rather than a general reasoning scaffold."
+          },
+          {
+            "text": "实验分析显示，当前的训练模型倾向于在无需额外视觉细节的问题上过度使用定位功能。",
+            "evidence": "Current models use grounding regardless of need, with most grounding done on questions that they already answer correctly."
+          }
+        ],
+        "tags": [
+          "大模型后训练",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.34071",
+      "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+      "abstract": "Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting trial record to act on the real robot. At the core of CoSiT is a simulation system that combines physical fidelity with photorealistic rendering. A vision-language agent writes code to construct a 3D scene from a visual observation of the real world. A physics engine simulates robot-object interactions, which we render as physical proxy videos using simplified geometry and materials. To make these proxy videos photorealistic, we curate 3,944 paired real and simulated episodes to train and evaluate an autoregressive video diffusion renderer. On the test set of 191 episodes, CoSiT outperforms all four baselines on all six metrics for autoregressive rollouts. In our ablation, including robot-object interactions in the physical proxy improves video prediction fidelity, reducing LPIPS by 10.4% relative to a proxy that shows only robot motion. To test whether experience gained in CoSiT improves real-robot execution, we deploy the same fixed policy on four tasks with and without its simulation trial record. Using the record reduced the total number of action segments by 62.0% and total active execution time by 39.7%.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-21",
+      "age_days": 2.0425354162268516,
+      "upvotes": 37,
+      "comments": 1,
+      "stars": 11,
+      "repo": "https://github.com/cyw-3d/CoSiT",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face",
+        "arXiv"
+      ],
+      "date_label": "发表",
+      "relevance": 0.44512,
+      "growth": null,
+      "score": 4.787,
+      "rule_tags": [
+        "Sim-to-Real"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对机器人真实环境试错成本高的问题，作者提出CoSiT框架。该方法通过视觉语言模型根据真实场景观测构建3D模拟环境，利用物理引擎生成交互视频，并结合视频扩散模型实现逼真渲染。通过在模拟中积累试错经验，再将其作为辅助信息用于真实机器人任务执行。作者声称该框架能有效缩短机器人的实际操作时间与动作片段数量。",
+        "highlights": [
+          {
+            "text": "提出一种通过构建模拟场景并利用视频扩散模型实现逼真渲染的框架，在视频预测任务中表现优于基准方法。",
+            "evidence": "On the test set of 191 episodes, CoSiT outperforms all four baselines on all six metrics for autoregressive rollouts."
+          },
+          {
+            "text": "利用模拟产生的试错经验辅助真实机器人任务，可显著提升操作效率。",
+            "evidence": "Using the record reduced the total number of action segments by 62.0% and total active execution time by 39.7%."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2611.41797",
+      "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+      "abstract": "Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images. We introduce RoMA, showing that VLMs can turn these native capabilities into both an agentic world model and an end-to-end robot policy. (i) VLM as agentic world model: a VLM coding agent synthesizes 5,000 executable simulation environments, each with an automatically verified success check, enabling RoMA-27B to train with zero external robot data or human demonstrations. (ii) VLM as robot policy: post-training Qwen3.8-27B inside these environments activates closed-loop physical reasoning, combining native 2D grounding, calibrated math over numerical camera and robot inputs, and iterative feedback to plan primitive actions without external perception tools while preserving multimodal and mathematical reasoning on seven benchmarks. (iii) Zero-shot transfer: RoMA-27B transfers directly to unseen simulators, hardware setups, and the real world. Scaling the pool from 100 to 5,000 environments lifts LIBERO-Pro success from 11.07% to 56.07%, with Spatial reaching 70.8% and surpassing policies trained directly with RL on LIBERO. On RoboLab-120, RoMA-27B achieves the highest overall success at 39.3% and a 53.0 Score, outperforming both DROID-trained policies and Isaac Sim RL models. In the real world, it achieves 76.7% success across 30 trials on high-precision tasks including tight-clearance insertion, upright stacking, and multi-stage manipulation. These results show that VLMs can both model physical worlds and act zero-shot via environment scaling, offering a direct path toward universal robot policies.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-11-30",
+      "age_days": 23.04253541622685,
+      "upvotes": 16,
+      "comments": 2,
+      "stars": 312,
+      "repo": "https://github.com/vlm-as-policy/RoMA",
+      "trending_rank": 70,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.50943,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 0,
+        "comments": 0,
+        "stars": 21
+      },
+      "score": 4.772,
+      "rule_tags": [
+        "世界模型",
+        "大模型后训练",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "该研究提出了RoMA框架，探索视觉语言模型（VLM）在机器人控制中的应用。作者利用VLM构建代理世界模型，通过自动合成5000个可执行仿真环境进行训练，无需外部机器人数据或人类示范。该模型作为端到端机器人策略，实现了闭环物理推理，能够处理复杂的视觉和数学输入。实验结果表明，该模型在多个基准测试及真实环境任务中表现优异，展现了其作为通用机器人策略的潜力。",
+        "highlights": [
+          {
+            "text": "利用VLM作为代理世界模型自动合成了5000个仿真环境，实现了零外部数据或人类示范的训练。",
+            "evidence": "a VLM coding agent synthesizes 5,000 executable simulation environments, each with an automatically verified success check, enabling RoMA-27B to train with zero external robot data or human demonstrations."
+          },
+          {
+            "text": "RoMA-27B在LIBERO-Pro和RoboLab-120等基准测试中表现卓越，且具备从模拟器直接迁移到真实世界的能力。",
+            "evidence": "Scaling the pool from 100 to 5,000 environments lifts LIBERO-Pro success from 11.07% to 56.07%, with Spatial reaching 70.8% and surpassing policies trained directly with RL on LIBERO. On RoboLab-120, RoMA-27B achieves the highest overall success at 39.3% and a 53.0 Score, outperforming both DROID-trained policies and Isaac Sim RL models."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real",
+          "视觉语言动作",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.31328",
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "abstract": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Our key idea is to turn offline trajectories into self-supervised tasks that train agents to reason about how actions play out in the environment. Specifically, we replace random actions or observations with plausible alternatives and reward the policy for identifying them in a single response. Across agent benchmarks, SOLO outperforms behavior cloning and world modeling baselines and provides an effective initialization for online RL. More importantly, SOLO achieves large gains on tasks harder than those seen in training and transfers to a new task in the same environment, where behavior cloning collapses, suggesting that learning to reason about environment dynamics helps agents generalize beyond their training data. Finally, being on-policy, SOLO avoids the forgetting of behavior cloning when learning new domains sequentially.",
+      "topics": [
+        "强化学习"
+      ],
+      "published": "2026-12-18",
+      "age_days": 5.042535416226852,
+      "upvotes": 3,
+      "comments": 2,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.44886,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 1,
+        "comments": 1
+      },
+      "score": 4.677,
+      "rule_tags": [
+        "强化学习",
+        "模仿学习",
+        "世界模型"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对在线强化学习中环境构建困难的问题，本文提出了SOLO框架。该方法利用离线交互轨迹构建自监督任务，训练智能体预测环境中的动作反馈。作者声称，SOLO在代理任务基准上优于行为克隆和世界模型基线，在面对训练集之外的难题时具有更好的泛化性能，并能避免序列学习中的遗忘问题。",
+        "highlights": [
+          {
+            "text": "SOLO通过将离线轨迹转换为自监督任务，使智能体能够学习推理环境动态，从而在代理基准任务中超越了行为克隆和世界模型基线。",
+            "evidence": "Across agent benchmarks, SOLO outperforms behavior cloning and world modeling baselines and provides an effective initialization for online RL."
+          },
+          {
+            "text": "该方法在训练集外的任务上展现了较强的泛化能力，并在相同的环境迁移任务中表现优于行为克隆。",
+            "evidence": "More importantly, SOLO achieves large gains on tasks harder than those seen in training and transfers to a new task in the same environment, where behavior cloning collapses"
+          },
+          {
+            "text": "由于采用在线策略学习，SOLO在处理序列化任务时避免了传统行为克隆容易出现的遗忘问题。",
+            "evidence": "Finally, being on-policy, SOLO avoids the forgetting of behavior cloning when learning new domains sequentially."
+          }
+        ],
+        "tags": [
+          "强化学习",
+          "离线强化学习",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.30218",
+      "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
+      "abstract": "General embodied navigation requires a robot to understand requests in any form and reach the right place in any environment. We present Etak, which combines an off-the-shelf vision-language model (VLM) and an off-the-shelf VLN model. At its core is Evolving Associative Memory (EAM), built on the insight that environment knowledge should stay close to raw experience and evolve with every task. EAM keeps the robot's trajectories, raw frames, and task outcomes. It associates fragments from different trajectories by semantic region to infer routes the robot has never traveled in full, and each new task confirms or corrects these associations. An agentic navigation harness lets the VLM supervise the whole task while the VLN model executes local goals, and multi-level verification catches and corrects errors during execution. We compare Etak with 15 state-of-the-art methods (six map-based methods and nine VLN models) on HM3D-OVON, A-EQA, and MMI-Nav, a challenging multi-modal instruction navigation benchmark we propose. Despite requiring no training, Etak outperforms all baselines on every metric across the three benchmarks. Over the strongest baseline on each benchmark, it achieves absolute improvements of 25.0% in success rate on HM3D-OVON, 24.2% in LLM-Match on A-EQA, and 29.4% to 39.1% in success rate on MMI-Nav. The code is available at https://github.com/I-ESC/Etak, and the dataset is available at https://huggingface.co/datasets/iesc/MMI-Nav.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-18",
+      "age_days": 5.042535416226852,
+      "upvotes": 1,
+      "comments": 2,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.45598,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 1,
+        "comments": 2
+      },
+      "score": 4.66,
+      "rule_tags": [
+        "导航"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对通用具身导航任务，本文提出了Etak方法。该方法结合现有的视觉语言模型与视觉语言导航模型，引入演化关联记忆模块，通过存储轨迹、原始帧及任务结果，利用语义区域关联来推断未知路径。同时，构建了代理导航框架，由视觉语言模型负责整体监管，视觉语言导航模型执行局部目标，并在执行中进行多级校验。实验表明，该方法在多个基准测试中优于现有的对比方法。",
+        "highlights": [
+          {
+            "text": "Etak利用演化关联记忆模块，通过将不同轨迹的片段按语义区域进行关联，从而推断出机器人从未完整走过的路径。",
+            "evidence": "It associates fragments from different trajectories by semantic region to infer routes the robot has never traveled in full, and each new task confirms or corrects these associations."
+          },
+          {
+            "text": "该方法通过代理导航框架实现了视觉语言模型对整体任务的监管，并配合多级验证机制纠正执行过程中的错误。",
+            "evidence": "An agentic navigation harness lets the VLM supervise the whole task while the VLN model executes local goals, and multi-level verification catches and corrects errors during execution."
+          },
+          {
+            "text": "实验结果显示，在无需额外训练的情况下，Etak在HM3D-OVON、A-EQA及MMI-Nav三个基准测试中均超越了现有基线方法。",
+            "evidence": "Despite requiring no training, Etak outperforms all baselines on every metric across the three benchmarks."
+          }
+        ],
+        "tags": [
+          "导航"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.04362",
+      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "abstract": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-02",
+      "age_days": 21.04253541622685,
+      "upvotes": 83,
+      "comments": 3,
+      "stars": 466,
+      "repo": "https://github.com/MirroS-Lab/EmbodiVerse",
+      "trending_rank": 64,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.42252,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 1,
+        "comments": 0,
+        "stars": 24
+      },
+      "score": 4.647,
+      "rule_tags": [
+        "足式运动"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对现有物理人工智能基准在机器人平台和任务范围上的局限性，作者提出了EmbodiVerse，这是一个专注于开放世界具身智能的大规模基准测试。该项目包含基于真实场景构建的1000个任务，涵盖143种机器人形态。通过评估在传感器故障、执行器故障等现实扰动下的适应能力，该研究揭示了前沿基础模型在多样化形态操作与运动中的具身感知潜力，同时也指出在实现精确接触控制与动态稳定方面仍面临挑战。",
+        "highlights": [
+          {
+            "text": "EmbodiVerse是首个专注于开放世界具身形态与任务场景的大规模基准，涵盖143种形态和1000个任务。",
+            "evidence": "We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline."
+          },
+          {
+            "text": "该基准通过模拟传感器和执行器故障等实际部署中的扰动，评估了模型在复杂环境下的适应能力。",
+            "evidence": "Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults."
+          },
+          {
+            "text": "实验表明前沿基础模型在不同形态下展现出了一定的具身感知能力，但在精确控制与动态稳定方面仍存在挑战。",
+            "evidence": "Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "足式运动"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    }
+  ],
+  "candidate_count": 1494,
+  "personalization_note": "已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。",
+  "html": "<h1>2026-12-23 热门论文 Top 10</h1>\n<p>机器人 · 强化学习 · 通用 AI</p>\n<p>生成时间：2026-12-23 09:01 CST。从 1494 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>\n<p>候选来源：<a href=\"https://huggingface.co/papers\">Hugging Face Papers</a> 和启用个性化时的 arXiv 新论文。热度分结合热榜位置、点赞、讨论、时间衰减及已观测到的增长；不代表学术质量，也不覆盖全部 arXiv 论文。</p>\n<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>\n<h2>1. WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-18 · 综合分 5.46</p>\n<p>Zotero 摘要相关性：0.497（相似度分数，不是概率）。</p>\n<p>HF 点赞 6 · 讨论 2 · 仓库累计 Star 5（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +4 · 讨论 +1 · Star +3。</p>\n<p><strong>规则标签：</strong>强化学习 · 导航</p>\n<p><strong>中文概述：</strong>针对视觉语言模型在复杂长程导航及通用任务中表现受限的问题，本文提出了WorldWalker方法。该方法通过构建WorldWalker-Harness将导航能力集成到通用编码智能体中，结合监督微调与大规模闭环强化学习进行训练。作者声称，该方法在多个导航基准测试中显著提升了智能体的导航成功率，超越了基础模型及特定对比模型。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>WorldWalker通过整合导航能力与通用智能体数据，显著提升了模型在导航任务中的表现，成功率从基础模型的42.7%提升至83.4%。<br><small>摘要依据：Across four navigation benchmarks, WorldWalker-122B achieves an average success rate (SR) of 83.4%, up from 42.7% for its Qwen3.5-122B-A10B base model and surpassing GPT-6 Astra (79.2%).</small></li>\n<li>研究采用了监督微调与大规模闭环强化学习相结合的训练策略，并在训练后引入策略蒸馏以提升较小规模模型的效率。<br><small>摘要依据：We use supervised fine-tuning (SFT) on interleaved image-text navigation trajectories and general-purpose agent data, then apply large-scale closed-loop reinforcement learning (RL) in simulation.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>导航 · 强化学习 · 大模型后训练</p>\n<p><strong>原文摘要节选：</strong>Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon navigation and to general-purpose tasks beyond navigation. Even with a harness designed to help them complete navigation tasks, frontier VLMs still exhibit failures such as losing their bearings during extended exploration or stopping prematurely after mistaking a visually similar candidate for the intended target. We introduce WorldWalker, an approach for equipping general-purpose agents with embodied navigation capabilities. We build WorldWalker-Harness (WWH) by extending a general coding agent with navigation…</p>\n<p><a href=\"https://arxiv.org/abs/2612.30215\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.30215\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.30215\">讨论与热度</a> · <a href=\"https://github.com/ZYT-AIM/WorldWalker\">代码</a></p><hr>\n<h2>2. Native-RUA: Learning to Use Robots Beyond Action Policies</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-17 · 综合分 5.23</p>\n<p>Zotero 摘要相关性：0.515（相似度分数，不是概率）。</p>\n<p>HF 点赞 21 · 讨论 2 · 仓库累计 Star 13（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +0 · 讨论 +1 · Star +2。</p>\n<p><strong>规则标签：</strong>强化学习 · 机器人操作 · 视觉语言动作</p>\n<p><strong>中文概述：</strong>针对机器人操作中长程规划及场景变化适应性差的问题，本文提出了Native-RUA。该方法通过对预训练视觉语言模型进行持续预训练、监督微调及迭代在线强化学习，使其能够从RGB图像和机器人状态中生成可执行的Python子目标。Native-RUA引入了基于校准相机几何的3D锚点技术及状态版本化记忆机制，实现了闭环的视觉反馈与异常处理。实验结果显示，该方法在多个模拟基准测试中表现出显著的成功率，并在双臂机器人物理平台上验证了其运行能力。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>Native-RUA通过视觉语言模型的后训练，实现了基于RGB图像和机器人状态生成可执行Python子目标的能力，并利用3D锚点进行对象相对运动控制。<br><small>摘要依据：We present Native-RUA, an open-weight VLM post-trained to write executable Python subgoals from RGB views and robot state. The VLM localizes targets in 2D, and calibrated camera geometry lifts those points to 3D anchors for object-relative motion.</small></li>\n<li>该方法通过引入状态版本化记忆与被动式执行反馈机制，能够有效处理运动异常及场景变化带来的规划调整需求。<br><small>摘要依据：Guarded execution returns fresh observations and structured receipts at subgoal completion or motion anomalies. State-versioned memory carries forward usable 3D anchors and marks older observations for refresh after the scene changes.</small></li>\n<li>Native-RUA在RoboDojo、RoboTwin 2.0以及LIBERO系列基准测试中均取得了较高的任务成功率。<br><small>摘要依据：Native-RUA-9B achieves 51.3\\% success on RoboDojo, 55.6\\% on randomized RoboTwin~2.0 scenes after clean-only training, and 84.4\\% mean success across LIBERO, LIBERO-PRO, and LIBERO-Plus.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 大模型后训练 · 强化学习 · 推理</p>\n<p><strong>原文摘要节选：</strong>Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language models (VLMs) to multi-turn control, often delegating perception and grasping to external modules or producing step-level actions with limited access to calibrated 3D geometry. We present Native-RUA, an open-weight VLM post-trained to write executable Python subgoals from RGB views and robot state. The VLM localizes targets in 2D, and calibrated camera geometry lifts those points to 3D anchors for object-relative motion. Guarded execution returns fresh observations and structured receipts at subgoal completion or motion anomalies.…</p>\n<p><a href=\"https://arxiv.org/abs/2612.28879\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.28879\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.28879\">讨论与热度</a> · <a href=\"https://github.com/WZDTHU/NativeRUA\">代码</a></p><hr>\n<h2>3. Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-21 · 综合分 5.08</p>\n<p>Zotero 摘要相关性：0.494（相似度分数，不是概率）。</p>\n<p>HF 点赞 15 · 讨论 1 · 本次 HF 热榜第 38 位 · 仓库累计 Star 19（仓库可能包含多篇论文）</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · 推理</p>\n<p><strong>中文概述：</strong>本文研究如何将开放权重视觉语言模型训练为原生机器人使用代理（RUA）。针对在线强化学习在冷启动阶段表现不佳的问题，作者提出了Datum，一种基于监督微调的方法。通过利用模拟器状态生成脚本式演示，并对数据进行增强以提升泛化能力，Datum-4B模型在LIBERO基准测试中仅用极少算力即达到了与大模型相当的性能，并具备实机零样本迁移能力，后续在线强化学习进一步提升了其多阶段任务的成功率。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>Datum通过监督微调提升了数据效率，在LIBERO基准上仅用极少算力即达到与大规模模型相当的成功率。<br><small>摘要依据：Surprisingly, SFT alone enabled Datum-4B to match PEAR-27B on LIBERO (74.3% vs. 74.4% success) using about 1/880 of PEAR&#x27;s estimated training compute on this benchmark.</small></li>\n<li>Datum方法实现了从模拟环境到真实机器人平台的零样本迁移，同时保留了基础的通用功能。<br><small>摘要依据：Datum-4B also transferred zero-shot to a real robot while largely retaining its general capabilities.</small></li>\n<li>结合在线强化学习可进一步提升技能可靠性，尤其在整合已知技能的多阶段任务中表现显著。<br><small>摘要依据：Further online RL raised LIBERO success to 80.6%, with the largest gains on multi-stage tasks that combined familiar skills.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real · 大模型后训练</p>\n<p><strong>原文摘要节选：</strong>We study how to post-train open-weight vision-language models as native robot-use agents (RUAs) that generate text commands directly from images, robot state, and instructions. PEAR trained a 27B vision-language model using online reinforcement learning (RL) in simulation and demonstrated zero-shot transfer to real robots. However, when we applied the same approach to Qwen3.5-4B on LIBERO, the model succeeded in only 4 of 1,952 attempts, too few for a single policy update. To address this cold-start problem, we introduce Datum, a simple approach to supervised fine-tuning (SFT) that requires neither human demonstrations nor a stronger teacher model. Datum uses simulator state to generate scripted demonstrations that provide supervision for both reasoning and actions. We augment these…</p>\n<p><a href=\"https://arxiv.org/abs/2612.35146\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.35146\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.35146\">讨论与热度</a> · <a href=\"https://github.com/bennidict23/Datum-4B\">代码</a></p><hr>\n<h2>4. PEAR-Go: Learning to Use Robots Efficiently</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-17 · 综合分 5.02</p>\n<p>Zotero 摘要相关性：0.455（相似度分数，不是概率）。</p>\n<p>HF 点赞 49 · 讨论 3 · 本次 HF 热榜第 53 位 · 仓库累计 Star 78（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +0 · 讨论 +0 · Star +2。</p>\n<p><strong>规则标签：</strong>强化学习 · 大模型后训练 · 推理</p>\n<p><strong>中文概述：</strong>针对机器人使用智能体（RUA）在二进制成功奖励下训练成本高昂的问题，本文提出了PEAR-Go后训练方法。通过原子任务分解、引入思维余量奖励以及动作感知上下文剪裁技术，该方法旨在优化训练效率并降低推理开销。实验结果表明，该方法在保持或提升任务成功率的同时，显著降低了训练和推理的计算成本。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>PEAR-Go通过原子任务训练和思维余量奖励机制，在显著降低训练成本的同时提升了RUA的能力。<br><small>摘要依据：To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs.</small></li>\n<li>该方法通过动作感知上下文剪裁技术有效减少了推理过程中的冗余信息，大幅降低了推理令牌成本。<br><small>摘要依据：At inference, we propose Action-aware Context Dropping to keep the context short by removing the reasoning and images of finished subtasks.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 大模型后训练 · 推理</p>\n<p><strong>原文摘要节选：</strong>Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs. Specifically, Atomic-Task Training addresses the first limitation by splitting demonstrations into short and verifiable tasks. The Thinking Allowance Reward addresses the second by discounting a success only for thinking beyond a per-turn…</p>\n<p><a href=\"https://arxiv.org/abs/2612.29072\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.29072\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.29072\">讨论与热度</a> · <a href=\"https://github.com/czg1225/PEAR-Go\">代码</a></p><hr>\n<h2>5. Demystifying Thinking With Images</h2>\n<p><strong>强化学习</strong> · 发表 2026-12-08 · 综合分 4.95</p>\n<p>Zotero 摘要相关性：0.399（相似度分数，不是概率）。</p>\n<p>HF 点赞 151 · 讨论 4 · 仓库累计 Star 2（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +15 · 讨论 +1 · Star +2。</p>\n<p><strong>规则标签：</strong>强化学习 · 推理</p>\n<p><strong>中文概述：</strong>本文旨在探究多模态模型中“图像思维”（TWI）机制的有效性。作者通过在监督微调和强化学习阶段对三个代表性框架进行系统性消融实验，评估了其在多项基准测试及不同分辨率图像下的表现。研究结果表明，TWI并非通用的推理辅助工具，而是一种通过补偿输入分辨率缺口来提升性能的习得性策略，在大多数通用任务中其必要性有限。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>研究发现TWI在通用基准测试中对准确率的提升作用有限，其主要价值在于作为一种解决输入图像与模型焦点处理能力之间分辨率差异的策略。<br><small>摘要依据：Together, these findings recast TWI as a learned resolution gap-filling strategy rather than a general reasoning scaffold.</small></li>\n<li>实验分析显示，当前的训练模型倾向于在无需额外视觉细节的问题上过度使用定位功能。<br><small>摘要依据：Current models use grounding regardless of need, with most grounding done on questions that they already answer correctly.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>大模型后训练 · 推理</p>\n<p><strong>原文摘要节选：</strong>Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating each of its components at test time, during SFT and during RL across three representative frameworks (Thyme SFT, DeepEyes and Chain-of-Focus), on thirteen benchmarks and on a set of images evaluated at controlled resolutions, and further examine the reduced-input RL recipe of HART. Our findings narrow the scope…</p>\n<p><a href=\"https://arxiv.org/abs/2612.12272\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.12272\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.12272\">讨论与热度</a> · <a href=\"https://github.com/Irisicy4/DemystifyingTWI\">代码</a></p><hr>\n<h2>6. CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation</h2>\n<p><strong>机器人</strong> · 发表 2026-12-21 · 综合分 4.79</p>\n<p>Zotero 摘要相关性：0.445（相似度分数，不是概率）。</p>\n<p>HF 点赞 37 · 讨论 1 · 仓库累计 Star 11（仓库可能包含多篇论文）</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>Sim-to-Real</p>\n<p><strong>中文概述：</strong>针对机器人真实环境试错成本高的问题，作者提出CoSiT框架。该方法通过视觉语言模型根据真实场景观测构建3D模拟环境，利用物理引擎生成交互视频，并结合视频扩散模型实现逼真渲染。通过在模拟中积累试错经验，再将其作为辅助信息用于真实机器人任务执行。作者声称该框架能有效缩短机器人的实际操作时间与动作片段数量。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出一种通过构建模拟场景并利用视频扩散模型实现逼真渲染的框架，在视频预测任务中表现优于基准方法。<br><small>摘要依据：On the test set of 191 episodes, CoSiT outperforms all four baselines on all six metrics for autoregressive rollouts.</small></li>\n<li>利用模拟产生的试错经验辅助真实机器人任务，可显著提升操作效率。<br><small>摘要依据：Using the record reduced the total number of action segments by 62.0% and total active execution time by 39.7%.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting trial record to act on the real robot. At the core of CoSiT is a simulation system that combines physical fidelity with photorealistic rendering. A vision-language agent writes code to construct a 3D scene from a visual observation of the real world. A physics engine simulates robot-object interactions, which we render as physical proxy videos using simplified geometry and materials. To make these proxy videos photorealistic, we curate 3,944 paired real and simulated episodes to train and evaluate an autoregressive video diffusion renderer. On the test set of…</p>\n<p><a href=\"https://arxiv.org/abs/2612.34071\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.34071\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.34071\">讨论与热度</a> · <a href=\"https://github.com/cyw-3d/CoSiT\">代码</a></p><hr>\n<h2>7. RoMA: VLM as Universal Robot Policy via Environment Scaling</h2>\n<p><strong>机器人</strong> · 发表 2026-11-30 · 综合分 4.77</p>\n<p>Zotero 摘要相关性：0.509（相似度分数，不是概率）。</p>\n<p>HF 点赞 16 · 讨论 2 · 本次 HF 热榜第 70 位 · 仓库累计 Star 312（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +0 · 讨论 +0 · Star +21。</p>\n<p><strong>规则标签：</strong>世界模型 · 大模型后训练 · 推理</p>\n<p><strong>中文概述：</strong>该研究提出了RoMA框架，探索视觉语言模型（VLM）在机器人控制中的应用。作者利用VLM构建代理世界模型，通过自动合成5000个可执行仿真环境进行训练，无需外部机器人数据或人类示范。该模型作为端到端机器人策略，实现了闭环物理推理，能够处理复杂的视觉和数学输入。实验结果表明，该模型在多个基准测试及真实环境任务中表现优异，展现了其作为通用机器人策略的潜力。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>利用VLM作为代理世界模型自动合成了5000个仿真环境，实现了零外部数据或人类示范的训练。<br><small>摘要依据：a VLM coding agent synthesizes 5,000 executable simulation environments, each with an automatically verified success check, enabling RoMA-27B to train with zero external robot data or human demonstrations.</small></li>\n<li>RoMA-27B在LIBERO-Pro和RoboLab-120等基准测试中表现卓越，且具备从模拟器直接迁移到真实世界的能力。<br><small>摘要依据：Scaling the pool from 100 to 5,000 environments lifts LIBERO-Pro success from 11.07% to 56.07%, with Spatial reaching 70.8% and surpassing policies trained directly with RL on LIBERO. On RoboLab-120, RoMA-27B achieves the highest overall success at 39.3% and a 53.0 Score, outperforming both DROID-trained policies and Isaac Sim RL models.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real · 视觉语言动作 · 推理</p>\n<p><strong>原文摘要节选：</strong>Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images. We introduce RoMA, showing that VLMs can turn these native capabilities into both an agentic world model and an end-to-end robot policy. (i) VLM as agentic world model: a VLM coding agent synthesizes 5,000 executable simulation environments, each with an automatically verified success check, enabling RoMA-27B to train with zero external robot data or human demonstrations. (ii) VLM as robot policy: post-training Qwen3.8-27B inside these environments activates closed-loop physical reasoning, combining native 2D grounding, calibrated math over numerical camera and robot inputs, and iterative…</p>\n<p><a href=\"https://arxiv.org/abs/2611.41797\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2611.41797\">PDF</a> · <a href=\"https://huggingface.co/papers/2611.41797\">讨论与热度</a> · <a href=\"https://github.com/vlm-as-policy/RoMA\">代码</a></p><hr>\n<h2>8. SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions</h2>\n<p><strong>强化学习</strong> · 发表 2026-12-18 · 综合分 4.68</p>\n<p>Zotero 摘要相关性：0.449（相似度分数，不是概率）。</p>\n<p>HF 点赞 3 · 讨论 2</p>\n<p>较上次观测（1.0 天前）：点赞 +1 · 讨论 +1。</p>\n<p><strong>规则标签：</strong>强化学习 · 模仿学习 · 世界模型</p>\n<p><strong>中文概述：</strong>针对在线强化学习中环境构建困难的问题，本文提出了SOLO框架。该方法利用离线交互轨迹构建自监督任务，训练智能体预测环境中的动作反馈。作者声称，SOLO在代理任务基准上优于行为克隆和世界模型基线，在面对训练集之外的难题时具有更好的泛化性能，并能避免序列学习中的遗忘问题。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>SOLO通过将离线轨迹转换为自监督任务，使智能体能够学习推理环境动态，从而在代理基准任务中超越了行为克隆和世界模型基线。<br><small>摘要依据：Across agent benchmarks, SOLO outperforms behavior cloning and world modeling baselines and provides an effective initialization for online RL.</small></li>\n<li>该方法在训练集外的任务上展现了较强的泛化能力，并在相同的环境迁移任务中表现优于行为克隆。<br><small>摘要依据：More importantly, SOLO achieves large gains on tasks harder than those seen in training and transfers to a new task in the same environment, where behavior cloning collapses</small></li>\n<li>由于采用在线策略学习，SOLO在处理序列化任务时避免了传统行为克隆容易出现的遗忘问题。<br><small>摘要依据：Finally, being on-policy, SOLO avoids the forgetting of behavior cloning when learning new domains sequentially.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>强化学习 · 离线强化学习 · 推理</p>\n<p><strong>原文摘要节选：</strong>Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Our key idea is to turn offline trajectories into self-supervised tasks that train agents to reason about how actions play out in the environment. Specifically, we replace random actions or observations with plausible alternatives and reward the policy for identifying them in a single response. Across agent benchmarks, SOLO outperforms behavior cloning and world modeling baselines and provides an effective initialization for online RL.…</p>\n<p><a href=\"https://arxiv.org/abs/2612.31328\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.31328\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.31328\">讨论与热度</a></p><hr>\n<h2>9. Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness</h2>\n<p><strong>机器人</strong> · 发表 2026-12-18 · 综合分 4.66</p>\n<p>Zotero 摘要相关性：0.456（相似度分数，不是概率）。</p>\n<p>HF 点赞 1 · 讨论 2</p>\n<p>较上次观测（1.0 天前）：点赞 +1 · 讨论 +2。</p>\n<p><strong>规则标签：</strong>导航</p>\n<p><strong>中文概述：</strong>针对通用具身导航任务，本文提出了Etak方法。该方法结合现有的视觉语言模型与视觉语言导航模型，引入演化关联记忆模块，通过存储轨迹、原始帧及任务结果，利用语义区域关联来推断未知路径。同时，构建了代理导航框架，由视觉语言模型负责整体监管，视觉语言导航模型执行局部目标，并在执行中进行多级校验。实验表明，该方法在多个基准测试中优于现有的对比方法。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>Etak利用演化关联记忆模块，通过将不同轨迹的片段按语义区域进行关联，从而推断出机器人从未完整走过的路径。<br><small>摘要依据：It associates fragments from different trajectories by semantic region to infer routes the robot has never traveled in full, and each new task confirms or corrects these associations.</small></li>\n<li>该方法通过代理导航框架实现了视觉语言模型对整体任务的监管，并配合多级验证机制纠正执行过程中的错误。<br><small>摘要依据：An agentic navigation harness lets the VLM supervise the whole task while the VLN model executes local goals, and multi-level verification catches and corrects errors during execution.</small></li>\n<li>实验结果显示，在无需额外训练的情况下，Etak在HM3D-OVON、A-EQA及MMI-Nav三个基准测试中均超越了现有基线方法。<br><small>摘要依据：Despite requiring no training, Etak outperforms all baselines on every metric across the three benchmarks.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>导航</p>\n<p><strong>原文摘要节选：</strong>General embodied navigation requires a robot to understand requests in any form and reach the right place in any environment. We present Etak, which combines an off-the-shelf vision-language model (VLM) and an off-the-shelf VLN model. At its core is Evolving Associative Memory (EAM), built on the insight that environment knowledge should stay close to raw experience and evolve with every task. EAM keeps the robot&#x27;s trajectories, raw frames, and task outcomes. It associates fragments from different trajectories by semantic region to infer routes the robot has never traveled in full, and each new task confirms or corrects these associations. An agentic navigation harness lets the VLM supervise the whole task while the VLN model executes local goals, and multi-level verification catches and…</p>\n<p><a href=\"https://arxiv.org/abs/2612.30218\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.30218\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.30218\">讨论与热度</a></p><hr>\n<h2>10. EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments</h2>\n<p><strong>机器人</strong> · 发表 2026-12-02 · 综合分 4.65</p>\n<p>Zotero 摘要相关性：0.423（相似度分数，不是概率）。</p>\n<p>HF 点赞 83 · 讨论 3 · 本次 HF 热榜第 64 位 · 仓库累计 Star 466（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +1 · 讨论 +0 · Star +24。</p>\n<p><strong>规则标签：</strong>足式运动</p>\n<p><strong>中文概述：</strong>针对现有物理人工智能基准在机器人平台和任务范围上的局限性，作者提出了EmbodiVerse，这是一个专注于开放世界具身智能的大规模基准测试。该项目包含基于真实场景构建的1000个任务，涵盖143种机器人形态。通过评估在传感器故障、执行器故障等现实扰动下的适应能力，该研究揭示了前沿基础模型在多样化形态操作与运动中的具身感知潜力，同时也指出在实现精确接触控制与动态稳定方面仍面临挑战。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>EmbodiVerse是首个专注于开放世界具身形态与任务场景的大规模基准，涵盖143种形态和1000个任务。<br><small>摘要依据：We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline.</small></li>\n<li>该基准通过模拟传感器和执行器故障等实际部署中的扰动，评估了模型在复杂环境下的适应能力。<br><small>摘要依据：Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults.</small></li>\n<li>实验表明前沿基础模型在不同形态下展现出了一定的具身感知能力，但在精确控制与动态稳定方面仍存在挑战。<br><small>摘要依据：Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 足式运动</p>\n<p><strong>原文摘要节选：</strong>Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and…</p>\n<p><a href=\"https://arxiv.org/abs/2612.04362\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.04362\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.04362\">讨论与热度</a> · <a href=\"https://github.com/MirroS-Lab/EmbodiVerse\">代码</a></p><hr>"
+}

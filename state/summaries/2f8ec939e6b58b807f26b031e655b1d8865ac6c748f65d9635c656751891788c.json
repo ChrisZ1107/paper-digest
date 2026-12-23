@@ -1,0 +1,22 @@
+{
+  "overview": "本文研究如何将开放权重视觉语言模型训练为原生机器人使用代理（RUA）。针对在线强化学习在冷启动阶段表现不佳的问题，作者提出了Datum，一种基于监督微调的方法。通过利用模拟器状态生成脚本式演示，并对数据进行增强以提升泛化能力，Datum-4B模型在LIBERO基准测试中仅用极少算力即达到了与大模型相当的性能，并具备实机零样本迁移能力，后续在线强化学习进一步提升了其多阶段任务的成功率。",
+  "highlights": [
+    {
+      "text": "Datum通过监督微调提升了数据效率，在LIBERO基准上仅用极少算力即达到与大规模模型相当的成功率。",
+      "evidence": "Surprisingly, SFT alone enabled Datum-4B to match PEAR-27B on LIBERO (74.3% vs. 74.4% success) using about 1/880 of PEAR's estimated training compute on this benchmark."
+    },
+    {
+      "text": "Datum方法实现了从模拟环境到真实机器人平台的零样本迁移，同时保留了基础的通用功能。",
+      "evidence": "Datum-4B also transferred zero-shot to a real robot while largely retaining its general capabilities."
+    },
+    {
+      "text": "结合在线强化学习可进一步提升技能可靠性，尤其在整合已知技能的多阶段任务中表现显著。",
+      "evidence": "Further online RL raised LIBERO success to 80.6%, with the largest gains on multi-stage tasks that combined familiar skills."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "Sim-to-Real",
+    "大模型后训练"
+  ]
+}

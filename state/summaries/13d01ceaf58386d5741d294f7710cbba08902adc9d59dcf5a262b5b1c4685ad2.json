@@ -1,0 +1,14 @@
+{
+  "overview": "针对建筑工地环境下现有导航系统依赖模块化流水线导致性能下降的问题，本文提出了一种基于端到端强化学习的四足机器人感知到指令导航框架。该方法分为两个阶段进行训练：首先训练低层运动控制器以实现粗糙地形下的稳健移动，随后利用视觉输入训练高层控制器，输出控制指令以引导机器人实现目标导向导航与避障。实验结果显示，该系统提升了复杂环境下的导航成功率。",
+  "highlights": [
+    {
+      "text": "提出了一种将视觉观测直接映射为导航策略的端到端强化学习框架，有效提升了建筑工地的导航成功率。",
+      "evidence": "We compared our end-to-end navigation system with a modular baseline and our proposed method improved the success rate from 67.00% to 76.50%."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "四足机器人",
+    "导航"
+  ]
+}
