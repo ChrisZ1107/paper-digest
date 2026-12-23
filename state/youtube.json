@@ -6969,6 +6969,32 @@
           "abstract_zh": "三体问题可以追溯到牛顿时代，是物理学中最基本的问题之一：给定三个物体的质量、初始位置和速度，预测它们在牛顿引力作用下的未来位置。二体问题可以利用开普勒定律高效求解，但加入第三个物体使得动力学系统变得不可积。虽然不可积性和其他复杂性特征已被广泛研究，但关于是否能存在一种高效算法来近似求解一般三体运动的问题此前一直未有定论。我们给出了否定回答：三体问题与任何利用内存大小随输入规模多项式增长即可解决的问题一样困难。因此，它属于PSPACE-hard类问题，至少与NP-complete问题一样困难，且通常被认为比后者复杂得多。我们的结果表明，一般而言，不存在高效算法能够将三体之间的距离近似到输入长度指数级大的因子范围内。该结果在具有有理数输入的标准计算模型中成立，即便对于保证无碰撞的平面轨迹，甚至在预测时间固定的情况下也是如此。该定理的主要证明是利用AI发现的，并在Lean中进行了形式化验证。归约的主要思想是通过两个物体围绕一个较重第三天体运行时的相互引力偏转来实现逻辑运算。"
         }
       ]
+    },
+    "xXYlQn-hpu0": {
+      "video_id": "xXYlQn-hpu0",
+      "video_title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling (Dec 2026)",
+      "published": "2026-12-23",
+      "video_url": "https://www.youtube.com/watch?v=xXYlQn-hpu0",
+      "papers": [
+        {
+          "id": "2612.27713",
+          "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.27713"
+        }
+      ]
+    },
+    "BjS7TswNyvU": {
+      "video_id": "BjS7TswNyvU",
+      "video_title": "Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution (Dec 2026)",
+      "published": "2026-12-23",
+      "video_url": "https://www.youtube.com/watch?v=BjS7TswNyvU",
+      "papers": [
+        {
+          "id": "2612.26114",
+          "title": "Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.26114"
+        }
+      ]
     }
   }
 }
