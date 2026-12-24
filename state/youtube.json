@@ -6999,6 +6999,36 @@
           "abstract_zh": "仅仅在视觉上令人信服的真实到仿真（real-to-sim）回放并不能保证控制器在物理硬件上能够成功运行。对于具身智能体而言，数字孪生只有在实现“从真实到仿真再到从仿真到真实（sim-to-real）”的过程中才具有价值，即让智能体在真实的硬件特性下进行训练，部署到机器人上，并利用真实日志来优化数字孪生模型。我们提出了Narcissus，一个用于任意视频和任意机器人的开源真实到仿真框架，旨在实现从仿真到真实智能体的演进。基于普通的机器人视频和已知的机器人几何结构（在可用时结合关节或深度日志），Narcissus将快速物理引擎与离线路径追踪相机光学系统解耦，在统一的无焊接摩擦求解器中整合了刚体、弹性毛绒、线缆和薄片，并结合了可配置的硬件压力测试套件、自主恢复机制以及真实反馈校准。在各类桌面、双臂、移动和人形机器人实验中，Narcissus构建了高保真的数字孪生模型，盲视视觉语言评估器对真实帧与渲染帧的判别准确率接近随机水平，未经修改的π0.5策略实现了零样本（zero-shot）运行，而配备辅助编码智能体的模型通过了基准模型独立运行时无法通过的物理和视觉检查。在我们的双臂YAM工作站上，基于故障驱动的规则演化在无需更新权重的情况下，在仿真中解决了全板拼图组装任务；在单个物理马赛克上进行一次校准后，模型可直接转移到五个未见过的布局中运行，期间无任何安全停机或人工重置，而零样本和单样本（one-shot）的真实到仿真基准方法在硬件上均失败了。"
         }
       ]
+    },
+    "21xcqcDjuj0": {
+      "video_id": "21xcqcDjuj0",
+      "papers": []
+    },
+    "3FpmiWeGtQI": {
+      "video_id": "3FpmiWeGtQI",
+      "video_title": "Chaff Bugs: Deterring Attackers by Making Software Buggier (Aug 2018)",
+      "published": "2026-12-24",
+      "video_url": "https://www.youtube.com/watch?v=3FpmiWeGtQI",
+      "papers": [
+        {
+          "id": "1808.00659",
+          "title": "Chaff Bugs: Deterring Attackers by Making Software Buggier (Aug 2018)",
+          "url": "https://arxiv.org/abs/1808.00659"
+        }
+      ]
+    },
+    "4Svo_Zlk_Eo": {
+      "video_id": "4Svo_Zlk_Eo",
+      "video_title": "Small Hyperbolic Blocks, Direction-and-Magnitude Optimization, and Brier Scores for Embedding…",
+      "published": "2026-12-24",
+      "video_url": "https://www.youtube.com/watch?v=4Svo_Zlk_Eo",
+      "papers": [
+        {
+          "id": "2612.32595",
+          "title": "Small Hyperbolic Blocks, Direction-and-Magnitude Optimization, and Brier Scores for Embedding Hierarchies (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.32595"
+        }
+      ]
     }
   }
 }
