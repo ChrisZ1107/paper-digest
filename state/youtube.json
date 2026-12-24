@@ -7013,7 +7013,9 @@
         {
           "id": "1808.00659",
           "title": "Chaff Bugs: Deterring Attackers by Making Software Buggier (Aug 2018)",
-          "url": "https://arxiv.org/abs/1808.00659"
+          "url": "https://arxiv.org/abs/1808.00659",
+          "abstract": "Sophisticated attackers find bugs in software, evaluate their exploitability, and then create and launch exploits for bugs found to be exploitable. Most efforts to secure software attempt either to eliminate bugs or to add mitigations that make exploitation more difficult. In this paper, we introduce a new defensive technique called chaff bugs, which instead target the bug discovery and exploit creation stages of this process. Rather than eliminating bugs, we instead add large numbers of bugs that are provably (but not obviously) non-exploitable. Attackers who attempt to find and exploit bugs in software will, with high probability, find an intentionally placed non-exploitable bug and waste precious resources in trying to build a working exploit. We develop two strategies for ensuring non-exploitability and use them to automatically add thousands of non-exploitable bugs to real-world software such as nginx and libFLAC; we show that the functionality of the software is not harmed and demonstrate that our bugs look exploitable to current triage tools. We believe that chaff bugs can serve as an effective deterrent against both human attackers and automated Cyber Reasoning Systems (CRSes).",
+          "abstract_zh": "老练的攻击者会寻找软件漏洞，评估其可利用性，然后针对被发现可利用的漏洞创建并发布漏洞利用程序。大多数保障软件安全的努力要么试图消除漏洞，要么增加使漏洞利用变得更加困难的防御措施。在本文中，我们引入了一种名为“干扰漏洞”（chaff bugs）的新型防御技术，该技术旨在针对这一过程中的漏洞发现和漏洞利用创建阶段。我们不再是消除漏洞，而是添加了大量可被证明（但并不显眼）为不可利用的漏洞。试图在软件中发现和利用漏洞的攻击者将极有可能找到一个被故意放置的不可利用漏洞，并在试图构建有效的漏洞利用程序时浪费宝贵的资源。我们开发了两种确保不可利用性的策略，并利用它们自动向nginx和libFLAC等真实世界软件中添加了数千个不可利用的漏洞；我们证明了软件的功能并未受到损害，并证明了我们的漏洞在当前的分类工具看来是可利用的。我们认为，干扰漏洞可以作为一种有效的威慑手段，既能应对人类攻击者，也能应对自动化的网络推理系统（CRSes）。"
         }
       ]
     },
@@ -7026,7 +7028,9 @@
         {
           "id": "2612.32595",
           "title": "Small Hyperbolic Blocks, Direction-and-Magnitude Optimization, and Brier Scores for Embedding Hierarchies (Dec 2026)",
-          "url": "https://arxiv.org/abs/2612.32595"
+          "url": "https://arxiv.org/abs/2612.32595",
+          "abstract": "Hyperbolic space, a non-Euclidean geometry in which volume grows exponentially with distance, has become the standard setting for embedding hierarchies such as taxonomies and lexical databases. We explore how far this idea can be pushed by changing how hyperbolic embeddings are built and trained, rather than by adding model complexity. Three changes do most of the work. First, instead of placing each item in a single hyperbolic space, we split its vector into many small hyperbolic spaces of four or five dimensions each, which does far better than one large space with the same number of parameters. Second, we train the direction and the magnitude of each small space separately, since the two play very different roles in hyperbolic space. Third, we train the model's probabilities on their Brier score in place of the usual log loss, which cuts the remaining error roughly in half at small sizes and is not specific to geometry. On standard WordNet benchmarks these methods give material improvements over the best published results at the same number of parameters per item: at ten numbers per noun, for example, the average rank of a noun's true ancestors falls from 1.46 to 1.05. We release complete code for the main results.",
+          "abstract_zh": "双曲空间是一种非欧几里得几何，其体积随距离呈指数级增长，已成为嵌入诸如分类法和词汇数据库等层次结构的标准设置。我们探索了在不增加模型复杂性的前提下，通过改变构建和训练双曲嵌入的方式，可以将这一想法推向多远。主要通过三个改进来实现：首先，我们将每个项放置在多个维度为四或五个的小双曲空间中，而不是单一的双曲空间中，这比使用相同参数数量的单个大空间效果要好得多；其次，我们分别训练每个小空间的指向和模长，因为两者在双曲空间中扮演着截然不同的角色；第三，我们使用Brier分数而非通常的对数损失来训练模型概率，这在较小规模下将剩余误差减少了约一半，且该方法并不局限于几何学。在标准的WordNet基准测试中，与每个项具有相同参数数量的最佳已发表结果相比，这些方法取得了实质性的改进：例如，在每个名词使用十个数值的情况下，名词真实祖先的平均排名从1.46下降到1.05。我们提供了主要结果的完整代码。"
         }
       ]
     }
