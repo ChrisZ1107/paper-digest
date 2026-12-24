@@ -1,0 +1,23 @@
+{
+  "overview": "本文提出噪声条件Q-伴随锚定（NQA）方法，旨在解决离线到在线强化学习中生成策略在推理效率与表达能力间的权衡。通过Q-伴随锚定技术，该方法实现了沿直线流轨迹传播评判梯度，并利用噪声条件Q-分块技术估计乐观价值，从而在减少计算开销的同时缓解引导偏差。实验表明，NQA在机器人运动与操作任务中实现了高计算效率与高性能，并在HumanoidMaze-Giant-Navigate任务上取得了超过90%的平均成功率。",
+  "highlights": [
+    {
+      "text": "NQA通过Q-伴随锚定技术，在消除多步前向SDE积分的同时，实现了沿直线流轨迹的评判梯度传播，提升了策略学习效率。",
+      "evidence": "Q-Adjoint Anchoring applies Adjoint Matching to propagate critic gradients along straight flow trajectories while eliminating multi-step forward SDE integration."
+    },
+    {
+      "text": "利用噪声条件Q-分块技术，该方法在保持短策略执行周期的前提下，优化了价值估计并降低了偏差累积。",
+      "evidence": "Noise-conditioned Q-Chunking estimates optimistic values within the return distribution while mitigating bias accumulation and maintaining a short policy execution horizon."
+    },
+    {
+      "text": "NQA在多项机器人任务中表现出色，并在OGBench的人形机器人迷宫导航挑战中达到90%以上的平均成功率。",
+      "evidence": "To the best of our knowledge, NQA is the first method to achieve an average success rate above 90% on one of the most challenging tasks in OGBench, humanoidmaze-giant-navigate."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "机器人操作",
+    "导航",
+    "离线强化学习"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "overview": "该论文探讨了移动操作中全身协调的核心问题，分析了身体运动与操作任务间的耦合关系。作者通过定义规划、执行与控制（PAC）的功能划分框架，回顾了轮式、足式及混合型机器人的协调机制。文章分析了全身协调的必要性、系统设计选择对策略学习的影响，以及从仿真和现实数据中学习协调能力的现状，旨在通过评估协调机制的实践效益和挑战，推动移动操作领域的研究发展。",
+  "highlights": [
+    {
+      "text": "提出PAC（规划、执行与控制）功能划分框架，用于分析全身协调在机器人系统中的分布方式。",
+      "evidence": "Reviewing wheeled, legged, and hybrid robots, we ask how coordination responsibilities should be distributed across a system, distinguishing the functions of Planning, Acting, and Controlling (PAC) from the modules performing them."
+    },
+    {
+      "text": "指出全身协调的必要性及其对移动操作策略设计的影响，强调评估标准需超越单一的任务成功率。",
+      "evidence": "Assessing these choices requires more than task success, which rarely reveals whether a robot relied on a good starting stance, active body adjustment, or low-level control, or whether it can recover from disturbances."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "Sim-to-Real"
+  ]
+}

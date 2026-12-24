@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-24",
+  "timestamp": "2026-12-24T09:01:48.108075+08:00",
+  "title": "2026-12-24 每日新论文 5",
+  "slug": "2026-12-24-new",
+  "papers": [
+    {
+      "id": "2612.35966",
+      "title": "Noise-conditioned Q-Adjoint Anchoring",
+      "abstract": "We propose Noise-conditioned Q-Adjoint Anchoring (NQA), an inference-efficient technique that advances the state-of-the-art in offline-to-online reinforcement learning (RL). Expressive RL approaches combining generative policies, distributional critics, and action chunking achieve strong performance, yet incur substantial computational overhead. For efficient inference, multi-step integration in diffusion and flow policies can be replaced with straight flow sampling, but existing approaches encounter two expressivity limitations during training. Specifically, they struggle to (1) directly leverage critic guidance along straight flow trajectories and (2) capture distributional returns while reducing bootstrapping bias. To address these limitations, NQA introduces two algorithmic innovations. First, for policy learning, Q-Adjoint Anchoring applies Adjoint Matching to propagate critic gradients along straight flow trajectories while eliminating multi-step forward SDE integration. Second, for value learning, Noise-conditioned Q-Chunking estimates optimistic values within the return distribution while mitigating bias accumulation and maintaining a short policy execution horizon. In robotic locomotion and manipulation tasks, NQA achieves both high computational efficiency and strong task performance. To the best of our knowledge, NQA is the first method to achieve an average success rate above 90% on one of the most challenging tasks in OGBench, humanoidmaze-giant-navigate. Code: https://github.com/brianlsy98/NQA.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-23",
+      "date_label": "公告",
+      "age_days": 0.8345845842013888,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.53499,
+      "growth": null,
+      "score": 3.477,
+      "rule_tags": [
+        "强化学习",
+        "人形机器人",
+        "足式运动"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文提出噪声条件Q-伴随锚定（NQA）方法，旨在解决离线到在线强化学习中生成策略在推理效率与表达能力间的权衡。通过Q-伴随锚定技术，该方法实现了沿直线流轨迹传播评判梯度，并利用噪声条件Q-分块技术估计乐观价值，从而在减少计算开销的同时缓解引导偏差。实验表明，NQA在机器人运动与操作任务中实现了高计算效率与高性能，并在HumanoidMaze-Giant-Navigate任务上取得了超过90%的平均成功率。",
+        "highlights": [
+          {
+            "text": "NQA通过Q-伴随锚定技术，在消除多步前向SDE积分的同时，实现了沿直线流轨迹的评判梯度传播，提升了策略学习效率。",
+            "evidence": "Q-Adjoint Anchoring applies Adjoint Matching to propagate critic gradients along straight flow trajectories while eliminating multi-step forward SDE integration."
+          },
+          {
+            "text": "利用噪声条件Q-分块技术，该方法在保持短策略执行周期的前提下，优化了价值估计并降低了偏差累积。",
+            "evidence": "Noise-conditioned Q-Chunking estimates optimistic values within the return distribution while mitigating bias accumulation and maintaining a short policy execution horizon."
+          },
+          {
+            "text": "NQA在多项机器人任务中表现出色，并在OGBench的人形机器人迷宫导航挑战中达到90%以上的平均成功率。",
+            "evidence": "To the best of our knowledge, NQA is the first method to achieve an average success rate above 90% on one of the most challenging tasks in OGBench, humanoidmaze-giant-navigate."
+          }
+        ],
+        "tags": [
+          "强化学习",
+          "机器人操作",
+          "导航",
+          "离线强化学习"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.36361",
+      "title": "Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs",
+      "abstract": "Progress in robot learning relies on collecting demonstrations and evaluating policies, and both demand substantial engineering effort before producing results. We present Raiden, an open-source toolkit for bimanual YAM arms that lowers this cost on both sides. For data collection, it handles camera calibration, multi-modal perception, and teleoperation. For evaluation, it provides policy serving, controlled initial conditions, scoring, and statistically rigorous comparisons. We also present its counterpart, Raiden-Sim, which runs the same pipeline unchanged on a digital twin of the station, so operators can collect demonstrations without robot hardware and policies can be evaluated automatically. We release the twins already tuned to their real stations, along with a benchmark of nine bimanual tasks, each with 200 teleoperated demonstrations. We evaluate two vision-language-action models (VLAs), two world-action models (WAMs), and an agentic vision-language model (VLM) system on all nine tasks, in and out of distribution, totaling 3,150 real rollouts, each repeated in simulation from the same initial condition. Without any simulation finetuning or co-training, the twins agree strongly with real evaluation, with a mean per-task Pearson r of 0.82 for in-distribution initial conditions and 0.86 out of distribution. Pooled over all tasks, the twins also rank the five policies in the same order as the real evaluation. This suggests that Raiden-Sim can identify the most promising policies before real-robot evaluation. Beyond evaluation, the twins let slow agentic systems produce training data for fast policies. Finetuning a VLA on the agent's successful rollouts in simulation raises its real-robot success rate from 13% to 30% while running 9x faster than the agent.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-23",
+      "date_label": "公告",
+      "age_days": 0.8345845842013888,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.50538,
+      "growth": null,
+      "score": 3.285,
+      "rule_tags": [
+        "视觉语言动作"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对双臂YAM机械臂的机器人学习需求，本文提出了Raiden开源工具包，旨在降低数据收集与策略评估的工程成本。Raiden包含支持视觉与远程操控的数据采集系统，以及包含数字孪生环境Raiden-Sim的策略评估框架。研究通过九项双臂任务验证了数字孪生与物理实验的一致性，证明其可用于评估策略表现，并支持利用慢速智能体在仿真中生成数据以提升快速策略的实际成功率。",
+        "highlights": [
+          {
+            "text": "Raiden-Sim在无需仿真微调的情况下，与真实环境评估结果表现出高度一致性，在分布内外条件下的平均Pearson相关系数分别为0.82和0.86。",
+            "evidence": "Without any simulation finetuning or co-training, the twins agree strongly with real evaluation, with a mean per-task Pearson r of 0.82 for in-distribution initial conditions and 0.86 out of distribution."
+          },
+          {
+            "text": "利用数字孪生环境，通过在仿真中收集智能体的成功轨迹进行微调，显著提升了视觉语言动作模型在真实机器人上的成功率。",
+            "evidence": "Finetuning a VLA on the agent's successful rollouts in simulation raises its real-robot success rate from 13% to 30% while running 9x faster than the agent."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real",
+          "视觉语言动作"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.37229",
+      "title": "A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery",
+      "abstract": "We present BARK (Barlow Alignment and Rank Regularization for Joint Kinematics), a recurrent locomotion policy for TinyDog, a 12-degree-of-freedom quadruped that uses joint position feedback from encoders as its only source of measured robot state. We call the capability it targets kinematic instinct: inferring foot contact, body attitude, and ground height from joint-motion history without inertial, force, or exteroceptive sensing. During training, two privileged teachers distill kinematic instinct into representations of interaction history and local terrain. A Gated Recovery Residual (GRR) augments the frozen BARK policy, providing a learned recovery to stand back up. We deployed BARK+GRR on TinyDog's Raspberry Pi Zero 2 W without hardware fine-tuning. Across five starting postures, BARK alone recovered and resumed locomotion in 6 of 25 hardware trials, compared with 20 of 25 successful recovery trials for BARK+GRR. On hardware, root-mean-square velocity tracking errors were 0.113 m/s forward, 0.079 m/s laterally, and 0.461 rad/s in yaw. Additionally, experimentation on the policy features showed a learned representation that achieved 91.4% balanced accuracy on foot contact, projected gravity with a mean angular error of 3.9 degrees, and ground height beneath the body with a 3.6 mm mean absolute error. These results suggest that kinematic instinct is learned from a compact representation of joint-position history, enabling locomotion and recovery.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-23",
+      "date_label": "公告",
+      "age_days": 0.8345845842013888,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.50463,
+      "growth": null,
+      "score": 3.28,
+      "rule_tags": [
+        "四足机器人",
+        "足式运动"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "该研究提出了一种名为BARK的递归运动策略，旨在为仅具备关节位置反馈的四足机器人TinyDog实现“运动本能”。该方法利用特权教师模型将关节运动历史蒸馏为对地面接触、身体姿态和高度的感知，并结合门控恢复残差（GRR）模块，实现了在无外部传感情况下的稳定行走与姿态恢复。实验结果表明，该方案在硬件部署中表现出良好的速度跟踪能力和恢复性能。",
+        "highlights": [
+          {
+            "text": "提出了一种仅依赖关节位置历史信息实现运动感知与控制的“运动本能”方法。",
+            "evidence": "We call the capability it targets kinematic instinct: inferring foot contact, body attitude, and ground height from joint-motion history without inertial, force, or exteroceptive sensing."
+          },
+          {
+            "text": "引入门控恢复残差（GRR）模块显著提升了机器人在跌倒后的自主站立与恢复能力。",
+            "evidence": "A Gated Recovery Residual (GRR) augments the frozen BARK policy, providing a learned recovery to stand back up."
+          }
+        ],
+        "tags": [
+          "四足机器人",
+          "足式运动"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.35592",
+      "title": "Scaling Reinforcement Learning in World Models for Generalist Embodied Agents",
+      "abstract": "We investigate whether scaling reinforcement learning (RL) in a world model improves robot policy generalization to unseen real-world tasks. We begin by fine-tuning Omni, a pretrained unified multimodal model, on egocentric human video, UMI recordings, and real-robot trajectories to predict multi-view observations from visual histories and robot actions for closed-loop rollouts on novel tasks. To supply diverse training tasks at scale, we build an agent-driven task construction pipeline that grounds manipulation tasks in recorded robot videos, expands initial-scene diversity through image editing, and validates candidates via world-model rollouts. Across this task pool, our model-based RL system collects parallel rollouts in the world model and optimizes a vision-language-action (VLA) policy with PPO using feedback from a VLM reward model. Scaling from 16 to 64, 256, and 1,024 tasks with 16,384 initial scenes yields consistent gains on 228 unseen real-robot tasks, raising success from 41.58% before RL to 70.70%. Beyond higher success rates, RL improves instruction following and accelerates execution, making the VLA a more reliable low-level controller for long-horizon embodied agents.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-23",
+      "date_label": "公告",
+      "age_days": 0.8345845842013888,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.4994,
+      "growth": null,
+      "score": 3.246,
+      "rule_tags": [
+        "强化学习",
+        "PPO",
+        "世界模型",
+        "视觉语言动作"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文研究了通过在世界模型中扩展强化学习（RL）来提升机器人策略对未见任务的泛化能力。作者利用预训练的多模态模型Omni，通过机器人视频和人类录像进行微调，构建了一个代理驱动的任务生成流水线，并结合世界模型辅助的PPO算法进行视觉-语言-动作（VLA）策略优化。实验结果表明，随着训练任务规模的扩大，该方法显著提升了机器人在未见任务上的执行成功率，并增强了其指令遵循和长时任务处理能力。",
+        "highlights": [
+          {
+            "text": "提出了一种基于世界模型的强化学习系统，通过在虚拟任务池中并行训练，显著提升了视觉-语言-动作策略的泛化能力。",
+            "evidence": "Across this task pool, our model-based RL system collects parallel rollouts in the world model and optimizes a vision-language-action (VLA) policy with PPO using feedback from a VLM reward model."
+          },
+          {
+            "text": "实验证明，将训练规模从16项扩展至1024项任务，能显著提高机器人在真实世界未见任务中的执行成功率。",
+            "evidence": "Scaling from 16 to 64, 256, and 1,024 tasks with 16,384 initial scenes yields consistent gains on 228 unseen real-robot tasks, raising success from 41.58% before RL to 70.70%."
+          }
+        ],
+        "tags": [
+          "强化学习",
+          "PPO",
+          "机器人操作",
+          "世界模型",
+          "视觉语言动作"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.35640",
+      "title": "Reactive Control for Discrete Action Vision-Language Navigation: Bridging CoT-VLN Planners and Safe Execution",
+      "abstract": "Discrete vision-language navigation systems face a critical planning-execution gap as planners predict action chunks while agents execute commands step-by-step, unable to respond to obstacles appearing during execution. This problem is amplified in modern Chain-of-Thought Vision-Language Navigation (VLN) systems where inference takes several seconds. We address this with a hierarchical architecture that inserts a learned low-level controller between a frozen Vision-Language Model (VLM) planner (FantasyVLN) and the Habitat simulator. The controller operates at every action step, receiving depth observations and VLM commands, deciding whether to execute, override, or hold position. Our compact CNN policy (144K parameters) trains with Proximal Policy Optimisation (PPO) using offline replay that pre-records VLM sequences, eliminating inference overhead for single-GPU training. The reward combines intent-following, intent-miss penalty, collision penalty, and proximity shaping. On Habitat Matterport 3D (HM3D) minival across 100 episodes, our controller achieves 22% collision-free navigation with 99% task completion and 86.6% VLM intent rate, versus 6% collision-free and 100% stop rate for raw VLM execution. Ablation study confirms both collision penalty and proximity shaping reward terms are essential. Removing collision penalty increases collisions 96-fold while removing proximity shaping produces over-conservative behavior refusing 71% of forward commands. Our modular design provides per-step reactive safety for any discrete VLN planner.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-23",
+      "date_label": "公告",
+      "age_days": 0.8345845842013888,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.49761,
+      "growth": null,
+      "score": 3.234,
+      "rule_tags": [
+        "强化学习",
+        "PPO",
+        "导航"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对离散视觉语言导航系统在规划与执行间存在的差距问题，本研究提出了一种层次化架构。该架构在冻结的视觉语言模型规划器与模拟环境之间引入了一个轻量级的低层控制器，通过处理深度观测信息，实时决定执行、覆盖或保持位置，从而在执行过程中实现响应式避障。实验表明，该方法有效降低了碰撞率并提升了导航安全性。",
+        "highlights": [
+          {
+            "text": "提出了一种层次化架构，在离散视觉语言导航规划器与环境之间加入轻量级控制器，实现每步动作的实时响应式避障。",
+            "evidence": "We address this with a hierarchical architecture that inserts a learned low-level controller between a frozen Vision-Language Model (VLM) planner (FantasyVLN) and the Habitat simulator."
+          },
+          {
+            "text": "利用基于PPO算法的离线训练方法，有效消除了训练过程中的推理开销，并显著提升了避障导航的成功率。",
+            "evidence": "On Habitat Matterport 3D (HM3D) minival across 100 episodes, our controller achieves 22% collision-free navigation with 99% task completion and 86.6% VLM intent rate, versus 6% collision-free and 100% stop rate for raw VLM execution."
+          }
+        ],
+        "tags": [
+          "PPO",
+          "导航"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    }
+  ],
+  "candidate_count": 770,
+  "personalization_note": "已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。",
+  "html": "<h1>2026-12-24 每日新论文 5</h1>\n<p>机器人 · 强化学习 · 通用 AI</p>\n<p>生成时间：2026-12-24 09:01 CST。从 770 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>\n<p>本栏优先收录最近发布且未出现在近期日报的 arXiv 论文，不按热度排序；相关性分用于结合你的 Zotero 收藏偏好。</p>\n<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>\n<p>本次合格候选不足 10 篇，实际收录 5 篇。</p>\n<h2>1. Noise-conditioned Q-Adjoint Anchoring</h2>\n<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-23 · 综合分 3.48</p>\n<p>Zotero 摘要相关性：0.535（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · 人形机器人 · 足式运动</p>\n<p><strong>中文概述：</strong>本文提出噪声条件Q-伴随锚定（NQA）方法，旨在解决离线到在线强化学习中生成策略在推理效率与表达能力间的权衡。通过Q-伴随锚定技术，该方法实现了沿直线流轨迹传播评判梯度，并利用噪声条件Q-分块技术估计乐观价值，从而在减少计算开销的同时缓解引导偏差。实验表明，NQA在机器人运动与操作任务中实现了高计算效率与高性能，并在HumanoidMaze-Giant-Navigate任务上取得了超过90%的平均成功率。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>NQA通过Q-伴随锚定技术，在消除多步前向SDE积分的同时，实现了沿直线流轨迹的评判梯度传播，提升了策略学习效率。<br><small>摘要依据：Q-Adjoint Anchoring applies Adjoint Matching to propagate critic gradients along straight flow trajectories while eliminating multi-step forward SDE integration.</small></li>\n<li>利用噪声条件Q-分块技术，该方法在保持短策略执行周期的前提下，优化了价值估计并降低了偏差累积。<br><small>摘要依据：Noise-conditioned Q-Chunking estimates optimistic values within the return distribution while mitigating bias accumulation and maintaining a short policy execution horizon.</small></li>\n<li>NQA在多项机器人任务中表现出色，并在OGBench的人形机器人迷宫导航挑战中达到90%以上的平均成功率。<br><small>摘要依据：To the best of our knowledge, NQA is the first method to achieve an average success rate above 90% on one of the most challenging tasks in OGBench, humanoidmaze-giant-navigate.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>强化学习 · 机器人操作 · 导航 · 离线强化学习</p>\n<p><strong>原文摘要节选：</strong>We propose Noise-conditioned Q-Adjoint Anchoring (NQA), an inference-efficient technique that advances the state-of-the-art in offline-to-online reinforcement learning (RL). Expressive RL approaches combining generative policies, distributional critics, and action chunking achieve strong performance, yet incur substantial computational overhead. For efficient inference, multi-step integration in diffusion and flow policies can be replaced with straight flow sampling, but existing approaches encounter two expressivity limitations during training. Specifically, they struggle to (1) directly leverage critic guidance along straight flow trajectories and (2) capture distributional returns while reducing bootstrapping bias. To address these limitations, NQA introduces two algorithmic…</p>\n<p><a href=\"https://arxiv.org/abs/2612.35966\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.35966\">PDF</a></p><hr>\n<h2>2. Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs</h2>\n<p><strong>机器人</strong> · 公告 2026-12-23 · 综合分 3.29</p>\n<p>Zotero 摘要相关性：0.505（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>视觉语言动作</p>\n<p><strong>中文概述：</strong>针对双臂YAM机械臂的机器人学习需求，本文提出了Raiden开源工具包，旨在降低数据收集与策略评估的工程成本。Raiden包含支持视觉与远程操控的数据采集系统，以及包含数字孪生环境Raiden-Sim的策略评估框架。研究通过九项双臂任务验证了数字孪生与物理实验的一致性，证明其可用于评估策略表现，并支持利用慢速智能体在仿真中生成数据以提升快速策略的实际成功率。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>Raiden-Sim在无需仿真微调的情况下，与真实环境评估结果表现出高度一致性，在分布内外条件下的平均Pearson相关系数分别为0.82和0.86。<br><small>摘要依据：Without any simulation finetuning or co-training, the twins agree strongly with real evaluation, with a mean per-task Pearson r of 0.82 for in-distribution initial conditions and 0.86 out of distribution.</small></li>\n<li>利用数字孪生环境，通过在仿真中收集智能体的成功轨迹进行微调，显著提升了视觉语言动作模型在真实机器人上的成功率。<br><small>摘要依据：Finetuning a VLA on the agent&#x27;s successful rollouts in simulation raises its real-robot success rate from 13% to 30% while running 9x faster than the agent.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real · 视觉语言动作</p>\n<p><strong>原文摘要节选：</strong>Progress in robot learning relies on collecting demonstrations and evaluating policies, and both demand substantial engineering effort before producing results. We present Raiden, an open-source toolkit for bimanual YAM arms that lowers this cost on both sides. For data collection, it handles camera calibration, multi-modal perception, and teleoperation. For evaluation, it provides policy serving, controlled initial conditions, scoring, and statistically rigorous comparisons. We also present its counterpart, Raiden-Sim, which runs the same pipeline unchanged on a digital twin of the station, so operators can collect demonstrations without robot hardware and policies can be evaluated automatically. We release the twins already tuned to their real stations, along with a benchmark of nine…</p>\n<p><a href=\"https://arxiv.org/abs/2612.36361\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.36361\">PDF</a></p><hr>\n<h2>3. A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery</h2>\n<p><strong>机器人</strong> · 公告 2026-12-23 · 综合分 3.28</p>\n<p>Zotero 摘要相关性：0.505（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>四足机器人 · 足式运动</p>\n<p><strong>中文概述：</strong>该研究提出了一种名为BARK的递归运动策略，旨在为仅具备关节位置反馈的四足机器人TinyDog实现“运动本能”。该方法利用特权教师模型将关节运动历史蒸馏为对地面接触、身体姿态和高度的感知，并结合门控恢复残差（GRR）模块，实现了在无外部传感情况下的稳定行走与姿态恢复。实验结果表明，该方案在硬件部署中表现出良好的速度跟踪能力和恢复性能。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出了一种仅依赖关节位置历史信息实现运动感知与控制的“运动本能”方法。<br><small>摘要依据：We call the capability it targets kinematic instinct: inferring foot contact, body attitude, and ground height from joint-motion history without inertial, force, or exteroceptive sensing.</small></li>\n<li>引入门控恢复残差（GRR）模块显著提升了机器人在跌倒后的自主站立与恢复能力。<br><small>摘要依据：A Gated Recovery Residual (GRR) augments the frozen BARK policy, providing a learned recovery to stand back up.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>四足机器人 · 足式运动</p>\n<p><strong>原文摘要节选：</strong>We present BARK (Barlow Alignment and Rank Regularization for Joint Kinematics), a recurrent locomotion policy for TinyDog, a 12-degree-of-freedom quadruped that uses joint position feedback from encoders as its only source of measured robot state. We call the capability it targets kinematic instinct: inferring foot contact, body attitude, and ground height from joint-motion history without inertial, force, or exteroceptive sensing. During training, two privileged teachers distill kinematic instinct into representations of interaction history and local terrain. A Gated Recovery Residual (GRR) augments the frozen BARK policy, providing a learned recovery to stand back up. We deployed BARK+GRR on TinyDog&#x27;s Raspberry Pi Zero 2 W without hardware fine-tuning. Across five starting postures,…</p>\n<p><a href=\"https://arxiv.org/abs/2612.37229\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.37229\">PDF</a></p><hr>\n<h2>4. Scaling Reinforcement Learning in World Models for Generalist Embodied Agents</h2>\n<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-23 · 综合分 3.25</p>\n<p>Zotero 摘要相关性：0.499（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · PPO · 世界模型 · 视觉语言动作</p>\n<p><strong>中文概述：</strong>本文研究了通过在世界模型中扩展强化学习（RL）来提升机器人策略对未见任务的泛化能力。作者利用预训练的多模态模型Omni，通过机器人视频和人类录像进行微调，构建了一个代理驱动的任务生成流水线，并结合世界模型辅助的PPO算法进行视觉-语言-动作（VLA）策略优化。实验结果表明，随着训练任务规模的扩大，该方法显著提升了机器人在未见任务上的执行成功率，并增强了其指令遵循和长时任务处理能力。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出了一种基于世界模型的强化学习系统，通过在虚拟任务池中并行训练，显著提升了视觉-语言-动作策略的泛化能力。<br><small>摘要依据：Across this task pool, our model-based RL system collects parallel rollouts in the world model and optimizes a vision-language-action (VLA) policy with PPO using feedback from a VLM reward model.</small></li>\n<li>实验证明，将训练规模从16项扩展至1024项任务，能显著提高机器人在真实世界未见任务中的执行成功率。<br><small>摘要依据：Scaling from 16 to 64, 256, and 1,024 tasks with 16,384 initial scenes yields consistent gains on 228 unseen real-robot tasks, raising success from 41.58% before RL to 70.70%.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>强化学习 · PPO · 机器人操作 · 世界模型 · 视觉语言动作</p>\n<p><strong>原文摘要节选：</strong>We investigate whether scaling reinforcement learning (RL) in a world model improves robot policy generalization to unseen real-world tasks. We begin by fine-tuning Omni, a pretrained unified multimodal model, on egocentric human video, UMI recordings, and real-robot trajectories to predict multi-view observations from visual histories and robot actions for closed-loop rollouts on novel tasks. To supply diverse training tasks at scale, we build an agent-driven task construction pipeline that grounds manipulation tasks in recorded robot videos, expands initial-scene diversity through image editing, and validates candidates via world-model rollouts. Across this task pool, our model-based RL system collects parallel rollouts in the world model and optimizes a vision-language-action (VLA)…</p>\n<p><a href=\"https://arxiv.org/abs/2612.35592\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.35592\">PDF</a></p><hr>\n<h2>5. Reactive Control for Discrete Action Vision-Language Navigation: Bridging CoT-VLN Planners and Safe Execution</h2>\n<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-23 · 综合分 3.23</p>\n<p>Zotero 摘要相关性：0.498（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · PPO · 导航</p>\n<p><strong>中文概述：</strong>针对离散视觉语言导航系统在规划与执行间存在的差距问题，本研究提出了一种层次化架构。该架构在冻结的视觉语言模型规划器与模拟环境之间引入了一个轻量级的低层控制器，通过处理深度观测信息，实时决定执行、覆盖或保持位置，从而在执行过程中实现响应式避障。实验表明，该方法有效降低了碰撞率并提升了导航安全性。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出了一种层次化架构，在离散视觉语言导航规划器与环境之间加入轻量级控制器，实现每步动作的实时响应式避障。<br><small>摘要依据：We address this with a hierarchical architecture that inserts a learned low-level controller between a frozen Vision-Language Model (VLM) planner (FantasyVLN) and the Habitat simulator.</small></li>\n<li>利用基于PPO算法的离线训练方法，有效消除了训练过程中的推理开销，并显著提升了避障导航的成功率。<br><small>摘要依据：On Habitat Matterport 3D (HM3D) minival across 100 episodes, our controller achieves 22% collision-free navigation with 99% task completion and 86.6% VLM intent rate, versus 6% collision-free and 100% stop rate for raw VLM execution.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>PPO · 导航</p>\n<p><strong>原文摘要节选：</strong>Discrete vision-language navigation systems face a critical planning-execution gap as planners predict action chunks while agents execute commands step-by-step, unable to respond to obstacles appearing during execution. This problem is amplified in modern Chain-of-Thought Vision-Language Navigation (VLN) systems where inference takes several seconds. We address this with a hierarchical architecture that inserts a learned low-level controller between a frozen Vision-Language Model (VLM) planner (FantasyVLN) and the Habitat simulator. The controller operates at every action step, receiving depth observations and VLM commands, deciding whether to execute, override, or hold position. Our compact CNN policy (144K parameters) trains with Proximal Policy Optimisation (PPO) using offline replay…</p>\n<p><a href=\"https://arxiv.org/abs/2612.35640\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.35640\">PDF</a></p><hr>"
+}

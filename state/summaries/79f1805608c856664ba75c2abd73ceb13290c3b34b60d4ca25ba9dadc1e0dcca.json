@@ -1,0 +1,17 @@
+{
+  "overview": "针对离散视觉语言导航系统在规划与执行间存在的差距问题，本研究提出了一种层次化架构。该架构在冻结的视觉语言模型规划器与模拟环境之间引入了一个轻量级的低层控制器，通过处理深度观测信息，实时决定执行、覆盖或保持位置，从而在执行过程中实现响应式避障。实验表明，该方法有效降低了碰撞率并提升了导航安全性。",
+  "highlights": [
+    {
+      "text": "提出了一种层次化架构，在离散视觉语言导航规划器与环境之间加入轻量级控制器，实现每步动作的实时响应式避障。",
+      "evidence": "We address this with a hierarchical architecture that inserts a learned low-level controller between a frozen Vision-Language Model (VLM) planner (FantasyVLN) and the Habitat simulator."
+    },
+    {
+      "text": "利用基于PPO算法的离线训练方法，有效消除了训练过程中的推理开销，并显著提升了避障导航的成功率。",
+      "evidence": "On Habitat Matterport 3D (HM3D) minival across 100 episodes, our controller achieves 22% collision-free navigation with 99% task completion and 86.6% VLM intent rate, versus 6% collision-free and 100% stop rate for raw VLM execution."
+    }
+  ],
+  "tags": [
+    "PPO",
+    "导航"
+  ]
+}

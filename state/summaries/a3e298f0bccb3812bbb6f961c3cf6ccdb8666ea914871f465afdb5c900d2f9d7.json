@@ -1,0 +1,22 @@
+{
+  "overview": "该研究提出了SIMON，一种通过代码生成与物理验证进行自改进的人形机器人运动合成方法。该方法利用代码编写全机身运动程序，并通过名为HERO-S的跟踪器进行物理验证，进而诊断失败并蒸馏技能。作者声称，该方法无需预训练行走策略或权重更新，即可在仿真和实机中显著提升人形机器人的运动控制与任务成功率。",
+  "highlights": [
+    {
+      "text": "SIMON通过编写全机身运动程序、利用物理验证器诊断失败并蒸馏技能，实现了无需权重更新的自主运动合成。",
+      "evidence": "SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills."
+    },
+    {
+      "text": "实验结果显示，该方法在多项仿真基准测试中优于现有的学习型行走智能体及模仿学习基线。",
+      "evidence": "From scratch, with language specifications and no motion priors or walking policy, SIMON solves 98.4% of 1,856 simulated scenes in one session/group (100.0% across eight), beating a learned-walking agent (76.5%) and a local tracker (56.6%)."
+    },
+    {
+      "text": "SIMON在实机部署中展现出跨任务的零样本学习能力，且支持通过离线技能蒸馏实现高效的sim-to-real迁移。",
+      "evidence": "running on hardware without simulation enables test-time RGB-D learning across six two-stage tasks (60.0% over 10 trials/task; 54.0% on five unseen tasks without task priors); and rollout revision improves agentic motion retargeting by +2.1% to +4.8%."
+    }
+  ],
+  "tags": [
+    "人形机器人",
+    "推理",
+    "Sim-to-Real"
+  ]
+}

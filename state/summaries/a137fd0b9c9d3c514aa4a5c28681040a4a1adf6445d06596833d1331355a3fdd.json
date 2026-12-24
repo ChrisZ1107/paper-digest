@@ -1,0 +1,18 @@
+{
+  "overview": "针对双臂YAM机械臂的机器人学习需求，本文提出了Raiden开源工具包，旨在降低数据收集与策略评估的工程成本。Raiden包含支持视觉与远程操控的数据采集系统，以及包含数字孪生环境Raiden-Sim的策略评估框架。研究通过九项双臂任务验证了数字孪生与物理实验的一致性，证明其可用于评估策略表现，并支持利用慢速智能体在仿真中生成数据以提升快速策略的实际成功率。",
+  "highlights": [
+    {
+      "text": "Raiden-Sim在无需仿真微调的情况下，与真实环境评估结果表现出高度一致性，在分布内外条件下的平均Pearson相关系数分别为0.82和0.86。",
+      "evidence": "Without any simulation finetuning or co-training, the twins agree strongly with real evaluation, with a mean per-task Pearson r of 0.82 for in-distribution initial conditions and 0.86 out of distribution."
+    },
+    {
+      "text": "利用数字孪生环境，通过在仿真中收集智能体的成功轨迹进行微调，显著提升了视觉语言动作模型在真实机器人上的成功率。",
+      "evidence": "Finetuning a VLA on the agent's successful rollouts in simulation raises its real-robot success rate from 13% to 30% while running 9x faster than the agent."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "Sim-to-Real",
+    "视觉语言动作"
+  ]
+}

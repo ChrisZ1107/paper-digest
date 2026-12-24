@@ -1,0 +1,20 @@
+{
+  "overview": "本文研究了通过在世界模型中扩展强化学习（RL）来提升机器人策略对未见任务的泛化能力。作者利用预训练的多模态模型Omni，通过机器人视频和人类录像进行微调，构建了一个代理驱动的任务生成流水线，并结合世界模型辅助的PPO算法进行视觉-语言-动作（VLA）策略优化。实验结果表明，随着训练任务规模的扩大，该方法显著提升了机器人在未见任务上的执行成功率，并增强了其指令遵循和长时任务处理能力。",
+  "highlights": [
+    {
+      "text": "提出了一种基于世界模型的强化学习系统，通过在虚拟任务池中并行训练，显著提升了视觉-语言-动作策略的泛化能力。",
+      "evidence": "Across this task pool, our model-based RL system collects parallel rollouts in the world model and optimizes a vision-language-action (VLA) policy with PPO using feedback from a VLM reward model."
+    },
+    {
+      "text": "实验证明，将训练规模从16项扩展至1024项任务，能显著提高机器人在真实世界未见任务中的执行成功率。",
+      "evidence": "Scaling from 16 to 64, 256, and 1,024 tasks with 16,384 initial scenes yields consistent gains on 228 unseen real-robot tasks, raising success from 41.58% before RL to 70.70%."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "PPO",
+    "机器人操作",
+    "世界模型",
+    "视觉语言动作"
+  ]
+}

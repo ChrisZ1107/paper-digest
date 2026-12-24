@@ -1,0 +1,18 @@
+{
+  "overview": "针对多模态大语言模型（MLLM）作为机器人代理的评估需求，作者提出了Embodied Studio平台。该平台能够根据文本、图像及评分规则自动生成可执行的仿真任务，并通过批评反馈机制实现任务迭代。利用该平台构建的RoboCha-40基准涵盖了40项具有不同难度的任务，测试了机器人的推理、精密操作及多智能体协作能力。评估显示，即使是最强的MLLM模型在任务执行及协作任务中的成功率仍存在显著提升空间。",
+  "highlights": [
+    {
+      "text": "提出Embodied Studio平台，能够将文本、图像及评分规则自动转化为可执行的仿真任务，并支持任务难度的迭代更新。",
+      "evidence": "We present Embodied Studio, an agent-driven platform that turns task descriptions, written as text, images, and scoring rules, into executable simulated tasks."
+    },
+    {
+      "text": "构建了包含40项任务的RoboCha-40基准，特别针对现有基准较少涉及的动态操作与异构多机器人协作能力进行了测试。",
+      "evidence": "Using Embodied Studio, we construct RoboCha-40, a benchmark of 40 tasks at three difficulty levels that tests reasoning and precision as well as dynamic manipulation and heterogeneous multi-robot cooperation, two capabilities seldom found in prior benchmarks."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "多智能体",
+    "推理"
+  ]
+}

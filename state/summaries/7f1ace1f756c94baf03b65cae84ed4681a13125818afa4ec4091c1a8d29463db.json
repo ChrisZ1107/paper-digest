@@ -1,0 +1,18 @@
+{
+  "overview": "针对现有机器人世界动作模型通常依赖大规模预训练模型导致推理延迟高的问题，本文提出了SwiftWAM。该模型采用轻量级潜在流匹配架构，从头训练并使用冻结的紧凑视觉特征，通过滚动去噪步和近远期规划策略实现高效控制。实验表明，该方法在RoboTwin和LIBERO等基准测试中，以较低参数量实现了优于多个大型预训练模型的任务成功率，并支持在单张RTX 4090上进行高频率闭环实时操作。",
+  "highlights": [
+    {
+      "text": "SwiftWAM通过滚动去噪机制处理近远期规划，实现了高频率闭环控制，并在消费级GPU上表现出低延迟特性。",
+      "evidence": "Deployed on a single RTX 4090, a 0.63B SwiftWAM-Async runs closed-loop at 15-30 Hz, smoothly completing long-horizon manipulation tasks."
+    },
+    {
+      "text": "相比大规模预训练模型，SwiftWAM在多项操作任务中表现出更高的准确率，尤其在处理长程记忆和视觉干扰时具有优势。",
+      "evidence": "On RoboTwin 2.0 C2R, SwiftWAM outperforms matched from-scratch baselines across clean, 2D-augmented, and same-trajectory 3D re-rendered protocols, reaching 78.7% average and surpassing several multi-billion pretrained models"
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "世界模型",
+    "推理"
+  ]
+}

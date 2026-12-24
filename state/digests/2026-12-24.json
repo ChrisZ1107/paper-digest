@@ -1,0 +1,512 @@
+{
+  "date": "2026-12-24",
+  "timestamp": "2026-12-24T09:01:48.108075+08:00",
+  "title": "2026-12-24 热门论文 Top 10｜机器人·强化学习·AI",
+  "slug": "2026-12-24",
+  "papers": [
+    {
+      "id": "2612.35514",
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "abstract": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills. From scratch, with language specifications and no motion priors or walking policy, SIMON solves 98.4% of 1,856 simulated scenes in one session/group (100.0% across eight), beating a learned-walking agent (76.5%) and a local tracker (56.6%). Transferred context lifts first-attempt manipulation success from 34.7% to 77.3% (vs. 20.7% isolated). On public benchmarks with onboard vision, zero demos, and zero weight updates, SIMON solves 89/90 SIMPLE layouts agent-free over HERO-S (90/90 online, vs. 87/90 ATLAS, 84/90 best 100-demo policy) and reaches 48.3% on 40-task HumanoidDojo under disclosed low-level control (vs. 30.8% best 50-demo policy; 48.8% vs. 4.8% GPT-6-Astra on default starts). Beyond simulation, SIMON enables three applications: compiling skills into an agent-free generator yields ~600K episodes for agentic sim-to-real (53/60 real trials); running on hardware without simulation enables test-time RGB-D learning across six two-stage tasks (60.0% over 10 trials/task; 54.0% on five unseen tasks without task priors); and rollout revision improves agentic motion retargeting by +2.1% to +4.8%.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-21",
+      "age_days": 3.042917917534722,
+      "upvotes": 78,
+      "comments": 1,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.49107,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 78,
+        "comments": 1
+      },
+      "score": 5.977,
+      "rule_tags": [
+        "人形机器人",
+        "Sim-to-Real",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "该研究提出了SIMON，一种通过代码生成与物理验证进行自改进的人形机器人运动合成方法。该方法利用代码编写全机身运动程序，并通过名为HERO-S的跟踪器进行物理验证，进而诊断失败并蒸馏技能。作者声称，该方法无需预训练行走策略或权重更新，即可在仿真和实机中显著提升人形机器人的运动控制与任务成功率。",
+        "highlights": [
+          {
+            "text": "SIMON通过编写全机身运动程序、利用物理验证器诊断失败并蒸馏技能，实现了无需权重更新的自主运动合成。",
+            "evidence": "SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills."
+          },
+          {
+            "text": "实验结果显示，该方法在多项仿真基准测试中优于现有的学习型行走智能体及模仿学习基线。",
+            "evidence": "From scratch, with language specifications and no motion priors or walking policy, SIMON solves 98.4% of 1,856 simulated scenes in one session/group (100.0% across eight), beating a learned-walking agent (76.5%) and a local tracker (56.6%)."
+          },
+          {
+            "text": "SIMON在实机部署中展现出跨任务的零样本学习能力，且支持通过离线技能蒸馏实现高效的sim-to-real迁移。",
+            "evidence": "running on hardware without simulation enables test-time RGB-D learning across six two-stage tasks (60.0% over 10 trials/task; 54.0% on five unseen tasks without task priors); and rollout revision improves agentic motion retargeting by +2.1% to +4.8%."
+          }
+        ],
+        "tags": [
+          "人形机器人",
+          "推理",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.33998",
+      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+      "abstract": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the runtime mechanisms that support embodied agents remain fragmented across robotic pipelines and implementation appendices, without a unified architectural perspective. This work establishes the embodied agent harness as a first-class architectural research object and develops a closed-loop analytical framework linking deliberative reasoning with low-level control. Building on this framework, we decompose the design space around three fundamental gaps: the grounding, continuity, and experience gaps. We examine how harnesses bind model intent to action--perception contracts across sim--real backends, sustain stateful multi-timescale execution with failure recovery, and turn episodic memory into runtime adaptation and continual data flywheels. We further synthesize multidimensional evaluation metrics and examine existing benchmark coverage, identifying persistent limitations in disentangling model and harness contributions to closed-loop performance. Even as foundation models advance, moving generalist robots from resettable laboratory trials to dependable long-term deployment remains a system-level challenge that depends on model--harness co-evolution with verifiable safety and evidence-grounded adaptation.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-21",
+      "age_days": 3.042917917534722,
+      "upvotes": 26,
+      "comments": 2,
+      "stars": 19,
+      "repo": "https://github.com/xiarunyang/awesome-Rua-Harness",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.4504,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 26,
+        "comments": 1,
+        "stars": 10
+      },
+      "score": 5.633,
+      "rule_tags": [
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "该研究探讨了具身智能体的运行时系统，即“具身智能体支撑框架”（embodied agent harness）。针对现有机器人管线中缺乏统一架构视角的问题，作者提出了一个闭环分析框架，旨在连接高层决策推理与底层控制。论文通过解构具身交互中的接地、连续性和经验间隙，分析了支撑框架在实现模型意图与物理动作映射、多时间尺度状态执行及持续性自适应方面的作用，并指出系统级设计对于实现机器人长期可靠部署的重要性。",
+        "highlights": [
+          {
+            "text": "提出了一种闭环分析框架，旨在将具身智能体的高层决策推理与底层物理控制有效衔接。",
+            "evidence": "This work establishes the embodied agent harness as a first-class architectural research object and develops a closed-loop analytical framework linking deliberative reasoning with low-level control."
+          },
+          {
+            "text": "通过定义接地、连续性和经验三大间隙，系统化解构了支撑框架在处理具身动态环境时的核心设计挑战。",
+            "evidence": "Building on this framework, we decompose the design space around three fundamental gaps: the grounding, continuity, and experience gaps."
+          }
+        ],
+        "tags": [],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.34071",
+      "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+      "abstract": "Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting trial record to act on the real robot. At the core of CoSiT is a simulation system that combines physical fidelity with photorealistic rendering. A vision-language agent writes code to construct a 3D scene from a visual observation of the real world. A physics engine simulates robot-object interactions, which we render as physical proxy videos using simplified geometry and materials. To make these proxy videos photorealistic, we curate 3,944 paired real and simulated episodes to train and evaluate an autoregressive video diffusion renderer. On the test set of 191 episodes, CoSiT outperforms all four baselines on all six metrics for autoregressive rollouts. In our ablation, including robot-object interactions in the physical proxy improves video prediction fidelity, reducing LPIPS by 10.4% relative to a proxy that shows only robot motion. To test whether experience gained in CoSiT improves real-robot execution, we deploy the same fixed policy on four tasks with and without its simulation trial record. Using the record reduced the total number of action segments by 62.0% and total active execution time by 39.7%.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-21",
+      "age_days": 3.042917917534722,
+      "upvotes": 40,
+      "comments": 2,
+      "stars": 12,
+      "repo": "https://github.com/cyw-3d/CoSiT",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.44512,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 3,
+        "comments": 1,
+        "stars": 1
+      },
+      "score": 5.313,
+      "rule_tags": [
+        "Sim-to-Real"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对机器人真实环境试错成本高的问题，作者提出CoSiT框架。该方法通过视觉语言模型根据真实场景观测构建3D模拟环境，利用物理引擎生成交互视频，并结合视频扩散模型实现逼真渲染。通过在模拟中积累试错经验，再将其作为辅助信息用于真实机器人任务执行。作者声称该框架能有效缩短机器人的实际操作时间与动作片段数量。",
+        "highlights": [
+          {
+            "text": "提出一种通过构建模拟场景并利用视频扩散模型实现逼真渲染的框架，在视频预测任务中表现优于基准方法。",
+            "evidence": "On the test set of 191 episodes, CoSiT outperforms all four baselines on all six metrics for autoregressive rollouts."
+          },
+          {
+            "text": "利用模拟产生的试错经验辅助真实机器人任务，可显著提升操作效率。",
+            "evidence": "Using the record reduced the total number of action segments by 62.0% and total active execution time by 39.7%."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.35146",
+      "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+      "abstract": "We study how to post-train open-weight vision-language models as native robot-use agents (RUAs) that generate text commands directly from images, robot state, and instructions. PEAR trained a 27B vision-language model using online reinforcement learning (RL) in simulation and demonstrated zero-shot transfer to real robots. However, when we applied the same approach to Qwen3.5-4B on LIBERO, the model succeeded in only 4 of 1,952 attempts, too few for a single policy update. To address this cold-start problem, we introduce Datum, a simple approach to supervised fine-tuning (SFT) that requires neither human demonstrations nor a stronger teacher model. Datum uses simulator state to generate scripted demonstrations that provide supervision for both reasoning and actions. We augment these demonstrations to help the agent generalize across action representations and recover from execution errors. Surprisingly, SFT alone enabled Datum-4B to match PEAR-27B on LIBERO (74.3% vs. 74.4% success) using about 1/880 of PEAR's estimated training compute on this benchmark. Datum-4B also transferred zero-shot to a real robot while largely retaining its general capabilities. Further online RL raised LIBERO success to 80.6%, with the largest gains on multi-stage tasks that combined familiar skills. Our findings suggest that online RL can improve the reliability of skills learned from demonstrations, while acquiring new skills from task rewards alone remains challenging.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-21",
+      "age_days": 3.042917917534722,
+      "upvotes": 15,
+      "comments": 1,
+      "stars": 27,
+      "repo": "https://github.com/bennidict23/Datum-4B",
+      "trending_rank": 52,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.4943,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 0,
+        "comments": 0,
+        "stars": 8
+      },
+      "score": 5.233,
+      "rule_tags": [
+        "强化学习",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文研究如何将开放权重视觉语言模型训练为原生机器人使用代理（RUA）。针对在线强化学习在冷启动阶段表现不佳的问题，作者提出了Datum，一种基于监督微调的方法。通过利用模拟器状态生成脚本式演示，并对数据进行增强以提升泛化能力，Datum-4B模型在LIBERO基准测试中仅用极少算力即达到了与大模型相当的性能，并具备实机零样本迁移能力，后续在线强化学习进一步提升了其多阶段任务的成功率。",
+        "highlights": [
+          {
+            "text": "Datum通过监督微调提升了数据效率，在LIBERO基准上仅用极少算力即达到与大规模模型相当的成功率。",
+            "evidence": "Surprisingly, SFT alone enabled Datum-4B to match PEAR-27B on LIBERO (74.3% vs. 74.4% success) using about 1/880 of PEAR's estimated training compute on this benchmark."
+          },
+          {
+            "text": "Datum方法实现了从模拟环境到真实机器人平台的零样本迁移，同时保留了基础的通用功能。",
+            "evidence": "Datum-4B also transferred zero-shot to a real robot while largely retaining its general capabilities."
+          },
+          {
+            "text": "结合在线强化学习可进一步提升技能可靠性，尤其在整合已知技能的多阶段任务中表现显著。",
+            "evidence": "Further online RL raised LIBERO success to 80.6%, with the largest gains on multi-stage tasks that combined familiar skills."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real",
+          "大模型后训练"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.35234",
+      "title": "Keep Moving, Robot",
+      "abstract": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of each motion and waits for the VLM to decode the next command, disrupting motion continuity. Even if the VLM responds instantly, conventional controllers may still require the robot to stop at intermediate targets, compromising motion smoothness. To keep the robot moving, we propose AsyncRUA, an asynchronous framework for native RUAs that improves both motion continuity and smoothness. With Speculative Forecasting, the VLM drafts the next command while the robot executes the current one. The robot can thus start executing the forecast command while the VLM processes the new observation, reducing or even eliminating the wait between motions. Since the forecast may be misaligned with the required command, Command Correction uses the new observation to revise the forecast as needed. Reusing the forecast as a draft for speculative decoding accelerates this correction. Furthermore, Motion Blending uses the same forecast to switch targets early, enabling smoother transitions between nearly aligned motions. Together, these three components of AsyncRUA turn a native RUA's synchronous loop into an asynchronous one. Experiments on LIBERO, LIBERO-Plus, and LIBERO-PRO show that AsyncRUA enables faster and smoother robot execution while maintaining comparable success rates. The project page is available at https://suhzhang.github.io/AsyncRUA/.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-21",
+      "age_days": 3.042917917534722,
+      "upvotes": 43,
+      "comments": 2,
+      "stars": 42,
+      "repo": "https://github.com/SuhZhang/AsyncRUA",
+      "trending_rank": 42,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.38997,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 3,
+        "comments": 0,
+        "stars": 8
+      },
+      "score": 5.029,
+      "rule_tags": [],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对视觉语言模型作为机器人智能体时，因同步执行导致的动作不连续和运行中断问题，本文提出了AsyncRUA异步框架。该方法通过推测预测、指令修正与动作融合机制，使机器人在处理新指令的同时执行预测指令，从而实现更平滑、连贯的运动控制，并维持了原有的任务成功率。",
+        "highlights": [
+          {
+            "text": "AsyncRUA通过推测预测机制，使VLM在机器人执行当前指令的同时生成下一条指令，从而有效减少或消除了动作间的等待时间。",
+            "evidence": "With Speculative Forecasting, the VLM drafts the next command while the robot executes the current one. The robot can thus start executing the forecast command while the VLM processes the new observation, reducing or even eliminating the wait between motions."
+          },
+          {
+            "text": "该框架利用动作融合技术实现目标平滑切换，提升了机器人运动的平滑度。",
+            "evidence": "Furthermore, Motion Blending uses the same forecast to switch targets early, enabling smoother transitions between nearly aligned motions."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "视觉语言动作"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.29342",
+      "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+      "abstract": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we present SwiftWAM (and its low-latency asynchronous variant SwiftWAM-Async), a minimal latent flow-matching WAM trained from scratch on frozen compact visual features. At each step, SwiftWAM advances dense near-term and sparse far-horizon slots with a single rolling denoising step and passes only the near-term plan to a language-blind inverse dynamics model (IDM), while natively supporting feature canonicalization and full-episode memory. On RoboTwin 2.0 C2R, SwiftWAM outperforms matched from-scratch baselines across clean, 2D-augmented, and same-trajectory 3D re-rendered protocols, reaching 78.7% average and surpassing several multi-billion pretrained models (including π_{0.5} fine-tuned on the same 3D re-rendered data). Across the LIBERO family, a 0.85B SwiftWAM outperforms all standard-trained pretrained models on natural-language paraphrasing without paraphrase augmentation (80.7%), matches or surpasses the 12.4B Fast-WAM across visual perturbation, relayout, and paraphrase suites, and reaches 97.1% on LIBERO-Para with SwiftWAM-Async. With full-episode history, a 55M-WM SwiftWAM reaches 66.4% on MIKASA-Robo-VLA hidden-cue tasks, outperforming the memory-augmented MME-VLA baseline (21.0%). Deployed on a single RTX 4090, a 0.63B SwiftWAM-Async runs closed-loop at 15-30 Hz, smoothly completing long-horizon manipulation tasks.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-17",
+      "age_days": 7.042917917534722,
+      "upvotes": 35,
+      "comments": 2,
+      "stars": 4,
+      "repo": "https://github.com/DAGroup-PKU/SwiftWAM",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.43358,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 2,
+        "comments": 1,
+        "stars": 0
+      },
+      "score": 4.963,
+      "rule_tags": [
+        "视觉语言动作"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对现有机器人世界动作模型通常依赖大规模预训练模型导致推理延迟高的问题，本文提出了SwiftWAM。该模型采用轻量级潜在流匹配架构，从头训练并使用冻结的紧凑视觉特征，通过滚动去噪步和近远期规划策略实现高效控制。实验表明，该方法在RoboTwin和LIBERO等基准测试中，以较低参数量实现了优于多个大型预训练模型的任务成功率，并支持在单张RTX 4090上进行高频率闭环实时操作。",
+        "highlights": [
+          {
+            "text": "SwiftWAM通过滚动去噪机制处理近远期规划，实现了高频率闭环控制，并在消费级GPU上表现出低延迟特性。",
+            "evidence": "Deployed on a single RTX 4090, a 0.63B SwiftWAM-Async runs closed-loop at 15-30 Hz, smoothly completing long-horizon manipulation tasks."
+          },
+          {
+            "text": "相比大规模预训练模型，SwiftWAM在多项操作任务中表现出更高的准确率，尤其在处理长程记忆和视觉干扰时具有优势。",
+            "evidence": "On RoboTwin 2.0 C2R, SwiftWAM outperforms matched from-scratch baselines across clean, 2D-augmented, and same-trajectory 3D re-rendered protocols, reaching 78.7% average and surpassing several multi-billion pretrained models"
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "世界模型",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.35428",
+      "title": "Intellect-4",
+      "abstract": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it operates natively as a recursive language model (RLM): writing Python in a persistent kernel, calling tools from code, compacting context beyond the context window, and delegating subtasks to sub-agents. Across 14 agentic benchmarks covering coding, knowledge work, and frontier environments, INTELLECT-4 outperforms DeepSeek-V4-Flash-0731 (post-trained from the same base model) on 13 of 14 suites, ranks first overall and on seven individual suites among six evaluated open-weight models, and defines the overall score-versus-inference-cost Pareto frontier. In cross-harness evaluations holding INTELLECT-4 weights fixed, model-harness co-training pays off directly: running natively as an RLM inside prime-agent places INTELLECT-4 at the top of the pass-rate versus cost frontier over external harnesses.",
+      "topics": [
+        "强化学习"
+      ],
+      "published": "2026-12-21",
+      "age_days": 3.042917917534722,
+      "upvotes": 36,
+      "comments": 3,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.36985,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 9,
+        "comments": 0
+      },
+      "score": 4.898,
+      "rule_tags": [
+        "强化学习",
+        "大模型后训练"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "INTELLECT-4是一个基于DeepSeek-V4-Flash-Base训练的284B参数混合专家模型。作者提出了一套包含数据生成、有监督微调、异步强化学习及评估的统一技术栈。该模型作为递归语言模型（RLM）在prime-agent环境中训练，支持编写Python代码、调用工具及任务拆解。评估结果显示，INTELLECT-4在多个代理基准测试中表现优于参考基准，且在推理成本与性能的帕累托前沿上具备竞争力。",
+        "highlights": [
+          {
+            "text": "INTELLECT-4通过模型与训练环境的协同设计，在14个代理基准测试中的13个上优于DeepSeek-V4-Flash-0731，并位列多个测试套件的首位。",
+            "evidence": "Across 14 agentic benchmarks covering coding, knowledge work, and frontier environments, INTELLECT-4 outperforms DeepSeek-V4-Flash-0731 (post-trained from the same base model) on 13 of 14 suites, ranks first overall and on seven individual suites among six evaluated open-weight models, and defines the overall score-versus-inference-cost Pareto frontier."
+          },
+          {
+            "text": "该模型作为递归语言模型运行，具备持久化内核代码执行、上下文压缩及子任务委托能力。",
+            "evidence": "We train INTELLECT-4 in prime-agent, so it operates natively as a recursive language model (RLM): writing Python in a persistent kernel, calling tools from code, compacting context beyond the context window, and delegating subtasks to sub-agents."
+          }
+        ],
+        "tags": [
+          "大模型后训练",
+          "强化学习",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.37522",
+      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+      "abstract": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to pull it open, so the robot must start off to one side or move back as it pulls. Prior surveys largely study mobile manipulation by embodiment, planning method, or learning paradigm in isolation rather than comparing how systems coordinate. That comparison is pressing as module boundaries blur: robot-use agents issue motion commands via tools or code, learned policies assist task planning, and whole-body controllers handle more coordinated motion. Reviewing wheeled, legged, and hybrid robots, we ask how coordination responsibilities should be distributed across a system, distinguishing the functions of Planning, Acting, and Controlling (PAC) from the modules performing them. This division shapes what a policy must learn: depending on what the controller handles, it may jointly predict base and arm motions or simply output hand targets. We also examine how robots learn coordination across embodiments from real and simulated sources, from human videos to robot data, and compare how observation representations and action spaces capture body-hand and mobility-manipulation coupling. Assessing these choices requires more than task success, which rarely reveals whether a robot relied on a good starting stance, active body adjustment, or low-level control, or whether it can recover from disturbances. Comparing benchmarks with real-world applications, we analyze when whole-body coordination is needed, its practical gains, and the open challenges limiting its reliability. We hope this survey encourages researchers across robotics to recognize shared coordination problems and explore new solutions.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-22",
+      "age_days": 2.042917917534722,
+      "upvotes": 16,
+      "comments": 1,
+      "stars": 19,
+      "repo": "https://github.com/captain-robotics/mobile-manipulation-survey",
+      "trending_rank": 43,
+      "sources": [
+        "Hugging Face",
+        "arXiv"
+      ],
+      "date_label": "发表",
+      "relevance": 0.46412,
+      "growth": null,
+      "score": 4.895,
+      "rule_tags": [
+        "足式运动"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "该论文探讨了移动操作中全身协调的核心问题，分析了身体运动与操作任务间的耦合关系。作者通过定义规划、执行与控制（PAC）的功能划分框架，回顾了轮式、足式及混合型机器人的协调机制。文章分析了全身协调的必要性、系统设计选择对策略学习的影响，以及从仿真和现实数据中学习协调能力的现状，旨在通过评估协调机制的实践效益和挑战，推动移动操作领域的研究发展。",
+        "highlights": [
+          {
+            "text": "提出PAC（规划、执行与控制）功能划分框架，用于分析全身协调在机器人系统中的分布方式。",
+            "evidence": "Reviewing wheeled, legged, and hybrid robots, we ask how coordination responsibilities should be distributed across a system, distinguishing the functions of Planning, Acting, and Controlling (PAC) from the modules performing them."
+          },
+          {
+            "text": "指出全身协调的必要性及其对移动操作策略设计的影响，强调评估标准需超越单一的任务成功率。",
+            "evidence": "Assessing these choices requires more than task success, which rarely reveals whether a robot relied on a good starting stance, active body adjustment, or low-level control, or whether it can recover from disturbances."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.29072",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "abstract": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs. Specifically, Atomic-Task Training addresses the first limitation by splitting demonstrations into short and verifiable tasks. The Thinking Allowance Reward addresses the second by discounting a success only for thinking beyond a per-turn allowance. At inference, we propose Action-aware Context Dropping to keep the context short by removing the reasoning and images of finished subtasks. On LIBERO, PEAR-Go reduces training costs by over 80% and inference token costs by 78%, while improving success rates from 73.4% to 76.5%. On the zero-shot RoboLab benchmark, it reduces inference token costs by 80% while improving success rates from 20.4% to 26.8%.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-17",
+      "age_days": 6.357767454571759,
+      "upvotes": 49,
+      "comments": 3,
+      "stars": 78,
+      "repo": "https://github.com/czg1225/PEAR-Go",
+      "trending_rank": 82,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.45476,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 0,
+        "comments": 0,
+        "stars": 0
+      },
+      "score": 4.887,
+      "rule_tags": [
+        "强化学习",
+        "大模型后训练",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对机器人使用智能体（RUA）在二进制成功奖励下训练成本高昂的问题，本文提出了PEAR-Go后训练方法。通过原子任务分解、引入思维余量奖励以及动作感知上下文剪裁技术，该方法旨在优化训练效率并降低推理开销。实验结果表明，该方法在保持或提升任务成功率的同时，显著降低了训练和推理的计算成本。",
+        "highlights": [
+          {
+            "text": "PEAR-Go通过原子任务训练和思维余量奖励机制，在显著降低训练成本的同时提升了RUA的能力。",
+            "evidence": "To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs."
+          },
+          {
+            "text": "该方法通过动作感知上下文剪裁技术有效减少了推理过程中的冗余信息，大幅降低了推理令牌成本。",
+            "evidence": "At inference, we propose Action-aware Context Dropping to keep the context short by removing the reasoning and images of finished subtasks."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "大模型后训练",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.33569",
+      "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
+      "abstract": "Frontier multimodal large language models (MLLMs) are increasingly used as robot-use agents (RUAs), and their rapid progress quickly saturates fixed evaluation suites. Keeping evaluation ahead of these policies requires a steady supply of new tasks, but existing simulation benchmarks are confined to what their asset and component libraries support. We present Embodied Studio, an agent-driven platform that turns task descriptions, written as text, images, and scoring rules, into executable simulated tasks. For each task, the agent implements the required scene, physics, and scoring code, refines it with feedback from independent critics, and can later edit it into harder variants. Using Embodied Studio, we construct RoboCha-40, a benchmark of 40 tasks at three difficulty levels that tests reasoning and precision as well as dynamic manipulation and heterogeneous multi-robot cooperation, two capabilities seldom found in prior benchmarks. We evaluate 10 configurations from five MLLM families on a public leaderboard, where the strongest succeeds in only 55.0% of episodes overall and 30.0% on cooperation tasks. Together, Embodied Studio and RoboCha-40 provide a benchmark that can grow alongside the policies it evaluates.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-20",
+      "age_days": 4.042917917534722,
+      "upvotes": 8,
+      "comments": 2,
+      "stars": 13,
+      "repo": "https://github.com/YS-IMTech/EmbodiedStudio",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.43429,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 0,
+        "comments": 1,
+        "stars": 6
+      },
+      "score": 4.71,
+      "rule_tags": [
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对多模态大语言模型（MLLM）作为机器人代理的评估需求，作者提出了Embodied Studio平台。该平台能够根据文本、图像及评分规则自动生成可执行的仿真任务，并通过批评反馈机制实现任务迭代。利用该平台构建的RoboCha-40基准涵盖了40项具有不同难度的任务，测试了机器人的推理、精密操作及多智能体协作能力。评估显示，即使是最强的MLLM模型在任务执行及协作任务中的成功率仍存在显著提升空间。",
+        "highlights": [
+          {
+            "text": "提出Embodied Studio平台，能够将文本、图像及评分规则自动转化为可执行的仿真任务，并支持任务难度的迭代更新。",
+            "evidence": "We present Embodied Studio, an agent-driven platform that turns task descriptions, written as text, images, and scoring rules, into executable simulated tasks."
+          },
+          {
+            "text": "构建了包含40项任务的RoboCha-40基准，特别针对现有基准较少涉及的动态操作与异构多机器人协作能力进行了测试。",
+            "evidence": "Using Embodied Studio, we construct RoboCha-40, a benchmark of 40 tasks at three difficulty levels that tests reasoning and precision as well as dynamic manipulation and heterogeneous multi-robot cooperation, two capabilities seldom found in prior benchmarks."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "多智能体",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    }
+  ],
+  "candidate_count": 770,
+  "personalization_note": "已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。",
+  "html": "<h1>2026-12-24 热门论文 Top 10</h1>\n<p>机器人 · 强化学习 · 通用 AI</p>\n<p>生成时间：2026-12-24 09:01 CST。从 770 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>\n<p>候选来源：<a href=\"https://huggingface.co/papers\">Hugging Face Papers</a> 和启用个性化时的 arXiv 新论文。热度分结合热榜位置、点赞、讨论、时间衰减及已观测到的增长；不代表学术质量，也不覆盖全部 arXiv 论文。</p>\n<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>\n<h2>1. Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots</h2>\n<p><strong>机器人</strong> · 发表 2026-12-21 · 综合分 5.98</p>\n<p>Zotero 摘要相关性：0.491（相似度分数，不是概率）。</p>\n<p>HF 点赞 78 · 讨论 1</p>\n<p>较上次观测（1.0 天前）：点赞 +78 · 讨论 +1。</p>\n<p><strong>规则标签：</strong>人形机器人 · Sim-to-Real · 推理</p>\n<p><strong>中文概述：</strong>该研究提出了SIMON，一种通过代码生成与物理验证进行自改进的人形机器人运动合成方法。该方法利用代码编写全机身运动程序，并通过名为HERO-S的跟踪器进行物理验证，进而诊断失败并蒸馏技能。作者声称，该方法无需预训练行走策略或权重更新，即可在仿真和实机中显著提升人形机器人的运动控制与任务成功率。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>SIMON通过编写全机身运动程序、利用物理验证器诊断失败并蒸馏技能，实现了无需权重更新的自主运动合成。<br><small>摘要依据：SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills.</small></li>\n<li>实验结果显示，该方法在多项仿真基准测试中优于现有的学习型行走智能体及模仿学习基线。<br><small>摘要依据：From scratch, with language specifications and no motion priors or walking policy, SIMON solves 98.4% of 1,856 simulated scenes in one session/group (100.0% across eight), beating a learned-walking agent (76.5%) and a local tracker (56.6%).</small></li>\n<li>SIMON在实机部署中展现出跨任务的零样本学习能力，且支持通过离线技能蒸馏实现高效的sim-to-real迁移。<br><small>摘要依据：running on hardware without simulation enables test-time RGB-D learning across six two-stage tasks (60.0% over 10 trials/task; 54.0% on five unseen tasks without task priors); and rollout revision improves agentic motion retargeting by +2.1% to +4.8%.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>人形机器人 · 推理 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents&#x27; reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills. From scratch, with language specifications and no motion priors…</p>\n<p><a href=\"https://arxiv.org/abs/2612.35514\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.35514\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.35514\">讨论与热度</a></p><hr>\n<h2>2. Where Thought Meets the World: Anatomy of Embodied Agent Harnesses</h2>\n<p><strong>机器人</strong> · 发表 2026-12-21 · 综合分 5.63</p>\n<p>Zotero 摘要相关性：0.450（相似度分数，不是概率）。</p>\n<p>HF 点赞 26 · 讨论 2 · 仓库累计 Star 19（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +26 · 讨论 +1 · Star +10。</p>\n<p><strong>规则标签：</strong>推理</p>\n<p><strong>中文概述：</strong>该研究探讨了具身智能体的运行时系统，即“具身智能体支撑框架”（embodied agent harness）。针对现有机器人管线中缺乏统一架构视角的问题，作者提出了一个闭环分析框架，旨在连接高层决策推理与底层控制。论文通过解构具身交互中的接地、连续性和经验间隙，分析了支撑框架在实现模型意图与物理动作映射、多时间尺度状态执行及持续性自适应方面的作用，并指出系统级设计对于实现机器人长期可靠部署的重要性。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出了一种闭环分析框架，旨在将具身智能体的高层决策推理与底层物理控制有效衔接。<br><small>摘要依据：This work establishes the embodied agent harness as a first-class architectural research object and develops a closed-loop analytical framework linking deliberative reasoning with low-level control.</small></li>\n<li>通过定义接地、连续性和经验三大间隙，系统化解构了支撑框架在处理具身动态环境时的核心设计挑战。<br><small>摘要依据：Building on this framework, we decompose the design space around three fundamental gaps: the grounding, continuity, and experience gaps.</small></li>\n</ul>\n<p><strong>原文摘要节选：</strong>Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the runtime mechanisms that support embodied agents remain fragmented across robotic pipelines and implementation appendices, without a unified architectural perspective. This work establishes the embodied…</p>\n<p><a href=\"https://arxiv.org/abs/2612.33998\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.33998\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.33998\">讨论与热度</a> · <a href=\"https://github.com/xiarunyang/awesome-Rua-Harness\">代码</a></p><hr>\n<h2>3. CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation</h2>\n<p><strong>机器人</strong> · 发表 2026-12-21 · 综合分 5.31</p>\n<p>Zotero 摘要相关性：0.445（相似度分数，不是概率）。</p>\n<p>HF 点赞 40 · 讨论 2 · 仓库累计 Star 12（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +3 · 讨论 +1 · Star +1。</p>\n<p><strong>规则标签：</strong>Sim-to-Real</p>\n<p><strong>中文概述：</strong>针对机器人真实环境试错成本高的问题，作者提出CoSiT框架。该方法通过视觉语言模型根据真实场景观测构建3D模拟环境，利用物理引擎生成交互视频，并结合视频扩散模型实现逼真渲染。通过在模拟中积累试错经验，再将其作为辅助信息用于真实机器人任务执行。作者声称该框架能有效缩短机器人的实际操作时间与动作片段数量。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出一种通过构建模拟场景并利用视频扩散模型实现逼真渲染的框架，在视频预测任务中表现优于基准方法。<br><small>摘要依据：On the test set of 191 episodes, CoSiT outperforms all four baselines on all six metrics for autoregressive rollouts.</small></li>\n<li>利用模拟产生的试错经验辅助真实机器人任务，可显著提升操作效率。<br><small>摘要依据：Using the record reduced the total number of action segments by 62.0% and total active execution time by 39.7%.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting trial record to act on the real robot. At the core of CoSiT is a simulation system that combines physical fidelity with photorealistic rendering. A vision-language agent writes code to construct a 3D scene from a visual observation of the real world. A physics engine simulates robot-object interactions, which we render as physical proxy videos using simplified geometry and materials. To make these proxy videos photorealistic, we curate 3,944 paired real and simulated episodes to train and evaluate an autoregressive video diffusion renderer. On the test set of…</p>\n<p><a href=\"https://arxiv.org/abs/2612.34071\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.34071\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.34071\">讨论与热度</a> · <a href=\"https://github.com/cyw-3d/CoSiT\">代码</a></p><hr>\n<h2>4. Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-21 · 综合分 5.23</p>\n<p>Zotero 摘要相关性：0.494（相似度分数，不是概率）。</p>\n<p>HF 点赞 15 · 讨论 1 · 本次 HF 热榜第 52 位 · 仓库累计 Star 27（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +0 · 讨论 +0 · Star +8。</p>\n<p><strong>规则标签：</strong>强化学习 · 推理</p>\n<p><strong>中文概述：</strong>本文研究如何将开放权重视觉语言模型训练为原生机器人使用代理（RUA）。针对在线强化学习在冷启动阶段表现不佳的问题，作者提出了Datum，一种基于监督微调的方法。通过利用模拟器状态生成脚本式演示，并对数据进行增强以提升泛化能力，Datum-4B模型在LIBERO基准测试中仅用极少算力即达到了与大模型相当的性能，并具备实机零样本迁移能力，后续在线强化学习进一步提升了其多阶段任务的成功率。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>Datum通过监督微调提升了数据效率，在LIBERO基准上仅用极少算力即达到与大规模模型相当的成功率。<br><small>摘要依据：Surprisingly, SFT alone enabled Datum-4B to match PEAR-27B on LIBERO (74.3% vs. 74.4% success) using about 1/880 of PEAR&#x27;s estimated training compute on this benchmark.</small></li>\n<li>Datum方法实现了从模拟环境到真实机器人平台的零样本迁移，同时保留了基础的通用功能。<br><small>摘要依据：Datum-4B also transferred zero-shot to a real robot while largely retaining its general capabilities.</small></li>\n<li>结合在线强化学习可进一步提升技能可靠性，尤其在整合已知技能的多阶段任务中表现显著。<br><small>摘要依据：Further online RL raised LIBERO success to 80.6%, with the largest gains on multi-stage tasks that combined familiar skills.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real · 大模型后训练</p>\n<p><strong>原文摘要节选：</strong>We study how to post-train open-weight vision-language models as native robot-use agents (RUAs) that generate text commands directly from images, robot state, and instructions. PEAR trained a 27B vision-language model using online reinforcement learning (RL) in simulation and demonstrated zero-shot transfer to real robots. However, when we applied the same approach to Qwen3.5-4B on LIBERO, the model succeeded in only 4 of 1,952 attempts, too few for a single policy update. To address this cold-start problem, we introduce Datum, a simple approach to supervised fine-tuning (SFT) that requires neither human demonstrations nor a stronger teacher model. Datum uses simulator state to generate scripted demonstrations that provide supervision for both reasoning and actions. We augment these…</p>\n<p><a href=\"https://arxiv.org/abs/2612.35146\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.35146\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.35146\">讨论与热度</a> · <a href=\"https://github.com/bennidict23/Datum-4B\">代码</a></p><hr>\n<h2>5. Keep Moving, Robot</h2>\n<p><strong>机器人</strong> · 发表 2026-12-21 · 综合分 5.03</p>\n<p>Zotero 摘要相关性：0.390（相似度分数，不是概率）。</p>\n<p>HF 点赞 43 · 讨论 2 · 本次 HF 热榜第 42 位 · 仓库累计 Star 42（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +3 · 讨论 +0 · Star +8。</p>\n<p><strong>中文概述：</strong>针对视觉语言模型作为机器人智能体时，因同步执行导致的动作不连续和运行中断问题，本文提出了AsyncRUA异步框架。该方法通过推测预测、指令修正与动作融合机制，使机器人在处理新指令的同时执行预测指令，从而实现更平滑、连贯的运动控制，并维持了原有的任务成功率。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>AsyncRUA通过推测预测机制，使VLM在机器人执行当前指令的同时生成下一条指令，从而有效减少或消除了动作间的等待时间。<br><small>摘要依据：With Speculative Forecasting, the VLM drafts the next command while the robot executes the current one. The robot can thus start executing the forecast command while the VLM processes the new observation, reducing or even eliminating the wait between motions.</small></li>\n<li>该框架利用动作融合技术实现目标平滑切换，提升了机器人运动的平滑度。<br><small>摘要依据：Furthermore, Motion Blending uses the same forecast to switch targets early, enabling smoother transitions between nearly aligned motions.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 视觉语言动作</p>\n<p><strong>原文摘要节选：</strong>Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of each motion and waits for the VLM to decode the next command, disrupting motion continuity. Even if the VLM responds instantly, conventional controllers may still require the robot to stop at intermediate targets, compromising motion smoothness. To keep the robot moving, we propose AsyncRUA, an asynchronous framework for native RUAs that improves both motion continuity and smoothness. With Speculative Forecasting, the VLM drafts the next command while the robot executes the current one. The robot can thus start…</p>\n<p><a href=\"https://arxiv.org/abs/2612.35234\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.35234\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.35234\">讨论与热度</a> · <a href=\"https://github.com/SuhZhang/AsyncRUA\">代码</a></p><hr>\n<h2>6. SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation</h2>\n<p><strong>机器人</strong> · 发表 2026-12-17 · 综合分 4.96</p>\n<p>Zotero 摘要相关性：0.434（相似度分数，不是概率）。</p>\n<p>HF 点赞 35 · 讨论 2 · 仓库累计 Star 4（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +2 · 讨论 +1 · Star +0。</p>\n<p><strong>规则标签：</strong>视觉语言动作</p>\n<p><strong>中文概述：</strong>针对现有机器人世界动作模型通常依赖大规模预训练模型导致推理延迟高的问题，本文提出了SwiftWAM。该模型采用轻量级潜在流匹配架构，从头训练并使用冻结的紧凑视觉特征，通过滚动去噪步和近远期规划策略实现高效控制。实验表明，该方法在RoboTwin和LIBERO等基准测试中，以较低参数量实现了优于多个大型预训练模型的任务成功率，并支持在单张RTX 4090上进行高频率闭环实时操作。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>SwiftWAM通过滚动去噪机制处理近远期规划，实现了高频率闭环控制，并在消费级GPU上表现出低延迟特性。<br><small>摘要依据：Deployed on a single RTX 4090, a 0.63B SwiftWAM-Async runs closed-loop at 15-30 Hz, smoothly completing long-horizon manipulation tasks.</small></li>\n<li>相比大规模预训练模型，SwiftWAM在多项操作任务中表现出更高的准确率，尤其在处理长程记忆和视觉干扰时具有优势。<br><small>摘要依据：On RoboTwin 2.0 C2R, SwiftWAM outperforms matched from-scratch baselines across clean, 2D-augmented, and same-trajectory 3D re-rendered protocols, reaching 78.7% average and surpassing several multi-billion pretrained models</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 世界模型 · 推理</p>\n<p><strong>原文摘要节选：</strong>While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we present SwiftWAM (and its low-latency asynchronous variant SwiftWAM-Async), a minimal latent flow-matching WAM trained from scratch on frozen compact visual features. At each step, SwiftWAM advances dense near-term and sparse far-horizon slots with a single rolling denoising step and passes only the near-term plan to a language-blind inverse dynamics model (IDM), while natively supporting feature…</p>\n<p><a href=\"https://arxiv.org/abs/2612.29342\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.29342\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.29342\">讨论与热度</a> · <a href=\"https://github.com/DAGroup-PKU/SwiftWAM\">代码</a></p><hr>\n<h2>7. Intellect-4</h2>\n<p><strong>强化学习</strong> · 发表 2026-12-21 · 综合分 4.90</p>\n<p>Zotero 摘要相关性：0.370（相似度分数，不是概率）。</p>\n<p>HF 点赞 36 · 讨论 3</p>\n<p>较上次观测（1.0 天前）：点赞 +9 · 讨论 +0。</p>\n<p><strong>规则标签：</strong>强化学习 · 大模型后训练</p>\n<p><strong>中文概述：</strong>INTELLECT-4是一个基于DeepSeek-V4-Flash-Base训练的284B参数混合专家模型。作者提出了一套包含数据生成、有监督微调、异步强化学习及评估的统一技术栈。该模型作为递归语言模型（RLM）在prime-agent环境中训练，支持编写Python代码、调用工具及任务拆解。评估结果显示，INTELLECT-4在多个代理基准测试中表现优于参考基准，且在推理成本与性能的帕累托前沿上具备竞争力。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>INTELLECT-4通过模型与训练环境的协同设计，在14个代理基准测试中的13个上优于DeepSeek-V4-Flash-0731，并位列多个测试套件的首位。<br><small>摘要依据：Across 14 agentic benchmarks covering coding, knowledge work, and frontier environments, INTELLECT-4 outperforms DeepSeek-V4-Flash-0731 (post-trained from the same base model) on 13 of 14 suites, ranks first overall and on seven individual suites among six evaluated open-weight models, and defines the overall score-versus-inference-cost Pareto frontier.</small></li>\n<li>该模型作为递归语言模型运行，具备持久化内核代码执行、上下文压缩及子任务委托能力。<br><small>摘要依据：We train INTELLECT-4 in prime-agent, so it operates natively as a recursive language model (RLM): writing Python in a persistent kernel, calling tools from code, compacting context beyond the context window, and delegating subtasks to sub-agents.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>大模型后训练 · 强化学习 · 推理</p>\n<p><strong>原文摘要节选：</strong>How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it operates natively as a recursive language model (RLM): writing Python in a persistent kernel, calling tools from code, compacting context beyond the context window, and delegating subtasks to…</p>\n<p><a href=\"https://arxiv.org/abs/2612.35428\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.35428\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.35428\">讨论与热度</a></p><hr>\n<h2>8. Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?</h2>\n<p><strong>机器人</strong> · 发表 2026-12-22 · 综合分 4.89</p>\n<p>Zotero 摘要相关性：0.464（相似度分数，不是概率）。</p>\n<p>HF 点赞 16 · 讨论 1 · 本次 HF 热榜第 43 位 · 仓库累计 Star 19（仓库可能包含多篇论文）</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>足式运动</p>\n<p><strong>中文概述：</strong>该论文探讨了移动操作中全身协调的核心问题，分析了身体运动与操作任务间的耦合关系。作者通过定义规划、执行与控制（PAC）的功能划分框架，回顾了轮式、足式及混合型机器人的协调机制。文章分析了全身协调的必要性、系统设计选择对策略学习的影响，以及从仿真和现实数据中学习协调能力的现状，旨在通过评估协调机制的实践效益和挑战，推动移动操作领域的研究发展。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出PAC（规划、执行与控制）功能划分框架，用于分析全身协调在机器人系统中的分布方式。<br><small>摘要依据：Reviewing wheeled, legged, and hybrid robots, we ask how coordination responsibilities should be distributed across a system, distinguishing the functions of Planning, Acting, and Controlling (PAC) from the modules performing them.</small></li>\n<li>指出全身协调的必要性及其对移动操作策略设计的影响，强调评估标准需超越单一的任务成功率。<br><small>摘要依据：Assessing these choices requires more than task success, which rarely reveals whether a robot relied on a good starting stance, active body adjustment, or low-level control, or whether it can recover from disturbances.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to pull it open, so the robot must start off to one side or move back as it pulls. Prior surveys largely study mobile manipulation by embodiment, planning method, or learning paradigm in isolation rather than comparing how systems coordinate. That comparison is pressing as module boundaries blur: robot-use agents issue motion commands via tools or code, learned policies assist task planning, and whole-body controllers handle more coordinated motion. Reviewing wheeled, legged, and hybrid robots, we ask how coordination…</p>\n<p><a href=\"https://arxiv.org/abs/2612.37522\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.37522\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.37522\">讨论与热度</a> · <a href=\"https://github.com/captain-robotics/mobile-manipulation-survey\">代码</a></p><hr>\n<h2>9. PEAR-Go: Learning to Use Robots Efficiently</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-17 · 综合分 4.89</p>\n<p>Zotero 摘要相关性：0.455（相似度分数，不是概率）。</p>\n<p>HF 点赞 49 · 讨论 3 · 本次 HF 热榜第 82 位 · 仓库累计 Star 78（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +0 · 讨论 +0 · Star +0。</p>\n<p><strong>规则标签：</strong>强化学习 · 大模型后训练 · 推理</p>\n<p><strong>中文概述：</strong>针对机器人使用智能体（RUA）在二进制成功奖励下训练成本高昂的问题，本文提出了PEAR-Go后训练方法。通过原子任务分解、引入思维余量奖励以及动作感知上下文剪裁技术，该方法旨在优化训练效率并降低推理开销。实验结果表明，该方法在保持或提升任务成功率的同时，显著降低了训练和推理的计算成本。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>PEAR-Go通过原子任务训练和思维余量奖励机制，在显著降低训练成本的同时提升了RUA的能力。<br><small>摘要依据：To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs.</small></li>\n<li>该方法通过动作感知上下文剪裁技术有效减少了推理过程中的冗余信息，大幅降低了推理令牌成本。<br><small>摘要依据：At inference, we propose Action-aware Context Dropping to keep the context short by removing the reasoning and images of finished subtasks.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 大模型后训练 · 推理</p>\n<p><strong>原文摘要节选：</strong>Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs. Specifically, Atomic-Task Training addresses the first limitation by splitting demonstrations into short and verifiable tasks. The Thinking Allowance Reward addresses the second by discounting a success only for thinking beyond a per-turn…</p>\n<p><a href=\"https://arxiv.org/abs/2612.29072\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.29072\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.29072\">讨论与热度</a> · <a href=\"https://github.com/czg1225/PEAR-Go\">代码</a></p><hr>\n<h2>10. Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation</h2>\n<p><strong>机器人</strong> · 发表 2026-12-20 · 综合分 4.71</p>\n<p>Zotero 摘要相关性：0.434（相似度分数，不是概率）。</p>\n<p>HF 点赞 8 · 讨论 2 · 仓库累计 Star 13（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +0 · 讨论 +1 · Star +6。</p>\n<p><strong>规则标签：</strong>推理</p>\n<p><strong>中文概述：</strong>针对多模态大语言模型（MLLM）作为机器人代理的评估需求，作者提出了Embodied Studio平台。该平台能够根据文本、图像及评分规则自动生成可执行的仿真任务，并通过批评反馈机制实现任务迭代。利用该平台构建的RoboCha-40基准涵盖了40项具有不同难度的任务，测试了机器人的推理、精密操作及多智能体协作能力。评估显示，即使是最强的MLLM模型在任务执行及协作任务中的成功率仍存在显著提升空间。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出Embodied Studio平台，能够将文本、图像及评分规则自动转化为可执行的仿真任务，并支持任务难度的迭代更新。<br><small>摘要依据：We present Embodied Studio, an agent-driven platform that turns task descriptions, written as text, images, and scoring rules, into executable simulated tasks.</small></li>\n<li>构建了包含40项任务的RoboCha-40基准，特别针对现有基准较少涉及的动态操作与异构多机器人协作能力进行了测试。<br><small>摘要依据：Using Embodied Studio, we construct RoboCha-40, a benchmark of 40 tasks at three difficulty levels that tests reasoning and precision as well as dynamic manipulation and heterogeneous multi-robot cooperation, two capabilities seldom found in prior benchmarks.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 多智能体 · 推理</p>\n<p><strong>原文摘要节选：</strong>Frontier multimodal large language models (MLLMs) are increasingly used as robot-use agents (RUAs), and their rapid progress quickly saturates fixed evaluation suites. Keeping evaluation ahead of these policies requires a steady supply of new tasks, but existing simulation benchmarks are confined to what their asset and component libraries support. We present Embodied Studio, an agent-driven platform that turns task descriptions, written as text, images, and scoring rules, into executable simulated tasks. For each task, the agent implements the required scene, physics, and scoring code, refines it with feedback from independent critics, and can later edit it into harder variants. Using Embodied Studio, we construct RoboCha-40, a benchmark of 40 tasks at three difficulty levels that tests…</p>\n<p><a href=\"https://arxiv.org/abs/2612.33569\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.33569\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.33569\">讨论与热度</a> · <a href=\"https://github.com/YS-IMTech/EmbodiedStudio\">代码</a></p><hr>"
+}

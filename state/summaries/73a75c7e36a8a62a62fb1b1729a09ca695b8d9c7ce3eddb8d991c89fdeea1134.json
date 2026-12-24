@@ -1,0 +1,17 @@
+{
+  "overview": "该研究提出了一种名为BARK的递归运动策略，旨在为仅具备关节位置反馈的四足机器人TinyDog实现“运动本能”。该方法利用特权教师模型将关节运动历史蒸馏为对地面接触、身体姿态和高度的感知，并结合门控恢复残差（GRR）模块，实现了在无外部传感情况下的稳定行走与姿态恢复。实验结果表明，该方案在硬件部署中表现出良好的速度跟踪能力和恢复性能。",
+  "highlights": [
+    {
+      "text": "提出了一种仅依赖关节位置历史信息实现运动感知与控制的“运动本能”方法。",
+      "evidence": "We call the capability it targets kinematic instinct: inferring foot contact, body attitude, and ground height from joint-motion history without inertial, force, or exteroceptive sensing."
+    },
+    {
+      "text": "引入门控恢复残差（GRR）模块显著提升了机器人在跌倒后的自主站立与恢复能力。",
+      "evidence": "A Gated Recovery Residual (GRR) augments the frozen BARK policy, providing a learned recovery to stand back up."
+    }
+  ],
+  "tags": [
+    "四足机器人",
+    "足式运动"
+  ]
+}

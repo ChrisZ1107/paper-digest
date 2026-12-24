@@ -1,0 +1,18 @@
+{
+  "overview": "INTELLECT-4是一个基于DeepSeek-V4-Flash-Base训练的284B参数混合专家模型。作者提出了一套包含数据生成、有监督微调、异步强化学习及评估的统一技术栈。该模型作为递归语言模型（RLM）在prime-agent环境中训练，支持编写Python代码、调用工具及任务拆解。评估结果显示，INTELLECT-4在多个代理基准测试中表现优于参考基准，且在推理成本与性能的帕累托前沿上具备竞争力。",
+  "highlights": [
+    {
+      "text": "INTELLECT-4通过模型与训练环境的协同设计，在14个代理基准测试中的13个上优于DeepSeek-V4-Flash-0731，并位列多个测试套件的首位。",
+      "evidence": "Across 14 agentic benchmarks covering coding, knowledge work, and frontier environments, INTELLECT-4 outperforms DeepSeek-V4-Flash-0731 (post-trained from the same base model) on 13 of 14 suites, ranks first overall and on seven individual suites among six evaluated open-weight models, and defines the overall score-versus-inference-cost Pareto frontier."
+    },
+    {
+      "text": "该模型作为递归语言模型运行，具备持久化内核代码执行、上下文压缩及子任务委托能力。",
+      "evidence": "We train INTELLECT-4 in prime-agent, so it operates natively as a recursive language model (RLM): writing Python in a persistent kernel, calling tools from code, compacting context beyond the context window, and delegating subtasks to sub-agents."
+    }
+  ],
+  "tags": [
+    "大模型后训练",
+    "强化学习",
+    "推理"
+  ]
+}

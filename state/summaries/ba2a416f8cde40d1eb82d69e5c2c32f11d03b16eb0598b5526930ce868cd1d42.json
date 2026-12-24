@@ -1,0 +1,17 @@
+{
+  "overview": "针对视觉语言模型作为机器人智能体时，因同步执行导致的动作不连续和运行中断问题，本文提出了AsyncRUA异步框架。该方法通过推测预测、指令修正与动作融合机制，使机器人在处理新指令的同时执行预测指令，从而实现更平滑、连贯的运动控制，并维持了原有的任务成功率。",
+  "highlights": [
+    {
+      "text": "AsyncRUA通过推测预测机制，使VLM在机器人执行当前指令的同时生成下一条指令，从而有效减少或消除了动作间的等待时间。",
+      "evidence": "With Speculative Forecasting, the VLM drafts the next command while the robot executes the current one. The robot can thus start executing the forecast command while the VLM processes the new observation, reducing or even eliminating the wait between motions."
+    },
+    {
+      "text": "该框架利用动作融合技术实现目标平滑切换，提升了机器人运动的平滑度。",
+      "evidence": "Furthermore, Motion Blending uses the same forecast to switch targets early, enabling smoother transitions between nearly aligned motions."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "视觉语言动作"
+  ]
+}

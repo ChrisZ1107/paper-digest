@@ -1,0 +1,14 @@
+{
+  "overview": "该研究探讨了具身智能体的运行时系统，即“具身智能体支撑框架”（embodied agent harness）。针对现有机器人管线中缺乏统一架构视角的问题，作者提出了一个闭环分析框架，旨在连接高层决策推理与底层控制。论文通过解构具身交互中的接地、连续性和经验间隙，分析了支撑框架在实现模型意图与物理动作映射、多时间尺度状态执行及持续性自适应方面的作用，并指出系统级设计对于实现机器人长期可靠部署的重要性。",
+  "highlights": [
+    {
+      "text": "提出了一种闭环分析框架，旨在将具身智能体的高层决策推理与底层物理控制有效衔接。",
+      "evidence": "This work establishes the embodied agent harness as a first-class architectural research object and develops a closed-loop analytical framework linking deliberative reasoning with low-level control."
+    },
+    {
+      "text": "通过定义接地、连续性和经验三大间隙，系统化解构了支撑框架在处理具身动态环境时的核心设计挑战。",
+      "evidence": "Building on this framework, we decompose the design space around three fundamental gaps: the grounding, continuity, and experience gaps."
+    }
+  ],
+  "tags": []
+}
