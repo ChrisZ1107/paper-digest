@@ -7033,6 +7033,32 @@
           "abstract_zh": "双曲空间是一种非欧几里得几何，其体积随距离呈指数级增长，已成为嵌入诸如分类法和词汇数据库等层次结构的标准设置。我们探索了在不增加模型复杂性的前提下，通过改变构建和训练双曲嵌入的方式，可以将这一想法推向多远。主要通过三个改进来实现：首先，我们将每个项放置在多个维度为四或五个的小双曲空间中，而不是单一的双曲空间中，这比使用相同参数数量的单个大空间效果要好得多；其次，我们分别训练每个小空间的指向和模长，因为两者在双曲空间中扮演着截然不同的角色；第三，我们使用Brier分数而非通常的对数损失来训练模型概率，这在较小规模下将剩余误差减少了约一半，且该方法并不局限于几何学。在标准的WordNet基准测试中，与每个项具有相同参数数量的最佳已发表结果相比，这些方法取得了实质性的改进：例如，在每个名词使用十个数值的情况下，名词真实祖先的平均排名从1.46下降到1.05。我们提供了主要结果的完整代码。"
         }
       ]
+    },
+    "liUm8995GJ0": {
+      "video_id": "liUm8995GJ0",
+      "video_title": "INTELLECT-4: Technical Report (Dec 2026)",
+      "published": "2026-12-25",
+      "video_url": "https://www.youtube.com/watch?v=liUm8995GJ0",
+      "papers": [
+        {
+          "id": "2612.35428",
+          "title": "INTELLECT-4: Technical Report (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.35428"
+        }
+      ]
+    },
+    "xKmSWxyAZPA": {
+      "video_id": "xKmSWxyAZPA",
+      "video_title": "GMAtari: An Atari Benchmark With Standardized Interface and Evaluation (Dec 2026)",
+      "published": "2026-12-25",
+      "video_url": "https://www.youtube.com/watch?v=xKmSWxyAZPA",
+      "papers": [
+        {
+          "id": "2612.29626",
+          "title": "GMAtari: An Atari Benchmark With Standardized Interface and Evaluation (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.29626"
+        }
+      ]
     }
   }
 }
