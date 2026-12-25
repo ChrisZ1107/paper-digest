@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>2026-12-25 每日新论文 5</title><body><h1>2026-12-25 每日新论文 5</h1>
+<p>机器人 · 强化学习 · 通用 AI</p>
+<p>生成时间：2026-12-25 09:01 CST。从 707 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>
+<p>本栏优先收录最近发布且未出现在近期日报的 arXiv 论文，不按热度排序；相关性分用于结合你的 Zotero 收藏偏好。</p>
+<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>
+<p>本次合格候选不足 10 篇，实际收录 5 篇。</p>
+<h2>1. Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives</h2>
+<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-24 · 综合分 3.72</p>
+<p>Zotero 摘要相关性：0.572（相似度分数，不是概率）。</p>
+<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>强化学习 · 人形机器人 · 足式运动</p>
+<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>
+<p><strong>原文摘要节选：</strong>Diverse locomotion styles help humanoid robots communicate intent and gain social acceptance. With deep reinforcement learning (DRL), making each style controllable and terrain-adaptive typically requires dedicated rewards, motion data across speeds and terrains, or extra networks and training stages. We present Adaptive Imitated Motion Primitives (AI-MP), a single-stage framework that trains one policy for 12 styles from one flat-ground, single-speed clip each (0.9-8.4 s). The policy adapts each clip to velocity commands and terrain by adjusting its playback rate and adding joint-angle residuals. In simulation, AI-MP reaches 1.89 times each style&#x27;s nominal speed on average (vs. DeepMimic&#x27;s 1.42) and 99.8% stair success, with lower imitation error in both cases. Without a reward…</p>
+<p><a href="https://arxiv.org/abs/2612.39146">论文原文</a> · <a href="https://arxiv.org/pdf/2612.39146">PDF</a></p><hr>
+<h2>2. HumanoidVLN: A Physics-Grounded Simulator and Benchmark for Vision-Language Navigation Across Diverse Humanoid Embodiments</h2>
+<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-24 · 综合分 3.52</p>
+<p>Zotero 摘要相关性：0.541（相似度分数，不是概率）。</p>
+<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>强化学习 · 人形机器人 · 足式运动 · 导航 · Sim-to-Real · 多智能体</p>
+<p><strong>中文概述：</strong>针对人形机器人视觉语言导航任务中面临的物理约束、形态差异及运动产生的视觉畸变等问题，本研究提出了HumanoidVLN平台。该平台基于NVIDIA Isaac Sim构建，支持多种人形机器人配置及其分层控制栈。研究者通过包含933个参考片段的基准测试，评估了多种导航模型在该平台下的表现，并通过Sim-to-Real试点验证了导航性能的相关性，为研究物理约束下的人形机器人导航提供了基准与仿真工具。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>开发了支持多种人形机器人形态的物理仿真基准平台HumanoidVLN，集成了强化学习运动策略与多种路径跟踪控制器。<br><small>摘要依据：We present HumanoidVLN, a physics-grounded simulator and benchmark for VLN across diverse humanoid embodiments. Built on NVIDIA Isaac Sim, our platform supports an extensible set of humanoid configurations, demonstrated on four robots (Unitree G1, Unitree H1, Internal-A, Internal-B) spanning 10-12 lower-body DoF and heights from 1.17m to 1.80m, via a hierarchical control stack combining a reinforcement learning locomotion policy with interchangeable PD or MPC path trackers.</small></li>
+<li>建立了包含细粒度和不同风格指令的导航数据集，并在仿真与现实环境之间验证了导航性能的强相关性。<br><small>摘要依据：In a 20-episode sim-to-real pilot with DualVLN and the Unitree G1, navigation errors correlate strongly (r=0.935), with a mean absolute difference of 0.68m and mean trajectory similarity of 0.782 (+/-0.188) nDTW.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>人形机器人 · 足式运动 · Sim-to-Real · 导航</p>
+<p><strong>原文摘要节选：</strong>Vision-Language Navigation (VLN) for humanoid robots poses challenges existing benchmarks fail to address: bipedal locomotion imposes physical constraints absent from wheeled agents, humanoid morphologies vary across platforms, and egocentric observations are distorted by locomotion-induced camera dynamics. We present HumanoidVLN, a physics-grounded simulator and benchmark for VLN across diverse humanoid embodiments. Built on NVIDIA Isaac Sim, our platform supports an extensible set of humanoid configurations, demonstrated on four robots (Unitree G1, Unitree H1, Internal-A, Internal-B) spanning 10-12 lower-body DoF and heights from 1.17m to 1.80m, via a hierarchical control stack combining a reinforcement learning locomotion policy with interchangeable PD or MPC path trackers. New robots…</p>
+<p><a href="https://arxiv.org/abs/2608.12860">论文原文</a> · <a href="https://arxiv.org/pdf/2608.12860">PDF</a></p><hr>
+<h2>3. Generalizable Racing at the Limit Directly from Hardware Interaction via Reinforcement Learning</h2>
+<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-24 · 综合分 3.51</p>
+<p>Zotero 摘要相关性：0.539（相似度分数，不是概率）。</p>
+<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>强化学习 · Sim-to-Real</p>
+<p><strong>中文概述：</strong>本文研究了直接通过硬件交互进行强化学习以实现敏捷机器人赛车控制的方法。作者采用了基于Infoprop Dyna的强化学习算法，将习得的动力学模型作为可信模拟器，利用任务环境随机化、大规模并行化和数据增强技术。实验表明，该方法在Mini Wheelbot平台上仅需九分钟硬件交互，即可实现超过摇杆驱动模型预测控制器三倍的平均速度，并展现出良好的赛道泛化能力和攻击性制动策略。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>提出一种直接利用硬件交互学习敏捷赛车策略的方法，并通过模型动力学模型实现大规模并行训练。<br><small>摘要依据：In this work, we instead learn aggressive, generalizable racing directly from hardware interaction on a challenging, unstable platform, the Mini Wheelbot. Central to our approach is Infoprop Dyna, a recent model-based RL algorithm whose principled uncertainty quantification yields reliable long-horizon rollouts.</small></li>
+<li>仅需九分钟的真实硬件交互，学习到的策略在速度上显著优于人工操作的模型预测控制器及其他强化学习基线。<br><small>摘要依据：From just nine minutes of hardware interaction on a single track, we achieve more than three times the average speed of a joystick-driven nonlinear model predictive controller.</small></li>
+<li>该方法具备良好的泛化能力，能够应用于未经训练的真实赛道，并发现人类操作员未触及的激进过弯策略。<br><small>摘要依据：The learned policy generalizes to tracks never seen in the real world, discovering aggressive corner-braking strategies absent from this operator-driven controller.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>强化学习</p>
+<p><strong>原文摘要节选：</strong>Reinforcement learning (RL) is a popular method for pushing agile robots to their performance limits. Most RL approaches train policies in randomized simulation and deploy them on hardware. However, doing so requires substantial engineering to design accurate simulators and domain randomization strategies that capture complex near-limit dynamics. In this work, we instead learn aggressive, generalizable racing directly from hardware interaction on a challenging, unstable platform, the Mini Wheelbot. Central to our approach is Infoprop Dyna, a recent model-based RL algorithm whose principled uncertainty quantification yields reliable long-horizon rollouts. This enables us to treat the learned dynamics model as a trusted simulator. Therefore, we can readily adopt strategies from the…</p>
+<p><a href="https://arxiv.org/abs/2612.38754">论文原文</a> · <a href="https://arxiv.org/pdf/2612.38754">PDF</a></p><hr>
+<h2>4. Differentiable evolution of agile agents</h2>
+<p><strong>机器人</strong> · 公告 2026-12-24 · 综合分 3.42</p>
+<p>Zotero 摘要相关性：0.527（相似度分数，不是概率）。</p>
+<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>足式运动</p>
+<p><strong>中文概述：</strong>针对关节刚体机器人在环境运动中的设计优化难题，该研究提出了一种端到端的微分进化方法。通过结合可微分的个体进化与共享通用策略，在演化过程中动态调整机器人结构设计与控制参数，实现了对具有敏捷运动能力的足式机器人的高效发现与梯度优化，展现了设计空间与策略空间的协同演进能力。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>提出了一种端到端的微分进化框架，能够同时对机器人形态设计和通用运动控制策略进行梯度优化。<br><small>摘要依据：Gradients were averaged across individuals in the population and across truncated learning windows inside each forward simulation to update the design distribution and universal controller concurrently.</small></li>
+<li>该方法通过基于适应度梯度对设计变量进行演化，能够实现机器人关节结构的自动生长、收缩与重组。<br><small>摘要依据：Starting from a primordial capsule, jointed links emerge and grow and move along the body as others shrink and disappear, across evolutionary time, depending on derivatives of fitness with respect to design variables.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>足式运动</p>
+<p><strong>原文摘要节选：</strong>It is usually much easier to compute meaningful policy gradients than meaningful design gradients, especially in jointed rigid bodies that move quickly and gracefully on land. Whereas soft bodies without bones and joints naturally lend themselves to continuous modeling, they are generally slower, weaker, and less interesting in terrestrial environments. Here we demonstrate end-to-end differentiable evolution of articulated agents capable of agile legged locomotion. Starting from a primordial capsule, jointed links emerge and grow and move along the body as others shrink and disappear, across evolutionary time, depending on derivatives of fitness with respect to design variables. These variables were sampled from a distribution to produce a population of designs, which were controlled by a…</p>
+<p><a href="https://arxiv.org/abs/2612.39717">论文原文</a> · <a href="https://arxiv.org/pdf/2612.39717">PDF</a></p><hr>
+<h2>5. Agent-Guided Reinforcement Learning for Robot Policy Improvement</h2>
+<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-24 · 综合分 3.39</p>
+<p>Zotero 摘要相关性：0.521（相似度分数，不是概率）。</p>
+<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>强化学习 · 机器人操作 · 推理</p>
+<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>
+<p><strong>原文摘要节选：</strong>Reinforcement learning (RL) over generalist robot policies is a promising path to advance robotic manipulation, but it is bottlenecked by low sample efficiency: the RL learner must discover how to correct its own suboptimal behaviors through costly uninformed exploration. Meanwhile, modern foundation models can provide rich priors over both successful behaviors and counterfactual actions, supplying exactly the knowledge that the RL algorithm itself lacks. We introduce a novel framework that turns this prior into action-level guidance for reinforcement learning. When a rollout fails, a tool-using reasoning agent analyzes the trajectory, identifies states where actions can be improved, and produces action proposals for them. These diagnoses run asynchronously alongside training without…</p>
+<p><a href="https://arxiv.org/abs/2612.38679">论文原文</a> · <a href="https://arxiv.org/pdf/2612.38679">PDF</a></p><hr></body></html>

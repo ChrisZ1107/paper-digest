@@ -1,0 +1,20 @@
+{
+  "overview": "本文研究了直接通过硬件交互进行强化学习以实现敏捷机器人赛车控制的方法。作者采用了基于Infoprop Dyna的强化学习算法，将习得的动力学模型作为可信模拟器，利用任务环境随机化、大规模并行化和数据增强技术。实验表明，该方法在Mini Wheelbot平台上仅需九分钟硬件交互，即可实现超过摇杆驱动模型预测控制器三倍的平均速度，并展现出良好的赛道泛化能力和攻击性制动策略。",
+  "highlights": [
+    {
+      "text": "提出一种直接利用硬件交互学习敏捷赛车策略的方法，并通过模型动力学模型实现大规模并行训练。",
+      "evidence": "In this work, we instead learn aggressive, generalizable racing directly from hardware interaction on a challenging, unstable platform, the Mini Wheelbot. Central to our approach is Infoprop Dyna, a recent model-based RL algorithm whose principled uncertainty quantification yields reliable long-horizon rollouts."
+    },
+    {
+      "text": "仅需九分钟的真实硬件交互，学习到的策略在速度上显著优于人工操作的模型预测控制器及其他强化学习基线。",
+      "evidence": "From just nine minutes of hardware interaction on a single track, we achieve more than three times the average speed of a joystick-driven nonlinear model predictive controller."
+    },
+    {
+      "text": "该方法具备良好的泛化能力，能够应用于未经训练的真实赛道，并发现人类操作员未触及的激进过弯策略。",
+      "evidence": "The learned policy generalizes to tracks never seen in the real world, discovering aggressive corner-braking strategies absent from this operator-driven controller."
+    }
+  ],
+  "tags": [
+    "强化学习"
+  ]
+}

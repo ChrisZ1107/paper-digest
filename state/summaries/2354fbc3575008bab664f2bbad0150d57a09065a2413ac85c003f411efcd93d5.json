@@ -1,0 +1,18 @@
+{
+  "overview": "针对现有机器人使用智能体（RUA）在推理时计算开销过高的问题，作者提出了JevBot。该方法摒弃了文本生成，转而利用决策模型在单次前向传播中预测机械臂关键帧，并结合运动规划器执行动作。此外，作者引入了机器人使用强化学习（RURL）策略，通过监督学习后的模拟环境自我滚动训练以优化性能。实验结果表明，JevBot在RLBench-18基准测试及真实机器人实验中展现了较高的成功率与执行效率。",
+  "highlights": [
+    {
+      "text": "JevBot通过预测机械臂关键帧而非生成文本，显著降低了决策过程的计算延迟。",
+      "evidence": "We present JevBot, an RUA built on a decision model that generates no text: in each round, it answers eight choice questions about the next keyframe of the arm in one forward pass, and a motion planner moves the arm there."
+    },
+    {
+      "text": "通过引入机器人使用强化学习（RURL），该模型能在无需真实机器人数据的前提下提升在真实环境中的执行成功率。",
+      "evidence": "To train a model that does not reason, we introduce robot-use reinforcement learning (RURL): after supervised training on keyframes from demonstrations, the model learns from its own rollouts in simulation with a binary task reward."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "强化学习",
+    "Sim-to-Real"
+  ]
+}

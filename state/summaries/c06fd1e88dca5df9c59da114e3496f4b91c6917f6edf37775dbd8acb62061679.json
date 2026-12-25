@@ -1,0 +1,17 @@
+{
+  "overview": "针对多智能体在接触密集型任务中的协调难题，本文提出了一种去中心化的多智能体强化学习框架。该方法通过在单人运动数据中学习到的共享潜在动作空间进行规划与控制，无需双人交互数据即可实现协作。作者声称，结合轨迹优化生成的合成交互演示进行引导，显著提升了在多种复杂身体接触任务中的成功率。",
+  "highlights": [
+    {
+      "text": "引入共享潜在动作空间，能够在无需双人交互数据的情况下实现智能体间的协作与控制。",
+      "evidence": "We learn this coordination without captured two-person interaction data by introducing a shared latent action space for planning and control."
+    },
+    {
+      "text": "利用集中式轨迹优化生成的合成演示引导在线强化学习，大幅提升了接触任务的成功率。",
+      "evidence": "Across nine tasks with variation in body shape and initial pose, this combination increases success over online RL from 40% to 82% on two-contact tasks and from 20% to 69% on four-contact tasks."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "多智能体"
+  ]
+}

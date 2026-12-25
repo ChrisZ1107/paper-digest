@@ -1,0 +1,19 @@
+{
+  "overview": "针对人形机器人视觉语言导航任务中面临的物理约束、形态差异及运动产生的视觉畸变等问题，本研究提出了HumanoidVLN平台。该平台基于NVIDIA Isaac Sim构建，支持多种人形机器人配置及其分层控制栈。研究者通过包含933个参考片段的基准测试，评估了多种导航模型在该平台下的表现，并通过Sim-to-Real试点验证了导航性能的相关性，为研究物理约束下的人形机器人导航提供了基准与仿真工具。",
+  "highlights": [
+    {
+      "text": "开发了支持多种人形机器人形态的物理仿真基准平台HumanoidVLN，集成了强化学习运动策略与多种路径跟踪控制器。",
+      "evidence": "We present HumanoidVLN, a physics-grounded simulator and benchmark for VLN across diverse humanoid embodiments. Built on NVIDIA Isaac Sim, our platform supports an extensible set of humanoid configurations, demonstrated on four robots (Unitree G1, Unitree H1, Internal-A, Internal-B) spanning 10-12 lower-body DoF and heights from 1.17m to 1.80m, via a hierarchical control stack combining a reinforcement learning locomotion policy with interchangeable PD or MPC path trackers."
+    },
+    {
+      "text": "建立了包含细粒度和不同风格指令的导航数据集，并在仿真与现实环境之间验证了导航性能的强相关性。",
+      "evidence": "In a 20-episode sim-to-real pilot with DualVLN and the Unitree G1, navigation errors correlate strongly (r=0.935), with a mean absolute difference of 0.68m and mean trajectory similarity of 0.782 (+/-0.188) nDTW."
+    }
+  ],
+  "tags": [
+    "人形机器人",
+    "足式运动",
+    "Sim-to-Real",
+    "导航"
+  ]
+}

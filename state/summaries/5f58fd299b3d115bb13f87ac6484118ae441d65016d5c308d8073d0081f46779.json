@@ -1,0 +1,16 @@
+{
+  "overview": "针对现有开源计算机使用智能体在实时交互与任务执行上的不足，本文提出了MiniSkydive。该智能体采用免训练的全双工交互架构，通过解耦音视频感知与动作执行，并融合快速执行系统与慢速推理系统，实现了实时的桌面协作。实验结果显示，MiniSkydive在OSWorld-Verified基准测试中表现优于现有的实时智能体，并在多项交互任务中展现出更强的响应能力与可靠性。",
+  "highlights": [
+    {
+      "text": "MiniSkydive通过解耦感知与执行，并融合双系统决策，实现了实时的桌面交互与长程任务规划。",
+      "evidence": "First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning."
+    },
+    {
+      "text": "在Skydive-Arena与OmniInteract等基准测试中，MiniSkydive展现了优于现有开源实时智能体及部分多模态基准模型的性能。",
+      "evidence": "On our controlled real-time benchmark Skydive-Arena, we reveal a clear gap between current open-source agents and closed-source Skydive, yet MiniSkydive still surpasses the real-time CUA Open-Skydive by 22.6% in normalized score. For streaming interaction on OmniInteract, it outperforms all full-duplex and omni-modal baselines (e.g., Gemini 2.5 Flash Live and MiniCPM-o 4.5) by at least 12.9% in Global IA-QTF1"
+    }
+  ],
+  "tags": [
+    "推理"
+  ]
+}

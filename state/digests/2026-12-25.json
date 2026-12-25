@@ -1,0 +1,491 @@
+{
+  "date": "2026-12-25",
+  "timestamp": "2026-12-25T09:01:16.135006+08:00",
+  "title": "2026-12-25 热门论文 Top 10｜机器人·强化学习·AI",
+  "slug": "2026-12-25",
+  "papers": [
+    {
+      "id": "2612.37522",
+      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+      "abstract": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to pull it open, so the robot must start off to one side or move back as it pulls. Prior surveys largely study mobile manipulation by embodiment, planning method, or learning paradigm in isolation rather than comparing how systems coordinate. That comparison is pressing as module boundaries blur: robot-use agents issue motion commands via tools or code, learned policies assist task planning, and whole-body controllers handle more coordinated motion. Reviewing wheeled, legged, and hybrid robots, we ask how coordination responsibilities should be distributed across a system, distinguishing the functions of Planning, Acting, and Controlling (PAC) from the modules performing them. This division shapes what a policy must learn: depending on what the controller handles, it may jointly predict base and arm motions or simply output hand targets. We also examine how robots learn coordination across embodiments from real and simulated sources, from human videos to robot data, and compare how observation representations and action spaces capture body-hand and mobility-manipulation coupling. Assessing these choices requires more than task success, which rarely reveals whether a robot relied on a good starting stance, active body adjustment, or low-level control, or whether it can recover from disturbances. Comparing benchmarks with real-world applications, we analyze when whole-body coordination is needed, its practical gains, and the open challenges limiting its reliability. We hope this survey encourages researchers across robotics to recognize shared coordination problems and explore new solutions.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-22",
+      "age_days": 3.0425478588657406,
+      "upvotes": 21,
+      "comments": 2,
+      "stars": 27,
+      "repo": "https://github.com/captain-robotics/mobile-manipulation-survey",
+      "trending_rank": 46,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.46412,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 5,
+        "comments": 1,
+        "stars": 8
+      },
+      "score": 5.57,
+      "rule_tags": [
+        "足式运动"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "该论文探讨了移动操作中全身协调的核心问题，分析了身体运动与操作任务间的耦合关系。作者通过定义规划、执行与控制（PAC）的功能划分框架，回顾了轮式、足式及混合型机器人的协调机制。文章分析了全身协调的必要性、系统设计选择对策略学习的影响，以及从仿真和现实数据中学习协调能力的现状，旨在通过评估协调机制的实践效益和挑战，推动移动操作领域的研究发展。",
+        "highlights": [
+          {
+            "text": "提出PAC（规划、执行与控制）功能划分框架，用于分析全身协调在机器人系统中的分布方式。",
+            "evidence": "Reviewing wheeled, legged, and hybrid robots, we ask how coordination responsibilities should be distributed across a system, distinguishing the functions of Planning, Acting, and Controlling (PAC) from the modules performing them."
+          },
+          {
+            "text": "指出全身协调的必要性及其对移动操作策略设计的影响，强调评估标准需超越单一的任务成功率。",
+            "evidence": "Assessing these choices requires more than task success, which rarely reveals whether a robot relied on a good starting stance, active body adjustment, or low-level control, or whether it can recover from disturbances."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.37079",
+      "title": "Parallelizing Flows for One-Pass Action Generation",
+      "abstract": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass. In this paper, we present OneFlow, a universal framework for one-pass action generation of any pretrained flow-based robot policy. Specifically, OneFlow maintains a rolling pipeline of action chunks at staggered noise levels. At each replanning step, it advances the chunks in parallel with a single forward pass, fully denoising the final chunk for execution. As execution progresses, OneFlow introduces streaming alignment to slide the chunks along the advancing action horizon and parallel reconstruction to update them with the latest observation. To further accelerate inference, we introduce a system-level execution engine optimized for our parallel denoising pipeline. Experiments on RoboTwin, SimplerEnv, and RoboMimic demonstrate that OneFlow matches or exceeds multi-step task performance with a single forward pass across flow-matching policies, vision--language--action models, and world action models. With the execution engine, OneFlow+ delivers up to 30times end-to-end action-generation speedups relative to native implementations, reducing latency to 9.77 ms for GR00T N1.7 and 16.62 ms for Fast-WAM.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-22",
+      "age_days": 3.0425478588657406,
+      "upvotes": 92,
+      "comments": 1,
+      "stars": 68,
+      "repo": "https://github.com/ky-ji/OneFlow",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.41448,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 92,
+        "comments": 1
+      },
+      "score": 5.498,
+      "rule_tags": [],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对基于流（flow-based）的机器人策略在动作生成中因迭代去噪导致的闭环响应延迟问题，本文提出了OneFlow框架。该方法通过在单次前向传递中并行处理多个行动片段，将顺序去噪过程分摊到多次重规划步骤中。实验结果表明，OneFlow在多种预训练策略上实现了单次传递的高效动作生成，且在保持任务性能的同时大幅降低了推理延迟。",
+        "highlights": [
+          {
+            "text": "OneFlow通过在单次前向传递中并行计算连续的行动片段，实现了无需迭代去噪的高效动作生成。",
+            "evidence": "Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass."
+          },
+          {
+            "text": "该框架可兼容多种预训练模型，在保持或超过多步去噪任务性能的同时，实现了显著的端到端动作生成加速。",
+            "evidence": "Experiments on RoboTwin, SimplerEnv, and RoboMimic demonstrate that OneFlow matches or exceeds multi-step task performance with a single forward pass across flow-matching policies, vision--language--action models, and world action models."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.35146",
+      "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+      "abstract": "We study how to post-train open-weight vision-language models as native robot-use agents (RUAs) that generate text commands directly from images, robot state, and instructions. PEAR trained a 27B vision-language model using online reinforcement learning (RL) in simulation and demonstrated zero-shot transfer to real robots. However, when we applied the same approach to Qwen3.5-4B on LIBERO, the model succeeded in only 4 of 1,952 attempts, too few for a single policy update. To address this cold-start problem, we introduce Datum, a simple approach to supervised fine-tuning (SFT) that requires neither human demonstrations nor a stronger teacher model. Datum uses simulator state to generate scripted demonstrations that provide supervision for both reasoning and actions. We augment these demonstrations to help the agent generalize across action representations and recover from execution errors. Surprisingly, SFT alone enabled Datum-4B to match PEAR-27B on LIBERO (74.3% vs. 74.4% success) using about 1/880 of PEAR's estimated training compute on this benchmark. Datum-4B also transferred zero-shot to a real robot while largely retaining its general capabilities. Further online RL raised LIBERO success to 80.6%, with the largest gains on multi-stage tasks that combined familiar skills. Our findings suggest that online RL can improve the reliability of skills learned from demonstrations, while acquiring new skills from task rewards alone remains challenging.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-21",
+      "age_days": 4.042547858865741,
+      "upvotes": 16,
+      "comments": 1,
+      "stars": 36,
+      "repo": "https://github.com/bennidict23/Datum-4B",
+      "trending_rank": 67,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.4943,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 1,
+        "comments": 0,
+        "stars": 9
+      },
+      "score": 5.4,
+      "rule_tags": [
+        "强化学习",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文研究如何将开放权重视觉语言模型训练为原生机器人使用代理（RUA）。针对在线强化学习在冷启动阶段表现不佳的问题，作者提出了Datum，一种基于监督微调的方法。通过利用模拟器状态生成脚本式演示，并对数据进行增强以提升泛化能力，Datum-4B模型在LIBERO基准测试中仅用极少算力即达到了与大模型相当的性能，并具备实机零样本迁移能力，后续在线强化学习进一步提升了其多阶段任务的成功率。",
+        "highlights": [
+          {
+            "text": "Datum通过监督微调提升了数据效率，在LIBERO基准上仅用极少算力即达到与大规模模型相当的成功率。",
+            "evidence": "Surprisingly, SFT alone enabled Datum-4B to match PEAR-27B on LIBERO (74.3% vs. 74.4% success) using about 1/880 of PEAR's estimated training compute on this benchmark."
+          },
+          {
+            "text": "Datum方法实现了从模拟环境到真实机器人平台的零样本迁移，同时保留了基础的通用功能。",
+            "evidence": "Datum-4B also transferred zero-shot to a real robot while largely retaining its general capabilities."
+          },
+          {
+            "text": "结合在线强化学习可进一步提升技能可靠性，尤其在整合已知技能的多阶段任务中表现显著。",
+            "evidence": "Further online RL raised LIBERO success to 80.6%, with the largest gains on multi-stage tasks that combined familiar skills."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real",
+          "大模型后训练"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.35514",
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "abstract": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills. From scratch, with language specifications and no motion priors or walking policy, SIMON solves 98.4% of 1,856 simulated scenes in one session/group (100.0% across eight), beating a learned-walking agent (76.5%) and a local tracker (56.6%). Transferred context lifts first-attempt manipulation success from 34.7% to 77.3% (vs. 20.7% isolated). On public benchmarks with onboard vision, zero demos, and zero weight updates, SIMON solves 89/90 SIMPLE layouts agent-free over HERO-S (90/90 online, vs. 87/90 ATLAS, 84/90 best 100-demo policy) and reaches 48.3% on 40-task HumanoidDojo under disclosed low-level control (vs. 30.8% best 50-demo policy; 48.8% vs. 4.8% GPT-6-Astra on default starts). Beyond simulation, SIMON enables three applications: compiling skills into an agent-free generator yields ~600K episodes for agentic sim-to-real (53/60 real trials); running on hardware without simulation enables test-time RGB-D learning across six two-stage tasks (60.0% over 10 trials/task; 54.0% on five unseen tasks without task priors); and rollout revision improves agentic motion retargeting by +2.1% to +4.8%.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-21",
+      "age_days": 4.042547858865741,
+      "upvotes": 60,
+      "comments": 2,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.49107,
+      "growth": {
+        "days": 1.0,
+        "upvotes": -18,
+        "comments": 1
+      },
+      "score": 5.241,
+      "rule_tags": [
+        "人形机器人",
+        "Sim-to-Real",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "该研究提出了SIMON，一种通过代码生成与物理验证进行自改进的人形机器人运动合成方法。该方法利用代码编写全机身运动程序，并通过名为HERO-S的跟踪器进行物理验证，进而诊断失败并蒸馏技能。作者声称，该方法无需预训练行走策略或权重更新，即可在仿真和实机中显著提升人形机器人的运动控制与任务成功率。",
+        "highlights": [
+          {
+            "text": "SIMON通过编写全机身运动程序、利用物理验证器诊断失败并蒸馏技能，实现了无需权重更新的自主运动合成。",
+            "evidence": "SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills."
+          },
+          {
+            "text": "实验结果显示，该方法在多项仿真基准测试中优于现有的学习型行走智能体及模仿学习基线。",
+            "evidence": "From scratch, with language specifications and no motion priors or walking policy, SIMON solves 98.4% of 1,856 simulated scenes in one session/group (100.0% across eight), beating a learned-walking agent (76.5%) and a local tracker (56.6%)."
+          },
+          {
+            "text": "SIMON在实机部署中展现出跨任务的零样本学习能力，且支持通过离线技能蒸馏实现高效的sim-to-real迁移。",
+            "evidence": "running on hardware without simulation enables test-time RGB-D learning across six two-stage tasks (60.0% over 10 trials/task; 54.0% on five unseen tasks without task priors); and rollout revision improves agentic motion retargeting by +2.1% to +4.8%."
+          }
+        ],
+        "tags": [
+          "人形机器人",
+          "推理",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.37536",
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "abstract": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same reward formulation combining downstream answer quality with an output-length penalty. The first phase places greater emphasis on answer quality to obtain Quality Writer; the second continues from Quality Writer and places greater emphasis on output-length control to obtain Efficient Writer. On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points. During evaluation, we hold the answer model and judge fixed, and assess performance on the private benchmark and eight public benchmarks. Across private and public evaluations, the highest score in each setting is achieved by a MemorySystem instance using either Quality Writer or Efficient Writer. Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment.",
+      "topics": [
+        "强化学习"
+      ],
+      "published": "2026-12-22",
+      "age_days": 3.0425478588657406,
+      "upvotes": 186,
+      "comments": 5,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.32803,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 186,
+        "comments": 5
+      },
+      "score": 5.057,
+      "rule_tags": [
+        "强化学习"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对长期记忆系统中LLM编写记忆时信息完整性、结构一致性及输出成本难以平衡的问题，研究者提出了MemoraX-Text-Writer-1.0模型系列。通过五字段协议和两阶段强化学习训练，模型实现了结构化记忆管理。实验表明，该模型在评估框架下能有效平衡记忆质量与长度控制，并通过离线蒸馏技术实现了单一模型在质量优先与效率优先模式间的切换。",
+        "highlights": [
+          {
+            "text": "提出MemoraX W1模型系列，利用五字段协议实现结构化、可追溯的记忆生成，并配合两阶段强化学习训练以优化内容质量与输出长度。",
+            "evidence": "Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training."
+          },
+          {
+            "text": "Efficient Writer在保持较高准确度的同时，显著降低了记忆序列的标记数量，实现了输出成本的优化。",
+            "evidence": "On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points."
+          },
+          {
+            "text": "通过定向偏好优化与双教师离线蒸馏，实现了单一模型根据系统指令在高质量与高效率模式间灵活切换。",
+            "evidence": "Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt"
+          }
+        ],
+        "tags": [
+          "大模型后训练",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.36781",
+      "title": "Mira-Action: Canonical Visual Action Maps for Robotic World Models",
+      "abstract": "Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We introduce Mira-Action, a visual action representation that expresses robot motion as sequences of pixel-aligned canonical coordinate maps (CCMs). Each valid robot pixel stores the normalized coordinates of its corresponding surface point in a fixed reference pose, providing consistent surface encoding across time and views independently of texture and illumination. Mira-Action serves as both a conditioning signal for action-conditioned world modeling and a prediction target for robot action prediction. This formulation supports action recovery from RGB videos and joint prediction of future videos and visual action maps. Predicted maps are converted into executable actions through either a learned neural decoder or an optimization-based solver, with the latter exploiting canonical surface correspondences without additional training. Mira-Action also provides a common visual format for cross-embodiment training, with robot-specific action decoding. Experiments on RoboTwin2.0 demonstrate improved video prediction, action recovery, and policy performance. Real-world manipulation experiments demonstrate robustness to visual distractors and changes in object position. Additional RGB-CCM pretraining experiments further suggest that Mira-Action is scalable.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-22",
+      "age_days": 3.0425478588657406,
+      "upvotes": 14,
+      "comments": 2,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.43561,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 2,
+        "comments": 1
+      },
+      "score": 5.042,
+      "rule_tags": [
+        "世界模型"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对预训练视频扩散模型在机器人具身指令对齐方面的不足，本文提出了Mira-Action方法。该方法将机器人运动表征为像素对齐的规范坐标图（CCM），通过固定参考姿态下的归一化坐标实现跨时间、视角及纹理的一致性编码。作者声称，Mira-Action可作为动作条件世界模型的条件信号与预测目标，支持跨具身训练，并在RoboTwin2.0及真实机器人操作实验中提升了视频预测、动作恢复与策略执行性能。",
+        "highlights": [
+          {
+            "text": "Mira-Action提出了一种新的视觉动作表征，通过像素对齐的规范坐标图实现跨时间与光照的一致性表面编码。",
+            "evidence": "Each valid robot pixel stores the normalized coordinates of its corresponding surface point in a fixed reference pose, providing consistent surface encoding across time and views independently of texture and illumination."
+          },
+          {
+            "text": "该方法通过规范坐标图支持跨具身训练，并利用无需额外训练的优化求解器将预测图转化为可执行动作。",
+            "evidence": "Predicted maps are converted into executable actions through either a learned neural decoder or an optimization-based solver, with the latter exploiting canonical surface correspondences without additional training."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "世界模型"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.37438",
+      "title": "Roll-JEPA: Compressing the World Without Losing Control",
+      "abstract": "Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving information essential for control. We introduce Roll-JEPA, a simple and efficient Joint-Embedding Predictive Architecture for implicit representation compression. Roll-JEPA jointly optimizes two complementary objectives. Future prediction encourages compactness by suppressing unpredictable variations, while action supervision preserves control-relevant information and counteracts representation collapse. This design enables end-to-end training without separate target networks or explicit anti-collapse regularization. Roll-JEPA factorizes future latent prediction into successive updates conditioned on short blocks of expert actions. We establish conditions under which a constant encoder is suboptimal and bound the fraction of feature variance attributable to appearance changes. We evaluate Roll-JEPA on five simulation benchmarks and two real-world tasks. With 20M parameters at inference, Roll-JEPA achieves 96.7\\% success across 40 LIBERO tasks after two hours of training on one RTX~5090. It also achieves 64.3\\% on DexJoCo and 86.3\\%/83.7\\% on RoboTwin~2.0. On LIBERO, future prediction reduces the effective rank of the feature covariance by 79\\% while improving success by 4.17 percentage points. Using only the top 32 of 384 principal components, the policy succeeds in 113 of 120 trials. These findings suggest that small robot policies can achieve competitive performance with compact representations of the world. Homepage: https://teee000.github.io/Roll-JEPA/{https://teee000.github.io/Roll-JEPA/} \\quad Code: https://github.com/teee000/Roll-JEPA/{https://github.com/teee000/Roll-JEPA}",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-23",
+      "age_days": 2.0425478588657406,
+      "upvotes": 5,
+      "comments": 1,
+      "stars": 627,
+      "repo": "https://github.com/teee000/Roll-JEPA",
+      "trending_rank": 32,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.40838,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 5,
+        "comments": 1
+      },
+      "score": 5.032,
+      "rule_tags": [],
+      "summary_status": "Gemini 暂不可用，显示规则标签与原文摘要。"
+    },
+    {
+      "id": "2612.38446",
+      "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+      "abstract": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reason for thousands of tokens before every move, so a single round takes seconds even on a datacenter GPU. We present JevBot, an RUA built on a decision model that generates no text: in each round, it answers eight choice questions about the next keyframe of the arm in one forward pass, and a motion planner moves the arm there. To train a model that does not reason, we introduce robot-use reinforcement learning (RURL): after supervised training on keyframes from demonstrations, the model learns from its own rollouts in simulation with a binary task reward. On RLBench-18, JevBot reaches 59.1% success at 0.331 s per round on one A800, and on a real robot it succeeds in 100 of 120 trials without any real-robot data.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-23",
+      "age_days": 2.0425478588657406,
+      "upvotes": 14,
+      "comments": 1,
+      "stars": 2,
+      "repo": "https://github.com/AIGeeksGroup/JevBot",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face",
+        "arXiv"
+      ],
+      "date_label": "发表",
+      "relevance": 0.51134,
+      "growth": null,
+      "score": 4.99,
+      "rule_tags": [
+        "强化学习"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对现有机器人使用智能体（RUA）在推理时计算开销过高的问题，作者提出了JevBot。该方法摒弃了文本生成，转而利用决策模型在单次前向传播中预测机械臂关键帧，并结合运动规划器执行动作。此外，作者引入了机器人使用强化学习（RURL）策略，通过监督学习后的模拟环境自我滚动训练以优化性能。实验结果表明，JevBot在RLBench-18基准测试及真实机器人实验中展现了较高的成功率与执行效率。",
+        "highlights": [
+          {
+            "text": "JevBot通过预测机械臂关键帧而非生成文本，显著降低了决策过程的计算延迟。",
+            "evidence": "We present JevBot, an RUA built on a decision model that generates no text: in each round, it answers eight choice questions about the next keyframe of the arm in one forward pass, and a motion planner moves the arm there."
+          },
+          {
+            "text": "通过引入机器人使用强化学习（RURL），该模型能在无需真实机器人数据的前提下提升在真实环境中的执行成功率。",
+            "evidence": "To train a model that does not reason, we introduce robot-use reinforcement learning (RURL): after supervised training on keyframes from demonstrations, the model learns from its own rollouts in simulation with a binary task reward."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "强化学习",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.35593",
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "abstract": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning. Third, we pair a compact rolling context with on-demand recall of raw interaction history, bounding context length without losing memory details. Coupling these designs enables responsive desktop collaboration and reliable long-horizon computer use. We conduct experiments to validate the effectiveness of MiniSkydive. On desktop tasks, MiniSkydive matches deliberative CUAs on OSWorld-Verified with 18.4% fewer steps while surpassing the real-time CUA Freefall by 28.1%. On our controlled real-time benchmark Skydive-Arena, we reveal a clear gap between current open-source agents and closed-source Skydive, yet MiniSkydive still surpasses the real-time CUA Open-Skydive by 22.6% in normalized score. For streaming interaction on OmniInteract, it outperforms all full-duplex and omni-modal baselines (e.g., Gemini 2.5 Flash Live and MiniCPM-o 4.5) by at least 12.9% in Global IA-QTF1, delivering a more responsive and reliable user experience.",
+      "topics": [
+        "通用 AI"
+      ],
+      "published": "2026-12-21",
+      "age_days": 4.042547858865741,
+      "upvotes": 91,
+      "comments": 5,
+      "stars": 1161,
+      "repo": "https://github.com/MiG-NJU/MiniSkydive",
+      "trending_rank": 3,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.3179,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 7,
+        "comments": 2,
+        "stars": 310
+      },
+      "score": 4.876,
+      "rule_tags": [
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对现有开源计算机使用智能体在实时交互与任务执行上的不足，本文提出了MiniSkydive。该智能体采用免训练的全双工交互架构，通过解耦音视频感知与动作执行，并融合快速执行系统与慢速推理系统，实现了实时的桌面协作。实验结果显示，MiniSkydive在OSWorld-Verified基准测试中表现优于现有的实时智能体，并在多项交互任务中展现出更强的响应能力与可靠性。",
+        "highlights": [
+          {
+            "text": "MiniSkydive通过解耦感知与执行，并融合双系统决策，实现了实时的桌面交互与长程任务规划。",
+            "evidence": "First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning."
+          },
+          {
+            "text": "在Skydive-Arena与OmniInteract等基准测试中，MiniSkydive展现了优于现有开源实时智能体及部分多模态基准模型的性能。",
+            "evidence": "On our controlled real-time benchmark Skydive-Arena, we reveal a clear gap between current open-source agents and closed-source Skydive, yet MiniSkydive still surpasses the real-time CUA Open-Skydive by 22.6% in normalized score. For streaming interaction on OmniInteract, it outperforms all full-duplex and omni-modal baselines (e.g., Gemini 2.5 Flash Live and MiniCPM-o 4.5) by at least 12.9% in Global IA-QTF1"
+          }
+        ],
+        "tags": [
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.37736",
+      "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
+      "abstract": "Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another while using only partial, egocentric observations. We formulate this problem as a decentralized multi-agent control task involving two virtual human agents. Each agent has access to partial egocentric observations and fine-grained contact goals specified by body-surface marker pairs. Collaboration emerges through online multi-agent reinforcement learning (MARL) of a single policy that serves both agents across all tasks. We learn this coordination without captured two-person interaction data by introducing a shared latent action space for planning and control. Both agents operate in this space, which is learned from single-human motion data. The same representation enables us to generate synthetic interaction demonstrations through centralized trajectory optimization in the joint latent action space of the two agents, and use these demonstrations to bootstrap online RL. Across nine tasks with variation in body shape and initial pose, this combination increases success over online RL from 40% to 82% on two-contact tasks and from 20% to 69% on four-contact tasks.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-22",
+      "age_days": 3.0425478588657406,
+      "upvotes": 3,
+      "comments": 2,
+      "stars": 0,
+      "repo": "https://github.com/robincourant/close-encounters",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.44869,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 0,
+        "comments": 1,
+        "stars": 0
+      },
+      "score": 4.416,
+      "rule_tags": [
+        "强化学习",
+        "多智能体"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对多智能体在接触密集型任务中的协调难题，本文提出了一种去中心化的多智能体强化学习框架。该方法通过在单人运动数据中学习到的共享潜在动作空间进行规划与控制，无需双人交互数据即可实现协作。作者声称，结合轨迹优化生成的合成交互演示进行引导，显著提升了在多种复杂身体接触任务中的成功率。",
+        "highlights": [
+          {
+            "text": "引入共享潜在动作空间，能够在无需双人交互数据的情况下实现智能体间的协作与控制。",
+            "evidence": "We learn this coordination without captured two-person interaction data by introducing a shared latent action space for planning and control."
+          },
+          {
+            "text": "利用集中式轨迹优化生成的合成演示引导在线强化学习，大幅提升了接触任务的成功率。",
+            "evidence": "Across nine tasks with variation in body shape and initial pose, this combination increases success over online RL from 40% to 82% on two-contact tasks and from 20% to 69% on four-contact tasks."
+          }
+        ],
+        "tags": [
+          "强化学习",
+          "多智能体"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    }
+  ],
+  "candidate_count": 707,
+  "personalization_note": "已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。",
+  "html": "<h1>2026-12-25 热门论文 Top 10</h1>\n<p>机器人 · 强化学习 · 通用 AI</p>\n<p>生成时间：2026-12-25 09:01 CST。从 707 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>\n<p>候选来源：<a href=\"https://huggingface.co/papers\">Hugging Face Papers</a> 和启用个性化时的 arXiv 新论文。热度分结合热榜位置、点赞、讨论、时间衰减及已观测到的增长；不代表学术质量，也不覆盖全部 arXiv 论文。</p>\n<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>\n<h2>1. Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?</h2>\n<p><strong>机器人</strong> · 发表 2026-12-22 · 综合分 5.57</p>\n<p>Zotero 摘要相关性：0.464（相似度分数，不是概率）。</p>\n<p>HF 点赞 21 · 讨论 2 · 本次 HF 热榜第 46 位 · 仓库累计 Star 27（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +5 · 讨论 +1 · Star +8。</p>\n<p><strong>规则标签：</strong>足式运动</p>\n<p><strong>中文概述：</strong>该论文探讨了移动操作中全身协调的核心问题，分析了身体运动与操作任务间的耦合关系。作者通过定义规划、执行与控制（PAC）的功能划分框架，回顾了轮式、足式及混合型机器人的协调机制。文章分析了全身协调的必要性、系统设计选择对策略学习的影响，以及从仿真和现实数据中学习协调能力的现状，旨在通过评估协调机制的实践效益和挑战，推动移动操作领域的研究发展。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出PAC（规划、执行与控制）功能划分框架，用于分析全身协调在机器人系统中的分布方式。<br><small>摘要依据：Reviewing wheeled, legged, and hybrid robots, we ask how coordination responsibilities should be distributed across a system, distinguishing the functions of Planning, Acting, and Controlling (PAC) from the modules performing them.</small></li>\n<li>指出全身协调的必要性及其对移动操作策略设计的影响，强调评估标准需超越单一的任务成功率。<br><small>摘要依据：Assessing these choices requires more than task success, which rarely reveals whether a robot relied on a good starting stance, active body adjustment, or low-level control, or whether it can recover from disturbances.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to pull it open, so the robot must start off to one side or move back as it pulls. Prior surveys largely study mobile manipulation by embodiment, planning method, or learning paradigm in isolation rather than comparing how systems coordinate. That comparison is pressing as module boundaries blur: robot-use agents issue motion commands via tools or code, learned policies assist task planning, and whole-body controllers handle more coordinated motion. Reviewing wheeled, legged, and hybrid robots, we ask how coordination…</p>\n<p><a href=\"https://arxiv.org/abs/2612.37522\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.37522\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.37522\">讨论与热度</a> · <a href=\"https://github.com/captain-robotics/mobile-manipulation-survey\">代码</a></p><hr>\n<h2>2. Parallelizing Flows for One-Pass Action Generation</h2>\n<p><strong>机器人</strong> · 发表 2026-12-22 · 综合分 5.50</p>\n<p>Zotero 摘要相关性：0.414（相似度分数，不是概率）。</p>\n<p>HF 点赞 92 · 讨论 1 · 仓库累计 Star 68（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +92 · 讨论 +1。</p>\n<p><strong>中文概述：</strong>针对基于流（flow-based）的机器人策略在动作生成中因迭代去噪导致的闭环响应延迟问题，本文提出了OneFlow框架。该方法通过在单次前向传递中并行处理多个行动片段，将顺序去噪过程分摊到多次重规划步骤中。实验结果表明，OneFlow在多种预训练策略上实现了单次传递的高效动作生成，且在保持任务性能的同时大幅降低了推理延迟。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>OneFlow通过在单次前向传递中并行计算连续的行动片段，实现了无需迭代去噪的高效动作生成。<br><small>摘要依据：Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass.</small></li>\n<li>该框架可兼容多种预训练模型，在保持或超过多步去噪任务性能的同时，实现了显著的端到端动作生成加速。<br><small>摘要依据：Experiments on RoboTwin, SimplerEnv, and RoboMimic demonstrate that OneFlow matches or exceeds multi-step task performance with a single forward pass across flow-matching policies, vision--language--action models, and world action models.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 推理</p>\n<p><strong>原文摘要节选：</strong>Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass. In this paper, we present OneFlow, a universal framework for one-pass action generation of any pretrained flow-based robot policy. Specifically, OneFlow maintains a rolling pipeline of action chunks…</p>\n<p><a href=\"https://arxiv.org/abs/2612.37079\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.37079\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.37079\">讨论与热度</a> · <a href=\"https://github.com/ky-ji/OneFlow\">代码</a></p><hr>\n<h2>3. Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-21 · 综合分 5.40</p>\n<p>Zotero 摘要相关性：0.494（相似度分数，不是概率）。</p>\n<p>HF 点赞 16 · 讨论 1 · 本次 HF 热榜第 67 位 · 仓库累计 Star 36（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +1 · 讨论 +0 · Star +9。</p>\n<p><strong>规则标签：</strong>强化学习 · 推理</p>\n<p><strong>中文概述：</strong>本文研究如何将开放权重视觉语言模型训练为原生机器人使用代理（RUA）。针对在线强化学习在冷启动阶段表现不佳的问题，作者提出了Datum，一种基于监督微调的方法。通过利用模拟器状态生成脚本式演示，并对数据进行增强以提升泛化能力，Datum-4B模型在LIBERO基准测试中仅用极少算力即达到了与大模型相当的性能，并具备实机零样本迁移能力，后续在线强化学习进一步提升了其多阶段任务的成功率。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>Datum通过监督微调提升了数据效率，在LIBERO基准上仅用极少算力即达到与大规模模型相当的成功率。<br><small>摘要依据：Surprisingly, SFT alone enabled Datum-4B to match PEAR-27B on LIBERO (74.3% vs. 74.4% success) using about 1/880 of PEAR&#x27;s estimated training compute on this benchmark.</small></li>\n<li>Datum方法实现了从模拟环境到真实机器人平台的零样本迁移，同时保留了基础的通用功能。<br><small>摘要依据：Datum-4B also transferred zero-shot to a real robot while largely retaining its general capabilities.</small></li>\n<li>结合在线强化学习可进一步提升技能可靠性，尤其在整合已知技能的多阶段任务中表现显著。<br><small>摘要依据：Further online RL raised LIBERO success to 80.6%, with the largest gains on multi-stage tasks that combined familiar skills.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real · 大模型后训练</p>\n<p><strong>原文摘要节选：</strong>We study how to post-train open-weight vision-language models as native robot-use agents (RUAs) that generate text commands directly from images, robot state, and instructions. PEAR trained a 27B vision-language model using online reinforcement learning (RL) in simulation and demonstrated zero-shot transfer to real robots. However, when we applied the same approach to Qwen3.5-4B on LIBERO, the model succeeded in only 4 of 1,952 attempts, too few for a single policy update. To address this cold-start problem, we introduce Datum, a simple approach to supervised fine-tuning (SFT) that requires neither human demonstrations nor a stronger teacher model. Datum uses simulator state to generate scripted demonstrations that provide supervision for both reasoning and actions. We augment these…</p>\n<p><a href=\"https://arxiv.org/abs/2612.35146\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.35146\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.35146\">讨论与热度</a> · <a href=\"https://github.com/bennidict23/Datum-4B\">代码</a></p><hr>\n<h2>4. Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots</h2>\n<p><strong>机器人</strong> · 发表 2026-12-21 · 综合分 5.24</p>\n<p>Zotero 摘要相关性：0.491（相似度分数，不是概率）。</p>\n<p>HF 点赞 60 · 讨论 2</p>\n<p>较上次观测（1.0 天前）：点赞 -18 · 讨论 +1。</p>\n<p><strong>规则标签：</strong>人形机器人 · Sim-to-Real · 推理</p>\n<p><strong>中文概述：</strong>该研究提出了SIMON，一种通过代码生成与物理验证进行自改进的人形机器人运动合成方法。该方法利用代码编写全机身运动程序，并通过名为HERO-S的跟踪器进行物理验证，进而诊断失败并蒸馏技能。作者声称，该方法无需预训练行走策略或权重更新，即可在仿真和实机中显著提升人形机器人的运动控制与任务成功率。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>SIMON通过编写全机身运动程序、利用物理验证器诊断失败并蒸馏技能，实现了无需权重更新的自主运动合成。<br><small>摘要依据：SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills.</small></li>\n<li>实验结果显示，该方法在多项仿真基准测试中优于现有的学习型行走智能体及模仿学习基线。<br><small>摘要依据：From scratch, with language specifications and no motion priors or walking policy, SIMON solves 98.4% of 1,856 simulated scenes in one session/group (100.0% across eight), beating a learned-walking agent (76.5%) and a local tracker (56.6%).</small></li>\n<li>SIMON在实机部署中展现出跨任务的零样本学习能力，且支持通过离线技能蒸馏实现高效的sim-to-real迁移。<br><small>摘要依据：running on hardware without simulation enables test-time RGB-D learning across six two-stage tasks (60.0% over 10 trials/task; 54.0% on five unseen tasks without task priors); and rollout revision improves agentic motion retargeting by +2.1% to +4.8%.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>人形机器人 · 推理 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents&#x27; reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills. From scratch, with language specifications and no motion priors…</p>\n<p><a href=\"https://arxiv.org/abs/2612.35514\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.35514\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.35514\">讨论与热度</a></p><hr>\n<h2>5. Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents</h2>\n<p><strong>强化学习</strong> · 发表 2026-12-22 · 综合分 5.06</p>\n<p>Zotero 摘要相关性：0.328（相似度分数，不是概率）。</p>\n<p>HF 点赞 186 · 讨论 5</p>\n<p>较上次观测（1.0 天前）：点赞 +186 · 讨论 +5。</p>\n<p><strong>规则标签：</strong>强化学习</p>\n<p><strong>中文概述：</strong>针对长期记忆系统中LLM编写记忆时信息完整性、结构一致性及输出成本难以平衡的问题，研究者提出了MemoraX-Text-Writer-1.0模型系列。通过五字段协议和两阶段强化学习训练，模型实现了结构化记忆管理。实验表明，该模型在评估框架下能有效平衡记忆质量与长度控制，并通过离线蒸馏技术实现了单一模型在质量优先与效率优先模式间的切换。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出MemoraX W1模型系列，利用五字段协议实现结构化、可追溯的记忆生成，并配合两阶段强化学习训练以优化内容质量与输出长度。<br><small>摘要依据：Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training.</small></li>\n<li>Efficient Writer在保持较高准确度的同时，显著降低了记忆序列的标记数量，实现了输出成本的优化。<br><small>摘要依据：On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points.</small></li>\n<li>通过定向偏好优化与双教师离线蒸馏，实现了单一模型根据系统指令在高质量与高效率模式间灵活切换。<br><small>摘要依据：Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt</small></li>\n</ul>\n<p><strong>AI 主题：</strong>大模型后训练 · 推理</p>\n<p><strong>原文摘要节选：</strong>Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same…</p>\n<p><a href=\"https://arxiv.org/abs/2612.37536\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.37536\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.37536\">讨论与热度</a></p><hr>\n<h2>6. Mira-Action: Canonical Visual Action Maps for Robotic World Models</h2>\n<p><strong>机器人</strong> · 发表 2026-12-22 · 综合分 5.04</p>\n<p>Zotero 摘要相关性：0.436（相似度分数，不是概率）。</p>\n<p>HF 点赞 14 · 讨论 2</p>\n<p>较上次观测（1.0 天前）：点赞 +2 · 讨论 +1。</p>\n<p><strong>规则标签：</strong>世界模型</p>\n<p><strong>中文概述：</strong>针对预训练视频扩散模型在机器人具身指令对齐方面的不足，本文提出了Mira-Action方法。该方法将机器人运动表征为像素对齐的规范坐标图（CCM），通过固定参考姿态下的归一化坐标实现跨时间、视角及纹理的一致性编码。作者声称，Mira-Action可作为动作条件世界模型的条件信号与预测目标，支持跨具身训练，并在RoboTwin2.0及真实机器人操作实验中提升了视频预测、动作恢复与策略执行性能。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>Mira-Action提出了一种新的视觉动作表征，通过像素对齐的规范坐标图实现跨时间与光照的一致性表面编码。<br><small>摘要依据：Each valid robot pixel stores the normalized coordinates of its corresponding surface point in a fixed reference pose, providing consistent surface encoding across time and views independently of texture and illumination.</small></li>\n<li>该方法通过规范坐标图支持跨具身训练，并利用无需额外训练的优化求解器将预测图转化为可执行动作。<br><small>摘要依据：Predicted maps are converted into executable actions through either a learned neural decoder or an optimization-based solver, with the latter exploiting canonical surface correspondences without additional training.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 世界模型</p>\n<p><strong>原文摘要节选：</strong>Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We introduce Mira-Action, a visual action representation that expresses robot motion as sequences of pixel-aligned canonical coordinate maps (CCMs). Each valid robot pixel stores the normalized coordinates of its corresponding surface point in a fixed reference pose, providing consistent surface encoding across time and views independently of texture and illumination. Mira-Action serves as both a conditioning signal for action-conditioned world modeling and a prediction target for robot action prediction. This formulation supports action recovery from RGB videos and joint prediction of future…</p>\n<p><a href=\"https://arxiv.org/abs/2612.36781\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.36781\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.36781\">讨论与热度</a></p><hr>\n<h2>7. Roll-JEPA: Compressing the World Without Losing Control</h2>\n<p><strong>机器人</strong> · 发表 2026-12-23 · 综合分 5.03</p>\n<p>Zotero 摘要相关性：0.408（相似度分数，不是概率）。</p>\n<p>HF 点赞 5 · 讨论 1 · 本次 HF 热榜第 32 位 · 仓库累计 Star 627（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +5 · 讨论 +1。</p>\n<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>\n<p><strong>原文摘要节选：</strong>Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving information essential for control. We introduce Roll-JEPA, a simple and efficient Joint-Embedding Predictive Architecture for implicit representation compression. Roll-JEPA jointly optimizes two complementary objectives. Future prediction encourages compactness by suppressing unpredictable variations, while action supervision preserves control-relevant information and counteracts representation collapse. This design enables end-to-end training without separate target networks or explicit anti-collapse regularization. Roll-JEPA factorizes future latent prediction into successive updates conditioned on short blocks of expert actions. We establish conditions under which a…</p>\n<p><a href=\"https://arxiv.org/abs/2612.37438\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.37438\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.37438\">讨论与热度</a> · <a href=\"https://github.com/teee000/Roll-JEPA\">代码</a></p><hr>\n<h2>8. JevBot: Embodied Decision Models as Efficient Robot-Use Agents</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-23 · 综合分 4.99</p>\n<p>Zotero 摘要相关性：0.511（相似度分数，不是概率）。</p>\n<p>HF 点赞 14 · 讨论 1 · 仓库累计 Star 2（仓库可能包含多篇论文）</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习</p>\n<p><strong>中文概述：</strong>针对现有机器人使用智能体（RUA）在推理时计算开销过高的问题，作者提出了JevBot。该方法摒弃了文本生成，转而利用决策模型在单次前向传播中预测机械臂关键帧，并结合运动规划器执行动作。此外，作者引入了机器人使用强化学习（RURL）策略，通过监督学习后的模拟环境自我滚动训练以优化性能。实验结果表明，JevBot在RLBench-18基准测试及真实机器人实验中展现了较高的成功率与执行效率。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>JevBot通过预测机械臂关键帧而非生成文本，显著降低了决策过程的计算延迟。<br><small>摘要依据：We present JevBot, an RUA built on a decision model that generates no text: in each round, it answers eight choice questions about the next keyframe of the arm in one forward pass, and a motion planner moves the arm there.</small></li>\n<li>通过引入机器人使用强化学习（RURL），该模型能在无需真实机器人数据的前提下提升在真实环境中的执行成功率。<br><small>摘要依据：To train a model that does not reason, we introduce robot-use reinforcement learning (RURL): after supervised training on keyframes from demonstrations, the model learns from its own rollouts in simulation with a binary task reward.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 强化学习 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reason for thousands of tokens before every move, so a single round takes seconds even on a datacenter GPU. We present JevBot, an RUA built on a decision model that generates no text: in each round, it answers eight choice questions about the next keyframe of the arm in one forward pass, and a motion planner moves the arm there. To train a model that does not reason, we introduce robot-use reinforcement learning (RURL): after supervised training on keyframes from demonstrations, the model learns from its own rollouts in simulation with a binary task reward. On RLBench-18, JevBot reaches 59.1%…</p>\n<p><a href=\"https://arxiv.org/abs/2612.38446\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.38446\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.38446\">讨论与热度</a> · <a href=\"https://github.com/AIGeeksGroup/JevBot\">代码</a></p><hr>\n<h2>9. MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction</h2>\n<p><strong>通用 AI</strong> · 发表 2026-12-21 · 综合分 4.88</p>\n<p>Zotero 摘要相关性：0.318（相似度分数，不是概率）。</p>\n<p>HF 点赞 91 · 讨论 5 · 本次 HF 热榜第 3 位 · 仓库累计 Star 1161（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +7 · 讨论 +2 · Star +310。</p>\n<p><strong>规则标签：</strong>推理</p>\n<p><strong>中文概述：</strong>针对现有开源计算机使用智能体在实时交互与任务执行上的不足，本文提出了MiniSkydive。该智能体采用免训练的全双工交互架构，通过解耦音视频感知与动作执行，并融合快速执行系统与慢速推理系统，实现了实时的桌面协作。实验结果显示，MiniSkydive在OSWorld-Verified基准测试中表现优于现有的实时智能体，并在多项交互任务中展现出更强的响应能力与可靠性。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>MiniSkydive通过解耦感知与执行，并融合双系统决策，实现了实时的桌面交互与长程任务规划。<br><small>摘要依据：First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning.</small></li>\n<li>在Skydive-Arena与OmniInteract等基准测试中，MiniSkydive展现了优于现有开源实时智能体及部分多模态基准模型的性能。<br><small>摘要依据：On our controlled real-time benchmark Skydive-Arena, we reveal a clear gap between current open-source agents and closed-source Skydive, yet MiniSkydive still surpasses the real-time CUA Open-Skydive by 22.6% in normalized score. For streaming interaction on OmniInteract, it outperforms all full-duplex and omni-modal baselines (e.g., Gemini 2.5 Flash Live and MiniCPM-o 4.5) by at least 12.9% in Global IA-QTF1</small></li>\n</ul>\n<p><strong>AI 主题：</strong>推理</p>\n<p><strong>原文摘要节选：</strong>Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining…</p>\n<p><a href=\"https://arxiv.org/abs/2612.35593\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.35593\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.35593\">讨论与热度</a> · <a href=\"https://github.com/MiG-NJU/MiniSkydive\">代码</a></p><hr>\n<h2>10. Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-22 · 综合分 4.42</p>\n<p>Zotero 摘要相关性：0.449（相似度分数，不是概率）。</p>\n<p>HF 点赞 3 · 讨论 2 · 仓库累计 Star 0（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +0 · 讨论 +1 · Star +0。</p>\n<p><strong>规则标签：</strong>强化学习 · 多智能体</p>\n<p><strong>中文概述：</strong>针对多智能体在接触密集型任务中的协调难题，本文提出了一种去中心化的多智能体强化学习框架。该方法通过在单人运动数据中学习到的共享潜在动作空间进行规划与控制，无需双人交互数据即可实现协作。作者声称，结合轨迹优化生成的合成交互演示进行引导，显著提升了在多种复杂身体接触任务中的成功率。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>引入共享潜在动作空间，能够在无需双人交互数据的情况下实现智能体间的协作与控制。<br><small>摘要依据：We learn this coordination without captured two-person interaction data by introducing a shared latent action space for planning and control.</small></li>\n<li>利用集中式轨迹优化生成的合成演示引导在线强化学习，大幅提升了接触任务的成功率。<br><small>摘要依据：Across nine tasks with variation in body shape and initial pose, this combination increases success over online RL from 40% to 82% on two-contact tasks and from 20% to 69% on four-contact tasks.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>强化学习 · 多智能体</p>\n<p><strong>原文摘要节选：</strong>Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another while using only partial, egocentric observations. We formulate this problem as a decentralized multi-agent control task involving two virtual human agents. Each agent has access to partial egocentric observations and fine-grained contact goals specified by body-surface marker pairs. Collaboration emerges through online multi-agent reinforcement learning (MARL) of a single policy that serves both agents across all tasks. We learn this coordination without captured two-person interaction data by introducing a shared latent action space for planning and control. Both…</p>\n<p><a href=\"https://arxiv.org/abs/2612.37736\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.37736\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.37736\">讨论与热度</a> · <a href=\"https://github.com/robincourant/close-encounters\">代码</a></p><hr>"
+}

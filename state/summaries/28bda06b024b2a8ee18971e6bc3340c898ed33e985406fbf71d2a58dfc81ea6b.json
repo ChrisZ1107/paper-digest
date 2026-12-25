@@ -1,0 +1,17 @@
+{
+  "overview": "针对预训练视频扩散模型在机器人具身指令对齐方面的不足，本文提出了Mira-Action方法。该方法将机器人运动表征为像素对齐的规范坐标图（CCM），通过固定参考姿态下的归一化坐标实现跨时间、视角及纹理的一致性编码。作者声称，Mira-Action可作为动作条件世界模型的条件信号与预测目标，支持跨具身训练，并在RoboTwin2.0及真实机器人操作实验中提升了视频预测、动作恢复与策略执行性能。",
+  "highlights": [
+    {
+      "text": "Mira-Action提出了一种新的视觉动作表征，通过像素对齐的规范坐标图实现跨时间与光照的一致性表面编码。",
+      "evidence": "Each valid robot pixel stores the normalized coordinates of its corresponding surface point in a fixed reference pose, providing consistent surface encoding across time and views independently of texture and illumination."
+    },
+    {
+      "text": "该方法通过规范坐标图支持跨具身训练，并利用无需额外训练的优化求解器将预测图转化为可执行动作。",
+      "evidence": "Predicted maps are converted into executable actions through either a learned neural decoder or an optimization-based solver, with the latter exploiting canonical surface correspondences without additional training."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "世界模型"
+  ]
+}

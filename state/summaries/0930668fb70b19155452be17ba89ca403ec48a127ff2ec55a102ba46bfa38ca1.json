@@ -1,0 +1,16 @@
+{
+  "overview": "针对关节刚体机器人在环境运动中的设计优化难题，该研究提出了一种端到端的微分进化方法。通过结合可微分的个体进化与共享通用策略，在演化过程中动态调整机器人结构设计与控制参数，实现了对具有敏捷运动能力的足式机器人的高效发现与梯度优化，展现了设计空间与策略空间的协同演进能力。",
+  "highlights": [
+    {
+      "text": "提出了一种端到端的微分进化框架，能够同时对机器人形态设计和通用运动控制策略进行梯度优化。",
+      "evidence": "Gradients were averaged across individuals in the population and across truncated learning windows inside each forward simulation to update the design distribution and universal controller concurrently."
+    },
+    {
+      "text": "该方法通过基于适应度梯度对设计变量进行演化，能够实现机器人关节结构的自动生长、收缩与重组。",
+      "evidence": "Starting from a primordial capsule, jointed links emerge and grow and move along the body as others shrink and disappear, across evolutionary time, depending on derivatives of fitness with respect to design variables."
+    }
+  ],
+  "tags": [
+    "足式运动"
+  ]
+}

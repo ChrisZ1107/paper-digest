@@ -1,0 +1,17 @@
+{
+  "overview": "针对基于流（flow-based）的机器人策略在动作生成中因迭代去噪导致的闭环响应延迟问题，本文提出了OneFlow框架。该方法通过在单次前向传递中并行处理多个行动片段，将顺序去噪过程分摊到多次重规划步骤中。实验结果表明，OneFlow在多种预训练策略上实现了单次传递的高效动作生成，且在保持任务性能的同时大幅降低了推理延迟。",
+  "highlights": [
+    {
+      "text": "OneFlow通过在单次前向传递中并行计算连续的行动片段，实现了无需迭代去噪的高效动作生成。",
+      "evidence": "Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass."
+    },
+    {
+      "text": "该框架可兼容多种预训练模型，在保持或超过多步去噪任务性能的同时，实现了显著的端到端动作生成加速。",
+      "evidence": "Experiments on RoboTwin, SimplerEnv, and RoboMimic demonstrate that OneFlow matches or exceeds multi-step task performance with a single forward pass across flow-matching policies, vision--language--action models, and world action models."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "推理"
+  ]
+}

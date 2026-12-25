@@ -1,0 +1,21 @@
+{
+  "overview": "针对长期记忆系统中LLM编写记忆时信息完整性、结构一致性及输出成本难以平衡的问题，研究者提出了MemoraX-Text-Writer-1.0模型系列。通过五字段协议和两阶段强化学习训练，模型实现了结构化记忆管理。实验表明，该模型在评估框架下能有效平衡记忆质量与长度控制，并通过离线蒸馏技术实现了单一模型在质量优先与效率优先模式间的切换。",
+  "highlights": [
+    {
+      "text": "提出MemoraX W1模型系列，利用五字段协议实现结构化、可追溯的记忆生成，并配合两阶段强化学习训练以优化内容质量与输出长度。",
+      "evidence": "Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training."
+    },
+    {
+      "text": "Efficient Writer在保持较高准确度的同时，显著降低了记忆序列的标记数量，实现了输出成本的优化。",
+      "evidence": "On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points."
+    },
+    {
+      "text": "通过定向偏好优化与双教师离线蒸馏，实现了单一模型根据系统指令在高质量与高效率模式间灵活切换。",
+      "evidence": "Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt"
+    }
+  ],
+  "tags": [
+    "大模型后训练",
+    "推理"
+  ]
+}
