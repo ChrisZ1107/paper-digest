@@ -1,0 +1,19 @@
+{
+  "overview": "针对机器人策略迭代训练中数据采集成本高昂的问题，本文提出了BudgetMix方法。该方法通过构建代理模型预测数据混合方式对多任务成功率的影响，并在考虑不同来源数据采集成本与预算限制的前提下，动态调整数据混合比例，旨在以最低的累计成本实现策略在各项任务中的性能目标。实验涵盖多种策略模型与机器人平台，验证了该方法在控制成本方面的有效性。",
+  "highlights": [
+    {
+      "text": "提出BudgetMix算法，通过代理模型主动预测不同数据组合对任务成功率的影响，从而在预算约束下优化数据采集策略。",
+      "evidence": "We propose Budget-Aware Adaptive Data Mixture (BudgetMix), which uses a surrogate model to actively predict how candidate demonstration mixtures affect success rates across tasks."
+    },
+    {
+      "text": "在五种模拟设置及实体人形机器人实验中，BudgetMix在达到性能目标的同时，显著降低了累计数据采集成本。",
+      "evidence": "Across five simulated settings and a physical Unitree G1 humanoid, experiments with behavioral cloning policies, diffusion policies, and vision-language-action (VLA) models show that BudgetMix reduces cumulative data collection cost by up to half while meeting all task success targets."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "人形机器人",
+    "模仿学习",
+    "视觉语言动作"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "overview": "针对机器人代理（RUA）在单一模拟器中训练导致泛化能力受限的问题，作者提出了RUA-R1模型。通过引入RUA-Harness和DAGPO算法，该模型利用大规模异构模拟器（涵盖多个物理引擎和机器人本体）进行在线强化学习训练。实验结果表明，该方法能够显著提升机器人在未见任务、场景及物理平台上的泛化性能，在保持通用多模态能力的同时，实现了跨模拟器和跨实体的有效迁移。",
+  "highlights": [
+    {
+      "text": "提出RUA-R1模型，通过在线强化学习在多达13,890个场景、七个模拟器及十种机器人本体上训练，显著提升了泛化性能。",
+      "evidence": "We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments."
+    },
+    {
+      "text": "开发了DAGPO算法和RUA-Harness框架，有效解决了跨模拟器异构探索、异步训练及任务分布不均的挑战。",
+      "evidence": "To support learning at this scale, RUA-Harness enables cross-embodiment exploration through 3D geometric perception, action chunking, and a shared coordinate frame; RUA-Infra balances asynchronous rollouts despite a 20x episode-duration skew; and DAGPO (Decoupled Asynchronous Group Policy Optimization) pairs asynchronous optimization with a progressive frontier curriculum."
+    },
+    {
+      "text": "RUA-R1在多项基准测试中表现优异，并在四个物理机器人平台上实现了零样本迁移，且在处理速度上优于对比模型。",
+      "evidence": "RUA-R1 transfers zero-shot to four single- and dual-arm physical robot platforms, matching GPT-6 Astra in paired trials with up to a 3.1x end-to-end speedup."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "机器人操作",
+    "Sim-to-Real"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "overview": "针对现有模型合并方法在强化学习（RLVR）任务中表现不佳的问题，作者分析了RLVR任务向量具有低精度下稀疏及更新能量异质性的特性。为此，作者提出了DESA（Delivered-Energy Spectral Allocation）方法，通过显式重分配专家级别的交付能量并在保留共享谱框架的同时进行预算均衡。实验表明，该方法在语言和视觉语言RLVR专家池中均能有效提升合并后的平均准确率与性能恢复效果。",
+  "highlights": [
+    {
+      "text": "提出DESA方法，通过在专家间进行受控的预算均衡并设置保留底线，显式重分配交付能量，从而优化强化学习模型的合并效果。",
+      "evidence": "DESA introduces controlled budget equalization across experts together with retention floors that prevent under-allocation to experts whose capabilities are sensitive to reduced budget."
+    },
+    {
+      "text": "实验证明，在语言和视觉语言RLVR任务中，DESA在合并性能方面始终优于现有的强基准方法。",
+      "evidence": "Across both language and vision-language RLVR expert pools, DESA consistently outperforms strong baselines in average accuracy and recovery."
+    }
+  ],
+  "tags": [
+    "大模型后训练"
+  ]
+}

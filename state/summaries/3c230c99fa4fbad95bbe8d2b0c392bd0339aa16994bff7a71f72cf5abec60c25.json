@@ -1,0 +1,16 @@
+{
+  "overview": "针对蛇形机器人传统几何控制器依赖特定步态设计及参数调节的问题，本文提出了一种集成解析式3D波动作为对抗运动先验的强化学习框架。通过引入蛇形机器人基础估计器以提供稳定状态表示，该方法训练出的单一策略可在复杂地形中实现连续运动，无需显式切换步态，并表现出良好的运动协调性与平滑度。",
+  "highlights": [
+    {
+      "text": "该方法通过引入解析式运动先验，成功在多种未见地形中实现地形自适应运动，且显著优于传统的几何基线方法。",
+      "evidence": "Across three unseen terrain families, it achieves a 79.3% traversal success rate, outperforming geometric baselines."
+    },
+    {
+      "text": "引入的运动先验能够有效抑制关节抖动，保持典型的节律结构，并在实际机器人测试中表现出比无先验策略更强的障碍跨越能力。",
+      "evidence": "Frequency and smoothness analyses show that the motion prior preserves the characteristic rhythmic structure of the reference gait while suppressing high-frequency joint jitter. On the physical robot, the policy without the motion prior fails on a step obstacle, whereas the proposed policy successfully traverses it while maintaining coordinated undulation."
+    }
+  ],
+  "tags": [
+    "强化学习"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "overview": "本文在受控条件下对比了视觉语言动作模型（VLA）与世界动作模型（WAM）。通过在相同规模骨干网络、动作专家架构及训练数据集下训练Q-VLA和W-WAM，作者评估了两者在机器人操作任务中的表现。结果显示，W-WAM在多数基准测试及真实世界任务中表现优于Q-VLA，且在数据量增加时表现更稳健，作者认为视频监督是W-WAM性能优势的关键来源。",
+  "highlights": [
+    {
+      "text": "在LIBERO、RoboTwin和RoboCasa等基准测试及真实世界任务中，W-WAM表现优于Q-VLA，并在增加训练数据时显示出更强的性能稳定性。",
+      "evidence": "W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, RoboTwin, and RoboCasa, with 20 ties, and achieves higher overall success on all three benchmarks."
+    },
+    {
+      "text": "实验表明视频监督是提升W-WAM性能的核心因素，移除该监督后其表现会低于Q-VLA。",
+      "evidence": "The advantage comes from video supervision: it raises success by 10.65-16.00 points across six benchmark and data-scale settings, and without it W-WAM trails Q-VLA in all six."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "世界模型",
+    "视觉语言动作"
+  ]
+}

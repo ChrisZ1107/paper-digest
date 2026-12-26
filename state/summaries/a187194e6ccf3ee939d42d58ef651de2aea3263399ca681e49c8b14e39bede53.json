@@ -1,0 +1,16 @@
+{
+  "overview": "Multivac-RSI是一个旨在促进通用递归自我改进的平台，用于将任意对象向多样化目标演化。该平台通过整合统一循环（Unified Loop）和统一门控（Unified Gate）机制，实现了进化算法的灵活组合与动态重写，并为异构设备和操作环境提供了受控访问。作者声称该系统支持代理对其改进方法的递归迭代，并在科学发现、计算机使用及具身操作等多场景中实现了进化算法的实时自我调整与无缝集成。",
+  "highlights": [
+    {
+      "text": "Multivac-RSI通过统一循环和统一门控机制，支持进化算法的灵活组合、动态重写及代理对其改进方法的递归迭代。",
+      "evidence": "The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods."
+    },
+    {
+      "text": "该平台通过标准化的统一门控机制，确保了在跨模态渠道及异构计算与模拟设备环境下的安全执行与可靠评估。",
+      "evidence": "The Unified Gate provides controlled access to heterogeneous devices and operating environments. This standardized boundary guarantees safe execution and reliable evaluation across diverse tasks."
+    }
+  ],
+  "tags": [
+    "机器人操作"
+  ]
+}

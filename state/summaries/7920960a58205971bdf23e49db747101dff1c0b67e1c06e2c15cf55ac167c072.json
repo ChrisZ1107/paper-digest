@@ -1,0 +1,19 @@
+{
+  "overview": "针对足式机器人强化学习中难以准确计算硬接触过程梯度的问题，本文提出了DiffTau方法。该方法通过显式计算接触事件发生时刻随状态的变化，利用跳跃矩阵（Saltation matrices）在事件发生时传递梯度。实验表明，该方法能为动作器和评论家提供精确梯度，在HalfCheetah仿真测试中显著提高了训练效率并取得了更高的回报值。",
+  "highlights": [
+    {
+      "text": "DiffTau通过计算接触事件时间随状态的变化，利用跳跃矩阵准确跨越接触事件传递梯度。",
+      "evidence": "We present DiffTau, which computes when every contact event occurs and how this time changes with the state. The resulting saltation matrices carry gradients across each event, so one backward pass supplies exact gradients for both actor and critic."
+    },
+    {
+      "text": "在HalfCheetah测试中，DiffTau在显著减少采样样本量的情况下，表现优于SAC、PPO和SHAC等基准算法。",
+      "evidence": "After one million samples, DiffTau attains a return of 8114, against 7478 for SAC, 6283 for PPO, and 5504 for SHAC. It reaches the final return of PPO with 12 times fewer samples and in 35% of the time of a full PPO run."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "SAC",
+    "PPO",
+    "足式运动"
+  ]
+}

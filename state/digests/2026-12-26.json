@@ -1,0 +1,487 @@
+{
+  "date": "2026-12-26",
+  "timestamp": "2026-12-26T09:01:51.944614+08:00",
+  "title": "2026-12-26 热门论文 Top 10｜机器人·强化学习·AI",
+  "slug": "2026-12-26",
+  "papers": [
+    {
+      "id": "2612.37522",
+      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+      "abstract": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to pull it open, so the robot must start off to one side or move back as it pulls. Prior surveys largely study mobile manipulation by embodiment, planning method, or learning paradigm in isolation rather than comparing how systems coordinate. That comparison is pressing as module boundaries blur: robot-use agents issue motion commands via tools or code, learned policies assist task planning, and whole-body controllers handle more coordinated motion. Reviewing wheeled, legged, and hybrid robots, we ask how coordination responsibilities should be distributed across a system, distinguishing the functions of Planning, Acting, and Controlling (PAC) from the modules performing them. This division shapes what a policy must learn: depending on what the controller handles, it may jointly predict base and arm motions or simply output hand targets. We also examine how robots learn coordination across embodiments from real and simulated sources, from human videos to robot data, and compare how observation representations and action spaces capture body-hand and mobility-manipulation coupling. Assessing these choices requires more than task success, which rarely reveals whether a robot relied on a good starting stance, active body adjustment, or low-level control, or whether it can recover from disturbances. Comparing benchmarks with real-world applications, we analyze when whole-body coordination is needed, its practical gains, and the open challenges limiting its reliability. We hope this survey encourages researchers across robotics to recognize shared coordination problems and explore new solutions.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-22",
+      "age_days": 4.042962321921296,
+      "upvotes": 29,
+      "comments": 2,
+      "stars": 38,
+      "repo": "https://github.com/captain-robotics/mobile-manipulation-survey",
+      "trending_rank": 60,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.46412,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 8,
+        "comments": 0,
+        "stars": 11
+      },
+      "score": 5.566,
+      "rule_tags": [
+        "足式运动"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "该论文探讨了移动操作中全身协调的核心问题，分析了身体运动与操作任务间的耦合关系。作者通过定义规划、执行与控制（PAC）的功能划分框架，回顾了轮式、足式及混合型机器人的协调机制。文章分析了全身协调的必要性、系统设计选择对策略学习的影响，以及从仿真和现实数据中学习协调能力的现状，旨在通过评估协调机制的实践效益和挑战，推动移动操作领域的研究发展。",
+        "highlights": [
+          {
+            "text": "提出PAC（规划、执行与控制）功能划分框架，用于分析全身协调在机器人系统中的分布方式。",
+            "evidence": "Reviewing wheeled, legged, and hybrid robots, we ask how coordination responsibilities should be distributed across a system, distinguishing the functions of Planning, Acting, and Controlling (PAC) from the modules performing them."
+          },
+          {
+            "text": "指出全身协调的必要性及其对移动操作策略设计的影响，强调评估标准需超越单一的任务成功率。",
+            "evidence": "Assessing these choices requires more than task success, which rarely reveals whether a robot relied on a good starting stance, active body adjustment, or low-level control, or whether it can recover from disturbances."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.38446",
+      "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+      "abstract": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reason for thousands of tokens before every move, so a single round takes seconds even on a datacenter GPU. We present JevBot, an RUA built on a decision model that generates no text: in each round, it answers eight choice questions about the next keyframe of the arm in one forward pass, and a motion planner moves the arm there. To train a model that does not reason, we introduce robot-use reinforcement learning (RURL): after supervised training on keyframes from demonstrations, the model learns from its own rollouts in simulation with a binary task reward. On RLBench-18, JevBot reaches 59.1% success at 0.331 s per round on one A800, and on a real robot it succeeds in 100 of 120 trials without any real-robot data.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-23",
+      "age_days": 3.042962321921296,
+      "upvotes": 14,
+      "comments": 2,
+      "stars": 4,
+      "repo": "https://github.com/AIGeeksGroup/JevBot",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.51134,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 0,
+        "comments": 1,
+        "stars": 2
+      },
+      "score": 5.276,
+      "rule_tags": [
+        "强化学习"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对现有机器人使用智能体（RUA）在推理时计算开销过高的问题，作者提出了JevBot。该方法摒弃了文本生成，转而利用决策模型在单次前向传播中预测机械臂关键帧，并结合运动规划器执行动作。此外，作者引入了机器人使用强化学习（RURL）策略，通过监督学习后的模拟环境自我滚动训练以优化性能。实验结果表明，JevBot在RLBench-18基准测试及真实机器人实验中展现了较高的成功率与执行效率。",
+        "highlights": [
+          {
+            "text": "JevBot通过预测机械臂关键帧而非生成文本，显著降低了决策过程的计算延迟。",
+            "evidence": "We present JevBot, an RUA built on a decision model that generates no text: in each round, it answers eight choice questions about the next keyframe of the arm in one forward pass, and a motion planner moves the arm there."
+          },
+          {
+            "text": "通过引入机器人使用强化学习（RURL），该模型能在无需真实机器人数据的前提下提升在真实环境中的执行成功率。",
+            "evidence": "To train a model that does not reason, we introduce robot-use reinforcement learning (RURL): after supervised training on keyframes from demonstrations, the model learns from its own rollouts in simulation with a binary task reward."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "强化学习",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.39173",
+      "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+      "abstract": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given actions. We observe that pretrained ACWMs frequently violate this requirement: under identical observations and actions, changing only the sampling seed can alter the predicted interaction outcome. By branching the denoising trajectory, we find that this variation originates mainly in the early denoising steps, which determine the interaction, whereas later steps primarily affect visual detail. We further find that post-training with an image-similarity reward alone can be exploited: the model learns to suppress hard-to-predict arm motion, which raises the reward while contradicting the given actions. Motivated by these findings, we propose DreamTamer, a reinforcement learning (RL) post-training method that decides where to learn, by concentrating optimization on the outcome-determining early steps, and what to learn, by combining visual similarity with a motion reward and penalizing low-quality samples. On Ctrl-World, DreamDojo, and Genie Envisioner, DreamTamer improves both mean and worst-of-four prediction quality and substantially reduces variance across seeds. Ablations show that each component contributes and that DreamTamer outperforms Flow-GRPO-fast with fewer training steps. Experiments on real-robot trajectories from RoboArena show that its predictions preserve the outcome of the real execution more often, raising success recall from 72.7\\% (Ctrl-World) and 81.3\\% (PersistWorld) to 90.6\\%. All training and evaluation code and model checkpoints are publicly available at https://github.com/robbyant-research/DreamTamer.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-24",
+      "age_days": 2.0429623219212965,
+      "upvotes": 4,
+      "comments": 1,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.46984,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 4,
+        "comments": 1
+      },
+      "score": 5.27,
+      "rule_tags": [
+        "强化学习",
+        "世界模型",
+        "大模型后训练"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "动作条件世界模型在预测交互结果时常表现出不稳定性，即相同输入下的采样变异可能导致结果不一致，且现有后训练方法易导致预测出的动作运动被抑制。为此，作者提出了DreamTamer方法，通过将优化重点集中在决定交互结果的早期去噪步骤，并结合视觉相似性、运动奖励及质量惩罚，显著提升了预测的准确性、鲁棒性及与真实环境执行结果的一致性。",
+        "highlights": [
+          {
+            "text": "DreamTamer通过将优化重点聚焦于决定交互结果的去噪早期阶段，并引入组合奖励机制，有效提升了世界模型的预测质量。",
+            "evidence": "Motivated by these findings, we propose DreamTamer, a reinforcement learning (RL) post-training method that decides where to learn, by concentrating optimization on the outcome-determining early steps, and what to learn, by combining visual similarity with a motion reward and penalizing low-quality samples."
+          },
+          {
+            "text": "在多个基准测试及真实机器人轨迹实验中，DreamTamer显著提升了预测结果对真实执行结果的还原能力。",
+            "evidence": "Experiments on real-robot trajectories from RoboArena show that its predictions preserve the outcome of the real execution more often, raising success recall from 72.7\\% (Ctrl-World) and 81.3\\% (PersistWorld) to 90.6\\%."
+          }
+        ],
+        "tags": [
+          "世界模型",
+          "机器人操作",
+          "强化学习",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.37079",
+      "title": "Parallelizing Flows for One-Pass Action Generation",
+      "abstract": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass. In this paper, we present OneFlow, a universal framework for one-pass action generation of any pretrained flow-based robot policy. Specifically, OneFlow maintains a rolling pipeline of action chunks at staggered noise levels. At each replanning step, it advances the chunks in parallel with a single forward pass, fully denoising the final chunk for execution. As execution progresses, OneFlow introduces streaming alignment to slide the chunks along the advancing action horizon and parallel reconstruction to update them with the latest observation. To further accelerate inference, we introduce a system-level execution engine optimized for our parallel denoising pipeline. Experiments on RoboTwin, SimplerEnv, and RoboMimic demonstrate that OneFlow matches or exceeds multi-step task performance with a single forward pass across flow-matching policies, vision--language--action models, and world action models. With the execution engine, OneFlow+ delivers up to 30times end-to-end action-generation speedups relative to native implementations, reducing latency to 9.77 ms for GR00T N1.7 and 16.62 ms for Fast-WAM.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-22",
+      "age_days": 4.042962321921296,
+      "upvotes": 94,
+      "comments": 2,
+      "stars": 94,
+      "repo": "https://github.com/ky-ji/OneFlow",
+      "trending_rank": 49,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.41448,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 2,
+        "comments": 1,
+        "stars": 26
+      },
+      "score": 5.249,
+      "rule_tags": [],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对基于流（flow-based）的机器人策略在动作生成中因迭代去噪导致的闭环响应延迟问题，本文提出了OneFlow框架。该方法通过在单次前向传递中并行处理多个行动片段，将顺序去噪过程分摊到多次重规划步骤中。实验结果表明，OneFlow在多种预训练策略上实现了单次传递的高效动作生成，且在保持任务性能的同时大幅降低了推理延迟。",
+        "highlights": [
+          {
+            "text": "OneFlow通过在单次前向传递中并行计算连续的行动片段，实现了无需迭代去噪的高效动作生成。",
+            "evidence": "Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass."
+          },
+          {
+            "text": "该框架可兼容多种预训练模型，在保持或超过多步去噪任务性能的同时，实现了显著的端到端动作生成加速。",
+            "evidence": "Experiments on RoboTwin, SimplerEnv, and RoboMimic demonstrate that OneFlow matches or exceeds multi-step task performance with a single forward pass across flow-matching policies, vision--language--action models, and world action models."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.39353",
+      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "abstract": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods. The Unified Gate provides controlled access to heterogeneous devices and operating environments. This standardized boundary guarantees safe execution and reliable evaluation across diverse tasks. We validate Multivac-RSI across multimodal channels (text, image, video, and audio) and heterogeneous devices (CPUs, GPUs, KVM desktops, containers, and 3D simulators). Experiments spanning scientific discovery, computer use, embodied manipulation, and network optimization demonstrate both live self-adjustment of evolutionary algorithms and seamless integration of diverse scenarios.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-23",
+      "age_days": 3.042962321921296,
+      "upvotes": 47,
+      "comments": 1,
+      "stars": 37,
+      "repo": "https://github.com/biuboomc/Multivac-RSI",
+      "trending_rank": 16,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.35878,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 47,
+        "comments": 1
+      },
+      "score": 5.095,
+      "rule_tags": [],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "Multivac-RSI是一个旨在促进通用递归自我改进的平台，用于将任意对象向多样化目标演化。该平台通过整合统一循环（Unified Loop）和统一门控（Unified Gate）机制，实现了进化算法的灵活组合与动态重写，并为异构设备和操作环境提供了受控访问。作者声称该系统支持代理对其改进方法的递归迭代，并在科学发现、计算机使用及具身操作等多场景中实现了进化算法的实时自我调整与无缝集成。",
+        "highlights": [
+          {
+            "text": "Multivac-RSI通过统一循环和统一门控机制，支持进化算法的灵活组合、动态重写及代理对其改进方法的递归迭代。",
+            "evidence": "The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods."
+          },
+          {
+            "text": "该平台通过标准化的统一门控机制，确保了在跨模态渠道及异构计算与模拟设备环境下的安全执行与可靠评估。",
+            "evidence": "The Unified Gate provides controlled access to heterogeneous devices and operating environments. This standardized boundary guarantees safe execution and reliable evaluation across diverse tasks."
+          }
+        ],
+        "tags": [
+          "机器人操作"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.37438",
+      "title": "Roll-JEPA: Compressing the World Without Losing Control",
+      "abstract": "Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving information essential for control. We introduce Roll-JEPA, a simple and efficient Joint-Embedding Predictive Architecture for implicit representation compression. Roll-JEPA jointly optimizes two complementary objectives. Future prediction encourages compactness by suppressing unpredictable variations, while action supervision preserves control-relevant information and counteracts representation collapse. This design enables end-to-end training without separate target networks or explicit anti-collapse regularization. Roll-JEPA factorizes future latent prediction into successive updates conditioned on short blocks of expert actions. We establish conditions under which a constant encoder is suboptimal and bound the fraction of feature variance attributable to appearance changes. We evaluate Roll-JEPA on five simulation benchmarks and two real-world tasks. With 20M parameters at inference, Roll-JEPA achieves 96.7\\% success across 40 LIBERO tasks after two hours of training on one RTX~5090. It also achieves 64.3\\% on DexJoCo and 86.3\\%/83.7\\% on RoboTwin~2.0. On LIBERO, future prediction reduces the effective rank of the feature covariance by 79\\% while improving success by 4.17 percentage points. Using only the top 32 of 384 principal components, the policy succeeds in 113 of 120 trials. These findings suggest that small robot policies can achieve competitive performance with compact representations of the world. Homepage: https://teee000.github.io/Roll-JEPA/{https://teee000.github.io/Roll-JEPA/} \\quad Code: https://github.com/teee000/Roll-JEPA/{https://github.com/teee000/Roll-JEPA}",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-23",
+      "age_days": 3.042962321921296,
+      "upvotes": 7,
+      "comments": 2,
+      "stars": 658,
+      "repo": "https://github.com/teee000/Roll-JEPA",
+      "trending_rank": 37,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.40838,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 2,
+        "comments": 1,
+        "stars": 31
+      },
+      "score": 5.069,
+      "rule_tags": [],
+      "summary_status": "Gemini 暂不可用，显示规则标签与原文摘要。"
+    },
+    {
+      "id": "2612.35146",
+      "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+      "abstract": "We study how to post-train open-weight vision-language models as native robot-use agents (RUAs) that generate text commands directly from images, robot state, and instructions. PEAR trained a 27B vision-language model using online reinforcement learning (RL) in simulation and demonstrated zero-shot transfer to real robots. However, when we applied the same approach to Qwen3.5-4B on LIBERO, the model succeeded in only 4 of 1,952 attempts, too few for a single policy update. To address this cold-start problem, we introduce Datum, a simple approach to supervised fine-tuning (SFT) that requires neither human demonstrations nor a stronger teacher model. Datum uses simulator state to generate scripted demonstrations that provide supervision for both reasoning and actions. We augment these demonstrations to help the agent generalize across action representations and recover from execution errors. Surprisingly, SFT alone enabled Datum-4B to match PEAR-27B on LIBERO (74.3% vs. 74.4% success) using about 1/880 of PEAR's estimated training compute on this benchmark. Datum-4B also transferred zero-shot to a real robot while largely retaining its general capabilities. Further online RL raised LIBERO success to 80.6%, with the largest gains on multi-stage tasks that combined familiar skills. Our findings suggest that online RL can improve the reliability of skills learned from demonstrations, while acquiring new skills from task rewards alone remains challenging.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-21",
+      "age_days": 5.042962321921296,
+      "upvotes": 16,
+      "comments": 1,
+      "stars": 38,
+      "repo": "https://github.com/bennidict23/Datum-4B",
+      "trending_rank": 89,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.4943,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 0,
+        "comments": 0,
+        "stars": 2
+      },
+      "score": 5.032,
+      "rule_tags": [
+        "强化学习",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文研究如何将开放权重视觉语言模型训练为原生机器人使用代理（RUA）。针对在线强化学习在冷启动阶段表现不佳的问题，作者提出了Datum，一种基于监督微调的方法。通过利用模拟器状态生成脚本式演示，并对数据进行增强以提升泛化能力，Datum-4B模型在LIBERO基准测试中仅用极少算力即达到了与大模型相当的性能，并具备实机零样本迁移能力，后续在线强化学习进一步提升了其多阶段任务的成功率。",
+        "highlights": [
+          {
+            "text": "Datum通过监督微调提升了数据效率，在LIBERO基准上仅用极少算力即达到与大规模模型相当的成功率。",
+            "evidence": "Surprisingly, SFT alone enabled Datum-4B to match PEAR-27B on LIBERO (74.3% vs. 74.4% success) using about 1/880 of PEAR's estimated training compute on this benchmark."
+          },
+          {
+            "text": "Datum方法实现了从模拟环境到真实机器人平台的零样本迁移，同时保留了基础的通用功能。",
+            "evidence": "Datum-4B also transferred zero-shot to a real robot while largely retaining its general capabilities."
+          },
+          {
+            "text": "结合在线强化学习可进一步提升技能可靠性，尤其在整合已知技能的多阶段任务中表现显著。",
+            "evidence": "Further online RL raised LIBERO success to 80.6%, with the largest gains on multi-stage tasks that combined familiar skills."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real",
+          "大模型后训练"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.41454",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "abstract": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM predicts future frames only during training, so both policies generate actions directly from the current observation at inference. W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, RoboTwin, and RoboCasa, with 20 ties, and achieves higher overall success on all three benchmarks. Under perturbations, it wins 29 of 40 tasks on LIBERO-Plus and 32 of 40 on LIBERO-Pro, and its lead in overall success grows from 1.05 percentage points on LIBERO to 6.43 and 9.08, respectively. Across four real-world tasks, W-WAM completes 78% of standard trials versus 72% for Q-VLA, and 40% versus 26.67% with distractors. The gap also widens with more data: on RoboCasa, doubling the demonstrations while halving the epochs raises W-WAM success from 60.25% to 64.92%, while Q-VLA declines from 57.25% to 51.50%. The advantage comes from video supervision: it raises success by 10.65-16.00 points across six benchmark and data-scale settings, and without it W-WAM trails Q-VLA in all six. Letting W-WAM's action expert also attend to future video tokens during both training and inference adds a further 0.50-4.67 points over standard W-WAM. Code repository: https://github.com/iPPLab/WAM-vs-VLA",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-24",
+      "age_days": 2.0429623219212965,
+      "upvotes": 12,
+      "comments": 2,
+      "stars": 15,
+      "repo": "https://github.com/iPPLab/WAM-vs-VLA",
+      "trending_rank": 72,
+      "sources": [
+        "Hugging Face",
+        "arXiv"
+      ],
+      "date_label": "发表",
+      "relevance": 0.48064,
+      "growth": null,
+      "score": 4.978,
+      "rule_tags": [
+        "视觉语言动作"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文在受控条件下对比了视觉语言动作模型（VLA）与世界动作模型（WAM）。通过在相同规模骨干网络、动作专家架构及训练数据集下训练Q-VLA和W-WAM，作者评估了两者在机器人操作任务中的表现。结果显示，W-WAM在多数基准测试及真实世界任务中表现优于Q-VLA，且在数据量增加时表现更稳健，作者认为视频监督是W-WAM性能优势的关键来源。",
+        "highlights": [
+          {
+            "text": "在LIBERO、RoboTwin和RoboCasa等基准测试及真实世界任务中，W-WAM表现优于Q-VLA，并在增加训练数据时显示出更强的性能稳定性。",
+            "evidence": "W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, RoboTwin, and RoboCasa, with 20 ties, and achieves higher overall success on all three benchmarks."
+          },
+          {
+            "text": "实验表明视频监督是提升W-WAM性能的核心因素，移除该监督后其表现会低于Q-VLA。",
+            "evidence": "The advantage comes from video supervision: it raises success by 10.65-16.00 points across six benchmark and data-scale settings, and without it W-WAM trails Q-VLA in all six."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "世界模型",
+          "视觉语言动作"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.37536",
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "abstract": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same reward formulation combining downstream answer quality with an output-length penalty. The first phase places greater emphasis on answer quality to obtain Quality Writer; the second continues from Quality Writer and places greater emphasis on output-length control to obtain Efficient Writer. On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points. During evaluation, we hold the answer model and judge fixed, and assess performance on the private benchmark and eight public benchmarks. Across private and public evaluations, the highest score in each setting is achieved by a MemorySystem instance using either Quality Writer or Efficient Writer. Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment.",
+      "topics": [
+        "强化学习"
+      ],
+      "published": "2026-12-22",
+      "age_days": 4.042962321921296,
+      "upvotes": 214,
+      "comments": 7,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.32803,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 28,
+        "comments": 2
+      },
+      "score": 4.893,
+      "rule_tags": [
+        "强化学习"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对长期记忆系统中LLM编写记忆时信息完整性、结构一致性及输出成本难以平衡的问题，研究者提出了MemoraX-Text-Writer-1.0模型系列。通过五字段协议和两阶段强化学习训练，模型实现了结构化记忆管理。实验表明，该模型在评估框架下能有效平衡记忆质量与长度控制，并通过离线蒸馏技术实现了单一模型在质量优先与效率优先模式间的切换。",
+        "highlights": [
+          {
+            "text": "提出MemoraX W1模型系列，利用五字段协议实现结构化、可追溯的记忆生成，并配合两阶段强化学习训练以优化内容质量与输出长度。",
+            "evidence": "Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training."
+          },
+          {
+            "text": "Efficient Writer在保持较高准确度的同时，显著降低了记忆序列的标记数量，实现了输出成本的优化。",
+            "evidence": "On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points."
+          },
+          {
+            "text": "通过定向偏好优化与双教师离线蒸馏，实现了单一模型根据系统指令在高质量与高效率模式间灵活切换。",
+            "evidence": "Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt"
+          }
+        ],
+        "tags": [
+          "大模型后训练",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.39741",
+      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+      "abstract": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: (i) apparent sparsity under low-precision representation, and (ii) substantial heterogeneity in update energy across experts. These properties make sparsification-based heuristics unreliable and cause existing spectral methods to impose an uneven, supply-determined allocation of delivered energy, which strongly affects axis-wise recovery after merging. Motivated by this observation, we propose DESA (Delivered-Energy Spectral Allocation), a spectral merging method that explicitly reallocates expert-level delivered energy while preserving a shared spectral frame. DESA introduces controlled budget equalization across experts together with retention floors that prevent under-allocation to experts whose capabilities are sensitive to reduced budget. Across both language and vision-language RLVR expert pools, DESA consistently outperforms strong baselines in average accuracy and recovery. Our results identify explicit delivered-energy allocation as a key ingredient for merging RL-trained experts. Code has been released at https://github.com/bjzhb666/DESA.",
+      "topics": [
+        "强化学习"
+      ],
+      "published": "2026-12-23",
+      "age_days": 3.042962321921296,
+      "upvotes": 7,
+      "comments": 1,
+      "stars": 2,
+      "repo": "https://github.com/bjzhb666/DESA",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.33137,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 7,
+        "comments": 1
+      },
+      "score": 4.492,
+      "rule_tags": [
+        "强化学习",
+        "大模型后训练"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对现有模型合并方法在强化学习（RLVR）任务中表现不佳的问题，作者分析了RLVR任务向量具有低精度下稀疏及更新能量异质性的特性。为此，作者提出了DESA（Delivered-Energy Spectral Allocation）方法，通过显式重分配专家级别的交付能量并在保留共享谱框架的同时进行预算均衡。实验表明，该方法在语言和视觉语言RLVR专家池中均能有效提升合并后的平均准确率与性能恢复效果。",
+        "highlights": [
+          {
+            "text": "提出DESA方法，通过在专家间进行受控的预算均衡并设置保留底线，显式重分配交付能量，从而优化强化学习模型的合并效果。",
+            "evidence": "DESA introduces controlled budget equalization across experts together with retention floors that prevent under-allocation to experts whose capabilities are sensitive to reduced budget."
+          },
+          {
+            "text": "实验证明，在语言和视觉语言RLVR任务中，DESA在合并性能方面始终优于现有的强基准方法。",
+            "evidence": "Across both language and vision-language RLVR expert pools, DESA consistently outperforms strong baselines in average accuracy and recovery."
+          }
+        ],
+        "tags": [
+          "大模型后训练"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    }
+  ],
+  "candidate_count": 640,
+  "personalization_note": "已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。",
+  "html": "<h1>2026-12-26 热门论文 Top 10</h1>\n<p>机器人 · 强化学习 · 通用 AI</p>\n<p>生成时间：2026-12-26 09:01 CST。从 640 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>\n<p>候选来源：<a href=\"https://huggingface.co/papers\">Hugging Face Papers</a> 和启用个性化时的 arXiv 新论文。热度分结合热榜位置、点赞、讨论、时间衰减及已观测到的增长；不代表学术质量，也不覆盖全部 arXiv 论文。</p>\n<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>\n<h2>1. Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?</h2>\n<p><strong>机器人</strong> · 发表 2026-12-22 · 综合分 5.57</p>\n<p>Zotero 摘要相关性：0.464（相似度分数，不是概率）。</p>\n<p>HF 点赞 29 · 讨论 2 · 本次 HF 热榜第 60 位 · 仓库累计 Star 38（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +8 · 讨论 +0 · Star +11。</p>\n<p><strong>规则标签：</strong>足式运动</p>\n<p><strong>中文概述：</strong>该论文探讨了移动操作中全身协调的核心问题，分析了身体运动与操作任务间的耦合关系。作者通过定义规划、执行与控制（PAC）的功能划分框架，回顾了轮式、足式及混合型机器人的协调机制。文章分析了全身协调的必要性、系统设计选择对策略学习的影响，以及从仿真和现实数据中学习协调能力的现状，旨在通过评估协调机制的实践效益和挑战，推动移动操作领域的研究发展。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出PAC（规划、执行与控制）功能划分框架，用于分析全身协调在机器人系统中的分布方式。<br><small>摘要依据：Reviewing wheeled, legged, and hybrid robots, we ask how coordination responsibilities should be distributed across a system, distinguishing the functions of Planning, Acting, and Controlling (PAC) from the modules performing them.</small></li>\n<li>指出全身协调的必要性及其对移动操作策略设计的影响，强调评估标准需超越单一的任务成功率。<br><small>摘要依据：Assessing these choices requires more than task success, which rarely reveals whether a robot relied on a good starting stance, active body adjustment, or low-level control, or whether it can recover from disturbances.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to pull it open, so the robot must start off to one side or move back as it pulls. Prior surveys largely study mobile manipulation by embodiment, planning method, or learning paradigm in isolation rather than comparing how systems coordinate. That comparison is pressing as module boundaries blur: robot-use agents issue motion commands via tools or code, learned policies assist task planning, and whole-body controllers handle more coordinated motion. Reviewing wheeled, legged, and hybrid robots, we ask how coordination…</p>\n<p><a href=\"https://arxiv.org/abs/2612.37522\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.37522\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.37522\">讨论与热度</a> · <a href=\"https://github.com/captain-robotics/mobile-manipulation-survey\">代码</a></p><hr>\n<h2>2. JevBot: Embodied Decision Models as Efficient Robot-Use Agents</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-23 · 综合分 5.28</p>\n<p>Zotero 摘要相关性：0.511（相似度分数，不是概率）。</p>\n<p>HF 点赞 14 · 讨论 2 · 仓库累计 Star 4（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +0 · 讨论 +1 · Star +2。</p>\n<p><strong>规则标签：</strong>强化学习</p>\n<p><strong>中文概述：</strong>针对现有机器人使用智能体（RUA）在推理时计算开销过高的问题，作者提出了JevBot。该方法摒弃了文本生成，转而利用决策模型在单次前向传播中预测机械臂关键帧，并结合运动规划器执行动作。此外，作者引入了机器人使用强化学习（RURL）策略，通过监督学习后的模拟环境自我滚动训练以优化性能。实验结果表明，JevBot在RLBench-18基准测试及真实机器人实验中展现了较高的成功率与执行效率。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>JevBot通过预测机械臂关键帧而非生成文本，显著降低了决策过程的计算延迟。<br><small>摘要依据：We present JevBot, an RUA built on a decision model that generates no text: in each round, it answers eight choice questions about the next keyframe of the arm in one forward pass, and a motion planner moves the arm there.</small></li>\n<li>通过引入机器人使用强化学习（RURL），该模型能在无需真实机器人数据的前提下提升在真实环境中的执行成功率。<br><small>摘要依据：To train a model that does not reason, we introduce robot-use reinforcement learning (RURL): after supervised training on keyframes from demonstrations, the model learns from its own rollouts in simulation with a binary task reward.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 强化学习 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reason for thousands of tokens before every move, so a single round takes seconds even on a datacenter GPU. We present JevBot, an RUA built on a decision model that generates no text: in each round, it answers eight choice questions about the next keyframe of the arm in one forward pass, and a motion planner moves the arm there. To train a model that does not reason, we introduce robot-use reinforcement learning (RURL): after supervised training on keyframes from demonstrations, the model learns from its own rollouts in simulation with a binary task reward. On RLBench-18, JevBot reaches 59.1%…</p>\n<p><a href=\"https://arxiv.org/abs/2612.38446\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.38446\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.38446\">讨论与热度</a> · <a href=\"https://github.com/AIGeeksGroup/JevBot\">代码</a></p><hr>\n<h2>3. DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-24 · 综合分 5.27</p>\n<p>Zotero 摘要相关性：0.470（相似度分数，不是概率）。</p>\n<p>HF 点赞 4 · 讨论 1</p>\n<p>较上次观测（1.0 天前）：点赞 +4 · 讨论 +1。</p>\n<p><strong>规则标签：</strong>强化学习 · 世界模型 · 大模型后训练</p>\n<p><strong>中文概述：</strong>动作条件世界模型在预测交互结果时常表现出不稳定性，即相同输入下的采样变异可能导致结果不一致，且现有后训练方法易导致预测出的动作运动被抑制。为此，作者提出了DreamTamer方法，通过将优化重点集中在决定交互结果的早期去噪步骤，并结合视觉相似性、运动奖励及质量惩罚，显著提升了预测的准确性、鲁棒性及与真实环境执行结果的一致性。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>DreamTamer通过将优化重点聚焦于决定交互结果的去噪早期阶段，并引入组合奖励机制，有效提升了世界模型的预测质量。<br><small>摘要依据：Motivated by these findings, we propose DreamTamer, a reinforcement learning (RL) post-training method that decides where to learn, by concentrating optimization on the outcome-determining early steps, and what to learn, by combining visual similarity with a motion reward and penalizing low-quality samples.</small></li>\n<li>在多个基准测试及真实机器人轨迹实验中，DreamTamer显著提升了预测结果对真实执行结果的还原能力。<br><small>摘要依据：Experiments on real-robot trajectories from RoboArena show that its predictions preserve the outcome of the real execution more often, raising success recall from 72.7\\% (Ctrl-World) and 81.3\\% (PersistWorld) to 90.6\\%.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>世界模型 · 机器人操作 · 强化学习 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given actions. We observe that pretrained ACWMs frequently violate this requirement: under identical observations and actions, changing only the sampling seed can alter the predicted interaction outcome. By branching the denoising trajectory, we find that this variation originates mainly in the early denoising steps, which determine the interaction, whereas later steps primarily affect visual detail. We further find that post-training with an image-similarity reward alone can be…</p>\n<p><a href=\"https://arxiv.org/abs/2612.39173\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.39173\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.39173\">讨论与热度</a></p><hr>\n<h2>4. Parallelizing Flows for One-Pass Action Generation</h2>\n<p><strong>机器人</strong> · 发表 2026-12-22 · 综合分 5.25</p>\n<p>Zotero 摘要相关性：0.414（相似度分数，不是概率）。</p>\n<p>HF 点赞 94 · 讨论 2 · 本次 HF 热榜第 49 位 · 仓库累计 Star 94（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +2 · 讨论 +1 · Star +26。</p>\n<p><strong>中文概述：</strong>针对基于流（flow-based）的机器人策略在动作生成中因迭代去噪导致的闭环响应延迟问题，本文提出了OneFlow框架。该方法通过在单次前向传递中并行处理多个行动片段，将顺序去噪过程分摊到多次重规划步骤中。实验结果表明，OneFlow在多种预训练策略上实现了单次传递的高效动作生成，且在保持任务性能的同时大幅降低了推理延迟。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>OneFlow通过在单次前向传递中并行计算连续的行动片段，实现了无需迭代去噪的高效动作生成。<br><small>摘要依据：Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass.</small></li>\n<li>该框架可兼容多种预训练模型，在保持或超过多步去噪任务性能的同时，实现了显著的端到端动作生成加速。<br><small>摘要依据：Experiments on RoboTwin, SimplerEnv, and RoboMimic demonstrate that OneFlow matches or exceeds multi-step task performance with a single forward pass across flow-matching policies, vision--language--action models, and world action models.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 推理</p>\n<p><strong>原文摘要节选：</strong>Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass. In this paper, we present OneFlow, a universal framework for one-pass action generation of any pretrained flow-based robot policy. Specifically, OneFlow maintains a rolling pipeline of action chunks…</p>\n<p><a href=\"https://arxiv.org/abs/2612.37079\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.37079\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.37079\">讨论与热度</a> · <a href=\"https://github.com/ky-ji/OneFlow\">代码</a></p><hr>\n<h2>5. Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate</h2>\n<p><strong>机器人</strong> · 发表 2026-12-23 · 综合分 5.09</p>\n<p>Zotero 摘要相关性：0.359（相似度分数，不是概率）。</p>\n<p>HF 点赞 47 · 讨论 1 · 本次 HF 热榜第 16 位 · 仓库累计 Star 37（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +47 · 讨论 +1。</p>\n<p><strong>中文概述：</strong>Multivac-RSI是一个旨在促进通用递归自我改进的平台，用于将任意对象向多样化目标演化。该平台通过整合统一循环（Unified Loop）和统一门控（Unified Gate）机制，实现了进化算法的灵活组合与动态重写，并为异构设备和操作环境提供了受控访问。作者声称该系统支持代理对其改进方法的递归迭代，并在科学发现、计算机使用及具身操作等多场景中实现了进化算法的实时自我调整与无缝集成。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>Multivac-RSI通过统一循环和统一门控机制，支持进化算法的灵活组合、动态重写及代理对其改进方法的递归迭代。<br><small>摘要依据：The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods.</small></li>\n<li>该平台通过标准化的统一门控机制，确保了在跨模态渠道及异构计算与模拟设备环境下的安全执行与可靠评估。<br><small>摘要依据：The Unified Gate provides controlled access to heterogeneous devices and operating environments. This standardized boundary guarantees safe execution and reliable evaluation across diverse tasks.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作</p>\n<p><strong>原文摘要节选：</strong>We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods. The Unified Gate provides controlled access to heterogeneous devices and operating environments. This standardized boundary guarantees safe execution and reliable evaluation across diverse tasks. We validate Multivac-RSI across multimodal channels (text, image, video, and audio) and heterogeneous devices (CPUs,…</p>\n<p><a href=\"https://arxiv.org/abs/2612.39353\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.39353\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.39353\">讨论与热度</a> · <a href=\"https://github.com/biuboomc/Multivac-RSI\">代码</a></p><hr>\n<h2>6. Roll-JEPA: Compressing the World Without Losing Control</h2>\n<p><strong>机器人</strong> · 发表 2026-12-23 · 综合分 5.07</p>\n<p>Zotero 摘要相关性：0.408（相似度分数，不是概率）。</p>\n<p>HF 点赞 7 · 讨论 2 · 本次 HF 热榜第 37 位 · 仓库累计 Star 658（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +2 · 讨论 +1 · Star +31。</p>\n<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>\n<p><strong>原文摘要节选：</strong>Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving information essential for control. We introduce Roll-JEPA, a simple and efficient Joint-Embedding Predictive Architecture for implicit representation compression. Roll-JEPA jointly optimizes two complementary objectives. Future prediction encourages compactness by suppressing unpredictable variations, while action supervision preserves control-relevant information and counteracts representation collapse. This design enables end-to-end training without separate target networks or explicit anti-collapse regularization. Roll-JEPA factorizes future latent prediction into successive updates conditioned on short blocks of expert actions. We establish conditions under which a…</p>\n<p><a href=\"https://arxiv.org/abs/2612.37438\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.37438\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.37438\">讨论与热度</a> · <a href=\"https://github.com/teee000/Roll-JEPA\">代码</a></p><hr>\n<h2>7. Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-21 · 综合分 5.03</p>\n<p>Zotero 摘要相关性：0.494（相似度分数，不是概率）。</p>\n<p>HF 点赞 16 · 讨论 1 · 本次 HF 热榜第 89 位 · 仓库累计 Star 38（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +0 · 讨论 +0 · Star +2。</p>\n<p><strong>规则标签：</strong>强化学习 · 推理</p>\n<p><strong>中文概述：</strong>本文研究如何将开放权重视觉语言模型训练为原生机器人使用代理（RUA）。针对在线强化学习在冷启动阶段表现不佳的问题，作者提出了Datum，一种基于监督微调的方法。通过利用模拟器状态生成脚本式演示，并对数据进行增强以提升泛化能力，Datum-4B模型在LIBERO基准测试中仅用极少算力即达到了与大模型相当的性能，并具备实机零样本迁移能力，后续在线强化学习进一步提升了其多阶段任务的成功率。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>Datum通过监督微调提升了数据效率，在LIBERO基准上仅用极少算力即达到与大规模模型相当的成功率。<br><small>摘要依据：Surprisingly, SFT alone enabled Datum-4B to match PEAR-27B on LIBERO (74.3% vs. 74.4% success) using about 1/880 of PEAR&#x27;s estimated training compute on this benchmark.</small></li>\n<li>Datum方法实现了从模拟环境到真实机器人平台的零样本迁移，同时保留了基础的通用功能。<br><small>摘要依据：Datum-4B also transferred zero-shot to a real robot while largely retaining its general capabilities.</small></li>\n<li>结合在线强化学习可进一步提升技能可靠性，尤其在整合已知技能的多阶段任务中表现显著。<br><small>摘要依据：Further online RL raised LIBERO success to 80.6%, with the largest gains on multi-stage tasks that combined familiar skills.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real · 大模型后训练</p>\n<p><strong>原文摘要节选：</strong>We study how to post-train open-weight vision-language models as native robot-use agents (RUAs) that generate text commands directly from images, robot state, and instructions. PEAR trained a 27B vision-language model using online reinforcement learning (RL) in simulation and demonstrated zero-shot transfer to real robots. However, when we applied the same approach to Qwen3.5-4B on LIBERO, the model succeeded in only 4 of 1,952 attempts, too few for a single policy update. To address this cold-start problem, we introduce Datum, a simple approach to supervised fine-tuning (SFT) that requires neither human demonstrations nor a stronger teacher model. Datum uses simulator state to generate scripted demonstrations that provide supervision for both reasoning and actions. We augment these…</p>\n<p><a href=\"https://arxiv.org/abs/2612.35146\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.35146\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.35146\">讨论与热度</a> · <a href=\"https://github.com/bennidict23/Datum-4B\">代码</a></p><hr>\n<h2>8. WAM Beats VLA on Most Tasks in a Controlled Comparison</h2>\n<p><strong>机器人</strong> · 发表 2026-12-24 · 综合分 4.98</p>\n<p>Zotero 摘要相关性：0.481（相似度分数，不是概率）。</p>\n<p>HF 点赞 12 · 讨论 2 · 本次 HF 热榜第 72 位 · 仓库累计 Star 15（仓库可能包含多篇论文）</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>视觉语言动作</p>\n<p><strong>中文概述：</strong>本文在受控条件下对比了视觉语言动作模型（VLA）与世界动作模型（WAM）。通过在相同规模骨干网络、动作专家架构及训练数据集下训练Q-VLA和W-WAM，作者评估了两者在机器人操作任务中的表现。结果显示，W-WAM在多数基准测试及真实世界任务中表现优于Q-VLA，且在数据量增加时表现更稳健，作者认为视频监督是W-WAM性能优势的关键来源。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>在LIBERO、RoboTwin和RoboCasa等基准测试及真实世界任务中，W-WAM表现优于Q-VLA，并在增加训练数据时显示出更强的性能稳定性。<br><small>摘要依据：W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, RoboTwin, and RoboCasa, with 20 ties, and achieves higher overall success on all three benchmarks.</small></li>\n<li>实验表明视频监督是提升W-WAM性能的核心因素，移除该监督后其表现会低于Q-VLA。<br><small>摘要依据：The advantage comes from video supervision: it raises success by 10.65-16.00 points across six benchmark and data-scale settings, and without it W-WAM trails Q-VLA in all six.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 世界模型 · 视觉语言动作</p>\n<p><strong>原文摘要节选：</strong>Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM predicts future frames only during training, so both policies generate actions directly from the current observation at inference. W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO,…</p>\n<p><a href=\"https://arxiv.org/abs/2612.41454\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.41454\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.41454\">讨论与热度</a> · <a href=\"https://github.com/iPPLab/WAM-vs-VLA\">代码</a></p><hr>\n<h2>9. Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents</h2>\n<p><strong>强化学习</strong> · 发表 2026-12-22 · 综合分 4.89</p>\n<p>Zotero 摘要相关性：0.328（相似度分数，不是概率）。</p>\n<p>HF 点赞 214 · 讨论 7</p>\n<p>较上次观测（1.0 天前）：点赞 +28 · 讨论 +2。</p>\n<p><strong>规则标签：</strong>强化学习</p>\n<p><strong>中文概述：</strong>针对长期记忆系统中LLM编写记忆时信息完整性、结构一致性及输出成本难以平衡的问题，研究者提出了MemoraX-Text-Writer-1.0模型系列。通过五字段协议和两阶段强化学习训练，模型实现了结构化记忆管理。实验表明，该模型在评估框架下能有效平衡记忆质量与长度控制，并通过离线蒸馏技术实现了单一模型在质量优先与效率优先模式间的切换。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出MemoraX W1模型系列，利用五字段协议实现结构化、可追溯的记忆生成，并配合两阶段强化学习训练以优化内容质量与输出长度。<br><small>摘要依据：Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training.</small></li>\n<li>Efficient Writer在保持较高准确度的同时，显著降低了记忆序列的标记数量，实现了输出成本的优化。<br><small>摘要依据：On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points.</small></li>\n<li>通过定向偏好优化与双教师离线蒸馏，实现了单一模型根据系统指令在高质量与高效率模式间灵活切换。<br><small>摘要依据：Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt</small></li>\n</ul>\n<p><strong>AI 主题：</strong>大模型后训练 · 推理</p>\n<p><strong>原文摘要节选：</strong>Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same…</p>\n<p><a href=\"https://arxiv.org/abs/2612.37536\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.37536\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.37536\">讨论与热度</a></p><hr>\n<h2>10. DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts</h2>\n<p><strong>强化学习</strong> · 发表 2026-12-23 · 综合分 4.49</p>\n<p>Zotero 摘要相关性：0.331（相似度分数，不是概率）。</p>\n<p>HF 点赞 7 · 讨论 1 · 仓库累计 Star 2（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +7 · 讨论 +1。</p>\n<p><strong>规则标签：</strong>强化学习 · 大模型后训练</p>\n<p><strong>中文概述：</strong>针对现有模型合并方法在强化学习（RLVR）任务中表现不佳的问题，作者分析了RLVR任务向量具有低精度下稀疏及更新能量异质性的特性。为此，作者提出了DESA（Delivered-Energy Spectral Allocation）方法，通过显式重分配专家级别的交付能量并在保留共享谱框架的同时进行预算均衡。实验表明，该方法在语言和视觉语言RLVR专家池中均能有效提升合并后的平均准确率与性能恢复效果。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出DESA方法，通过在专家间进行受控的预算均衡并设置保留底线，显式重分配交付能量，从而优化强化学习模型的合并效果。<br><small>摘要依据：DESA introduces controlled budget equalization across experts together with retention floors that prevent under-allocation to experts whose capabilities are sensitive to reduced budget.</small></li>\n<li>实验证明，在语言和视觉语言RLVR任务中，DESA在合并性能方面始终优于现有的强基准方法。<br><small>摘要依据：Across both language and vision-language RLVR expert pools, DESA consistently outperforms strong baselines in average accuracy and recovery.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>大模型后训练</p>\n<p><strong>原文摘要节选：</strong>Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: (i) apparent sparsity under low-precision representation, and (ii) substantial heterogeneity in update energy across experts. These properties make sparsification-based heuristics unreliable and cause existing spectral methods to impose an uneven, supply-determined allocation of delivered energy, which strongly affects axis-wise recovery after merging. Motivated by…</p>\n<p><a href=\"https://arxiv.org/abs/2612.39741\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.39741\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.39741\">讨论与热度</a> · <a href=\"https://github.com/bjzhb666/DESA\">代码</a></p><hr>"
+}

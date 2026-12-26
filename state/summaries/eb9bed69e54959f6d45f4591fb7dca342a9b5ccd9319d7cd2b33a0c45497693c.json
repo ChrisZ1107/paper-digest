@@ -1,0 +1,19 @@
+{
+  "overview": "动作条件世界模型在预测交互结果时常表现出不稳定性，即相同输入下的采样变异可能导致结果不一致，且现有后训练方法易导致预测出的动作运动被抑制。为此，作者提出了DreamTamer方法，通过将优化重点集中在决定交互结果的早期去噪步骤，并结合视觉相似性、运动奖励及质量惩罚，显著提升了预测的准确性、鲁棒性及与真实环境执行结果的一致性。",
+  "highlights": [
+    {
+      "text": "DreamTamer通过将优化重点聚焦于决定交互结果的去噪早期阶段，并引入组合奖励机制，有效提升了世界模型的预测质量。",
+      "evidence": "Motivated by these findings, we propose DreamTamer, a reinforcement learning (RL) post-training method that decides where to learn, by concentrating optimization on the outcome-determining early steps, and what to learn, by combining visual similarity with a motion reward and penalizing low-quality samples."
+    },
+    {
+      "text": "在多个基准测试及真实机器人轨迹实验中，DreamTamer显著提升了预测结果对真实执行结果的还原能力。",
+      "evidence": "Experiments on real-robot trajectories from RoboArena show that its predictions preserve the outcome of the real execution more often, raising success recall from 72.7\\% (Ctrl-World) and 81.3\\% (PersistWorld) to 90.6\\%."
+    }
+  ],
+  "tags": [
+    "世界模型",
+    "机器人操作",
+    "强化学习",
+    "Sim-to-Real"
+  ]
+}
