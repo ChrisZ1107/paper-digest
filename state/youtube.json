@@ -7063,6 +7063,32 @@
           "abstract_zh": "雅达利学习环境（ALE）是强化学习研究的经典环境，大量工作集中在40万帧和2亿帧的训练范式上。然而，由于环境配置、训练协议和统计分析的差异，已发表的结果往往无法直接比较。我们推出了GMAtari，这是一个旨在加速从单一经验流中学习的算法开发与可靠评估的基准。我们通过引入一种标准化接口颠倒了传统的智能体-环境关系，在该接口中，基准测试工具调用智能体并驱动环境交互。该工具以单文件形式实现，软件依赖极少，并确保了不同智能体实现之间环境交互、日志记录和评分的一致性。我们将单游戏性能定义为学习期间每分钟的平均奖励，且不设单独的测试阶段。我们使用几何平均值（GM）汇总了32款雅达利游戏的性能，该方法对各游戏的比例改进进行等权处理，使得人类归一化不再必要。我们比较了六种开源强化学习智能体在40万帧和200万帧下的表现。我们还展示了在我们的实验中，通常只需每款游戏运行四次独立实验，即可获得统计学上可靠的置信区间。该基准可在 https://github.com/Keen-Technologies/atari_benchmark 获取。"
         }
       ]
+    },
+    "2o5bGphRSEQ": {
+      "video_id": "2o5bGphRSEQ",
+      "video_title": "Martel: A Persistent 3D World Generator (Dec 2026)",
+      "published": "2026-12-26",
+      "video_url": "https://www.youtube.com/watch?v=2o5bGphRSEQ",
+      "papers": [
+        {
+          "id": "2612.35454",
+          "title": "Martel: A Persistent 3D World Generator (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.35454"
+        }
+      ]
+    },
+    "1BJd9F-uH00": {
+      "video_id": "1BJd9F-uH00",
+      "video_title": "When Are Parallel Subagents Effective for Coding? An Empirical Study on Repository Construction",
+      "published": "2026-12-26",
+      "video_url": "https://www.youtube.com/watch?v=1BJd9F-uH00",
+      "papers": [
+        {
+          "id": "2611.33893",
+          "title": "When Are Parallel Subagents Effective for Coding? An Empirical Study on Repository Construction (Nov 2026)",
+          "url": "https://arxiv.org/abs/2611.33893"
+        }
+      ]
     }
   }
 }
