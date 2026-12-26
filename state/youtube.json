@@ -7073,7 +7073,9 @@
         {
           "id": "2612.35454",
           "title": "Martel: A Persistent 3D World Generator (Dec 2026)",
-          "url": "https://arxiv.org/abs/2612.35454"
+          "url": "https://arxiv.org/abs/2612.35454",
+          "abstract": "In 3D world generation, a conditioning image can be consistent with many possible 3D worlds. Generating a persistent world requires committing to just one of them, so that unseen views are correctly resolved. We introduce Martel, a generative model that turns a single image into an explicit, persistent 3D world. Starting from Atlas, an autoregressive diffusion model trained to generate posed images, we extend the same generative framework to directly model 3D geometry and appearance. A central challenge in scaling native 3D generation is the scarcity of 3D training data. We address this limitation by bringing both 3D assets and RGB-D captures into a common volumetric representation, granting us access to a larger training set than with explicit 3D assets alone. Martel generates worlds hierarchically by first laying out their large-scale structure and then filling in fine-scale detail. From a single image, we demonstrate the generation of scenes spanning 80 m blocks, represented as 3D Gaussians or meshes with physically based rendering (PBR) materials. We also demonstrate layout block tiling allowing us to extend our generations indefinitely. We further demonstrate how these worlds can be controlled, edited, and extended through top-down maps and 3D outpainting.",
+          "abstract_zh": "在3D世界生成中，一张条件图像可能对应许多可能的3D世界。生成一个持久的世界需要确定其中一个，以便能够正确解析未见的视角。我们推出了Martel，这是一个将单张图像转换为显式、持久3D世界的生成模型。我们以Atlas为起点，这是一个经过训练用于生成姿态化图像的自回归扩散模型，并将其生成框架扩展到直接建模3D几何和外观。原生3D生成扩展中的一个核心挑战是3D训练数据的匮乏。我们通过将3D资产和RGB-D捕获物统一到通用的体积表示中解决了这一局限，从而使我们能够使用比仅依靠显式3D资产更大的训练集。Martel通过先布局大规模结构，然后填充精细细节来分层生成世界。我们展示了如何从单张图像生成跨度达80米的场景，并以3D高斯函数或具有物理渲染（PBR）材质的网格表示。我们还展示了布局块平铺功能，允许我们无限扩展生成的场景。此外，我们还展示了如何通过自上而下的地图和3D外补绘（outpainting）来控制、编辑和扩展这些世界。"
         }
       ]
     },
