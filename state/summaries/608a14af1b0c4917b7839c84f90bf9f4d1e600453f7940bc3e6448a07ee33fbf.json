@@ -1,0 +1,18 @@
+{
+  "overview": "MoRA-World是一种混合神经模拟器，旨在解决真实机器人训练中数据收集困难及环境重置耗时的问题。该方法结合了视频生成模型与显式3D引导，利用5000小时的操纵视频进行预训练，并支持跨平台的动作控制。通过将单次示范转化为任务程序进行多样化布局规划，并结合One rightarrow Many rightarrow Photorealistic (OMP)方法，作者声称该系统将三种桌面任务和两种移动任务的平均真实机器人成功率从18%提升至66%。",
+  "highlights": [
+    {
+      "text": "MoRA-World通过结合视频生成与3D引导，利用5000小时的操纵数据实现跨机器人平台的控制预训练。",
+      "evidence": "A shared action space for cross-embodiment control lets us pretrain MoRA-World on over 5,000 hours of manipulation video spanning seven robot platforms and human hands."
+    },
+    {
+      "text": "基于OMP框架生成的仿真数据，有效提升了机器人策略在多种任务上的真实场景表现。",
+      "evidence": "Across three tabletop and two mobile tasks, mean real-robot success rose from 18% for the baseline policies to 66% for policies trained or fine-tuned with OMP data."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "Sim-to-Real",
+    "世界模型"
+  ]
+}
