@@ -7103,7 +7103,9 @@
         {
           "id": "2612.37755",
           "title": "ConvNets Beat Transformers in Parameter-Matched Looped Vision Models (Dec 2026)",
-          "url": "https://arxiv.org/abs/2612.37755"
+          "url": "https://arxiv.org/abs/2612.37755",
+          "abstract": "Do looped vision models need self-attention? No. One of the longstanding limitations of convolution is its local receptive field. While global self-attention allows distant parts of an image to interact in a single layer, a conventional ConvNet typically requires many layers to do the same. Looping offers a simple solution. By repeatedly applying the same local filters, the receptive field grows with every pass, with no additional layers or parameters. We introduce Looped ConvNeXt, a ConvNeXt V2 backbone in which we choose, stage by stage, how many distinct blocks to learn and how often to apply them. At comparable parameter counts, Looped ConvNeXt outperforms the strongest ViT we evaluate on ImageNet-1K at every pass count from one to six. At roughly 10 GFLOPs per image, our 12M-parameter model achieves 81.53% top-1 accuracy, compared with 79.50% for the looped ViT. Under DINO self-supervision, our 3.39M-parameter backbone achieves higher $k$-NN accuracy (67.72% vs. 66.66%) with 38% fewer inference FLOPs. For class-conditional ImageNet generation at $256 \\times 256$, our 104M-parameter ConvNeXt outperforms a parameter-matched looped SiT both without classifier-free guidance (18.93 vs. 24.97) and with guidance (3.80 vs. 4.67).",
+          "abstract_zh": "循环视觉模型需要自注意力吗？答案是不需要。卷积长期存在的一个局限性是其局部感受野。虽然全局自注意力允许图像中遥远的部分在单层中进行交互，但传统的卷积神经网络（ConvNet）通常需要许多层才能实现同样的效果。循环提供了一种简单的解决方案。通过重复应用相同的局部滤波器，感受野随着每次传递而增加，且无需额外的层或参数。我们引入了Looped ConvNeXt，这是一个ConvNeXt V2主干网络，我们可以在其中分阶段选择要学习的独立块的数量以及应用它们的频率。在参数数量相当的情况下，Looped ConvNeXt在ImageNet-1K上从一次到六次的每次传递中，表现均优于我们评估的最强ViT。在每张图像约10 GFLOPs的情况下，我们12M参数的模型达到了81.53%的top-1准确率，而循环ViT为79.50%。在DINO自监督下，我们3.39M参数的主干网络实现了更高的k-NN准确率（67.72% vs. 66.66%），且推理FLOPs减少了38%。对于256x256分辨率下的类别条件ImageNet生成，我们104M参数的ConvNeXt在没有无分类器引导（18.93 vs. 24.97）和有引导（3.80 vs. 4.67）的情况下，均优于参数匹配的循环SiT。"
         }
       ]
     },
@@ -7129,7 +7131,9 @@
         {
           "id": "2612.40406",
           "title": "An Emulator Without Proprietary ROMs: Rebuilding the Firmware of the Commodore 64 (Dec 2026)",
-          "url": "https://arxiv.org/abs/2612.40406"
+          "url": "https://arxiv.org/abs/2612.40406",
+          "abstract": "Every emulator needs the firmware of the computer that it imitates. For modern PCs, open-source firmware exists. For old systems, users are left on their own: the firmware is still protected by copyright, so they usually have to find the ROM files themselves. For the Commodore 64, this concerns a BASIC interpreter, the operating system KERNAL, a character set, and the disk operating system (DOS) inside the floppy drive. This paper describes how all four were replaced in an existing emulator, which now runs without any of the original files. BASIC is built from Microsoft's source code of 1978, which was released under the MIT license in 2025. The KERNAL and the DOS are C functions of the emulator. Programs still find the known addresses in ROM, where an opcode that would stop a real processor calls the function. We compare the replacement with the original from outside: the same input has to give the same screen, memory, and disk. All 386 fixed and 6,000 random BASIC lines give the same results, and so do all 1,711 fixed and more than 42,000 random operations of the floppy drive, which avoid known errors of the original. Twenty-eight games and the operating system GEOS run. The code was written by an AI assistant under the author's direction. Its first KERNAL, in assembly language, was discarded, because 35% of the code lay in byte sequences that also occur in the original. The assistant had not read most of these routines during the project, so its training data is a likely source. In the final version, the ROM holds only 400 bytes of code, which call the C functions. For a fair comparison, our own C compiler translated the KERNAL and the DOS into 6502 code. Both fit into their ROMs and pass the tests that apply to them. In the KERNAL, 9% of the code lies in sequences that also occur in the original, in the DOS 4%.",
+          "abstract_zh": "每一个模拟器都需要其所模拟计算机的固件。对于现代PC，存在开源固件。而对于旧系统，用户往往孤立无援：固件仍受版权保护，因此用户通常必须自行寻找ROM文件。对于Commodore 64，这涉及BASIC解释器、操作系统KERNAL、字符集以及软盘驱动器内的磁盘操作系统（DOS）。本文介绍了如何在一个现有模拟器中替换这四项内容，该模拟器现可在没有任何原始文件的情况下运行。BASIC是基于微软1978年的源代码构建的，该代码已于2025年以MIT许可证发布。KERNAL和DOS则被替换为模拟器的C函数。程序仍然可以在ROM中找到已知的地址，当处理器遇到会停止运行的操作码时，程序会调用相应的函数。我们从外部将替换后的版本与原始版本进行了对比：相同的输入必须产生相同的屏幕、内存和磁盘结果。全部386行固定代码和6,000行随机BASIC代码均给出了相同的结果，1,711项固定操作和超过42,000项软盘驱动器随机操作也是如此，并且规避了原始版本中的已知错误。二十八款游戏以及操作系统GEOS均能正常运行。代码是在作者指导下由AI助手编写的。最初的汇编语言版KERNAL被废弃，因为其中35%的代码与原始版本中的字节序列重复。由于助手在项目期间并未读取过大多数此类例程，其训练数据很可能是该重复内容的来源。在最终版本中，ROM仅包含400字节的代码，用于调用C函数。为了进行公平的比较，我们使用自研的C编译器将KERNAL和DOS翻译成了6502代码。两者均可适配其ROM并能通过对应的测试。在KERNAL中，9%的代码序列与原始版本重复，在DOS中则为4%。"
         }
       ]
     },
@@ -7142,7 +7146,9 @@
         {
           "id": "1507.05724",
           "title": "HORNET: High-speed Onion Routing at the Network Layer (Jul 2015)",
-          "url": "https://arxiv.org/abs/1507.05724"
+          "url": "https://arxiv.org/abs/1507.05724",
+          "abstract": "We present HORNET, a system that enables high-speed end-to-end anonymous channels by leveraging next generation network architectures. HORNET is designed as a low-latency onion routing system that operates at the network layer thus enabling a wide range of applications. Our system uses only symmetric cryptography for data forwarding yet requires no per-flow state on intermediate nodes. This design enables HORNET nodes to process anonymous traffic at over 93 Gb/s. HORNET can also scale as required, adding minimal processing overhead per additional anonymous channel. We discuss design and implementation details, as well as a performance and security evaluation.",
+          "abstract_zh": "我们提出了HORNET，这是一个利用下一代网络架构实现高速端到端匿名通道的系统。HORNET被设计为一个低延迟的洋葱路由系统，运行在网络层，从而支持广泛的应用。我们的系统仅使用对称加密进行数据转发，且不需要在中间节点维护每个流的状态。这种设计使HORNET节点能够以超过93 Gb/s的速度处理匿名流量。HORNET还可以根据需要进行扩展，每个额外的匿名通道仅增加极少的处理开销。我们讨论了设计和实现细节，以及性能和安全性评估。"
         }
       ]
     }

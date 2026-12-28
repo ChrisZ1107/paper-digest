@@ -1,0 +1,16 @@
+{
+  "overview": "论文提出了RSIBench基准，用于评估AI智能体通过递归自我改进（RSI）修改其自身控制框架（Harness）的能力。该研究在保持模型权重不变的情况下，让智能体利用任务轨迹修改Pi框架，并重点考察这些改进在未见任务上的泛化能力。实验对七种模型在四个领域的100项任务上进行了测试，结果显示不同模型在RSI提升表现上存在显著差异，强调了评估泛化性能的重要性。",
+  "highlights": [
+    {
+      "text": "提出RSIBench基准，用于评估智能体在保持模型权重不变的前提下，通过递归修改其控制框架以提升性能并实现泛化。",
+      "evidence": "To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed."
+    },
+    {
+      "text": "实验结果显示模型在自我改进能力上表现不一，Claude Opus 5在未见任务上取得了显著的正向提升，而其他模型则表现出泛化能力不足或性能下降。",
+      "evidence": "Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks"
+    }
+  ],
+  "tags": [
+    "推理"
+  ]
+}
