@@ -1,0 +1,16 @@
+{
+  "overview": "该论文提出了Memor，一种用于空间智能的统一记忆解码架构。该方法通过将图像编码为共享的潜在场景记忆，使得不同任务（如3D重建、语言接地、机器人导航等）能够通过特定的查询读取同一记忆。实验表明，该模型具有良好的扩展性，在无需bundle adjustment的情况下，其重建精度可比肩或超越传统SfM方法，并能在多种下游任务中达到或超过专用方法的性能。",
+  "highlights": [
+    {
+      "text": "Memor模型展现了强大的扩展性，在60亿参数规模下，无论是离线还是在线场景，均能实现高精度的馈送重建，并可在多达2048个视图上媲美或优于SfM方法。",
+      "evidence": "at 6B parameters it is the most accurate feed-forward reconstruction model offline and online and, without bundle adjustment, matches or outperforms SfM on up to 2,048 views."
+    },
+    {
+      "text": "通过冻结主干网络并仅训练任务解码器，该模型在4D追踪、3D语言接地、机器人导航及新视图合成等多种任务中表现出色。",
+      "evidence": "They rival or outperform specialized methods in 4D tracking, 3D language grounding, robot navigation, and static plus dynamic novel view synthesis."
+    }
+  ],
+  "tags": [
+    "导航"
+  ]
+}

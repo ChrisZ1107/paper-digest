@@ -1,0 +1,21 @@
+{
+  "overview": "针对紧凑型大模型在智能体任务中能力与安全性难以兼顾的问题，作者提出了Agent-Venus模型族。通过三引擎递归自改进循环构建能力，并结合反事实控制进行安全对齐，辅以三阶段后训练流程，旨在提升智能体在执行长期任务时的效能与安全性。实验表明，该模型在多数基准测试中优于对比基线，在保障任务效用的同时实现了更优的行为安全性。",
+  "highlights": [
+    {
+      "text": "Agent-Venus通过三引擎递归自改进循环及反事实控制训练，实现了智能体能力提升与安全边界强化的协同。",
+      "evidence": "For capability construction, a tri-engine recursive self-improvement loop uses recurring failures and costly successes to co-evolve verifiable environments, execution harnesses, and process-audited supervision. On the same executable environments, counterfactual controls over intent, evidence, and permission under a unified safety taxonomy train agents to enforce risk and authorization boundaries while completing safe work."
+    },
+    {
+      "text": "Agent-Venus-125BA6B在多项基准测试中展现出更高的执行效率，并显著降低了生成令牌数量。",
+      "evidence": "Across 20 capability benchmarks, Agent-Venus-125BA6B outperforms all evaluated baselines on 18 with 6B active parameters while cutting generated tokens on 12 of 16 matched-harness benchmarks versus its backbone (up to 61.7%)."
+    },
+    {
+      "text": "该模型在保持任务效用的前提下，在智能体行为安全性方面优于现有开源权重模型。",
+      "evidence": "On safety, both Agent-Venus models outperform all evaluated baselines on the 10-benchmark agentic behavioral safety aggregate while preserving high task utility, and lead all evaluated open-weight models on our locally reproduced Artificial Analysis Safety Index v1."
+    }
+  ],
+  "tags": [
+    "大模型后训练",
+    "推理"
+  ]
+}

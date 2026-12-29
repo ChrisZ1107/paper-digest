@@ -7163,7 +7163,9 @@
         {
           "id": "2612.32252",
           "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data (Dec 2026)",
-          "url": "https://arxiv.org/abs/2612.32252"
+          "url": "https://arxiv.org/abs/2612.32252",
+          "abstract": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove it. We use this context to turn intermediate theorems and unfinished proofs into training problems. Four teacher models propose solutions, which we verify in Lean against the original statement. The resulting dataset, Riemann-8K, pairs reasoning with verified formal answers in 8,058 demonstrations drawn from 4,139 theorems. We fine-tune three open-weight models and evaluate them on four public benchmarks. In all twelve comparisons, one attempt after training succeeds more often than four attempts before training. For each model, theorems missed in all four original attempts contribute over three quarters of the gain in mean pass@1. For Qwen3.8-27B, pass@4 rises from 39.34% to 70.49% on miniF2F and from 8.60% to 22.04% on ProofNet. Our project page is at https://github.com/waltonfuture/Riemann-8K.",
+          "abstract_zh": "2026年11月，Levent Alpöge发布了利用Claude开发的黎曼猜想证明，结束了长达167年的探索。随附的库包含超过1700万行的Lean代码。通过回放该库中选定步骤的证明，可以恢复目标及用于证明该目标的已知事实。我们利用这一上下文将中间定理和未完成的证明转化为训练问题。四个教师模型提出解决方案，我们根据原始陈述在Lean中对其进行验证。由此产生的数据集Riemann-8K，由4139个定理中提取的8058个演示案例组成，将推理与经过验证的形式化答案配对。我们对三个开放权重模型进行了微调，并在四个公开基准测试上进行了评估。在所有十二项比较中，训练后进行一次尝试的成功率均高于训练前进行四次尝试的成功率。对于每个模型，在所有四次原始尝试中都未成功的定理贡献了平均pass@1增益的四分之三以上。对于Qwen3.8-27B，在miniF2F上的pass@4从39.34%上升至70.49%，在ProofNet上从8.60%上升至22.04%。我们的项目页面位于https://github.com/waltonfuture/Riemann-8K。"
         }
       ]
     },
@@ -7176,7 +7178,9 @@
         {
           "id": "2612.41432",
           "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning (Dec 2026)",
-          "url": "https://arxiv.org/abs/2612.41432"
+          "url": "https://arxiv.org/abs/2612.41432",
+          "abstract": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP.",
+          "abstract_zh": "大型语言模型（LLMs）在解释算法方面的能力远胜于它们在文本中自行执行算法的能力。因此，我们要求LLM将算法的一个步骤写入到一个模块的权重中，并利用循环Transformer根据输入需求重复执行该模块。我们将此方法称为循环权重空间编程（looped weight-space programming）。在Maze-Hard任务上，一个包含2万个权重的编写型Transformer解决了100%的测试迷宫，而相同架构通过梯度下降训练的模型成功率为0%。即使是使用比最强训练基准模型更多的计算资源训练出的16倍宽度变体，其成功率依然为0%。由于该循环重复执行单一的确定性步骤，因此这些编写的权重表现出极强的泛化能力，能够处理规模远超测试范围的迷宫，最高可达100,000 x 100,000。这一方法同样适用于其他八个基准测试，编写型Transformer在这些任务中均达到了100%的成功率，且每个任务的Token成本仅为1到37美元。我们希望这项工作能鼓励研究人员将编写型Transformer作为已知解决方案，用于测试优化和可解释性方法。代码和权重已发布在https://github.com/mbzuai-oryx/LoopedWSP。"
         }
       ]
     }
