@@ -7153,6 +7153,32 @@
           "abstract_zh": "我们提出了HORNET，这是一个利用下一代网络架构实现高速端到端匿名通道的系统。HORNET被设计为一个低延迟的洋葱路由系统，运行在网络层，从而支持广泛的应用。我们的系统仅使用对称加密进行数据转发，且不需要在中间节点维护每个流的状态。这种设计使HORNET节点能够以超过93 Gb/s的速度处理匿名流量。HORNET还可以根据需要进行扩展，每个额外的匿名通道仅增加极少的处理开销。我们讨论了设计和实现细节，以及性能和安全性评估。"
         }
       ]
+    },
+    "yrf3jb2FyL0": {
+      "video_id": "yrf3jb2FyL0",
+      "video_title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+      "published": "2026-12-29",
+      "video_url": "https://www.youtube.com/watch?v=yrf3jb2FyL0",
+      "papers": [
+        {
+          "id": "2612.32252",
+          "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.32252"
+        }
+      ]
+    },
+    "pCWPvtL283o": {
+      "video_id": "pCWPvtL283o",
+      "video_title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning (Dec 2026)",
+      "published": "2026-12-29",
+      "video_url": "https://www.youtube.com/watch?v=pCWPvtL283o",
+      "papers": [
+        {
+          "id": "2612.41432",
+          "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.41432"
+        }
+      ]
     }
   }
 }
