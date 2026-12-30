@@ -7183,6 +7183,32 @@
           "abstract_zh": "大型语言模型（LLMs）在解释算法方面的能力远胜于它们在文本中自行执行算法的能力。因此，我们要求LLM将算法的一个步骤写入到一个模块的权重中，并利用循环Transformer根据输入需求重复执行该模块。我们将此方法称为循环权重空间编程（looped weight-space programming）。在Maze-Hard任务上，一个包含2万个权重的编写型Transformer解决了100%的测试迷宫，而相同架构通过梯度下降训练的模型成功率为0%。即使是使用比最强训练基准模型更多的计算资源训练出的16倍宽度变体，其成功率依然为0%。由于该循环重复执行单一的确定性步骤，因此这些编写的权重表现出极强的泛化能力，能够处理规模远超测试范围的迷宫，最高可达100,000 x 100,000。这一方法同样适用于其他八个基准测试，编写型Transformer在这些任务中均达到了100%的成功率，且每个任务的Token成本仅为1到37美元。我们希望这项工作能鼓励研究人员将编写型Transformer作为已知解决方案，用于测试优化和可解释性方法。代码和权重已发布在https://github.com/mbzuai-oryx/LoopedWSP。"
         }
       ]
+    },
+    "LqTzXI3I-nY": {
+      "video_id": "LqTzXI3I-nY",
+      "video_title": "Capabilities of Gemini 4 in Medicine (Dec 2026)",
+      "published": "2026-12-30",
+      "video_url": "https://www.youtube.com/watch?v=LqTzXI3I-nY",
+      "papers": [
+        {
+          "id": "2612.38225",
+          "title": "Capabilities of Gemini 4 in Medicine (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.38225"
+        }
+      ]
+    },
+    "3a-fvh6Tq2w": {
+      "video_id": "3a-fvh6Tq2w",
+      "video_title": "EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?",
+      "published": "2026-12-30",
+      "video_url": "https://www.youtube.com/watch?v=3a-fvh6Tq2w",
+      "papers": [
+        {
+          "id": "2612.41016",
+          "title": "EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements? (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.41016"
+        }
+      ]
     }
   }
 }
