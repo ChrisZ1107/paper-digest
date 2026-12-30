@@ -1,0 +1,20 @@
+{
+  "overview": "针对具身操作中难以复用执行经验的问题，Obs2Act框架提出了一种共演机制。该方法将执行经验解耦为用于任务策略的文本记忆与可执行的感知工具。通过黑板系统记录结构化状态线索，并在每轮实验后进行回顾，以总结策略经验并更新感知工具。作者声称该框架在三个真实机器人任务中显著提升了成功率，并实现了对视觉和物体变化的鲁棒性，同时减少了计算资源消耗。",
+  "highlights": [
+    {
+      "text": "Obs2Act通过将执行经验分为文本策略记忆和可编程感知工具，有效提升了具身操作中技能积累与泛化的能力。",
+      "evidence": "Here we present Obs2Act, a co-evolution framework that separates execution experience by function into a text memory for task strategies and validated, self-checking executable tools for perception."
+    },
+    {
+      "text": "通过结构化的黑板机制记录任务关键线索，该方法在保持故障归因和状态准确性的前提下显著降低了上下文处理负担。",
+      "evidence": "Furthermore, structured Blackboard handoff reduces context input tokens by over 80% without losing failure-attribution or occluded-state accuracy."
+    },
+    {
+      "text": "在真实机器人实验中，该共演框架通过多轮迭代显著提升了任务成功率，且在未见过的任务中展现出零样本迁移能力。",
+      "evidence": "Across three real-robot tasks, three co-evolution rounds improve overall success by 40 percentage points and reduce amortized tokens per successful trial by 44.3% over a text-memory baseline."
+    }
+  ],
+  "tags": [
+    "机器人操作"
+  ]
+}

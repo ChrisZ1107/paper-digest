@@ -1,0 +1,16 @@
+{
+  "overview": "针对真实视频场景下4D重建与跟踪面临的训练数据质量与分布不均衡问题，本文提出了SIFT-4D框架。该方法利用强化学习策略进行选择性知识迁移，通过动态调整来自视觉基础模型的真实视频伪标签的权重，并结合运动感知过滤与验证反馈闭环，实现了模型性能与数据利用的协同优化。作者声称该方法在真实数据集上显著提升了跟踪精度并改善了动态场景的相机位姿估计与静态场景重建效果。",
+  "highlights": [
+    {
+      "text": "提出一种基于强化学习的选择性知识迁移框架SIFT-4D，通过动态策略平衡真实视频数据的利用与模型学习需求。",
+      "evidence": "SIFT-4D combines motion-aware filtering and supervision with a lightweight policy that dynamically adjusts the contribution of real-world data during training."
+    },
+    {
+      "text": "作者实验表明，该方法在Stereo4D和WorldTrack数据集上实现了端点误差的有效降低，并展现了良好的重建与位姿估计能力。",
+      "evidence": "Compared to state-of-the-art methods, our approach reduces the end-point error (EPE) in world-coordinate tracking by 47.6% on real-world Stereo4D videos and 12.1% on WorldTrack, while also achieving competitive performance in camera pose estimation for dynamic scenes and 3D reconstruction of static scenes."
+    }
+  ],
+  "tags": [
+    "强化学习"
+  ]
+}

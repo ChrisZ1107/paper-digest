@@ -1,0 +1,18 @@
+{
+  "overview": "针对机器人在执行任务时需响应用户口头修改指令的问题，现有视觉语言动作模型在处理交互历史与物理约束方面存在局限。为此，本文提出了Talk2Switch基准测试集，并设计了SHINE智能体架构。SHINE利用共享的时间索引场景记忆和分工明确的代理协作来引导视觉语言动作执行器。此外，作者还引入了递归自我提升流水线以优化演示数据。实验表明，该方法在任务切换成功率和交互成功率上均有显著提升。",
+  "highlights": [
+    {
+      "text": "提出SHINE架构，通过共享场景记忆和分工明确的代理机制提升了机器人对动态用户意图的执行与任务切换能力。",
+      "evidence": "We propose SHINE (Scene-memory Harness for Interaction and Non-reset Execution), an interactive agent harness whose wording, planning, verification, and recovery agents use role-specific prompts and shared time-indexed scene memory to guide a VLA executor."
+    },
+    {
+      "text": "SHINE在LIBERO-Goal-Switch基准测试中显著提升了指令成功率，并在Audio-Switch测试中优于现有的ASR+Agent基线。",
+      "evidence": "With a fine-tuned π_{0.5} executor, SHINE improves Instr. SR on LIBERO-Goal-Switch by 63.83% (absolute) over the original π_{0.5}. On Audio-Switch, SHINE improves Inter. SR by 41.19% (absolute) over the ASR+Agent baseline for spoken interaction."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "视觉语言动作",
+    "推理"
+  ]
+}

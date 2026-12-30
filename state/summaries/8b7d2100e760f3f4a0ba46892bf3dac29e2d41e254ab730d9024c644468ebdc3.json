@@ -1,0 +1,18 @@
+{
+  "overview": "针对四足机器人在复杂地形上难以保持自然步态的问题，本文提出了PRISM方法。该方法利用傅里叶变换将四足动物运动分解为相位、幅度和偏移量，通过在复杂地形中锁定步态相位关系，并允许机器人策略调整幅度和偏移量，实现了在多种复杂地形下保持高效自然的行走步态，无需额外的地形相关数据。",
+  "highlights": [
+    {
+      "text": "PRISM利用傅里叶分析提取四足动物步态的相位关系，并通过解耦相位控制与地形适应，在复杂地形中保持 commanded 步态。",
+      "evidence": "In a Fourier description of each limb's motion, the phases represent the relative timing of the limbs, and the amplitudes and offsets represent the motion shape, which has to adapt to the terrain."
+    },
+    {
+      "text": "实验证明PRISM在八种模拟地形中表现出色，步态保持率和成功率显著高于基准方法，并能在真实Unitree Go2机器人上实现与动物高度一致的触地相位。",
+      "evidence": "Across eight simulated terrains, PRISM keeps the commanded gait in 83% of strides at 99% success, over twice the best motion prior."
+    }
+  ],
+  "tags": [
+    "四足机器人",
+    "足式运动",
+    "Sim-to-Real"
+  ]
+}

@@ -1,0 +1,72 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>2026-12-30 每日新论文 5</title><body><h1>2026-12-30 每日新论文 5</h1>
+<p>机器人 · 强化学习 · 通用 AI</p>
+<p>生成时间：2026-12-30 09:01 CST。从 1337 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>
+<p>本栏优先收录最近发布且未出现在近期日报的 arXiv 论文，不按热度排序；相关性分用于结合你的 Zotero 收藏偏好。</p>
+<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>
+<p>本次合格候选不足 10 篇，实际收录 5 篇。</p>
+<h2>1. GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents</h2>
+<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-29 · 综合分 3.42</p>
+<p>Zotero 摘要相关性：0.525（相似度分数，不是概率）。</p>
+<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>强化学习 · 机器人操作 · 大模型后训练 · 推理</p>
+<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>
+<p><strong>原文摘要节选：</strong>Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges. Under binary terminal rewards, group relative policy optimization (GRPO) suffers from two sources of inefficiency: all-success rollout groups waste computational resources on already-mastered layouts, while all-failure groups provide no learning signal, causing exploration to stall on challenging tasks. In this work, we systematically explore practical strategies to address these challenges and establish GoodRUA, a strong and efficient baseline for RUA post-training.…</p>
+<p><a href="https://arxiv.org/abs/2612.44628">论文原文</a> · <a href="https://arxiv.org/pdf/2612.44628">PDF</a></p><hr>
+<h2>2. Hybrid Reinforcement Learning and Planning for Whole-Body Contact-Rich Manipulation</h2>
+<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-29 · 综合分 3.36</p>
+<p>Zotero 摘要相关性：0.517（相似度分数，不是概率）。</p>
+<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>强化学习</p>
+<p><strong>中文概述：</strong>针对全身接触丰富操作任务中接触前与接触间运动探索困难、奖励稀疏的问题，作者提出了一种结合强化学习与运动规划的方法。该方法通过训练策略专注于接触阶段，并利用在线规划器处理无接触运动，同时引入一个学习到的外部评判器来协调两者切换。实验结果表明，该框架在仿真环境中表现出比纯强化学习更高的成功率与训练可靠性，并已在真实机器人上进行了验证。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>结合强化学习与运动规划，利用外部评判器在接触丰富阶段与接触自由阶段之间进行协调。<br><small>摘要依据：In this work, instead of relying on dense rewards or demonstrations to guide exploration, we propose combining RL and motion planning. We train the policy from a nominal configuration close to contact, which only learns the contact-rich phase, and employ an online planner for the contact-free motions. We introduce a learned external critic to coordinate the two components.</small></li>
+<li>在相同训练预算下，该方法相较于纯强化学习和基于重置的基准模型表现出更高的成功率与可靠性。<br><small>摘要依据：We validate our framework in simulation on two whole-body planar pushing tasks, where, within the same training budget, it reaches a higher success rate than pure RL and a reset-based baseline, at a lower training cost and more reliably across training runs</small></li>
+</ul>
+<p><strong>AI 主题：</strong>强化学习 · 机器人操作</p>
+<p><strong>原文摘要节选：</strong>Whole-body contact-rich manipulation, in which a robot interacts with an object through multiple contacts along its links, involves intermittent contacts that are difficult to reason about explicitly, making reinforcement learning (RL) a promising approach. However, before and in-between contacts, the robot must often perform contact-free motions around the object. Under sparse rewards, those motions are typically hard to discover, making RL training longer and less reliable. In this work, instead of relying on dense rewards or demonstrations to guide exploration, we propose combining RL and motion planning. We train the policy from a nominal configuration close to contact, which only learns the contact-rich phase, and employ an online planner for the contact-free motions. We introduce a…</p>
+<p><a href="https://arxiv.org/abs/2612.45315">论文原文</a> · <a href="https://arxiv.org/pdf/2612.45315">PDF</a></p><hr>
+<h2>3. PRISM: A Gait-Preserving Fourier Motion Prior for Quadrupedal Locomotion on Complex Terrain</h2>
+<p><strong>机器人</strong> · 公告 2026-12-29 · 综合分 3.36</p>
+<p>Zotero 摘要相关性：0.517（相似度分数，不是概率）。</p>
+<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>四足机器人 · 足式运动</p>
+<p><strong>中文概述：</strong>针对四足机器人在复杂地形上难以保持自然步态的问题，本文提出了PRISM方法。该方法利用傅里叶变换将四足动物运动分解为相位、幅度和偏移量，通过在复杂地形中锁定步态相位关系，并允许机器人策略调整幅度和偏移量，实现了在多种复杂地形下保持高效自然的行走步态，无需额外的地形相关数据。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>PRISM利用傅里叶分析提取四足动物步态的相位关系，并通过解耦相位控制与地形适应，在复杂地形中保持 commanded 步态。<br><small>摘要依据：In a Fourier description of each limb&#x27;s motion, the phases represent the relative timing of the limbs, and the amplitudes and offsets represent the motion shape, which has to adapt to the terrain.</small></li>
+<li>实验证明PRISM在八种模拟地形中表现出色，步态保持率和成功率显著高于基准方法，并能在真实Unitree Go2机器人上实现与动物高度一致的触地相位。<br><small>摘要依据：Across eight simulated terrains, PRISM keeps the commanded gait in 83% of strides at 99% success, over twice the best motion prior.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>四足机器人 · 足式运动 · Sim-to-Real</p>
+<p><strong>原文摘要节选：</strong>Quadrupedal animals cross varied terrain with natural, efficient gaits such as walk, pace, and trot. Motion capture lets legged robots learn these gaits, yet such data mostly come from flat ground. On complex terrain, controllers that imitate the recorded motion either fall or drift into another gait, losing the benefits of the commanded one. We present PRISM, a Fourier motion prior that carries flat-ground animal gaits onto complex terrain without additional data. In a Fourier description of each limb&#x27;s motion, the phases represent the relative timing of the limbs, and the amplitudes and offsets represent the motion shape, which has to adapt to the terrain. Applying this description to dog motion capture, we identify the inter-limb phase relations that distinguish the gaits. A skill…</p>
+<p><a href="https://arxiv.org/abs/2612.42141">论文原文</a> · <a href="https://arxiv.org/pdf/2612.42141">PDF</a></p><hr>
+<h2>4. Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion</h2>
+<p><strong>机器人</strong> · 公告 2026-12-29 · 综合分 3.34</p>
+<p>Zotero 摘要相关性：0.514（相似度分数，不是概率）。</p>
+<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>人形机器人 · 足式运动</p>
+<p><strong>中文概述：</strong>针对人形机器人在复杂地形中运动控制的挑战，作者提出了Bi-HAM架构，该架构结合了地形条件网络适应与双侧等变性，通过几何条件路由模块实现参数复用与专用化。通过在模拟环境中的训练及G1机器人的真实世界测试，作者声称该框架能有效提升技能学习效率，并在多种复杂地形中表现出较好的遍历能力。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>提出Bi-HAM架构，通过双侧等变性和模块化路由机制，显著提升了机器人在复杂地形中的技能获取速度与训练效率。<br><small>摘要依据：Together, the resulting framework accelerates skill acquisition across diverse terrains, with Bi-HAM surpassing the terrain-traversal proficiency of conventional monolithic architectures using one-third as many training interactions.</small></li>
+<li>在G1人形机器人的真实地形测试中，该策略在多种地形类别及连续课程任务中表现出较高的成功率。<br><small>摘要依据：In real-world experiments on a G1 humanoid, the policy succeeds in 73 of 80 isolated-terrain trials (91.25%) across eight terrain categories and five chained-course trials.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>人形机器人 · 足式运动 · Sim-to-Real</p>
+<p><strong>原文摘要节选：</strong>General-terrain humanoid locomotion requires coordinated control to accommodate diverse terrain constraints, such as elevation changes, obstacles, and overhead clearances. When learning behaviors that satisfy such diverse conditions, two challenges arise: first, conflicting control constraints across terrains can hinder optimization and potentially yield suboptimal behavior; second, the bilateral morphology of humanoids creates redundancy in skill acquisition, as behaviors for contralateral limbs may need to be learned independently despite their underlying symmetry. We present Bi-HAM, a modular architecture that integrates terrain-conditioned network adaptation with bilateral equivariance. A geometry-conditioned router composes layerwise network parameters from learned modules,…</p>
+<p><a href="https://arxiv.org/abs/2612.45000">论文原文</a> · <a href="https://arxiv.org/pdf/2612.45000">PDF</a></p><hr>
+<h2>5. Value Sim-to-Real: Simulation Values for Efficient Real-World RL</h2>
+<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-29 · 综合分 3.33</p>
+<p>Zotero 摘要相关性：0.513（相似度分数，不是概率）。</p>
+<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>强化学习 · 机器人操作 · Sim-to-Real</p>
+<p><strong>中文概述：</strong>针对机器人操作中难以获取鲁棒奖励信号的问题，本文提出了Value Sim-to-Real (VSR)框架。该方法通过在模拟环境中学习状态价值函数，为现实世界的强化学习任务提供稠密的奖励引导。作者采用系统化的数据生成流水线，训练覆盖任务相关状态的价值函数。实验结果表明，该方法能够学习到与任务进展强相关的平滑价值函数，并提升了下游强化学习算法的性能和样本效率。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>VSR框架利用模拟环境中的状态价值函数，为现实世界中的强化学习任务提供了稠密的奖励引导。<br><small>摘要依据：In this paper, we propose Value Sim-to-Real (VSR), a novel framework that learns state-value functions in simulation to provide dense reward guidance for real-world RL.</small></li>
+<li>通过系统化的数据生成流水线，VSR能够实现对任务相关状态的广泛覆盖以及自动计算的细粒度价值监督。<br><small>摘要依据：Specifically, VSR employs a systematic data generation pipeline to train these value functions with broad coverage of task-relevant states and automatically computed, fine-grained value supervision.</small></li>
+<li>实验验证显示，VSR所学习的平滑价值函数与任务进展具有强相关性，并有效改进了强化学习的样本效率。<br><small>摘要依据：We show that VSR learns smooth value functions that strongly correlate with task progress and improves the performance and sample efficiency of downstream RL.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>强化学习 · 机器人操作 · Sim-to-Real</p>
+<p><strong>原文摘要节选：</strong>Real-world reinforcement learning (RL) is a promising approach for advancing robotic manipulation, but how to obtain informative and robust reward signals remains a central challenge. Recent works have explored reward models trained on real robotic data to enable efficient real-world RL. However, this formulation can be expensive and infeasible due to the high-dimensional state space and its dependence on high-quality human data collection or annotation. In this paper, we propose Value Sim-to-Real (VSR), a novel framework that learns state-value functions in simulation to provide dense reward guidance for real-world RL. Specifically, VSR employs a systematic data generation pipeline to train these value functions with broad coverage of task-relevant states and automatically computed,…</p>
+<p><a href="https://arxiv.org/abs/2612.43279">论文原文</a> · <a href="https://arxiv.org/pdf/2612.43279">PDF</a></p><hr></body></html>

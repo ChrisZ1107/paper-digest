@@ -1,0 +1,18 @@
+{
+  "overview": "针对人形机器人在复杂地形中运动控制的挑战，作者提出了Bi-HAM架构，该架构结合了地形条件网络适应与双侧等变性，通过几何条件路由模块实现参数复用与专用化。通过在模拟环境中的训练及G1机器人的真实世界测试，作者声称该框架能有效提升技能学习效率，并在多种复杂地形中表现出较好的遍历能力。",
+  "highlights": [
+    {
+      "text": "提出Bi-HAM架构，通过双侧等变性和模块化路由机制，显著提升了机器人在复杂地形中的技能获取速度与训练效率。",
+      "evidence": "Together, the resulting framework accelerates skill acquisition across diverse terrains, with Bi-HAM surpassing the terrain-traversal proficiency of conventional monolithic architectures using one-third as many training interactions."
+    },
+    {
+      "text": "在G1人形机器人的真实地形测试中，该策略在多种地形类别及连续课程任务中表现出较高的成功率。",
+      "evidence": "In real-world experiments on a G1 humanoid, the policy succeeds in 73 of 80 isolated-terrain trials (91.25%) across eight terrain categories and five chained-course trials."
+    }
+  ],
+  "tags": [
+    "人形机器人",
+    "足式运动",
+    "Sim-to-Real"
+  ]
+}

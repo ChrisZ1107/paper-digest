@@ -1,0 +1,17 @@
+{
+  "overview": "针对全身接触丰富操作任务中接触前与接触间运动探索困难、奖励稀疏的问题，作者提出了一种结合强化学习与运动规划的方法。该方法通过训练策略专注于接触阶段，并利用在线规划器处理无接触运动，同时引入一个学习到的外部评判器来协调两者切换。实验结果表明，该框架在仿真环境中表现出比纯强化学习更高的成功率与训练可靠性，并已在真实机器人上进行了验证。",
+  "highlights": [
+    {
+      "text": "结合强化学习与运动规划，利用外部评判器在接触丰富阶段与接触自由阶段之间进行协调。",
+      "evidence": "In this work, instead of relying on dense rewards or demonstrations to guide exploration, we propose combining RL and motion planning. We train the policy from a nominal configuration close to contact, which only learns the contact-rich phase, and employ an online planner for the contact-free motions. We introduce a learned external critic to coordinate the two components."
+    },
+    {
+      "text": "在相同训练预算下，该方法相较于纯强化学习和基于重置的基准模型表现出更高的成功率与可靠性。",
+      "evidence": "We validate our framework in simulation on two whole-body planar pushing tasks, where, within the same training budget, it reaches a higher success rate than pure RL and a reset-based baseline, at a lower training cost and more reliably across training runs"
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "机器人操作"
+  ]
+}

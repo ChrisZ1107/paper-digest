@@ -1,0 +1,22 @@
+{
+  "overview": "针对机器人操作中难以获取鲁棒奖励信号的问题，本文提出了Value Sim-to-Real (VSR)框架。该方法通过在模拟环境中学习状态价值函数，为现实世界的强化学习任务提供稠密的奖励引导。作者采用系统化的数据生成流水线，训练覆盖任务相关状态的价值函数。实验结果表明，该方法能够学习到与任务进展强相关的平滑价值函数，并提升了下游强化学习算法的性能和样本效率。",
+  "highlights": [
+    {
+      "text": "VSR框架利用模拟环境中的状态价值函数，为现实世界中的强化学习任务提供了稠密的奖励引导。",
+      "evidence": "In this paper, we propose Value Sim-to-Real (VSR), a novel framework that learns state-value functions in simulation to provide dense reward guidance for real-world RL."
+    },
+    {
+      "text": "通过系统化的数据生成流水线，VSR能够实现对任务相关状态的广泛覆盖以及自动计算的细粒度价值监督。",
+      "evidence": "Specifically, VSR employs a systematic data generation pipeline to train these value functions with broad coverage of task-relevant states and automatically computed, fine-grained value supervision."
+    },
+    {
+      "text": "实验验证显示，VSR所学习的平滑价值函数与任务进展具有强相关性，并有效改进了强化学习的样本效率。",
+      "evidence": "We show that VSR learns smooth value functions that strongly correlate with task progress and improves the performance and sample efficiency of downstream RL."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "机器人操作",
+    "Sim-to-Real"
+  ]
+}
