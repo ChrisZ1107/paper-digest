@@ -7213,6 +7213,32 @@
           "abstract_zh": "使用深度研究智能体的用户可能会随着研究的进展修改其需求，然而大多数现有的基准测试仅评估具有固定需求的单轮任务，导致对这些变化的适应能力评估不足。我们引入了EvolvingResearch，这是一个多轮基准测试，支持对深度研究智能体在4种由现实研究需求驱动的场景下适应不断变化的用户需求的能力进行公平的逐轮比较。基于DRACO任务及其原始评估准则，我们构建了任务需求并应用预定义的更新规则，形成了包含150个多轮研究任务和543个标注轮次的测试集，涵盖了(1)深化需求，(2)撤回需求，(3)切换方向，以及(4)混合场景。每个任务都匹配了一组在智能体间共享的预定义用户查询序列，并针对每个完整报告设置了3个维度的逐轮评估标准：(1)持续需求满足度，(2)新适用需求满足度，以及(3)范围合规性。在共享的ReAct框架下对5个前沿模型进行的实验表明，模型存在不完整且不均衡的适应表现。各模型在不同场景和评估维度上的优势各异，而范围合规性是共同的弱点，特别是在切换方向的场景中。轮次级分析进一步显示，随着任务的变化，持续需求的满足度可能会下降，并且当用户重新提及之前已满足的需求时，这些需求可能会再次变得无法满足。我们将EvolvingResearch及其评估代码发布在 https://github.com/zjukg/EvolvingResearch，以支持对单轮评估无法轻易揭示的适应性失效进行系统性分析。"
         }
       ]
+    },
+    "exd-3vixqRE": {
+      "video_id": "exd-3vixqRE",
+      "video_title": "A fast, formally verified, and trustworthy Wasm compiler (Dec 2026)",
+      "published": "2026-12-31",
+      "video_url": "https://www.youtube.com/watch?v=exd-3vixqRE",
+      "papers": [
+        {
+          "id": "2612.42643",
+          "title": "A fast, formally verified, and trustworthy Wasm compiler (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.42643"
+        }
+      ]
+    },
+    "Mg3YPg-sMf4": {
+      "video_id": "Mg3YPg-sMf4",
+      "video_title": "The Big Sleep Theory: When to Sleep in the Era of AI? (Dec 2026)",
+      "published": "2026-12-31",
+      "video_url": "https://www.youtube.com/watch?v=Mg3YPg-sMf4",
+      "papers": [
+        {
+          "id": "2612.38354",
+          "title": "The Big Sleep Theory: When to Sleep in the Era of AI? (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.38354"
+        }
+      ]
     }
   }
 }
