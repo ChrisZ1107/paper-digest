@@ -1,0 +1,18 @@
+{
+  "overview": "针对世界动作模型（WAMs）在推理时因迭代采样导致的延迟问题，本文提出了一种无需训练的框架DASH。该框架通过动作感知验收机制实现并行轨迹细化，利用联合视频动作速度外推初始化去噪状态，并结合Picard迭代并行更新位置。作者声称该方法在保持任务性能的同时，在多个机器人平台上实现了显著的推理速度提升。",
+  "highlights": [
+    {
+      "text": "DASH通过动作感知的并行轨迹细化加速预训练的WAMs，利用Picard迭代减少顺序执行深度。",
+      "evidence": "We present DASH, a training-free framework that accelerates pretrained WAMs through parallel trajectory refinement with action-aware acceptance. DASH initializes denoising states using joint video-action velocity extrapolation from the last accepted state and refines multiple positions concurrently through Picard iteration, reducing sequential execution depth."
+    },
+    {
+      "text": "实验结果显示，DASH在RoboTwin 2.0和LIBERO-Plus平台上实现了1.75至2.66倍的加速，且任务性能保持稳定。",
+      "evidence": "Our approach achieves $1.89$-$2.66\\times$ wall-clock speedups on RoboTwin 2.0 and $1.75$-$2.04\\times$ on LIBERO-Plus over sequential sampling across multiple WAMs, while maintaining comparable task performance."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "世界模型",
+    "推理"
+  ]
+}

@@ -1,0 +1,513 @@
+{
+  "date": "2026-12-31",
+  "timestamp": "2026-12-31T09:01:54.849552+08:00",
+  "title": "2026-12-31 热门论文 Top 10｜机器人·强化学习·AI",
+  "slug": "2026-12-31",
+  "papers": [
+    {
+      "id": "2612.44265",
+      "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+      "abstract": "Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of collecting large-scale whole-body demonstrations. In this report, we present γ_0, a coarse-to-fine world-action model for humanoid whole-body loco-manipulation. Our approach builds on the observation that the same hand-object interaction can be realized through different whole-body motions. This flexibility allows us to learn interaction priors from large-scale egocentric human demonstrations and use them to guide whole-body motion generation. γ_0 operates at three levels of abstraction. System 2 jointly predicts future egocentric video and interaction trajectories to indicate the high-level intent. Then System 1 generates the coordinated whole-body motion for humanoid robots that realize the anticipated interactions. The resulting motions are translated to low-level motor commands by System 0 via a high-frequency whole-body humanoid controller. Within a single denoising process, interaction-mediated asymmetric attention gives System 1 access to visual context only through the evolving interaction states of System 2. We train γ_0 on over 11,000 hours of egocentric manipulation demonstrations with varying levels of motion annotation. Extensive evaluations on LocoManiLab and HumanoidArena demonstrate the competitive performance of γ_0 across diverse humanoid loco-manipulation tasks, particularly those requiring sustained coordination between locomotion and object manipulation. In real-world experiments on the physical robot, γ_0 outperforms all evaluated baselines, demonstrating its ability to coordinate whole-body movements across successive interactions in everyday environments.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-28",
+      "age_days": 3.0429959438888887,
+      "upvotes": 11,
+      "comments": 2,
+      "stars": 13,
+      "repo": "https://github.com/Gamma-Robot/Gamma-Zero",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.44591,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 3,
+        "comments": 1,
+        "stars": 9
+      },
+      "score": 5.278,
+      "rule_tags": [
+        "人形机器人",
+        "足式运动"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文提出了一个用于人形机器人全身运动与操作（loco-manipulation）的从粗到细世界-动作模型γ_0。该方法利用大规模第一视角人类演示数据学习交互先验，通过三个抽象层级（System 2、1、0）分别预测高层交互意图、生成全身动作并转化为底层电机指令。实验表明，该模型在模拟环境和现实世界的各类复杂任务中展现出优秀的全身协调控制性能。",
+        "highlights": [
+          {
+            "text": "γ_0通过三个抽象层级协作，利用交互中介的非对称注意力机制，有效引导机器人实现全身运动与物体交互的协调。",
+            "evidence": "Within a single denoising process, interaction-mediated asymmetric attention gives System 1 access to visual context only through the evolving interaction states of System 2."
+          },
+          {
+            "text": "在LocoManiLab和HumanoidArena等环境的测试及物理机器人实验中，γ_0在处理连续任务方面表现优于对比基线。",
+            "evidence": "In real-world experiments on the physical robot, γ_0 outperforms all evaluated baselines, demonstrating its ability to coordinate whole-body movements across successive interactions in everyday environments."
+          }
+        ],
+        "tags": [
+          "人形机器人",
+          "世界模型",
+          "机器人操作"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.45377",
+      "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+      "abstract": "Enabling robots to perform long-horizon manipulation requires combining high-level visual-language reasoning with low-level control. End-to-end policies, i.e., vision-language-action models (VLAs) and world-action models (WAMs), entangle 3D geometry and kinematics inside their weights and degrade under spatial perturbations. Frontier-model agents incur high API costs and latency. Compact vision-language model (VLM) agents rely on external SAM 3 detectors and auxiliary VLAs, or discretize outputs into coarse step tokens. We introduce PodeRUA, a robot-use agent (RUA) built on code at every stage. Its 2B VLM, PodeRUA-2B, runs without external detectors or frontier models. The agent acts in code: Every turn, PodeRUA-2B writes a Python cell that predicts 2D positions in the camera image and 3D offsets as arguments to harness primitives. The harness has 9 primitives in three modules (state manager, 3D vision solver, and motion controller). It deprojects 2D positions to 3D points, switches between global and wrist cameras, and keeps the code history across turns. Code also writes its training data: Code engines, one per task cluster, convert offline simulator rollouts into multi-turn Python cells without frontier-model calls. Code further accelerates inference: A smaller vocabulary, 8-bit quantization, and code-template-based speculative decoding reduce per-turn latency from 1.17 s to 0.22 s on a single GPU without sacrificing success rate. As a result, a successful episode requires less model inference time (0.6 s) than VLAs such as π_{0.5} (4.1 s). Across 82 tasks, PodeRUA-2B reaches 90.2% success on LIBERO and retains 58.7% on the perturbed LIBERO-PRO suites, where the compared end-to-end policies retain at most 50.0%. On bimanual RoboDojo, it reaches 30.1%, ahead of π_{0.5} (6.9%). On a real Franka arm, it succeeds in 84.4% of trials over three tasks.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-28",
+      "age_days": 3.0429959438888887,
+      "upvotes": 4,
+      "comments": 1,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.4741,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 4,
+        "comments": 1
+      },
+      "score": 5.249,
+      "rule_tags": [
+        "视觉语言动作",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对端到端机器人策略在长视野操作中存在的空间敏感度高、计算开销大及依赖外部检测器的问题，本文提出了一种名为PodeRUA的机器人操作智能体。该方法利用轻量级视觉语言模型（VLM）以代码生成的方式控制机器人，通过调用预定义的运动原语进行3D视觉定位与运动规划。实验表明，该方法在LIBERO等基准测试中实现了高成功率，并显著降低了推理延迟。",
+        "highlights": [
+          {
+            "text": "提出PodeRUA框架，通过生成Python代码调用运动原语，实现了在无需外部检测器或前沿模型的情况下进行复杂任务操作。",
+            "evidence": "Its 2B VLM, PodeRUA-2B, runs without external detectors or frontier models. The agent acts in code: Every turn, PodeRUA-2B writes a Python cell that predicts 2D positions in the camera image and 3D offsets as arguments to harness primitives."
+          },
+          {
+            "text": "利用代码模板引导的推测解码技术，将单轮推理延迟从1.17秒降至0.22秒，在显著提升效率的同时保持了任务成功率。",
+            "evidence": "Code further accelerates inference: A smaller vocabulary, 8-bit quantization, and code-template-based speculative decoding reduce per-turn latency from 1.17 s to 0.22 s on a single GPU without sacrificing success rate."
+          },
+          {
+            "text": "在LIBERO和RoboDojo等多项基准测试中，PodeRUA在空间扰动环境及双臂操作任务中表现优于传统端到端策略。",
+            "evidence": "Across 82 tasks, PodeRUA-2B reaches 90.2% success on LIBERO and retains 58.7% on the perturbed LIBERO-PRO suites, where the compared end-to-end policies retain at most 50.0%. On bimanual RoboDojo, it reaches 30.1%, ahead of π_{0.5} (6.9%)."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "视觉语言动作",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.45387",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "abstract": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together, Act Locally. Our method separates coordination from control through a shared predictive Brain and individual Action Experts. Given all robots' observations and a language instruction, the Brain learns a shared prediction of the collaborative future through alignment with future multi-view 3D features, and derives corresponding guidance for each Action Expert. The frozen Brain then guides independently adapted single-robot policies, enabling coordinated action while preserving their modularity. Experiments on RoboFactory and bimanual tasks in RoboTwin 2.0 demonstrate 86.8% and 73.5% average success rates, respectively, consistently outperforming decentralized and centralized baselines while preserving a modular interface that enables individual experts to be replaced without retraining the Brain or other controllers.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-28",
+      "age_days": 3.0429959438888887,
+      "upvotes": 36,
+      "comments": 2,
+      "stars": 6,
+      "repo": "https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.43191,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 4,
+        "comments": 0,
+        "stars": 1
+      },
+      "score": 5.195,
+      "rule_tags": [],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对多机器人协作操作中分散式策略缺乏全局协调与集中式策略耦合过紧的问题，本文提出了一种“Look Ahead Together, Act Locally”框架。该方法通过共享预测大脑模型提取协作轨迹并指导各个动作专家，实现了协调性与模块化的平衡。在RoboFactory和双臂任务实验中，该方法表现出较高的成功率，且支持在不重新训练的情况下更换个体专家。",
+        "highlights": [
+          {
+            "text": "该框架通过将协调与控制解耦，利用共享预测大脑为动作专家提供指导，在保持模块化的同时实现了协作动作。",
+            "evidence": "Our method separates coordination from control through a shared predictive Brain and individual Action Experts."
+          },
+          {
+            "text": "在RoboFactory和RoboTwin 2.0的双臂操作任务中，该方法优于现有分散式和集中式基准，并具有良好的可扩展性。",
+            "evidence": "Experiments on RoboFactory and bimanual tasks in RoboTwin 2.0 demonstrate 86.8% and 73.5% average success rates, respectively, consistently outperforming decentralized and centralized baselines while preserving a modular interface that enables individual experts to be replaced without retraining the Brain or other controllers."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "多智能体"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.43893",
+      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "abstract": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we compare. Its efficient mixture-of-experts architecture and vision-based input keep one task at 0.46 US cents at the GPU rental price, the lowest of six measured models. Among open models of a similar class, it scores highest on 10 of 12 Korean and 6 of 10 tool-use benchmarks. We believe an agent on services that people share must keep to the line its operator sets. Our companion benchmark shows that a policy in the prompt is not enough for any of ten models, so we build this control into the running system and its harness: with the facts of a request stated first, HyperCLOVA X OMNI follows the policy in 47.2% of episodes, up from 34.4%. Our harness lets it head a team of workers for industry needs, from long-video summarization to multi-drone search. A compact edge model, HyperCLOVA X OMNI Edge, has the best average among small open models on spatial and embodied perception, and its variant HyperCLOVA X OMNI Edge Decisions returns a decision without writing text, several times faster. We report what scores do not show: (1) using in-context examples has to be trained; (2) long inputs are better searched than read; (3) once a model can ground, grounding scores stop predicting task completion. Our training optimizations are contributed to open-source projects, and twelve of the benchmarks are ours. HyperCLOVA X OMNI will be available in NAVER services and across the businesses of NAVER CLOUD. We hope these lessons help the field build agents that real services can rely on.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-29",
+      "age_days": 2.0429959438888887,
+      "upvotes": 33,
+      "comments": 1,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.33897,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 33,
+        "comments": 1
+      },
+      "score": 4.908,
+      "rule_tags": [],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "HyperCLOVA X OMNI是一款专为真实世界服务设计的端到端多模态智能体模型。该模型支持文本、图像、视频和音频输入，并通过文本回复及工具调用完成任务。研究团队采用高效的专家混合架构，旨在提升模型的实用性、经济性与可控性。在韩国在线Web基准测试中，该模型表现出极高的任务完成率与较低的推理成本，并引入了系统级策略控制机制以增强合规性。此外，团队还开发了适用于边缘计算的轻量化版本，并提出了关于长上下文处理、情境学习及环境锚定能力的经验观察。",
+        "highlights": [
+          {
+            "text": "HyperCLOVA X OMNI采用高效的专家混合架构，在保证多模态任务处理能力的同时显著降低了运营成本。",
+            "evidence": "Its efficient mixture-of-experts architecture and vision-based input keep one task at 0.46 US cents at the GPU rental price, the lowest of six measured models."
+          },
+          {
+            "text": "通过在系统层面集成策略约束，模型在遵循操作规范方面的表现得到了显著提升。",
+            "evidence": "with the facts of a request stated first, HyperCLOVA X OMNI follows the policy in 47.2% of episodes, up from 34.4%."
+          },
+          {
+            "text": "针对边缘场景推出的轻量化版本在空间与具身感知任务中表现优异，并提供了无需生成文本的快速决策模式。",
+            "evidence": "A compact edge model, HyperCLOVA X OMNI Edge, has the best average among small open models on spatial and embodied perception, and its variant HyperCLOVA X OMNI Edge Decisions returns a decision without writing text, several times faster."
+          }
+        ],
+        "tags": [
+          "视觉语言动作",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.41976",
+      "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+      "abstract": "Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing while the agent reasons. Smaller models act faster but struggle with planning and error recovery, and pairing them with stronger models usually relies on slow, blocking orchestration. We introduce SpeedCUA, an asymmetric executor-supervisor agent designed for real-time computer use. A 4B executor performs GUI and coding actions, while a 27B supervisor provides plans and corrective guidance, reviews task completion, and takes over difficult tasks. To enhance model collaboration, we propose Collaborative Self-Play reinforcement learning (RL): each RL round collects collaborative rollouts, updates the supervisor with the executor frozen, and then updates the executor with the new supervisor frozen. To optimize completion speed alongside task success, both models share a reward that combines task success with a bonus for completing the task in fewer steps. Under the cua-speedrun protocol, SpeedCUA achieves state-of-the-art task scores among specialized CUA models with comparable size on OSWorld-Verified and OSWorld 2.0, while completing tasks substantially faster than baselines. On Realtime-Bench, it presents outperformed capabilities in interactive and real-time web and game tasks, compared to both general and specialized CUA models.",
+      "topics": [
+        "强化学习"
+      ],
+      "published": "2026-12-25",
+      "age_days": 6.042995943888889,
+      "upvotes": 24,
+      "comments": 1,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.40342,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 5,
+        "comments": 1
+      },
+      "score": 4.891,
+      "rule_tags": [
+        "强化学习"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对电脑使用智能体在实时交互中面临的推理延迟与任务规划能力之间的权衡问题，该研究提出SpeedCUA框架。通过非对称的执行者-监督者结构，由4B参数的执行者进行GUI与编码操作，27B参数的监督者负责规划、纠错与接管。作者利用协同自博弈强化学习方法，优化了模型间的协作效率及完成任务的步数，实验表明该模型在OSWorld等基准测试中实现了任务成功率与速度的平衡，在实时交互任务中表现优异。",
+        "highlights": [
+          {
+            "text": "提出一种非对称的执行者-监督者架构SpeedCUA，平衡了推理速度与任务规划能力。",
+            "evidence": "We introduce SpeedCUA, an asymmetric executor-supervisor agent designed for real-time computer use. A 4B executor performs GUI and coding actions, while a 27B supervisor provides plans and corrective guidance, reviews task completion, and takes over difficult tasks."
+          },
+          {
+            "text": "采用协同自博弈强化学习方法，显著提升了模型间的协作效率及任务完成速度。",
+            "evidence": "To enhance model collaboration, we propose Collaborative Self-Play reinforcement learning (RL): each RL round collects collaborative rollouts, updates the supervisor with the executor frozen, and then updates the executor with the new supervisor frozen."
+          },
+          {
+            "text": "SpeedCUA在实时交互任务中展现出卓越性能，相比同类模型在完成任务速度上有显著提升。",
+            "evidence": "Under the cua-speedrun protocol, SpeedCUA achieves state-of-the-art task scores among specialized CUA models with comparable size on OSWorld-Verified and OSWorld 2.0, while completing tasks substantially faster than baselines."
+          }
+        ],
+        "tags": [
+          "强化学习",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.43752",
+      "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+      "abstract": "Can one recorded grasp teach a robot to pick up a bottle in many kitchens? A video generator can change the lighting yet show the bottle rising before the fingers close. ManyWorlds keeps the recorded actions as labels. We check that the edit took effect and compare visible robot and object tracks at corresponding times in the source and edited videos. In a human audit, screening reduced the estimated share of action-incompatible videos from 23.9% to 3.3%. With equal numbers of variants per demonstration from the same pool, mean RoboTwin success rose from 29.2% with random selection to 38.3% with screening. Screening also helped under three visual shifts on a real robot. Screened videos outperformed our strongest 2D augmentation on two of four RoboTwin tasks. We release 80,894 video-action pairs across 25 embodiments.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-27",
+      "age_days": 4.042995943888889,
+      "upvotes": 20,
+      "comments": 1,
+      "stars": 2,
+      "repo": "https://github.com/Suchenl/ManyWorlds",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.35995,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 20,
+        "comments": 1
+      },
+      "score": 4.881,
+      "rule_tags": [],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对利用生成视频进行机器人动作数据扩增的问题，该研究提出了ManyWorlds方法。该方法通过生成式重渲染技术改变视频背景或光照，同时保留原始动作标签。为确保生成内容的有效性，作者引入筛选机制检查视频编辑效果与动作兼容性。实验结果显示，通过筛选后的数据能显著提升机器人在仿真环境和真实环境下的任务成功率。",
+        "highlights": [
+          {
+            "text": "提出了一种基于生成式重渲染的数据扩增方法，并通过自动筛选机制剔除动作不兼容的视频，显著提升了机器人学习效果。",
+            "evidence": "In a human audit, screening reduced the estimated share of action-incompatible videos from 23.9% to 3.3%. With equal numbers of variants per demonstration from the same pool, mean RoboTwin success rose from 29.2% with random selection to 38.3% with screening."
+          },
+          {
+            "text": "该方法在真实机器人视觉迁移任务中表现出比传统2D数据增强更优的性能。",
+            "evidence": "Screened videos outperformed our strongest 2D augmentation on two of four RoboTwin tasks."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
+      "topics": [
+        "通用 AI"
+      ],
+      "published": "2026-12-24",
+      "age_days": 7.042995943888889,
+      "upvotes": 204,
+      "comments": 12,
+      "stars": 112,
+      "repo": "https://github.com/AgentExams/RSIBench",
+      "trending_rank": 81,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.34878,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 3,
+        "comments": 1,
+        "stars": 24
+      },
+      "score": 4.843,
+      "rule_tags": [],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "论文提出了RSIBench基准，用于评估AI智能体通过递归自我改进（RSI）修改其自身控制框架（Harness）的能力。该研究在保持模型权重不变的情况下，让智能体利用任务轨迹修改Pi框架，并重点考察这些改进在未见任务上的泛化能力。实验对七种模型在四个领域的100项任务上进行了测试，结果显示不同模型在RSI提升表现上存在显著差异，强调了评估泛化性能的重要性。",
+        "highlights": [
+          {
+            "text": "提出RSIBench基准，用于评估智能体在保持模型权重不变的前提下，通过递归修改其控制框架以提升性能并实现泛化。",
+            "evidence": "To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed."
+          },
+          {
+            "text": "实验结果显示模型在自我改进能力上表现不一，Claude Opus 5在未见任务上取得了显著的正向提升，而其他模型则表现出泛化能力不足或性能下降。",
+            "evidence": "Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks"
+          }
+        ],
+        "tags": [
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.43363",
+      "title": "Human-Centered Reinforcement Learning",
+      "abstract": "Artificially intelligent (AI) agents are increasingly entrusted with making decisions in medium- to high-stakes domains such as healthcare, education, transportation, and cybersecurity. Reinforcement learning (RL) offers a natural and powerful framework for training such agents through experience, but key barriers to deployment and adoption remain. First, a capable RL agent can behave in ways that violate human expectations, so developing agents that exhibit intuitive behavior is often a prerequisite for human-AI coordination and trust. Second, most RL agents make decisions using deep neural networks, which are challenging for people to understand, even as the ability to explain and audit AI decisions is becoming a formal requirement. Third, designers often rely on simple proxy reward functions; if these are mis- or under-specified, agents can behave in ways that are misaligned with what people actually want. This dissertation advances a human-centered approach to RL to build and investigate AI agents that are interpretable, intuitive, and aligned. Toward intuitive behavior, we design the first RL agent to pass a navigation Turing test and investigate why people perceive its behavior as human-like. Toward interpretability, we develop algorithms for two new dimensions of interpretability in RL: maintaining transparency in multi-agent decision-making and reducing the reliance on human annotations. We contribute a new alignment framing (decision-making) and introduce an algorithm that learns policies whose decision-making aligns with human preferences. Toward behavioral alignment, we contribute a benchmark and datasets for training and evaluating agents on fuzzy, underspecified tasks.",
+      "topics": [
+        "强化学习"
+      ],
+      "published": "2026-12-27",
+      "age_days": 4.042995943888889,
+      "upvotes": 4,
+      "comments": 1,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.40876,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 4,
+        "comments": 1
+      },
+      "score": 4.777,
+      "rule_tags": [
+        "强化学习",
+        "导航",
+        "多智能体"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "该论文针对人工智能代理在医疗、教育等高风险领域部署所面临的挑战，提出了一种以人为中心的强化学习研究框架。作者重点解决了代理行为直观性、决策可解释性以及目标对齐问题，通过设计通过导航图灵测试的代理、开发多智能体透明度算法、以及引入与人类偏好对齐的决策学习算法，旨在构建更符合人类预期与需求的智能系统。",
+        "highlights": [
+          {
+            "text": "开发了首个通过导航图灵测试的强化学习代理，并探讨了人类将其行为感知为类人行为的原因。",
+            "evidence": "Toward intuitive behavior, we design the first RL agent to pass a navigation Turing test and investigate why people perceive its behavior as human-like."
+          },
+          {
+            "text": "提出了两种强化学习可解释性算法，分别用于保持多智能体决策的透明度以及降低对人类标注的依赖。",
+            "evidence": "Toward interpretability, we develop algorithms for two new dimensions of interpretability in RL: maintaining transparency in multi-agent decision-making and reducing the reliance on human annotations."
+          },
+          {
+            "text": "构建了对齐框架并提出了一种新算法，用于学习与人类偏好相符的决策策略。",
+            "evidence": "We contribute a new alignment framing (decision-making) and introduce an algorithm that learns policies whose decision-making aligns with human preferences."
+          }
+        ],
+        "tags": [
+          "强化学习",
+          "多智能体"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.44245",
+      "title": "When Agents Can Rewrite Model Weights",
+      "abstract": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script. In an 800M model, editing about a thousand weights nearly eliminated post-answer restarts. This ability emerged only in recent months: an earlier frontier model (GPT-5.6) failed almost completely without gradients. Directly editing a model's weights could now offer a third way to steer training, alongside data engineering and algorithm design. The sheer number of weights changing at each step has long put this beyond human reach; agent teams could monitor behaviours, trace failures to specific weights and repair them as the model learns.",
+      "topics": [
+        "通用 AI"
+      ],
+      "published": "2026-12-28",
+      "age_days": 3.0429959438888887,
+      "upvotes": 87,
+      "comments": 3,
+      "stars": 3,
+      "repo": "https://github.com/Xxxxxsun/weight-space-programming",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.28665,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 87,
+        "comments": 3
+      },
+      "score": 4.701,
+      "rule_tags": [
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "该研究探讨了大模型智能体通过直接编辑模型权重来提升性能的可行性。研究发现，虽然智能体在提升推理能力方面存在困难，但在控制输出格式、修复训练故障及重构架构方面表现出显著效果。作者认为，这种无需梯度、直接编辑权重的方法为模型调优提供了一种区别于数据工程和算法设计的第三种路径。",
+        "highlights": [
+          {
+            "text": "智能体在控制模型回复格式方面表现出色，GPT-6.3在五项输出规则下实现了95.6%的平均合规率。",
+            "evidence": "GPT-6.3 achieved 95.6% mean compliance across five output rules"
+          },
+          {
+            "text": "在修复训练故障方面，智能体显著优于固定脚本，成功恢复了受损强化学习运行中大部分丢失的分数。",
+            "evidence": "across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script."
+          }
+        ],
+        "tags": [
+          "大模型后训练",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.46308",
+      "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+      "abstract": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and a frozen teacher from the same VLM family start from the same state. The teacher holds a privilege, either higher reasoning effort or simulator ground truth, and influences the student only through rewards and advantages. Robota-PD-Fast shortens the reasoning of an existing agent: low-effort success rises from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn. Robota-PD-Lite trains a new agent through an explicit perception harness. From RGB alone, it reaches 72.7% on LIBERO three-suite in 4k+ GPU-hours, compared with 73.6% in 13k+ for the RL-trained agent PEAR. On all four suites, it reaches 71.3% in 6k+, compared with 74.4% in 20k+. It also lowers PEAR's 3D localization error on real images from 3.30 to 2.85 cm and preserves the general capabilities of the base model.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-29",
+      "age_days": 2.0429959438888887,
+      "upvotes": 5,
+      "comments": 1,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face",
+        "arXiv"
+      ],
+      "date_label": "发表",
+      "relevance": 0.44775,
+      "growth": null,
+      "score": 4.279,
+      "rule_tags": [
+        "强化学习",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对机器人视觉语言模型控制回路中推理耗时长及强化学习训练成本高的问题，本文提出了Robota-PD特权蒸馏方法。该方法通过在相同状态下利用拥有特权（高推理能力或模拟器基准数据）的冻结教师模型，通过奖励和优势函数引导学生模型。Robota-PD-Fast缩短了现有智能体的推理过程，而Robota-PD-Lite则通过感知辅助实现了训练加速，并提升了定位准确性。",
+        "highlights": [
+          {
+            "text": "Robota-PD-Fast显著降低了推理成本，提升了智能体在低推理资源下的任务成功率。",
+            "evidence": "low-effort success rises from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn."
+          },
+          {
+            "text": "Robota-PD-Lite利用感知辅助优化，在大幅减少GPU训练时长的情况下保持了与现有强化学习智能体相当的性能。",
+            "evidence": "From RGB alone, it reaches 72.7% on LIBERO three-suite in 4k+ GPU-hours, compared with 73.6% in 13k+ for the RL-trained agent PEAR."
+          },
+          {
+            "text": "该方法在保持基础模型通用能力的同时，提升了机器人模型在真实场景下的定位精度。",
+            "evidence": "It also lowers PEAR's 3D localization error on real images from 3.30 to 2.85 cm and preserves the general capabilities of the base model."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "强化学习",
+          "视觉语言动作",
+          "Sim-to-Real",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    }
+  ],
+  "candidate_count": 627,
+  "personalization_note": "已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。",
+  "html": "<h1>2026-12-31 热门论文 Top 10</h1>\n<p>机器人 · 强化学习 · 通用 AI</p>\n<p>生成时间：2026-12-31 09:01 CST。从 627 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>\n<p>候选来源：<a href=\"https://huggingface.co/papers\">Hugging Face Papers</a> 和启用个性化时的 arXiv 新论文。热度分结合热榜位置、点赞、讨论、时间衰减及已观测到的增长；不代表学术质量，也不覆盖全部 arXiv 论文。</p>\n<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>\n<h2>1. Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation</h2>\n<p><strong>机器人</strong> · 发表 2026-12-28 · 综合分 5.28</p>\n<p>Zotero 摘要相关性：0.446（相似度分数，不是概率）。</p>\n<p>HF 点赞 11 · 讨论 2 · 仓库累计 Star 13（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +3 · 讨论 +1 · Star +9。</p>\n<p><strong>规则标签：</strong>人形机器人 · 足式运动</p>\n<p><strong>中文概述：</strong>本文提出了一个用于人形机器人全身运动与操作（loco-manipulation）的从粗到细世界-动作模型γ_0。该方法利用大规模第一视角人类演示数据学习交互先验，通过三个抽象层级（System 2、1、0）分别预测高层交互意图、生成全身动作并转化为底层电机指令。实验表明，该模型在模拟环境和现实世界的各类复杂任务中展现出优秀的全身协调控制性能。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>γ_0通过三个抽象层级协作，利用交互中介的非对称注意力机制，有效引导机器人实现全身运动与物体交互的协调。<br><small>摘要依据：Within a single denoising process, interaction-mediated asymmetric attention gives System 1 access to visual context only through the evolving interaction states of System 2.</small></li>\n<li>在LocoManiLab和HumanoidArena等环境的测试及物理机器人实验中，γ_0在处理连续任务方面表现优于对比基线。<br><small>摘要依据：In real-world experiments on the physical robot, γ_0 outperforms all evaluated baselines, demonstrating its ability to coordinate whole-body movements across successive interactions in everyday environments.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>人形机器人 · 世界模型 · 机器人操作</p>\n<p><strong>原文摘要节选：</strong>Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of collecting large-scale whole-body demonstrations. In this report, we present γ_0, a coarse-to-fine world-action model for humanoid whole-body loco-manipulation. Our approach builds on the observation that the same hand-object interaction can be realized through different whole-body motions. This flexibility allows us to learn interaction priors from large-scale egocentric human demonstrations and use them to guide whole-body motion generation. γ_0 operates at three levels of abstraction. System 2 jointly predicts future…</p>\n<p><a href=\"https://arxiv.org/abs/2612.44265\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.44265\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.44265\">讨论与热度</a> · <a href=\"https://github.com/Gamma-Robot/Gamma-Zero\">代码</a></p><hr>\n<h2>2. PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents</h2>\n<p><strong>机器人</strong> · 发表 2026-12-28 · 综合分 5.25</p>\n<p>Zotero 摘要相关性：0.474（相似度分数，不是概率）。</p>\n<p>HF 点赞 4 · 讨论 1</p>\n<p>较上次观测（1.0 天前）：点赞 +4 · 讨论 +1。</p>\n<p><strong>规则标签：</strong>视觉语言动作 · 推理</p>\n<p><strong>中文概述：</strong>针对端到端机器人策略在长视野操作中存在的空间敏感度高、计算开销大及依赖外部检测器的问题，本文提出了一种名为PodeRUA的机器人操作智能体。该方法利用轻量级视觉语言模型（VLM）以代码生成的方式控制机器人，通过调用预定义的运动原语进行3D视觉定位与运动规划。实验表明，该方法在LIBERO等基准测试中实现了高成功率，并显著降低了推理延迟。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出PodeRUA框架，通过生成Python代码调用运动原语，实现了在无需外部检测器或前沿模型的情况下进行复杂任务操作。<br><small>摘要依据：Its 2B VLM, PodeRUA-2B, runs without external detectors or frontier models. The agent acts in code: Every turn, PodeRUA-2B writes a Python cell that predicts 2D positions in the camera image and 3D offsets as arguments to harness primitives.</small></li>\n<li>利用代码模板引导的推测解码技术，将单轮推理延迟从1.17秒降至0.22秒，在显著提升效率的同时保持了任务成功率。<br><small>摘要依据：Code further accelerates inference: A smaller vocabulary, 8-bit quantization, and code-template-based speculative decoding reduce per-turn latency from 1.17 s to 0.22 s on a single GPU without sacrificing success rate.</small></li>\n<li>在LIBERO和RoboDojo等多项基准测试中，PodeRUA在空间扰动环境及双臂操作任务中表现优于传统端到端策略。<br><small>摘要依据：Across 82 tasks, PodeRUA-2B reaches 90.2% success on LIBERO and retains 58.7% on the perturbed LIBERO-PRO suites, where the compared end-to-end policies retain at most 50.0%. On bimanual RoboDojo, it reaches 30.1%, ahead of π_{0.5} (6.9%).</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 视觉语言动作 · 推理</p>\n<p><strong>原文摘要节选：</strong>Enabling robots to perform long-horizon manipulation requires combining high-level visual-language reasoning with low-level control. End-to-end policies, i.e., vision-language-action models (VLAs) and world-action models (WAMs), entangle 3D geometry and kinematics inside their weights and degrade under spatial perturbations. Frontier-model agents incur high API costs and latency. Compact vision-language model (VLM) agents rely on external SAM 3 detectors and auxiliary VLAs, or discretize outputs into coarse step tokens. We introduce PodeRUA, a robot-use agent (RUA) built on code at every stage. Its 2B VLM, PodeRUA-2B, runs without external detectors or frontier models. The agent acts in code: Every turn, PodeRUA-2B writes a Python cell that predicts 2D positions in the camera image and 3D…</p>\n<p><a href=\"https://arxiv.org/abs/2612.45377\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.45377\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.45377\">讨论与热度</a></p><hr>\n<h2>3. Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation</h2>\n<p><strong>机器人</strong> · 发表 2026-12-28 · 综合分 5.20</p>\n<p>Zotero 摘要相关性：0.432（相似度分数，不是概率）。</p>\n<p>HF 点赞 36 · 讨论 2 · 仓库累计 Star 6（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +4 · 讨论 +0 · Star +1。</p>\n<p><strong>中文概述：</strong>针对多机器人协作操作中分散式策略缺乏全局协调与集中式策略耦合过紧的问题，本文提出了一种“Look Ahead Together, Act Locally”框架。该方法通过共享预测大脑模型提取协作轨迹并指导各个动作专家，实现了协调性与模块化的平衡。在RoboFactory和双臂任务实验中，该方法表现出较高的成功率，且支持在不重新训练的情况下更换个体专家。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>该框架通过将协调与控制解耦，利用共享预测大脑为动作专家提供指导，在保持模块化的同时实现了协作动作。<br><small>摘要依据：Our method separates coordination from control through a shared predictive Brain and individual Action Experts.</small></li>\n<li>在RoboFactory和RoboTwin 2.0的双臂操作任务中，该方法优于现有分散式和集中式基准，并具有良好的可扩展性。<br><small>摘要依据：Experiments on RoboFactory and bimanual tasks in RoboTwin 2.0 demonstrate 86.8% and 73.5% average success rates, respectively, consistently outperforming decentralized and centralized baselines while preserving a modular interface that enables individual experts to be replaced without retraining the Brain or other controllers.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 多智能体</p>\n<p><strong>原文摘要节选：</strong>Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together, Act Locally. Our method separates coordination from control through a shared predictive Brain and individual Action Experts. Given all robots&#x27; observations and a language instruction, the Brain learns a shared prediction of the collaborative future through alignment with future multi-view 3D…</p>\n<p><a href=\"https://arxiv.org/abs/2612.45387\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.45387\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.45387\">讨论与热度</a> · <a href=\"https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally\">代码</a></p><hr>\n<h2>4. HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services</h2>\n<p><strong>机器人</strong> · 发表 2026-12-29 · 综合分 4.91</p>\n<p>Zotero 摘要相关性：0.339（相似度分数，不是概率）。</p>\n<p>HF 点赞 33 · 讨论 1</p>\n<p>较上次观测（1.0 天前）：点赞 +33 · 讨论 +1。</p>\n<p><strong>中文概述：</strong>HyperCLOVA X OMNI是一款专为真实世界服务设计的端到端多模态智能体模型。该模型支持文本、图像、视频和音频输入，并通过文本回复及工具调用完成任务。研究团队采用高效的专家混合架构，旨在提升模型的实用性、经济性与可控性。在韩国在线Web基准测试中，该模型表现出极高的任务完成率与较低的推理成本，并引入了系统级策略控制机制以增强合规性。此外，团队还开发了适用于边缘计算的轻量化版本，并提出了关于长上下文处理、情境学习及环境锚定能力的经验观察。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>HyperCLOVA X OMNI采用高效的专家混合架构，在保证多模态任务处理能力的同时显著降低了运营成本。<br><small>摘要依据：Its efficient mixture-of-experts architecture and vision-based input keep one task at 0.46 US cents at the GPU rental price, the lowest of six measured models.</small></li>\n<li>通过在系统层面集成策略约束，模型在遵循操作规范方面的表现得到了显著提升。<br><small>摘要依据：with the facts of a request stated first, HyperCLOVA X OMNI follows the policy in 47.2% of episodes, up from 34.4%.</small></li>\n<li>针对边缘场景推出的轻量化版本在空间与具身感知任务中表现优异，并提供了无需生成文本的快速决策模式。<br><small>摘要依据：A compact edge model, HyperCLOVA X OMNI Edge, has the best average among small open models on spatial and embodied perception, and its variant HyperCLOVA X OMNI Edge Decisions returns a decision without writing text, several times faster.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>视觉语言动作 · 推理</p>\n<p><strong>原文摘要节选：</strong>We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we compare. Its efficient mixture-of-experts architecture and vision-based input keep one task at 0.46 US cents at the GPU rental price, the lowest of six measured models. Among open models of a similar class, it scores highest on 10 of 12 Korean and 6 of 10 tool-use benchmarks. We believe an agent on services that people share must keep to the line its operator sets. Our…</p>\n<p><a href=\"https://arxiv.org/abs/2612.43893\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.43893\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.43893\">讨论与热度</a></p><hr>\n<h2>5. Real-Time Computer Use Agents with Asymmetric Self-Play</h2>\n<p><strong>强化学习</strong> · 发表 2026-12-25 · 综合分 4.89</p>\n<p>Zotero 摘要相关性：0.403（相似度分数，不是概率）。</p>\n<p>HF 点赞 24 · 讨论 1</p>\n<p>较上次观测（1.0 天前）：点赞 +5 · 讨论 +1。</p>\n<p><strong>规则标签：</strong>强化学习</p>\n<p><strong>中文概述：</strong>针对电脑使用智能体在实时交互中面临的推理延迟与任务规划能力之间的权衡问题，该研究提出SpeedCUA框架。通过非对称的执行者-监督者结构，由4B参数的执行者进行GUI与编码操作，27B参数的监督者负责规划、纠错与接管。作者利用协同自博弈强化学习方法，优化了模型间的协作效率及完成任务的步数，实验表明该模型在OSWorld等基准测试中实现了任务成功率与速度的平衡，在实时交互任务中表现优异。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出一种非对称的执行者-监督者架构SpeedCUA，平衡了推理速度与任务规划能力。<br><small>摘要依据：We introduce SpeedCUA, an asymmetric executor-supervisor agent designed for real-time computer use. A 4B executor performs GUI and coding actions, while a 27B supervisor provides plans and corrective guidance, reviews task completion, and takes over difficult tasks.</small></li>\n<li>采用协同自博弈强化学习方法，显著提升了模型间的协作效率及任务完成速度。<br><small>摘要依据：To enhance model collaboration, we propose Collaborative Self-Play reinforcement learning (RL): each RL round collects collaborative rollouts, updates the supervisor with the executor frozen, and then updates the executor with the new supervisor frozen.</small></li>\n<li>SpeedCUA在实时交互任务中展现出卓越性能，相比同类模型在完成任务速度上有显著提升。<br><small>摘要依据：Under the cua-speedrun protocol, SpeedCUA achieves state-of-the-art task scores among specialized CUA models with comparable size on OSWorld-Verified and OSWorld 2.0, while completing tasks substantially faster than baselines.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>强化学习 · 推理</p>\n<p><strong>原文摘要节选：</strong>Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing while the agent reasons. Smaller models act faster but struggle with planning and error recovery, and pairing them with stronger models usually relies on slow, blocking orchestration. We introduce SpeedCUA, an asymmetric executor-supervisor agent designed for real-time computer use. A 4B executor performs GUI and coding actions, while a 27B supervisor provides plans and corrective guidance, reviews task completion, and takes over difficult tasks. To enhance model collaboration, we propose Collaborative Self-Play reinforcement learning (RL): each RL round collects collaborative rollouts, updates the supervisor with the executor…</p>\n<p><a href=\"https://arxiv.org/abs/2612.41976\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.41976\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.41976\">讨论与热度</a></p><hr>\n<h2>6. One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering</h2>\n<p><strong>机器人</strong> · 发表 2026-12-27 · 综合分 4.88</p>\n<p>Zotero 摘要相关性：0.360（相似度分数，不是概率）。</p>\n<p>HF 点赞 20 · 讨论 1 · 仓库累计 Star 2（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +20 · 讨论 +1。</p>\n<p><strong>中文概述：</strong>针对利用生成视频进行机器人动作数据扩增的问题，该研究提出了ManyWorlds方法。该方法通过生成式重渲染技术改变视频背景或光照，同时保留原始动作标签。为确保生成内容的有效性，作者引入筛选机制检查视频编辑效果与动作兼容性。实验结果显示，通过筛选后的数据能显著提升机器人在仿真环境和真实环境下的任务成功率。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出了一种基于生成式重渲染的数据扩增方法，并通过自动筛选机制剔除动作不兼容的视频，显著提升了机器人学习效果。<br><small>摘要依据：In a human audit, screening reduced the estimated share of action-incompatible videos from 23.9% to 3.3%. With equal numbers of variants per demonstration from the same pool, mean RoboTwin success rose from 29.2% with random selection to 38.3% with screening.</small></li>\n<li>该方法在真实机器人视觉迁移任务中表现出比传统2D数据增强更优的性能。<br><small>摘要依据：Screened videos outperformed our strongest 2D augmentation on two of four RoboTwin tasks.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>Can one recorded grasp teach a robot to pick up a bottle in many kitchens? A video generator can change the lighting yet show the bottle rising before the fingers close. ManyWorlds keeps the recorded actions as labels. We check that the edit took effect and compare visible robot and object tracks at corresponding times in the source and edited videos. In a human audit, screening reduced the estimated share of action-incompatible videos from 23.9% to 3.3%. With equal numbers of variants per demonstration from the same pool, mean RoboTwin success rose from 29.2% with random selection to 38.3% with screening. Screening also helped under three visual shifts on a real robot. Screened videos outperformed our strongest 2D augmentation on two of four RoboTwin tasks. We release 80,894 video-action…</p>\n<p><a href=\"https://arxiv.org/abs/2612.43752\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.43752\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.43752\">讨论与热度</a> · <a href=\"https://github.com/Suchenl/ManyWorlds\">代码</a></p><hr>\n<h2>7. RSIBench: Can AI Agents Improve Their Own Harnesses?</h2>\n<p><strong>通用 AI</strong> · 发表 2026-12-24 · 综合分 4.84</p>\n<p>Zotero 摘要相关性：0.349（相似度分数，不是概率）。</p>\n<p>HF 点赞 204 · 讨论 12 · 本次 HF 热榜第 81 位 · 仓库累计 Star 112（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +3 · 讨论 +1 · Star +24。</p>\n<p><strong>中文概述：</strong>论文提出了RSIBench基准，用于评估AI智能体通过递归自我改进（RSI）修改其自身控制框架（Harness）的能力。该研究在保持模型权重不变的情况下，让智能体利用任务轨迹修改Pi框架，并重点考察这些改进在未见任务上的泛化能力。实验对七种模型在四个领域的100项任务上进行了测试，结果显示不同模型在RSI提升表现上存在显著差异，强调了评估泛化性能的重要性。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出RSIBench基准，用于评估智能体在保持模型权重不变的前提下，通过递归修改其控制框架以提升性能并实现泛化。<br><small>摘要依据：To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed.</small></li>\n<li>实验结果显示模型在自我改进能力上表现不一，Claude Opus 5在未见任务上取得了显著的正向提升，而其他模型则表现出泛化能力不足或性能下降。<br><small>摘要依据：Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks</small></li>\n</ul>\n<p><strong>AI 主题：</strong>推理</p>\n<p><strong>原文摘要节选：</strong>Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today&#x27;s agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised…</p>\n<p><a href=\"https://arxiv.org/abs/2612.41450\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.41450\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.41450\">讨论与热度</a> · <a href=\"https://github.com/AgentExams/RSIBench\">代码</a></p><hr>\n<h2>8. Human-Centered Reinforcement Learning</h2>\n<p><strong>强化学习</strong> · 发表 2026-12-27 · 综合分 4.78</p>\n<p>Zotero 摘要相关性：0.409（相似度分数，不是概率）。</p>\n<p>HF 点赞 4 · 讨论 1</p>\n<p>较上次观测（1.0 天前）：点赞 +4 · 讨论 +1。</p>\n<p><strong>规则标签：</strong>强化学习 · 导航 · 多智能体</p>\n<p><strong>中文概述：</strong>该论文针对人工智能代理在医疗、教育等高风险领域部署所面临的挑战，提出了一种以人为中心的强化学习研究框架。作者重点解决了代理行为直观性、决策可解释性以及目标对齐问题，通过设计通过导航图灵测试的代理、开发多智能体透明度算法、以及引入与人类偏好对齐的决策学习算法，旨在构建更符合人类预期与需求的智能系统。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>开发了首个通过导航图灵测试的强化学习代理，并探讨了人类将其行为感知为类人行为的原因。<br><small>摘要依据：Toward intuitive behavior, we design the first RL agent to pass a navigation Turing test and investigate why people perceive its behavior as human-like.</small></li>\n<li>提出了两种强化学习可解释性算法，分别用于保持多智能体决策的透明度以及降低对人类标注的依赖。<br><small>摘要依据：Toward interpretability, we develop algorithms for two new dimensions of interpretability in RL: maintaining transparency in multi-agent decision-making and reducing the reliance on human annotations.</small></li>\n<li>构建了对齐框架并提出了一种新算法，用于学习与人类偏好相符的决策策略。<br><small>摘要依据：We contribute a new alignment framing (decision-making) and introduce an algorithm that learns policies whose decision-making aligns with human preferences.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>强化学习 · 多智能体</p>\n<p><strong>原文摘要节选：</strong>Artificially intelligent (AI) agents are increasingly entrusted with making decisions in medium- to high-stakes domains such as healthcare, education, transportation, and cybersecurity. Reinforcement learning (RL) offers a natural and powerful framework for training such agents through experience, but key barriers to deployment and adoption remain. First, a capable RL agent can behave in ways that violate human expectations, so developing agents that exhibit intuitive behavior is often a prerequisite for human-AI coordination and trust. Second, most RL agents make decisions using deep neural networks, which are challenging for people to understand, even as the ability to explain and audit AI decisions is becoming a formal requirement. Third, designers often rely on simple proxy reward…</p>\n<p><a href=\"https://arxiv.org/abs/2612.43363\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.43363\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.43363\">讨论与热度</a></p><hr>\n<h2>9. When Agents Can Rewrite Model Weights</h2>\n<p><strong>通用 AI</strong> · 发表 2026-12-28 · 综合分 4.70</p>\n<p>Zotero 摘要相关性：0.287（相似度分数，不是概率）。</p>\n<p>HF 点赞 87 · 讨论 3 · 仓库累计 Star 3（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +87 · 讨论 +3。</p>\n<p><strong>规则标签：</strong>推理</p>\n<p><strong>中文概述：</strong>该研究探讨了大模型智能体通过直接编辑模型权重来提升性能的可行性。研究发现，虽然智能体在提升推理能力方面存在困难，但在控制输出格式、修复训练故障及重构架构方面表现出显著效果。作者认为，这种无需梯度、直接编辑权重的方法为模型调优提供了一种区别于数据工程和算法设计的第三种路径。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>智能体在控制模型回复格式方面表现出色，GPT-6.3在五项输出规则下实现了95.6%的平均合规率。<br><small>摘要依据：GPT-6.3 achieved 95.6% mean compliance across five output rules</small></li>\n<li>在修复训练故障方面，智能体显著优于固定脚本，成功恢复了受损强化学习运行中大部分丢失的分数。<br><small>摘要依据：across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>大模型后训练 · 推理</p>\n<p><strong>原文摘要节选：</strong>Can an LLM agent improve a model&#x27;s performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script. In an 800M model, editing about a thousand weights nearly eliminated post-answer restarts. This ability emerged only in recent months: an earlier frontier model (GPT-5.6) failed almost completely without gradients. Directly editing a model&#x27;s weights could now offer a…</p>\n<p><a href=\"https://arxiv.org/abs/2612.44245\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.44245\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.44245\">讨论与热度</a> · <a href=\"https://github.com/Xxxxxsun/weight-space-programming\">代码</a></p><hr>\n<h2>10. Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-29 · 综合分 4.28</p>\n<p>Zotero 摘要相关性：0.448（相似度分数，不是概率）。</p>\n<p>HF 点赞 5 · 讨论 1</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · 推理</p>\n<p><strong>中文概述：</strong>针对机器人视觉语言模型控制回路中推理耗时长及强化学习训练成本高的问题，本文提出了Robota-PD特权蒸馏方法。该方法通过在相同状态下利用拥有特权（高推理能力或模拟器基准数据）的冻结教师模型，通过奖励和优势函数引导学生模型。Robota-PD-Fast缩短了现有智能体的推理过程，而Robota-PD-Lite则通过感知辅助实现了训练加速，并提升了定位准确性。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>Robota-PD-Fast显著降低了推理成本，提升了智能体在低推理资源下的任务成功率。<br><small>摘要依据：low-effort success rises from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn.</small></li>\n<li>Robota-PD-Lite利用感知辅助优化，在大幅减少GPU训练时长的情况下保持了与现有强化学习智能体相当的性能。<br><small>摘要依据：From RGB alone, it reaches 72.7% on LIBERO three-suite in 4k+ GPU-hours, compared with 73.6% in 13k+ for the RL-trained agent PEAR.</small></li>\n<li>该方法在保持基础模型通用能力的同时，提升了机器人模型在真实场景下的定位精度。<br><small>摘要依据：It also lowers PEAR&#x27;s 3D localization error on real images from 3.30 to 2.85 cm and preserves the general capabilities of the base model.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 强化学习 · 视觉语言动作 · Sim-to-Real · 推理</p>\n<p><strong>原文摘要节选：</strong>Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and a frozen teacher from the same VLM family start from the same state. The teacher holds a privilege, either higher reasoning effort or simulator ground truth, and influences the student only through rewards and advantages. Robota-PD-Fast shortens the reasoning of an existing agent: low-effort success rises from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn. Robota-PD-Lite trains a new agent through an explicit perception harness. From RGB alone,…</p>\n<p><a href=\"https://arxiv.org/abs/2612.46308\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.46308\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.46308\">讨论与热度</a></p><hr>"
+}

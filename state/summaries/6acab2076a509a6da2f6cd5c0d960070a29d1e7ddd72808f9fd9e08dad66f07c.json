@@ -1,0 +1,17 @@
+{
+  "overview": "针对多机器人协作操作中分散式策略缺乏全局协调与集中式策略耦合过紧的问题，本文提出了一种“Look Ahead Together, Act Locally”框架。该方法通过共享预测大脑模型提取协作轨迹并指导各个动作专家，实现了协调性与模块化的平衡。在RoboFactory和双臂任务实验中，该方法表现出较高的成功率，且支持在不重新训练的情况下更换个体专家。",
+  "highlights": [
+    {
+      "text": "该框架通过将协调与控制解耦，利用共享预测大脑为动作专家提供指导，在保持模块化的同时实现了协作动作。",
+      "evidence": "Our method separates coordination from control through a shared predictive Brain and individual Action Experts."
+    },
+    {
+      "text": "在RoboFactory和RoboTwin 2.0的双臂操作任务中，该方法优于现有分散式和集中式基准，并具有良好的可扩展性。",
+      "evidence": "Experiments on RoboFactory and bimanual tasks in RoboTwin 2.0 demonstrate 86.8% and 73.5% average success rates, respectively, consistently outperforming decentralized and centralized baselines while preserving a modular interface that enables individual experts to be replaced without retraining the Brain or other controllers."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "多智能体"
+  ]
+}

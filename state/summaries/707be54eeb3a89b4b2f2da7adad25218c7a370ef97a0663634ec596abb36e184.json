@@ -1,0 +1,21 @@
+{
+  "overview": "针对电脑使用智能体在实时交互中面临的推理延迟与任务规划能力之间的权衡问题，该研究提出SpeedCUA框架。通过非对称的执行者-监督者结构，由4B参数的执行者进行GUI与编码操作，27B参数的监督者负责规划、纠错与接管。作者利用协同自博弈强化学习方法，优化了模型间的协作效率及完成任务的步数，实验表明该模型在OSWorld等基准测试中实现了任务成功率与速度的平衡，在实时交互任务中表现优异。",
+  "highlights": [
+    {
+      "text": "提出一种非对称的执行者-监督者架构SpeedCUA，平衡了推理速度与任务规划能力。",
+      "evidence": "We introduce SpeedCUA, an asymmetric executor-supervisor agent designed for real-time computer use. A 4B executor performs GUI and coding actions, while a 27B supervisor provides plans and corrective guidance, reviews task completion, and takes over difficult tasks."
+    },
+    {
+      "text": "采用协同自博弈强化学习方法，显著提升了模型间的协作效率及任务完成速度。",
+      "evidence": "To enhance model collaboration, we propose Collaborative Self-Play reinforcement learning (RL): each RL round collects collaborative rollouts, updates the supervisor with the executor frozen, and then updates the executor with the new supervisor frozen."
+    },
+    {
+      "text": "SpeedCUA在实时交互任务中展现出卓越性能，相比同类模型在完成任务速度上有显著提升。",
+      "evidence": "Under the cua-speedrun protocol, SpeedCUA achieves state-of-the-art task scores among specialized CUA models with comparable size on OSWorld-Verified and OSWorld 2.0, while completing tasks substantially faster than baselines."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "推理"
+  ]
+}

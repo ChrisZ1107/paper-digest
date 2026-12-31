@@ -1,0 +1,21 @@
+{
+  "overview": "HyperCLOVA X OMNI是一款专为真实世界服务设计的端到端多模态智能体模型。该模型支持文本、图像、视频和音频输入，并通过文本回复及工具调用完成任务。研究团队采用高效的专家混合架构，旨在提升模型的实用性、经济性与可控性。在韩国在线Web基准测试中，该模型表现出极高的任务完成率与较低的推理成本，并引入了系统级策略控制机制以增强合规性。此外，团队还开发了适用于边缘计算的轻量化版本，并提出了关于长上下文处理、情境学习及环境锚定能力的经验观察。",
+  "highlights": [
+    {
+      "text": "HyperCLOVA X OMNI采用高效的专家混合架构，在保证多模态任务处理能力的同时显著降低了运营成本。",
+      "evidence": "Its efficient mixture-of-experts architecture and vision-based input keep one task at 0.46 US cents at the GPU rental price, the lowest of six measured models."
+    },
+    {
+      "text": "通过在系统层面集成策略约束，模型在遵循操作规范方面的表现得到了显著提升。",
+      "evidence": "with the facts of a request stated first, HyperCLOVA X OMNI follows the policy in 47.2% of episodes, up from 34.4%."
+    },
+    {
+      "text": "针对边缘场景推出的轻量化版本在空间与具身感知任务中表现优异，并提供了无需生成文本的快速决策模式。",
+      "evidence": "A compact edge model, HyperCLOVA X OMNI Edge, has the best average among small open models on spatial and embodied perception, and its variant HyperCLOVA X OMNI Edge Decisions returns a decision without writing text, several times faster."
+    }
+  ],
+  "tags": [
+    "视觉语言动作",
+    "推理"
+  ]
+}

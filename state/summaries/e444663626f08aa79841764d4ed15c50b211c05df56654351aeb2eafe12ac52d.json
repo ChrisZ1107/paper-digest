@@ -1,0 +1,18 @@
+{
+  "overview": "针对强化学习在足式机器人控制中泛化能力有限及训练效率低的问题，本文提出eRFFKooP框架。该方法利用固定等变随机傅里叶特征和闭式Koopman近似，将等变状态预测作为特权信息引入强化学习管道，并对策略网络施加对称性约束。实验表明，该方法在提高数据效率、缩短训练时间以及实现任务镜像零样本迁移方面表现出优势。",
+  "highlights": [
+    {
+      "text": "提出eRFFKooP框架，通过整合等变特征与Koopman近似，显著提升了机器人运动策略的训练效率与数据利用率。",
+      "evidence": "In this work, we propose eRFFKooP, which employs fixed equivariant random Fourier features and closed-form Koopman approximation to reduce the number of samples and time required to train a successful policy."
+    },
+    {
+      "text": "通过引入对称性约束和可解释的Koopman模态分解，实现了模型在处理镜像任务时的零样本迁移能力。",
+      "evidence": "Results show zero-shot transfer to mirrored tasks, convergence to most reward thresholds in fewer iterations than equivariant baselines, and 11% less training time on a bipedal balancing task than a Koopman autoencoder method."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "四足机器人",
+    "足式运动"
+  ]
+}

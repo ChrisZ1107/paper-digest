@@ -1,0 +1,21 @@
+{
+  "overview": "该论文针对人工智能代理在医疗、教育等高风险领域部署所面临的挑战，提出了一种以人为中心的强化学习研究框架。作者重点解决了代理行为直观性、决策可解释性以及目标对齐问题，通过设计通过导航图灵测试的代理、开发多智能体透明度算法、以及引入与人类偏好对齐的决策学习算法，旨在构建更符合人类预期与需求的智能系统。",
+  "highlights": [
+    {
+      "text": "开发了首个通过导航图灵测试的强化学习代理，并探讨了人类将其行为感知为类人行为的原因。",
+      "evidence": "Toward intuitive behavior, we design the first RL agent to pass a navigation Turing test and investigate why people perceive its behavior as human-like."
+    },
+    {
+      "text": "提出了两种强化学习可解释性算法，分别用于保持多智能体决策的透明度以及降低对人类标注的依赖。",
+      "evidence": "Toward interpretability, we develop algorithms for two new dimensions of interpretability in RL: maintaining transparency in multi-agent decision-making and reducing the reliance on human annotations."
+    },
+    {
+      "text": "构建了对齐框架并提出了一种新算法，用于学习与人类偏好相符的决策策略。",
+      "evidence": "We contribute a new alignment framing (decision-making) and introduce an algorithm that learns policies whose decision-making aligns with human preferences."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "多智能体"
+  ]
+}

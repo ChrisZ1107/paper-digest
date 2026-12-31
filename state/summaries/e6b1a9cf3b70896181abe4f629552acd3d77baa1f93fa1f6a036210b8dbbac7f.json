@@ -1,0 +1,17 @@
+{
+  "overview": "本文针对四足机器人在复杂环境中避障及足球运球的任务，提出了一种基于Transformer的统一规划器。该方法通过结合 onboard 传感器观测与记忆，输出带有时间信息的路径。对于导航任务，通过基于运动变分自编码器训练的跟随策略执行路径；对于运球任务，则采用独立策略控制球的移动。实验表明，该系统能够在包含静态障碍物和动态物体（如行人）的环境中实现路径规划与运球任务。",
+  "highlights": [
+    {
+      "text": "提出了一种基于Transformer的统一规划器，能够同时支持四足机器人的障碍物避障导航与足球运球任务。",
+      "evidence": "Here we show that a single learned planner can serve two such skills on a quadruped: navigating obstacle courses and dribbling a soccer ball through them."
+    },
+    {
+      "text": "通过结合动态点分割、卡尔曼滤波及安全行走速度图，实现了无需物体分类的动态障碍物感知能力。",
+      "evidence": "Moving objects are perceived without object classes, through learned segmentation of moving points, Kalman tracking and a map of safe walking velocities."
+    }
+  ],
+  "tags": [
+    "四足机器人",
+    "足式运动"
+  ]
+}

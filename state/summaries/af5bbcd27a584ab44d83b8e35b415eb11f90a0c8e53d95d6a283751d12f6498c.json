@@ -1,0 +1,17 @@
+{
+  "overview": "本文针对双足机器人在人机交互中的表现力需求，提出了一种名为EmoLo的风格条件化强化学习框架。该方法通过单一共享策略，在Open Duck Mini V2机器人上实现了“快乐”、“中立”和“悲观”三种情感启发式的行走步态。作者通过结合基础运动目标与紧凑的风格目标，实现了步态与头部姿态的协同调节，并在仿真和硬件实验中验证了该方法在低成本硬件上的部署可行性。",
+  "highlights": [
+    {
+      "text": "提出了一种基于单策略的风格条件化强化学习框架，能够驱动低成本双足机器人生成具有情感表达特征的行走步态。",
+      "evidence": "This paper presents a style-conditioned reinforcement learning framework for Open Duck Mini V2 that generates emotion-inspired walking behavior through three discrete styles (Happy, Neutral, and Sad) using a single shared policy."
+    },
+    {
+      "text": "通过引入头部俯仰姿态和运动活跃度的风格目标函数，实现了在不增加额外策略的前提下对机器人行为的表达性调节。",
+      "evidence": "a compact style objective modulates head-pitch posture and motion activity through bounded rewards and a command-dependent gate."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "足式运动"
+  ]
+}

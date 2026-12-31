@@ -1,0 +1,17 @@
+{
+  "overview": "该研究探讨了大模型智能体通过直接编辑模型权重来提升性能的可行性。研究发现，虽然智能体在提升推理能力方面存在困难，但在控制输出格式、修复训练故障及重构架构方面表现出显著效果。作者认为，这种无需梯度、直接编辑权重的方法为模型调优提供了一种区别于数据工程和算法设计的第三种路径。",
+  "highlights": [
+    {
+      "text": "智能体在控制模型回复格式方面表现出色，GPT-6.3在五项输出规则下实现了95.6%的平均合规率。",
+      "evidence": "GPT-6.3 achieved 95.6% mean compliance across five output rules"
+    },
+    {
+      "text": "在修复训练故障方面，智能体显著优于固定脚本，成功恢复了受损强化学习运行中大部分丢失的分数。",
+      "evidence": "across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script."
+    }
+  ],
+  "tags": [
+    "大模型后训练",
+    "推理"
+  ]
+}

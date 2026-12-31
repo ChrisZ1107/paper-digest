@@ -1,0 +1,22 @@
+{
+  "overview": "针对端到端机器人策略在长视野操作中存在的空间敏感度高、计算开销大及依赖外部检测器的问题，本文提出了一种名为PodeRUA的机器人操作智能体。该方法利用轻量级视觉语言模型（VLM）以代码生成的方式控制机器人，通过调用预定义的运动原语进行3D视觉定位与运动规划。实验表明，该方法在LIBERO等基准测试中实现了高成功率，并显著降低了推理延迟。",
+  "highlights": [
+    {
+      "text": "提出PodeRUA框架，通过生成Python代码调用运动原语，实现了在无需外部检测器或前沿模型的情况下进行复杂任务操作。",
+      "evidence": "Its 2B VLM, PodeRUA-2B, runs without external detectors or frontier models. The agent acts in code: Every turn, PodeRUA-2B writes a Python cell that predicts 2D positions in the camera image and 3D offsets as arguments to harness primitives."
+    },
+    {
+      "text": "利用代码模板引导的推测解码技术，将单轮推理延迟从1.17秒降至0.22秒，在显著提升效率的同时保持了任务成功率。",
+      "evidence": "Code further accelerates inference: A smaller vocabulary, 8-bit quantization, and code-template-based speculative decoding reduce per-turn latency from 1.17 s to 0.22 s on a single GPU without sacrificing success rate."
+    },
+    {
+      "text": "在LIBERO和RoboDojo等多项基准测试中，PodeRUA在空间扰动环境及双臂操作任务中表现优于传统端到端策略。",
+      "evidence": "Across 82 tasks, PodeRUA-2B reaches 90.2% success on LIBERO and retains 58.7% on the perturbed LIBERO-PRO suites, where the compared end-to-end policies retain at most 50.0%. On bimanual RoboDojo, it reaches 30.1%, ahead of π_{0.5} (6.9%)."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "视觉语言动作",
+    "推理"
+  ]
+}

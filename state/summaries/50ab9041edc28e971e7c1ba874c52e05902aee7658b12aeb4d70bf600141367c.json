@@ -1,0 +1,18 @@
+{
+  "overview": "本文提出了一个用于人形机器人全身运动与操作（loco-manipulation）的从粗到细世界-动作模型γ_0。该方法利用大规模第一视角人类演示数据学习交互先验，通过三个抽象层级（System 2、1、0）分别预测高层交互意图、生成全身动作并转化为底层电机指令。实验表明，该模型在模拟环境和现实世界的各类复杂任务中展现出优秀的全身协调控制性能。",
+  "highlights": [
+    {
+      "text": "γ_0通过三个抽象层级协作，利用交互中介的非对称注意力机制，有效引导机器人实现全身运动与物体交互的协调。",
+      "evidence": "Within a single denoising process, interaction-mediated asymmetric attention gives System 1 access to visual context only through the evolving interaction states of System 2."
+    },
+    {
+      "text": "在LocoManiLab和HumanoidArena等环境的测试及物理机器人实验中，γ_0在处理连续任务方面表现优于对比基线。",
+      "evidence": "In real-world experiments on the physical robot, γ_0 outperforms all evaluated baselines, demonstrating its ability to coordinate whole-body movements across successive interactions in everyday environments."
+    }
+  ],
+  "tags": [
+    "人形机器人",
+    "世界模型",
+    "机器人操作"
+  ]
+}

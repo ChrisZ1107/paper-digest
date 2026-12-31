@@ -1,0 +1,17 @@
+{
+  "overview": "针对机器人操作中多任务适应的资源消耗问题，本文提出了一种离线元强化学习框架RoBOReL。该方法采用贝叶斯最优策略，通过优化的离线数据采集与策略评估技术，使得机器人无需额外的实际交互时间即可选择表现良好的策略检查点，从而实现对新任务的快速适应，并在仿真环境及真实的销钉插入任务中验证了其有效性。",
+  "highlights": [
+    {
+      "text": "提出了一种基于贝叶斯最优方法的离线元强化学习框架，能够实现极快的新任务适应。",
+      "evidence": "By focusing on a (approximately) Bayes-optimal approach, our method learns the fastest adaptation possible, solving new tasks in a handful of attempts."
+    },
+    {
+      "text": "开发了新型数据采集与策略评估技术，支持在无需额外机器人交互的情况下筛选高性能策略。",
+      "evidence": "By designing novel data collection and offline policy evaluation techniques, our method allows to collect data once, and select a well-performing policy checkpoint without any additional robot time."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "离线强化学习"
+  ]
+}

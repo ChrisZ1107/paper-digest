@@ -1,0 +1,24 @@
+{
+  "overview": "针对机器人视觉语言模型控制回路中推理耗时长及强化学习训练成本高的问题，本文提出了Robota-PD特权蒸馏方法。该方法通过在相同状态下利用拥有特权（高推理能力或模拟器基准数据）的冻结教师模型，通过奖励和优势函数引导学生模型。Robota-PD-Fast缩短了现有智能体的推理过程，而Robota-PD-Lite则通过感知辅助实现了训练加速，并提升了定位准确性。",
+  "highlights": [
+    {
+      "text": "Robota-PD-Fast显著降低了推理成本，提升了智能体在低推理资源下的任务成功率。",
+      "evidence": "low-effort success rises from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn."
+    },
+    {
+      "text": "Robota-PD-Lite利用感知辅助优化，在大幅减少GPU训练时长的情况下保持了与现有强化学习智能体相当的性能。",
+      "evidence": "From RGB alone, it reaches 72.7% on LIBERO three-suite in 4k+ GPU-hours, compared with 73.6% in 13k+ for the RL-trained agent PEAR."
+    },
+    {
+      "text": "该方法在保持基础模型通用能力的同时，提升了机器人模型在真实场景下的定位精度。",
+      "evidence": "It also lowers PEAR's 3D localization error on real images from 3.30 to 2.85 cm and preserves the general capabilities of the base model."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "强化学习",
+    "视觉语言动作",
+    "Sim-to-Real",
+    "推理"
+  ]
+}
