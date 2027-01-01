@@ -1,0 +1,17 @@
+{
+  "overview": "针对现有视觉语言动作模型在操纵任务中因视觉目标条件化而产生捷径学习、限制空间泛化能力的问题，本文提出了几何关系动作模型（GRAM）。该模型整合了几何感知、关系建模与动作生成，通过解耦任务相关实体的几何特征并构建实体间关系，引导动作生成。实验结果表明，该方法在RoboCasa基准测试及人形机器人真实场景中表现出优异的空间泛化与推理能力。",
+  "highlights": [
+    {
+      "text": "GRAM通过解耦任务相关实体的几何建模并构建关系，有效缓解了捷径学习问题，使模型能够自适应地结合视觉世界建模与几何推理。",
+      "evidence": "Building on geometric features, GRAM explicitly decouples the modeling of task-relevant geometry for interacting entities and constructs relations between them. These relational representations are then decoded into action proposals to guide action generation. This design effectively mitigates shortcut learning, enabling the policy to adaptively exploit both visual world modeling and geometric reasoning."
+    },
+    {
+      "text": "本文提出了RoboCasa-Geom数据集，通过受控的平移、深度及高度变化，系统性评估了模型在空间插值、外推及组合关系上的泛化能力。",
+      "evidence": "We further introduce RoboCasa-Geom to systematically evaluate spatial generalization, including interpolation and extrapolation as well as combinatorial and relational generalization, with controlled variations in lateral position, depth, and height."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "Sim-to-Real"
+  ]
+}

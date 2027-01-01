@@ -1,0 +1,147 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>2027-01-01 热门论文 Top 10｜机器人·强化学习·AI</title><body><h1>2027-01-01 热门论文 Top 10</h1>
+<p>机器人 · 强化学习 · 通用 AI</p>
+<p>生成时间：2027-01-01 09:02 CST。从 656 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>
+<p>候选来源：<a href="https://huggingface.co/papers">Hugging Face Papers</a> 和启用个性化时的 arXiv 新论文。热度分结合热榜位置、点赞、讨论、时间衰减及已观测到的增长；不代表学术质量，也不覆盖全部 arXiv 论文。</p>
+<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>
+<h2>1. WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations</h2>
+<p><strong>机器人</strong> · 发表 2026-12-29 · 综合分 5.92</p>
+<p>Zotero 摘要相关性：0.474（相似度分数，不是概率）。</p>
+<p>HF 点赞 108 · 讨论 2 · 仓库累计 Star 9（仓库可能包含多篇论文）</p>
+<p>较上次观测（1.0 天前）：点赞 +108 · 讨论 +2。</p>
+<p><strong>规则标签：</strong>推理</p>
+<p><strong>中文概述：</strong>针对现有开源视觉语言模型在机器人任务中记忆与推理能力不足的问题，作者提出了WoRV-0模型。该模型通过模拟训练，利用自适应关键姿态作为文本动作表示，具备记忆已消失信息、从动作结果推理规则并控制机器人的能力。实验结果显示，该模型在RoboMME、Mind2Act及LIBERO-PRO等基准测试中表现优异，并显著降低了训练所需的算力成本。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>WoRV-0模型能够有效记忆不可见信息并从动作结果中进行推理，通过自适应关键姿态控制机器人。<br><small>摘要依据：It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback.</small></li>
+<li>该模型在经过少量模拟演示数据训练后，在多项机器人控制基准任务中实现了高成功率，且训练成本远低于现有方法。<br><small>摘要依据：After just 401 H200 GPU-hours of supervised robot training on 26K simulated demonstrations, a single checkpoint achieves 93.1% success on RoboMME, scores 33.8 on the Mind2Act World Clean validation split and reaches 71.5% success on LIBERO-PRO.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · 推理</p>
+<p><strong>原文摘要节选：</strong>Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback. Our data engine provides supervision for all three abilities by recording what an expert observes, remembers and decides throughout each demonstration. After just 401 H200 GPU-hours of…</p>
+<p><a href="https://arxiv.org/abs/2612.47164">论文原文</a> · <a href="https://arxiv.org/pdf/2612.47164">PDF</a> · <a href="https://huggingface.co/papers/2612.47164">讨论与热度</a> · <a href="https://github.com/worv-ai/WoRV-0">代码</a></p><hr>
+<h2>2. GRAM: Geometric Relational Action Model for Robotic Manipulation</h2>
+<p><strong>机器人</strong> · 发表 2026-12-24 · 综合分 5.01</p>
+<p>Zotero 摘要相关性：0.450（相似度分数，不是概率）。</p>
+<p>HF 点赞 9 · 讨论 2 · 仓库累计 Star 4（仓库可能包含多篇论文）</p>
+<p>较上次观测（1.0 天前）：点赞 +3 · 讨论 +1 · Star +2。</p>
+<p><strong>规则标签：</strong>人形机器人 · 机器人操作 · 世界模型 · 视觉语言动作 · 推理</p>
+<p><strong>中文概述：</strong>针对现有视觉语言动作模型在操纵任务中因视觉目标条件化而产生捷径学习、限制空间泛化能力的问题，本文提出了几何关系动作模型（GRAM）。该模型整合了几何感知、关系建模与动作生成，通过解耦任务相关实体的几何特征并构建实体间关系，引导动作生成。实验结果表明，该方法在RoboCasa基准测试及人形机器人真实场景中表现出优异的空间泛化与推理能力。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>GRAM通过解耦任务相关实体的几何建模并构建关系，有效缓解了捷径学习问题，使模型能够自适应地结合视觉世界建模与几何推理。<br><small>摘要依据：Building on geometric features, GRAM explicitly decouples the modeling of task-relevant geometry for interacting entities and constructs relations between them. These relational representations are then decoded into action proposals to guide action generation. This design effectively mitigates shortcut learning, enabling the policy to adaptively exploit both visual world modeling and geometric reasoning.</small></li>
+<li>本文提出了RoboCasa-Geom数据集，通过受控的平移、深度及高度变化，系统性评估了模型在空间插值、外推及组合关系上的泛化能力。<br><small>摘要依据：We further introduce RoboCasa-Geom to systematically evaluate spatial generalization, including interpolation and extrapolation as well as combinatorial and relational generalization, with controlled variations in lateral position, depth, and height.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real</p>
+<p><strong>原文摘要节选：</strong>Recent Vision-Language-Action models have achieved strong robotic manipulation performance by predicting future visual goals to guide action generation through inverse dynamics. However, we find that policies learn shortcuts from visual-goal conditioning that limit spatial generalization, and these shortcuts continue to dominate even when additional geometric information is provided. To address this limitation, we propose a Geometric Relational Action Model (GRAM), a unified model that integrates geometric perception, relational modeling, and action proposal generation. Building on geometric features, GRAM explicitly decouples the modeling of task-relevant geometry for interacting entities and constructs relations between them. These relational representations are then decoded into action…</p>
+<p><a href="https://arxiv.org/abs/2612.40603">论文原文</a> · <a href="https://arxiv.org/pdf/2612.40603">PDF</a> · <a href="https://huggingface.co/papers/2612.40603">讨论与热度</a> · <a href="https://github.com/zhongyingji/gram">代码</a></p><hr>
+<h2>3. GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction</h2>
+<p><strong>机器人</strong> · 发表 2026-12-28 · 综合分 4.93</p>
+<p>Zotero 摘要相关性：0.308（相似度分数，不是概率）。</p>
+<p>HF 点赞 341 · 讨论 2 · 本次 HF 热榜第 13 位 · 仓库累计 Star 92（仓库可能包含多篇论文）</p>
+<p>较上次观测（1.0 天前）：点赞 +172 · 讨论 +1 · Star +13。</p>
+<p><strong>规则标签：</strong>世界模型 · 推理</p>
+<p><strong>中文概述：</strong>针对实时交互式世界建模中智能规划与连续生成的脱节问题，该研究提出了GWM-Elysium-v1模型。该模型结合了Omni Planner和Omni Streaming Renderer，通过统一的控制协议连接高层意图与细粒度生成，并在多任务中实现了实时全方位流式渲染。作者声称该模型在多个基准测试中优于现有的双向基础模型及专业渲染器，在提升交互连贯性和响应速度方面表现出显著效果。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>提出了一种将智能体规划与实时视听生成相结合的统一世界模型架构，通过状态多模态参考序列实现了交互过程中的世界状态持久化。<br><small>摘要依据：At its core, we co-design the Omni Planner and Omni Streaming Renderer around a stateful multimodal reference sequence, a unified control protocol that connects high-level intentions with fine-grained generation while preserving persistent world state across interactions.</small></li>
+<li>通过引入分段对齐评分与预切换帧上下文机制，显著降低了交互过程中的接缝中断率。<br><small>摘要依据：Furthermore, to ensure coherent and responsive interactions, we introduce segment-aligned scoring with pre-switch frame context, reducing the seam break rate from 17.5% to 0.6% across 238 multi-turn sessions</small></li>
+</ul>
+<p><strong>AI 主题：</strong>世界模型 · 推理</p>
+<p><strong>原文摘要节选：</strong>Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present GWM-Elysium-v1, an Agent-Driven Real-Time Omni Streaming Interactive World Model that unifies agent-based planning with real-time audiovisual generation. At its core, we co-design the Omni Planner and Omni Streaming Renderer around a stateful multimodal reference sequence, a unified control protocol that connects high-level intentions with fine-grained generation while preserving…</p>
+<p><a href="https://arxiv.org/abs/2612.45408">论文原文</a> · <a href="https://arxiv.org/pdf/2612.45408">PDF</a> · <a href="https://huggingface.co/papers/2612.45408">讨论与热度</a> · <a href="https://github.com/OpenGWM/GWM-Elysium">代码</a></p><hr>
+<h2>4. GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents</h2>
+<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-28 · 综合分 4.89</p>
+<p>Zotero 摘要相关性：0.525（相似度分数，不是概率）。</p>
+<p>HF 点赞 10 · 讨论 1</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>强化学习 · 机器人操作 · 大模型后训练 · 推理</p>
+<p><strong>中文概述：</strong>针对机器人使用代理（RUA）在强化学习训练中存在的学习效率低和泛化能力不足的问题，本文提出了GoodRUA。该方法通过动态分配训练预算以获取更具信息量的学习信号，引入纠正性在线策略蒸馏以克服复杂任务中的冷启动问题，并结合组一致视觉增强技术提升泛化性。实验表明，GoodRUA显著提高了训练效率，并在多个LIBERO测试基准中超越了现有基线。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>提出一种动态预算分配与纠正性在线策略蒸馏方案，有效解决机器人代理训练中的效率与探索冷启动难题。<br><small>摘要依据：Specifically, we dynamically allocate rollout budgets toward layouts that are likely to yield informative learning signals. To address the exploration cold-start problem on challenging tasks, we employ corrective on-policy distillation, in which a teacher provides corrections at intermediate states of unsuccessful student-generated trajectories to bootstrap autonomous exploration.</small></li>
+<li>GoodRUA显著提升了学习效率，在相同更新次数下实现了对基准模型大幅的训练加速。<br><small>摘要依据：Compared with Fast-RUA under the same model initialization and number of RL updates, GoodRUA increases the proportion of informative rollout groups from 17.9% to 51.0%, achieving a 3.37times speedup in rollout collection and a 2.42times speedup in overall online training.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · 强化学习</p>
+<p><strong>原文摘要节选：</strong>Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges. Under binary terminal rewards, group relative policy optimization (GRPO) suffers from two sources of inefficiency: all-success rollout groups waste computational resources on already-mastered layouts, while all-failure groups provide no learning signal, causing exploration to stall on challenging tasks. In this work, we systematically explore practical strategies to address these challenges and establish GoodRUA, a strong and efficient baseline for RUA post-training.…</p>
+<p><a href="https://arxiv.org/abs/2612.44628">论文原文</a> · <a href="https://arxiv.org/pdf/2612.44628">PDF</a> · <a href="https://huggingface.co/papers/2612.44628">讨论与热度</a></p><hr>
+<h2>5. Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation</h2>
+<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-29 · 综合分 4.88</p>
+<p>Zotero 摘要相关性：0.448（相似度分数，不是概率）。</p>
+<p>HF 点赞 6 · 讨论 2</p>
+<p>较上次观测（1.0 天前）：点赞 +1 · 讨论 +1。</p>
+<p><strong>规则标签：</strong>强化学习 · 推理</p>
+<p><strong>中文概述：</strong>针对机器人视觉语言模型控制回路中推理耗时长及强化学习训练成本高的问题，本文提出了Robota-PD特权蒸馏方法。该方法通过在相同状态下利用拥有特权（高推理能力或模拟器基准数据）的冻结教师模型，通过奖励和优势函数引导学生模型。Robota-PD-Fast缩短了现有智能体的推理过程，而Robota-PD-Lite则通过感知辅助实现了训练加速，并提升了定位准确性。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>Robota-PD-Fast显著降低了推理成本，提升了智能体在低推理资源下的任务成功率。<br><small>摘要依据：low-effort success rises from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn.</small></li>
+<li>Robota-PD-Lite利用感知辅助优化，在大幅减少GPU训练时长的情况下保持了与现有强化学习智能体相当的性能。<br><small>摘要依据：From RGB alone, it reaches 72.7% on LIBERO three-suite in 4k+ GPU-hours, compared with 73.6% in 13k+ for the RL-trained agent PEAR.</small></li>
+<li>该方法在保持基础模型通用能力的同时，提升了机器人模型在真实场景下的定位精度。<br><small>摘要依据：It also lowers PEAR&#x27;s 3D localization error on real images from 3.30 to 2.85 cm and preserves the general capabilities of the base model.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · 强化学习 · 视觉语言动作 · Sim-to-Real · 推理</p>
+<p><strong>原文摘要节选：</strong>Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and a frozen teacher from the same VLM family start from the same state. The teacher holds a privilege, either higher reasoning effort or simulator ground truth, and influences the student only through rewards and advantages. Robota-PD-Fast shortens the reasoning of an existing agent: low-effort success rises from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn. Robota-PD-Lite trains a new agent through an explicit perception harness. From RGB alone,…</p>
+<p><a href="https://arxiv.org/abs/2612.46308">论文原文</a> · <a href="https://arxiv.org/pdf/2612.46308">PDF</a> · <a href="https://huggingface.co/papers/2612.46308">讨论与热度</a></p><hr>
+<h2>6. PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps</h2>
+<p><strong>机器人</strong> · 发表 2026-12-27 · 综合分 4.85</p>
+<p>Zotero 摘要相关性：0.457（相似度分数，不是概率）。</p>
+<p>HF 点赞 2 · 讨论 2 · 仓库累计 Star 15（仓库可能包含多篇论文）</p>
+<p>较上次观测（1.0 天前）：点赞 +1 · 讨论 +1 · Star +5。</p>
+<p><strong>规则标签：</strong>视觉语言动作 · 推理</p>
+<p><strong>中文概述：</strong>针对视觉语言动作模型在精细操作中缺乏三维几何感知的局限性，本文提出了PointmapVLA。该方法引入以机器人为中心的点图，通过联合预训练三维空间视觉问答与机器人演示数据，实现三维空间理解与动作控制。实验结果表明，该模型在LIBERO、LIBERO-Plus及RoboCasa基准测试以及真实物理世界操作任务中，均优于现有的先进视觉语言动作模型与世界模型基准。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>PointmapVLA通过整合机器人中心点图，实现了三维空间理解与机器人动作控制的联合预训练。<br><small>摘要依据：We introduce PointmapVLA, the first VLA pretrained at scale with robot-centric pointmaps for joint 3D spatial understanding and robot control.</small></li>
+<li>该模型在LIBERO、LIBERO-Plus和RoboCasa等多个主流基准测试中展现出超越当前先进水平的性能。<br><small>摘要依据：PointmapVLA achieves 99.0% on LIBERO, 92.4% on LIBERO-Plus, and 78.2% on RoboCasa, outperforming recent state-of-the-art VLAs and WAMs on LIBERO-Plus and RoboCasa.</small></li>
+<li>在面对未知目标高度、照明条件及视角变化等复杂场景的真实世界操作任务中，该模型优于所有对比基准。<br><small>摘要依据：In real-world manipulation, it outperforms all compared baselines on every task, including under unseen target heights, lighting, and camera viewpoints.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · 视觉语言动作</p>
+<p><strong>原文摘要节选：</strong>Vision-language-action models (VLAs) often struggle with precise manipulation because image observations do not directly provide the metric 3D geometry of the physical environment. We introduce PointmapVLA, the first VLA pretrained at scale with robot-centric pointmaps for joint 3D spatial understanding and robot control. Because pretrained VLM backbones lack a prior for interpreting pointmaps, we jointly pretrain on pointmap-augmented robot demonstrations and 3D spatial VQA, supervising 3D grounding, metric localization, and spatial relation reasoning alongside action prediction. To support this pretraining, we construct a pointmap-paired corpus of 210.3K robot demonstrations and 10.7M 3D spatial VQA examples. PointmapVLA achieves 99.0% on LIBERO, 92.4% on LIBERO-Plus, and 78.2% on…</p>
+<p><a href="https://arxiv.org/abs/2612.43639">论文原文</a> · <a href="https://arxiv.org/pdf/2612.43639">PDF</a> · <a href="https://huggingface.co/papers/2612.43639">讨论与热度</a> · <a href="https://github.com/DAVIAN-Robotics/PointmapVLA">代码</a></p><hr>
+<h2>7. HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services</h2>
+<p><strong>机器人</strong> · 发表 2026-12-29 · 综合分 4.71</p>
+<p>Zotero 摘要相关性：0.339（相似度分数，不是概率）。</p>
+<p>HF 点赞 40 · 讨论 2</p>
+<p>较上次观测（1.0 天前）：点赞 +7 · 讨论 +1。</p>
+<p><strong>中文概述：</strong>HyperCLOVA X OMNI是一款专为真实世界服务设计的端到端多模态智能体模型。该模型支持文本、图像、视频和音频输入，并通过文本回复及工具调用完成任务。研究团队采用高效的专家混合架构，旨在提升模型的实用性、经济性与可控性。在韩国在线Web基准测试中，该模型表现出极高的任务完成率与较低的推理成本，并引入了系统级策略控制机制以增强合规性。此外，团队还开发了适用于边缘计算的轻量化版本，并提出了关于长上下文处理、情境学习及环境锚定能力的经验观察。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>HyperCLOVA X OMNI采用高效的专家混合架构，在保证多模态任务处理能力的同时显著降低了运营成本。<br><small>摘要依据：Its efficient mixture-of-experts architecture and vision-based input keep one task at 0.46 US cents at the GPU rental price, the lowest of six measured models.</small></li>
+<li>通过在系统层面集成策略约束，模型在遵循操作规范方面的表现得到了显著提升。<br><small>摘要依据：with the facts of a request stated first, HyperCLOVA X OMNI follows the policy in 47.2% of episodes, up from 34.4%.</small></li>
+<li>针对边缘场景推出的轻量化版本在空间与具身感知任务中表现优异，并提供了无需生成文本的快速决策模式。<br><small>摘要依据：A compact edge model, HyperCLOVA X OMNI Edge, has the best average among small open models on spatial and embodied perception, and its variant HyperCLOVA X OMNI Edge Decisions returns a decision without writing text, several times faster.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>视觉语言动作 · 推理</p>
+<p><strong>原文摘要节选：</strong>We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we compare. Its efficient mixture-of-experts architecture and vision-based input keep one task at 0.46 US cents at the GPU rental price, the lowest of six measured models. Among open models of a similar class, it scores highest on 10 of 12 Korean and 6 of 10 tool-use benchmarks. We believe an agent on services that people share must keep to the line its operator sets. Our…</p>
+<p><a href="https://arxiv.org/abs/2612.43893">论文原文</a> · <a href="https://arxiv.org/pdf/2612.43893">PDF</a> · <a href="https://huggingface.co/papers/2612.43893">讨论与热度</a></p><hr>
+<h2>8. VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code</h2>
+<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-30 · 综合分 4.71</p>
+<p>Zotero 摘要相关性：0.468（相似度分数，不是概率）。</p>
+<p>HF 点赞 14 · 讨论 1</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>强化学习 · 机器人操作 · 推理</p>
+<p><strong>中文概述：</strong>针对多模态大语言模型（MLLMs）在物理理解上存在的交互缺失与泛化局限问题，本文提出了“代码即生成器”（Code as Generator）范式。该方法通过让模型将视频中的交互式3D对象重建为可执行的仿真代码，并在物理引擎中进行验证，从而增强对空间及物理行为的理解。作者通过自举监督微调和智能体强化学习训练了VisionCoder模型，实验表明其在零样本跨域任务、空间问答及机器人操作任务中均表现出性能提升。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>通过引入可执行的代码生成与物理引擎仿真，无需人工标注即可利用大规模3D资产进行训练，显著增强了模型的物理理解能力。<br><small>摘要依据：Executing it in a physics engine verifies feasibility, appearance, and dynamics, strengthening the model&#x27;s understanding of physical space and how real-world objects behave under interaction. This scales with 3D assets alone, without human labels, reference code, or robot trajectories.</small></li>
+<li>VisionCoder在未见过的领域展现出优异的零样本迁移能力，在3D重建、空间问答及机器人操作任务上均有显著性能提升。<br><small>摘要依据：Trained solely on single-object reconstruction, VisionCoder transfers zero-shot across three unseen domains: cutting 3DHarnessBench Chamfer distance by 37% and raising SigLIP2 to 0.922; lifting spatial QA on VSI-Bench and MMSI-Bench by 3.4 and 2.5 percentage points; and improving robotic manipulation on RoboTwin 2.0, RoboDojo, and RoboCasa365 by up to 5.2 points, with up to 43% fewer reasoning tokens.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>机器人操作 · 大模型后训练 · 推理</p>
+<p><strong>原文摘要节选：</strong>Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical interaction, yet couples supervision to specific embodiments, scenes, and tasks, limiting generalization and scalability. We bridge this gap with Code as Generator, a paradigm in which an MLLM reconstructs an interactive 3D object from video as an executable simulation program. Executing it in a physics engine verifies feasibility, appearance, and dynamics, strengthening the model&#x27;s understanding of physical space and how real-world objects behave under interaction. This scales with 3D assets alone, without human…</p>
+<p><a href="https://arxiv.org/abs/2612.48731">论文原文</a> · <a href="https://arxiv.org/pdf/2612.48731">PDF</a> · <a href="https://huggingface.co/papers/2612.48731">讨论与热度</a></p><hr>
+<h2>9. SkyCUA: Towards Real-Time Computer-Use Agents</h2>
+<p><strong>通用 AI</strong> · 发表 2026-12-30 · 综合分 4.71</p>
+<p>Zotero 摘要相关性：0.389（相似度分数，不是概率）。</p>
+<p>HF 点赞 50 · 讨论 1 · 本次 HF 热榜第 7 位 · 仓库累计 Star 78（仓库可能包含多篇论文）</p>
+<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>
+<p><strong>规则标签：</strong>推理</p>
+<p><strong>中文概述：</strong>针对电脑使用智能体在执行动作前因生成推理过程导致延迟的问题，本文提出了SkyCUA框架。该框架采用双速设计，在共享冻结骨干网络的基础上，通过学习直接动作预测来缩短响应时间。它利用思考槽和结构化头实现快速动作预测，通过蒸馏慢速模型特征减少对显式推理的依赖，并根据任务难度进行快慢策略调度。实验表明，该方法在桌面、网页及移动端任务中有效降低了推理时间，并在多步基准测试中表现出优于原生推理的性能。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>SkyCUA通过双速框架，实现了在不生成显式推理过程的情况下进行直接动作预测，从而显著降低了响应延迟。<br><small>摘要依据：SkyCUA reduces response times on reactive tasks and in real-time games. Across desktop, web, and mobile web tasks, it consistently reduces inference time and outperforms native reasoning on most multi-step benchmarks.</small></li>
+<li>该框架利用快慢协作机制，将复杂步骤路由至冻结模型进行推理，并为后续快速动作生成提供简要计划。<br><small>摘要依据：Third, fast-slow collaboration routes difficult steps to the frozen model to act and leave a short plan for subsequent fast steps.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>视觉语言动作 · 推理</p>
+<p><strong>原文摘要节选：</strong>Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher&#x27;s pre-action hidden state into the fast action slot so the fast policy can act without generating a rationale. Third, fast-slow collaboration routes difficult steps to the frozen model to act and leave a short plan for subsequent fast steps. SkyCUA reduces response times on reactive tasks and in real-time games. Across desktop, web, and mobile web tasks, it…</p>
+<p><a href="https://arxiv.org/abs/2612.48821">论文原文</a> · <a href="https://arxiv.org/pdf/2612.48821">PDF</a> · <a href="https://huggingface.co/papers/2612.48821">讨论与热度</a> · <a href="https://github.com/Accio-org/SkyCUA">代码</a></p><hr>
+<h2>10. ChangeJEPA: Learning and Planning in the Space of Changes</h2>
+<p><strong>通用 AI</strong> · 发表 2026-12-29 · 综合分 4.70</p>
+<p>Zotero 摘要相关性：0.402（相似度分数，不是概率）。</p>
+<p>HF 点赞 13 · 讨论 2 · 仓库累计 Star 4（仓库可能包含多篇论文）</p>
+<p>较上次观测（1.0 天前）：点赞 +1 · 讨论 +1 · Star +0。</p>
+<p><strong>规则标签：</strong>世界模型</p>
+<p><strong>中文概述：</strong>针对现有联合嵌入预测架构（JEPA）在规划任务中容易过度关注静态场景特征的问题，本文提出了ChangeJEPA。该模型通过在几何变化空间而非完整状态空间中进行学习与规划，仅预测目标相关的位姿、角度及尺度变化。理论分析表明该方法足以实现最优决策，实验证明其在多个几何规划任务中实现了高成功率，且具备较高的数据效率。</p>
+<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>
+<li>ChangeJEPA通过预测几何变化空间中的累积位姿、角度和尺度变化进行学习与规划，有效提升了规划效率与任务相关性。<br><small>摘要依据：During training, ChangeJEPA uses visual observations and action sequences to predict only cumulative changes in position, angle, and apparent scale measured directly from RGB trajectories.</small></li>
+<li>该方法在多种几何规划任务中表现优异，仅使用极少量的标量预测即可达到97.81%的平均规划成功率。<br><small>摘要依据：With only two to six predicted scalars per horizon, ChangeJEPA achieves 97.81% mean planning success across TwoRoom, PushT, Reacher, and Cube.</small></li>
+</ul>
+<p><strong>AI 主题：</strong>世界模型</p>
+<p><strong>原文摘要节选：</strong>A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches its goal. Joint-embedding predictive architectures (JEPAs) abstract away pixel-level detail, yet predicting future embeddings can still reward a model for reproducing static scene features that do little to distinguish the outcomes of different actions. We theoretically show that, for a class of geometric planning tasks, predicting task-relevant changes alone is sufficient to recover the same plan rankings and optimal decisions as predicting full future states. Building on this result, we introduce ChangeJEPA, a world model that learns and plans in the same space of geometric changes. During training, ChangeJEPA uses visual observations and action sequences to predict…</p>
+<p><a href="https://arxiv.org/abs/2612.32781">论文原文</a> · <a href="https://arxiv.org/pdf/2612.32781">PDF</a> · <a href="https://huggingface.co/papers/2612.32781">讨论与热度</a> · <a href="https://github.com/1e12Leon/ChangeJEPA">代码</a></p><hr></body></html>

@@ -1,0 +1,17 @@
+{
+  "overview": "针对现有开源视觉语言模型在机器人任务中记忆与推理能力不足的问题，作者提出了WoRV-0模型。该模型通过模拟训练，利用自适应关键姿态作为文本动作表示，具备记忆已消失信息、从动作结果推理规则并控制机器人的能力。实验结果显示，该模型在RoboMME、Mind2Act及LIBERO-PRO等基准测试中表现优异，并显著降低了训练所需的算力成本。",
+  "highlights": [
+    {
+      "text": "WoRV-0模型能够有效记忆不可见信息并从动作结果中进行推理，通过自适应关键姿态控制机器人。",
+      "evidence": "It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback."
+    },
+    {
+      "text": "该模型在经过少量模拟演示数据训练后，在多项机器人控制基准任务中实现了高成功率，且训练成本远低于现有方法。",
+      "evidence": "After just 401 H200 GPU-hours of supervised robot training on 26K simulated demonstrations, a single checkpoint achieves 93.1% success on RoboMME, scores 33.8 on the Mind2Act World Clean validation split and reaches 71.5% success on LIBERO-PRO."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "推理"
+  ]
+}

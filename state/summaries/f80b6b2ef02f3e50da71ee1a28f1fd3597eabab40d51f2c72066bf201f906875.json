@@ -1,0 +1,14 @@
+{
+  "overview": "针对机器人自主定位在恶劣环境及传感器故障下存在的漂移与鲁棒性问题，本文提出了一种名为MotionShield的即插即用框架。该方法通过从正常轨迹中学习刚体运动的物理先验知识，并结合统计一致性门控机制，在传感器失效时利用运动先验辅助轨迹估计，从而在不进行传感器特定重训练的前提下提升定位的鲁棒性。在多种机器人平台上的实验验证了该方法的有效性。",
+  "highlights": [
+    {
+      "text": "提出了一种名为MotionShield的即插即用框架，通过学习刚体运动的物理先验来增强机器人轨迹估计的鲁棒性，且无需针对特定传感器进行重训练。",
+      "evidence": "we present MotionShield, a plug-and-play framework that learns the physics knowledge of rigid-body motion from healthy trajectories, requiring no sensor-specific retraining."
+    },
+    {
+      "text": "该方法通过统计一致性门控机制，在正常条件下保护估计器免受错误先验的影响，并在传感器失效时通过融合先验信息确保估计的稳健性。",
+      "evidence": "a statistical consistency gate, which operates in two modes: under nominal conditions, it shields the estimator from inaccurate learned priors, and during sensor outages, it couples the prior with current estimation to make the trajectory estimation more robust."
+    }
+  ],
+  "tags": []
+}

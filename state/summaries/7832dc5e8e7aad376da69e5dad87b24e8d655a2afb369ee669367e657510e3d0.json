@@ -1,0 +1,17 @@
+{
+  "overview": "针对机器人使用代理（RUA）在强化学习训练中存在的学习效率低和泛化能力不足的问题，本文提出了GoodRUA。该方法通过动态分配训练预算以获取更具信息量的学习信号，引入纠正性在线策略蒸馏以克服复杂任务中的冷启动问题，并结合组一致视觉增强技术提升泛化性。实验表明，GoodRUA显著提高了训练效率，并在多个LIBERO测试基准中超越了现有基线。",
+  "highlights": [
+    {
+      "text": "提出一种动态预算分配与纠正性在线策略蒸馏方案，有效解决机器人代理训练中的效率与探索冷启动难题。",
+      "evidence": "Specifically, we dynamically allocate rollout budgets toward layouts that are likely to yield informative learning signals. To address the exploration cold-start problem on challenging tasks, we employ corrective on-policy distillation, in which a teacher provides corrections at intermediate states of unsuccessful student-generated trajectories to bootstrap autonomous exploration."
+    },
+    {
+      "text": "GoodRUA显著提升了学习效率，在相同更新次数下实现了对基准模型大幅的训练加速。",
+      "evidence": "Compared with Fast-RUA under the same model initialization and number of RL updates, GoodRUA increases the proportion of informative rollout groups from 17.9% to 51.0%, achieving a 3.37times speedup in rollout collection and a 2.42times speedup in overall online training."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "强化学习"
+  ]
+}

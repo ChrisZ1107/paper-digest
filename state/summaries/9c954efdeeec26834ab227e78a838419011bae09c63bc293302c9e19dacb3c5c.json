@@ -1,0 +1,17 @@
+{
+  "overview": "针对足式机器人控制器评估标准不统一的问题，作者提出了OpenMotion框架。该框架定义了统一的观测、命令接口及评估规范，旨在支持模型预测控制、强化学习和动作模仿等多种方法的开发与对比。通过在多款双足机器人上的仿真实验，该研究验证了该框架在比较不同策略性能及优化训练配置方面的有效性，并为针对特定任务选择和重用控制器配置提供了参考。",
+  "highlights": [
+    {
+      "text": "OpenMotion提供了一个统一的开源框架，通过规范化观测输入和控制输出，使研究人员能够基于相同条件对不同足式机器人控制器进行评估与对比。",
+      "evidence": "OpenMotion specifies what each controller observes and how its outputs drive the robot. These specifications let researchers exchange compatible controllers on the same robot, repeat trials from matched initial states and compare the resulting trajectories."
+    },
+    {
+      "text": "研究表明，通过系统性地调整训练预算、感知输入及预测范围，可以获取特定任务下的最优训练配置，并显著提升机器人的运动跟踪精度。",
+      "evidence": "On a walking sequence, extending the policy horizon reduced the root mean square error in joint angles by 74.5%. From these comparisons we derived reference training configurations for velocity control and motion tracking."
+    }
+  ],
+  "tags": [
+    "足式运动",
+    "人形机器人"
+  ]
+}

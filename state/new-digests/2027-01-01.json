@@ -1,0 +1,200 @@
+{
+  "date": "2027-01-01",
+  "timestamp": "2027-01-01T09:02:40.718741+08:00",
+  "title": "2027-01-01 每日新论文 5",
+  "slug": "2027-01-01-new",
+  "papers": [
+    {
+      "id": "2612.47947",
+      "title": "OpenMotion: Open Infrastructure for Building and Benchmarking Legged Controllers",
+      "abstract": "Choosing a controller for a legged robot requires knowing how it performs on the intended task. Comparing controllers is difficult when each study uses a different robot model, command interface or definition of success. We present OpenMotion, an open framework for building, reusing and evaluating legged controllers under common test conditions. For analytical feedback, model-based optimization, reinforcement learning and motion imitation, OpenMotion specifies what each controller observes and how its outputs drive the robot. These specifications let researchers exchange compatible controllers on the same robot, repeat trials from matched initial states and compare the resulting trajectories. We used OpenMotion to evaluate walking policies in 4,500 simulation trials across 6 tasks on 8 bipeds. On Unitree G1, two policies shared the same steering rule, yet the policy with the higher overall completion rate completed fewer trials on rough terrain. To identify training choices suited to different tasks, we varied the training budget and sensing for velocity control and the prediction horizon for whole-body tracking on G1. On a walking sequence, extending the policy horizon reduced the root mean square error in joint angles by 74.5%. From these comparisons we derived reference training configurations for velocity control and motion tracking. We reused the tracking configuration to train a separate policy for each of 6 motions, including turns, crouches and jogging, and G1 completed all test trials on each motion. These findings support selecting controllers by task and reusing training settings across motions.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-31",
+      "date_label": "公告",
+      "age_days": 0.8351935039467593,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.56978,
+      "growth": null,
+      "score": 3.704,
+      "rule_tags": [
+        "强化学习",
+        "足式运动"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对足式机器人控制器评估标准不统一的问题，作者提出了OpenMotion框架。该框架定义了统一的观测、命令接口及评估规范，旨在支持模型预测控制、强化学习和动作模仿等多种方法的开发与对比。通过在多款双足机器人上的仿真实验，该研究验证了该框架在比较不同策略性能及优化训练配置方面的有效性，并为针对特定任务选择和重用控制器配置提供了参考。",
+        "highlights": [
+          {
+            "text": "OpenMotion提供了一个统一的开源框架，通过规范化观测输入和控制输出，使研究人员能够基于相同条件对不同足式机器人控制器进行评估与对比。",
+            "evidence": "OpenMotion specifies what each controller observes and how its outputs drive the robot. These specifications let researchers exchange compatible controllers on the same robot, repeat trials from matched initial states and compare the resulting trajectories."
+          },
+          {
+            "text": "研究表明，通过系统性地调整训练预算、感知输入及预测范围，可以获取特定任务下的最优训练配置，并显著提升机器人的运动跟踪精度。",
+            "evidence": "On a walking sequence, extending the policy horizon reduced the root mean square error in joint angles by 74.5%. From these comparisons we derived reference training configurations for velocity control and motion tracking."
+          }
+        ],
+        "tags": [
+          "足式运动",
+          "人形机器人"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.47917",
+      "title": "RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks",
+      "abstract": "Deploying general-purpose service robots in everyday environments requires solving diverse, long-horizon tasks reliably with practical amounts of demonstration data. Monolithic end-to-end policies struggle with long-horizon compounding errors, whereas purely symbolic pipelines lack perceptual and execution adaptability. We present RoGeTA(Robot General Task AI), a hierarchical Real-to-Sim-to-Real agentic AI framework that integrates task data acquisition, physics-based scene virtualization, and physically grounded execution. Rather than relying on a single end-to-end policy for every decision, RoGeTA combines large language and vision-language models (LLMs/VLMs) for high-level recognition, planning, and monitoring with a hybrid primitive skill library integrating conventional robotics (navigation, kinematics, motion planning) and vision-language-action, imitation, and reinforcement learning (VLA/IL/RL) policies, guarded by an agentic physical harness. Three core modules-Task Extraction, Scene Virtualization, and Task Execution-form a closed loop connecting a full-scale daily Living Lab with articulated, domain-randomized digital twins. In simulated mobile manipulation evaluations, hierarchical decomposition substantially outperforms end-to-end visuomotor policies in both reliability and execution efficiency, enabling even compact learned skills to succeed consistently. On a physical mobile bimanual manipulator in the Living Lab, the integrated system achieves over 90% success across table clearing and multi-stage long-horizon recycling and fetch-and-deliver tasks.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-31",
+      "date_label": "公告",
+      "age_days": 0.8351935039467593,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.51884,
+      "growth": null,
+      "score": 3.372,
+      "rule_tags": [
+        "强化学习",
+        "导航",
+        "Sim-to-Real",
+        "视觉语言动作"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对通用服务机器人在复杂任务中面临的长周期决策失误及感知适应性不足问题，本文提出了RoGeTA分层AI框架。该框架整合了任务提取、场景虚拟化与任务执行模块，通过LLM/VLM进行高层规划，并结合传统机器人学方法与强化学习/模仿学习技能库实现执行。作者声称该方法在模拟和真实环境下均表现出更高的成功率与执行效率。",
+        "highlights": [
+          {
+            "text": "RoGeTA框架通过结合高层语言视觉模型与多源机器人技能库，有效提升了执行的可靠性与效率。",
+            "evidence": "Rather than relying on a single end-to-end policy for every decision, RoGeTA combines large language and vision-language models (LLMs/VLMs) for high-level recognition, planning, and monitoring with a hybrid primitive skill library integrating conventional robotics (navigation, kinematics, motion planning) and vision-language-action, imitation, and reinforcement learning (VLA/IL/RL) policies, guarded by an agentic physical harness."
+          },
+          {
+            "text": "在真实物理环境的复杂多阶段任务中，该集成系统实现了超过90%的成功率。",
+            "evidence": "On a physical mobile bimanual manipulator in the Living Lab, the integrated system achieves over 90% success across table clearing and multi-stage long-horizon recycling and fetch-and-deliver tasks."
+          }
+        ],
+        "tags": [
+          "强化学习",
+          "模仿学习",
+          "机器人操作",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.47924",
+      "title": "Beyond Redundancy: A Learned Rigid-Body Motion Prior as a Safety Net for Odometry",
+      "abstract": "Robust trajectory estimation is crucial for autonomous robot localization under aggressive motion and unreliable sensing. Existing odometry systems often drift in dynamic environments, such as under illumination variations, in low-texture settings, or during aggressive maneuvers. Classical redundancy-based methods struggle with unmodeled dynamic disturbances and transient total outages. In contrast, learning-based remedies often incur prohibitive latency and negative transfer that corrupts otherwise healthy front-ends. To address these challenges, we present MotionShield, a plug-and-play framework that learns the physics knowledge of rigid-body motion from healthy trajectories, requiring no sensor-specific retraining. At the core of MotionShield are: 1) a learning module that captures kinematics from prior motion; 2) a statistical consistency gate, which operates in two modes: under nominal conditions, it shields the estimator from inaccurate learned priors, and during sensor outages, it couples the prior with current estimation to make the trajectory estimation more robust. Extensive experiments on aerial, wheeled, and legged robots, wearable devices, and multi-modal front-ends across diverse environments demonstrate the effectiveness of MotionShield. Our method suggests that the most reliable prior is not a specific modality, but the motion itself (the code will be released soon).",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-31",
+      "date_label": "公告",
+      "age_days": 0.8351935039467593,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.51171,
+      "growth": null,
+      "score": 3.326,
+      "rule_tags": [
+        "足式运动"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对机器人自主定位在恶劣环境及传感器故障下存在的漂移与鲁棒性问题，本文提出了一种名为MotionShield的即插即用框架。该方法通过从正常轨迹中学习刚体运动的物理先验知识，并结合统计一致性门控机制，在传感器失效时利用运动先验辅助轨迹估计，从而在不进行传感器特定重训练的前提下提升定位的鲁棒性。在多种机器人平台上的实验验证了该方法的有效性。",
+        "highlights": [
+          {
+            "text": "提出了一种名为MotionShield的即插即用框架，通过学习刚体运动的物理先验来增强机器人轨迹估计的鲁棒性，且无需针对特定传感器进行重训练。",
+            "evidence": "we present MotionShield, a plug-and-play framework that learns the physics knowledge of rigid-body motion from healthy trajectories, requiring no sensor-specific retraining."
+          },
+          {
+            "text": "该方法通过统计一致性门控机制，在正常条件下保护估计器免受错误先验的影响，并在传感器失效时通过融合先验信息确保估计的稳健性。",
+            "evidence": "a statistical consistency gate, which operates in two modes: under nominal conditions, it shields the estimator from inaccurate learned priors, and during sensor outages, it couples the prior with current estimation to make the trajectory estimation more robust."
+          }
+        ],
+        "tags": [],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.48841",
+      "title": "More is different: Asymmetric kinematics unlocks scaling law of agile multi-legged locomotion",
+      "abstract": "Animals with six or more legs constitute much of terrestrial animal diversity, yet the pursuit of agility in robotics has largely focused on machines with two or four legs. The benefits of additional legs are commonly attributed to stability and robustness, leaving fundamental questions unresolved: Can additional legs make robots faster and more adaptable, and how do these benefits depend on environmental conditions? Here, we develop a physics-designed control framework integrating geometric and statistical mechanics to uncover controllers that emerge with increasing morphological complexity. We demonstrate that conventional control symmetries constrain the locomotor benefits of additional legs and that breaking these symmetries fundamentally changes how locomotion speed scales with leg number. On flat terrain, appropriately coordinating contralateral and ipsilateral asymmetries enables approximately linear growth in speed with leg number over the investigated range, with an 8-legged robot moving at more than double the speed of a 4-legged robot, whereas symmetric controllers exhibit diminishing returns. The optimal asymmetries are environment-dependent. Our framework regulates these asymmetries, allowing a hexapod to maintain or even exceed its flat-terrain speed across challenging environments, including shallow granular media, dense vegetation, and blown-in attic insulation. By comparison, a simulation-trained reinforcement learning policy and conventional symmetric controllers degrade substantially on previously uncharacterized terrain. Coupling these physics principles with machine learning enables adaptive gait selection on unfamiliar terrain. These findings identify limb coordination as a key determinant of how morphological complexity translates into locomotor performance, establishing a predictive foundation for environment-specific co-design of robot morphology and control.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-31",
+      "date_label": "公告",
+      "age_days": 0.8351935039467593,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.49897,
+      "growth": null,
+      "score": 3.243,
+      "rule_tags": [
+        "强化学习",
+        "足式运动"
+      ],
+      "summary_status": "Gemini 暂不可用，显示规则标签与原文摘要。"
+    },
+    {
+      "id": "2612.47935",
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "abstract": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing hierarchical RUAs still face instruction mismatch, frequent and costly VLM verification, and poor failure recovery in novel scenes. To address these issues, we present Reflex-RUA, an efficient hierarchical RUA built on three core designs. First, a fast-slow mixture-of-policies routes routine manipulation to ReflexWAM, a world-action model trained on 1.56M fine-grained subtasks, and switches to a slow VLM-driven 3D-grounded branch for error recovery, stalls, and precision-critical steps. Second, a learnable wrapper of two lightweight VLMs reduces VLM overhead during execution: an advisor supplies in-distribution subtask phrasing to prevent costly retries, while a fast judge monitors execution on the fly and wakes System 2 only when needed. Third, offline recursive co-evolution improves the system iteratively: an external agent diagnoses failures to refine harness strategies and its own diagnosis process, while data flywheels retrain both wrapper models from closed-loop rollouts. Our framework offers two modes: in Reflex-RUA-Turbo, System 2 decides when to use each branch for peak accuracy, whereas Reflex-RUA-Flash defaults to the fast branch and turns to the slow branch only upon execution errors, failures, or stalls. On RoboDojo, Reflex-RUA-Turbo achieves 80.1% success and an 83.5 progress score across all five dimensions, cutting API cost by 86.9% over RoboProbe and by 31.9% over HexaShell. Reflex-RUA-Flash reaches 71.5% success and a 77.6 progress score while cutting API cost by 69.7% and runtime by 31.6% compared to HexaShell.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-31",
+      "date_label": "公告",
+      "age_days": 0.8351935039467593,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.49889,
+      "growth": null,
+      "score": 3.243,
+      "rule_tags": [],
+      "summary_status": "Gemini 暂不可用，显示规则标签与原文摘要。"
+    }
+  ],
+  "candidate_count": 656,
+  "personalization_note": "已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。",
+  "html": "<h1>2027-01-01 每日新论文 5</h1>\n<p>机器人 · 强化学习 · 通用 AI</p>\n<p>生成时间：2027-01-01 09:02 CST。从 656 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>\n<p>本栏优先收录最近发布且未出现在近期日报的 arXiv 论文，不按热度排序；相关性分用于结合你的 Zotero 收藏偏好。</p>\n<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>\n<p>本次合格候选不足 10 篇，实际收录 5 篇。</p>\n<h2>1. OpenMotion: Open Infrastructure for Building and Benchmarking Legged Controllers</h2>\n<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-31 · 综合分 3.70</p>\n<p>Zotero 摘要相关性：0.570（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · 足式运动</p>\n<p><strong>中文概述：</strong>针对足式机器人控制器评估标准不统一的问题，作者提出了OpenMotion框架。该框架定义了统一的观测、命令接口及评估规范，旨在支持模型预测控制、强化学习和动作模仿等多种方法的开发与对比。通过在多款双足机器人上的仿真实验，该研究验证了该框架在比较不同策略性能及优化训练配置方面的有效性，并为针对特定任务选择和重用控制器配置提供了参考。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>OpenMotion提供了一个统一的开源框架，通过规范化观测输入和控制输出，使研究人员能够基于相同条件对不同足式机器人控制器进行评估与对比。<br><small>摘要依据：OpenMotion specifies what each controller observes and how its outputs drive the robot. These specifications let researchers exchange compatible controllers on the same robot, repeat trials from matched initial states and compare the resulting trajectories.</small></li>\n<li>研究表明，通过系统性地调整训练预算、感知输入及预测范围，可以获取特定任务下的最优训练配置，并显著提升机器人的运动跟踪精度。<br><small>摘要依据：On a walking sequence, extending the policy horizon reduced the root mean square error in joint angles by 74.5%. From these comparisons we derived reference training configurations for velocity control and motion tracking.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>足式运动 · 人形机器人</p>\n<p><strong>原文摘要节选：</strong>Choosing a controller for a legged robot requires knowing how it performs on the intended task. Comparing controllers is difficult when each study uses a different robot model, command interface or definition of success. We present OpenMotion, an open framework for building, reusing and evaluating legged controllers under common test conditions. For analytical feedback, model-based optimization, reinforcement learning and motion imitation, OpenMotion specifies what each controller observes and how its outputs drive the robot. These specifications let researchers exchange compatible controllers on the same robot, repeat trials from matched initial states and compare the resulting trajectories. We used OpenMotion to evaluate walking policies in 4,500 simulation trials across 6 tasks on 8…</p>\n<p><a href=\"https://arxiv.org/abs/2612.47947\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.47947\">PDF</a></p><hr>\n<h2>2. RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks</h2>\n<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-31 · 综合分 3.37</p>\n<p>Zotero 摘要相关性：0.519（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · 导航 · Sim-to-Real · 视觉语言动作</p>\n<p><strong>中文概述：</strong>针对通用服务机器人在复杂任务中面临的长周期决策失误及感知适应性不足问题，本文提出了RoGeTA分层AI框架。该框架整合了任务提取、场景虚拟化与任务执行模块，通过LLM/VLM进行高层规划，并结合传统机器人学方法与强化学习/模仿学习技能库实现执行。作者声称该方法在模拟和真实环境下均表现出更高的成功率与执行效率。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>RoGeTA框架通过结合高层语言视觉模型与多源机器人技能库，有效提升了执行的可靠性与效率。<br><small>摘要依据：Rather than relying on a single end-to-end policy for every decision, RoGeTA combines large language and vision-language models (LLMs/VLMs) for high-level recognition, planning, and monitoring with a hybrid primitive skill library integrating conventional robotics (navigation, kinematics, motion planning) and vision-language-action, imitation, and reinforcement learning (VLA/IL/RL) policies, guarded by an agentic physical harness.</small></li>\n<li>在真实物理环境的复杂多阶段任务中，该集成系统实现了超过90%的成功率。<br><small>摘要依据：On a physical mobile bimanual manipulator in the Living Lab, the integrated system achieves over 90% success across table clearing and multi-stage long-horizon recycling and fetch-and-deliver tasks.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>强化学习 · 模仿学习 · 机器人操作 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>Deploying general-purpose service robots in everyday environments requires solving diverse, long-horizon tasks reliably with practical amounts of demonstration data. Monolithic end-to-end policies struggle with long-horizon compounding errors, whereas purely symbolic pipelines lack perceptual and execution adaptability. We present RoGeTA(Robot General Task AI), a hierarchical Real-to-Sim-to-Real agentic AI framework that integrates task data acquisition, physics-based scene virtualization, and physically grounded execution. Rather than relying on a single end-to-end policy for every decision, RoGeTA combines large language and vision-language models (LLMs/VLMs) for high-level recognition, planning, and monitoring with a hybrid primitive skill library integrating conventional robotics…</p>\n<p><a href=\"https://arxiv.org/abs/2612.47917\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.47917\">PDF</a></p><hr>\n<h2>3. Beyond Redundancy: A Learned Rigid-Body Motion Prior as a Safety Net for Odometry</h2>\n<p><strong>机器人</strong> · 公告 2026-12-31 · 综合分 3.33</p>\n<p>Zotero 摘要相关性：0.512（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>足式运动</p>\n<p><strong>中文概述：</strong>针对机器人自主定位在恶劣环境及传感器故障下存在的漂移与鲁棒性问题，本文提出了一种名为MotionShield的即插即用框架。该方法通过从正常轨迹中学习刚体运动的物理先验知识，并结合统计一致性门控机制，在传感器失效时利用运动先验辅助轨迹估计，从而在不进行传感器特定重训练的前提下提升定位的鲁棒性。在多种机器人平台上的实验验证了该方法的有效性。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出了一种名为MotionShield的即插即用框架，通过学习刚体运动的物理先验来增强机器人轨迹估计的鲁棒性，且无需针对特定传感器进行重训练。<br><small>摘要依据：we present MotionShield, a plug-and-play framework that learns the physics knowledge of rigid-body motion from healthy trajectories, requiring no sensor-specific retraining.</small></li>\n<li>该方法通过统计一致性门控机制，在正常条件下保护估计器免受错误先验的影响，并在传感器失效时通过融合先验信息确保估计的稳健性。<br><small>摘要依据：a statistical consistency gate, which operates in two modes: under nominal conditions, it shields the estimator from inaccurate learned priors, and during sensor outages, it couples the prior with current estimation to make the trajectory estimation more robust.</small></li>\n</ul>\n<p><strong>原文摘要节选：</strong>Robust trajectory estimation is crucial for autonomous robot localization under aggressive motion and unreliable sensing. Existing odometry systems often drift in dynamic environments, such as under illumination variations, in low-texture settings, or during aggressive maneuvers. Classical redundancy-based methods struggle with unmodeled dynamic disturbances and transient total outages. In contrast, learning-based remedies often incur prohibitive latency and negative transfer that corrupts otherwise healthy front-ends. To address these challenges, we present MotionShield, a plug-and-play framework that learns the physics knowledge of rigid-body motion from healthy trajectories, requiring no sensor-specific retraining. At the core of MotionShield are: 1) a learning module that captures…</p>\n<p><a href=\"https://arxiv.org/abs/2612.47924\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.47924\">PDF</a></p><hr>\n<h2>4. More is different: Asymmetric kinematics unlocks scaling law of agile multi-legged locomotion</h2>\n<p><strong>机器人 / 强化学习</strong> · 公告 2026-12-31 · 综合分 3.24</p>\n<p>Zotero 摘要相关性：0.499（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · 足式运动</p>\n<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>\n<p><strong>原文摘要节选：</strong>Animals with six or more legs constitute much of terrestrial animal diversity, yet the pursuit of agility in robotics has largely focused on machines with two or four legs. The benefits of additional legs are commonly attributed to stability and robustness, leaving fundamental questions unresolved: Can additional legs make robots faster and more adaptable, and how do these benefits depend on environmental conditions? Here, we develop a physics-designed control framework integrating geometric and statistical mechanics to uncover controllers that emerge with increasing morphological complexity. We demonstrate that conventional control symmetries constrain the locomotor benefits of additional legs and that breaking these symmetries fundamentally changes how locomotion speed scales with leg…</p>\n<p><a href=\"https://arxiv.org/abs/2612.48841\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.48841\">PDF</a></p><hr>\n<h2>5. Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies</h2>\n<p><strong>机器人</strong> · 公告 2026-12-31 · 综合分 3.24</p>\n<p>Zotero 摘要相关性：0.499（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p>Gemini 暂不可用，显示规则标签与原文摘要。</p>\n<p><strong>原文摘要节选：</strong>Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing hierarchical RUAs still face instruction mismatch, frequent and costly VLM verification, and poor failure recovery in novel scenes. To address these issues, we present Reflex-RUA, an efficient hierarchical RUA built on three core designs. First, a fast-slow mixture-of-policies routes routine manipulation to ReflexWAM, a world-action model trained on 1.56M fine-grained subtasks, and switches to a slow VLM-driven 3D-grounded branch for error recovery, stalls, and…</p>\n<p><a href=\"https://arxiv.org/abs/2612.47935\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.47935\">PDF</a></p><hr>"
+}

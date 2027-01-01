@@ -7257,7 +7257,9 @@
         {
           "id": "2612.41421",
           "title": "Learning to Trade Efficiently with Financial World Models (Dec 2026)",
-          "url": "https://arxiv.org/abs/2612.41421"
+          "url": "https://arxiv.org/abs/2612.41421",
+          "abstract": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite known downstream objectives and readily available supervision, the signal-to-noise ratio is exceptionally low. We derive an optimal compute allocation between task-agnostic predictive learning and task-specific policy learning under a local gradient-estimation criterion, showing that the separation can be computationally advantageous even without improving the signal-to-noise ratio of the task-specific objective. We introduce LeJEPA-WM, a financial world model that autoregressively predicts pretrained, frozen market representations, and subsequently train a lightweight policy head to maximize portfolio Sharpe ratio net of transaction costs. Across ten years of backtesting with a robust transaction cost model, our approach achieves higher out-of-sample Sharpe ratios than both direct supervision and a return-prediction baseline at a fraction of their training compute at their largest evaluated compute budgets.",
+          "abstract_zh": "在固定的计算预算下，学习预测世界能否比直接学习行动表现得更好？我们探讨了金融市场中的这一问题，在金融市场中，决策可以分解为预测市场结果和根据这些知识优化投资组合。尽管具有明确的下游目标和现成的监督信号，但其信噪比极低。我们在局部梯度估计准则下推导了任务无关预测学习与任务特定策略学习之间的最优计算分配，表明即使在不提高任务特定目标信噪比的情况下，这种分离在计算上也是有利的。我们引入了LeJEPA-WM，这是一种金融世界模型，它通过自回归方式预测预训练且冻结的市场表征，随后训练一个轻量级策略头以最大化扣除交易成本后的投资组合夏普比率。通过使用稳健交易成本模型进行十年的回测，我们的方法在最大评估计算预算下，比直接监督方法和收益预测基准取得了更高的样本外夏普比率，且仅消耗了它们训练计算量的一小部分。"
         }
       ]
     },
@@ -7275,17 +7277,23 @@
         {
           "id": "2602.04770",
           "title": "2602.04770",
-          "url": "https://arxiv.org/abs/2602.04770"
+          "url": "https://arxiv.org/abs/2602.04770",
+          "abstract": "Generative modeling can be formulated as learning a mapping f such that its pushforward distribution matches the data distribution. The pushforward behavior can be carried out iteratively at inference time, e.g., in diffusion/flow-based models. In this paper, we propose Drifting Models, a new generative modeling paradigm that evolves the pushforward distribution during training and naturally admits one-step inference. We introduce a drifting field that governs the sample movement and achieves equilibrium when the distributions match. This leads to a training objective that allows the neural network optimizer to evolve the distribution. In experiments, our one-step generator achieves state-of-the-art one-step results on ImageNet 256x256, with FID 1.54 in latent space and 1.61 in pixel space. We hope that our work opens up new opportunities for high-quality one-step generation.",
+          "abstract_zh": "生成建模可以表述为学习一个映射 f，使得其前推分布与数据分布相匹配。这种前推行为可以在推理时迭代执行，例如在扩散模型或基于流的模型中。在本文中，我们提出了漂移模型（Drifting Models），这是一种新的生成建模范式，它在训练过程中演化前推分布，并自然地支持单步推理。我们引入了一个控制样本运动的漂移场，并在分布匹配时达到平衡。这带来了一个训练目标，允许神经网络优化器对分布进行演化。实验表明，我们的单步生成器在 ImageNet 256x256 上取得了最先进的单步结果，潜在空间中的 FID 为 1.54，像素空间中的 FID 为 1.61。我们希望这项工作能为高质量的单步生成开辟新的机会。"
         },
         {
           "id": "2603.19312",
           "title": "2603.19312",
-          "url": "https://arxiv.org/abs/2603.19312"
+          "url": "https://arxiv.org/abs/2603.19312",
+          "abstract": "Joint Embedding Predictive Architectures (JEPAs) offer a compelling framework for learning world models in compact latent spaces, yet existing methods remain fragile, relying on complex multi-term losses, exponential moving averages, pre-trained encoders, or auxiliary supervision to avoid representation collapse. In this work, we introduce LeWorldModel (LeWM), the first JEPA that trains stably end-to-end from raw pixels using only two loss terms: a next-embedding prediction loss and a regularizer enforcing Gaussian-distributed latent embeddings. This reduces tunable loss hyperparameters from six to one compared to the only existing end-to-end alternative. With ~15M parameters trainable on a single GPU in a few hours, LeWM plans up to 48x faster than foundation-model-based world models while remaining competitive across diverse 2D and 3D control tasks. Beyond control, we show that LeWM's latent space encodes meaningful physical structure through probing of physical quantities. Surprise evaluation confirms that the model reliably detects physically implausible events.",
+          "abstract_zh": "联合嵌入预测架构（JEPA）为在紧凑潜在空间中学习世界模型提供了一个引人注目的框架，然而现有方法仍然脆弱，依赖于复杂的多项损失函数、指数移动平均、预训练编码器或辅助监督来避免表征坍缩。在这项工作中，我们引入了LeWorldModel（LeWM），这是第一个仅使用两项损失函数——下一嵌入预测损失和强制高斯分布潜在嵌入的正则化项——就能从原始像素端到端稳定训练的JEPA。与现有的唯一端到端替代方案相比，这将其可调损失超参数从六个减少到了一个。LeWM拥有约1500万个参数，可在单块GPU上数小时内完成训练，其规划速度比基于基础模型的世界模型快达48倍，同时在各种2D和3D控制任务中保持了竞争力。在控制任务之外，我们证明了LeWM的潜在空间通过对物理量的探测，编码了有意义的物理结构。惊喜度评估证实，该模型能够可靠地检测到物理上不可信的事件。"
         },
         {
           "id": "2602.15922",
           "title": "2602.15922",
-          "url": "https://arxiv.org/abs/2602.15922"
+          "url": "https://arxiv.org/abs/2602.15922",
+          "abstract": "State-of-the-art Vision-Language-Action (VLA) models excel at semantic generalization but struggle to generalize to unseen physical motions in novel environments. We introduce DreamZero, a World Action Model (WAM) built upon a pretrained video diffusion backbone. Unlike VLAs, WAMs learn physical dynamics by predicting future world states and actions, using video as a dense representation of how the world evolves. By jointly modeling video and action, DreamZero learns diverse skills effectively from heterogeneous robot data without relying on repetitive demonstrations. This results in over 2x improvement in generalization to new tasks and environments compared to state-of-the-art VLAs in real robot experiments. Crucially, through model and system optimizations, we enable a 14B autoregressive video diffusion model to perform real-time closed-loop control at 7Hz. Finally, we demonstrate two forms of cross-embodiment transfer: video-only demonstrations from other robots or humans yield a relative improvement of over 42% on unseen task performance with just 10-20 minutes of data. More surprisingly, DreamZero enables few-shot embodiment adaptation, transferring to a new embodiment with only 30 minutes of play data while retaining zero-shot generalization.",
+          "abstract_zh": "最先进的视觉-语言-动作（VLA）模型在语义泛化方面表现出色，但在新颖环境中泛化到未见过的物理运动时却面临困难。我们引入了DreamZero，这是一个基于预训练视频扩散主干构建的世界动作模型（WAM）。与VLA不同，WAM通过预测未来的世界状态和动作来学习物理动力学，利用视频作为世界演变的密集表征。通过联合建模视频和动作，DreamZero能够从异构机器人数据中有效学习多种技能，而无需依赖重复的演示。在真实机器人实验中，这使得其在对新任务和环境的泛化能力上比最先进的VLA提升了超过2倍。关键在于，通过模型和系统优化，我们实现了14B自回归视频扩散模型以7Hz的频率进行实时闭环控制。最后，我们展示了两种形式的跨具身迁移：来自其他机器人或人类的纯视频演示，仅需10-20分钟的数据，即可在未见任务的表现上带来超过42%的相对提升。更令人惊讶的是，DreamZero实现了少样本具身适应，仅需30分钟的探索数据即可迁移到新的具身，同时保留了零样本泛化能力。"
         },
         {
           "id": "2602.20021",
@@ -7295,12 +7303,16 @@
         {
           "id": "2603.28052",
           "title": "2603.28052",
-          "url": "https://arxiv.org/abs/2603.28052"
+          "url": "https://arxiv.org/abs/2603.28052",
+          "abstract": "The performance of large language model (LLM) systems depends not only on model weights, but also on their harness: the code that determines what information to store, retrieve, and present to the model. Yet harnesses are still designed largely by hand, and existing text optimizers are poorly matched to this setting because they compress feedback too aggressively. We introduce Meta-Harness, an outer-loop system that searches over harness code for LLM applications. It uses an agentic proposer that accesses the source code, scores, and execution traces of all prior candidates through a filesystem. On online text classification, Meta-Harness improves over a state-of-the-art context management system by 7.7 points while using 4x fewer context tokens. On retrieval-augmented math reasoning, a single discovered harness improves accuracy on 200 IMO-level problems by 4.7 points on average across five held-out models. On agentic coding, discovered harnesses surpass the best hand-engineered baselines on TerminalBench-2. Together, these results show that richer access to prior experience can enable automated harness engineering.",
+          "abstract_zh": "大型语言模型（LLM）系统的性能不仅取决于模型权重，还取决于它们的工具包（harness）：即决定存储、检索并呈现给模型哪些信息的代码。然而，工具包目前主要仍通过人工设计，而现有的文本优化器由于对反馈的压缩过于激进，与此场景匹配度不高。我们引入了Meta-Harness，这是一个在外循环中搜索LLM应用程序工具包代码的系统。它使用一个代理提案者，通过文件系统访问所有先前候选方案的源代码、评分和执行轨迹。在在线文本分类任务中，Meta-Harness比最先进的上下文管理系统提升了7.7个百分点，同时上下文Token的使用量减少了4倍。在检索增强数学推理任务中，通过在五个留出模型上进行评估，发现的单个工具包在200道IMO级别问题上的平均准确率提高了4.7个百分点。在代理编码任务中，发现的工具包在TerminalBench-2上超过了现有最佳的人工工程基准。总之，这些结果表明，更充分地利用先验经验可以实现自动化的工具包工程。"
         },
         {
           "id": "2512.24601",
           "title": "2512.24601",
-          "url": "https://arxiv.org/abs/2512.24601"
+          "url": "https://arxiv.org/abs/2512.24601",
+          "abstract": "We study allowing large language models (LLMs) to process arbitrarily long prompts through the lens of inference-time scaling. We propose Recursive Language Models (RLMs), a general inference paradigm that treats long prompts as part of an external environment and allows the LLM to programmatically examine, decompose, and recursively call itself over snippets of the prompt. We find that RLMs can successfully process inputs up to two orders of magnitude beyond model context windows and, even for shorter prompts, dramatically outperform the quality of vanilla frontier LLMs and common long-context and coding scaffolds (e.g., on GPT-5 by a median across the evaluated benchmarks of $26\\%$ against compaction, $130\\%$ against CodeAct with sub-calls, and $13\\%$ against Claude Code) across four diverse long-context tasks while having comparable cost. At a small scale, we post-train the first model around the RLM. Our model, RLM-Qwen3-8B, outperforms the underlying Qwen3-8B model by $28.3\\%$ on average and even approaches the quality of vanilla GPT-5 on three long-context tasks. Code is available at https://github.com/alexzhang13/rlm.",
+          "abstract_zh": "我们从推理时扩展的角度研究了如何让大语言模型（LLMs）处理任意长度的提示词。我们提出了递归语言模型（RLMs），这是一种通用的推理范式，它将长提示词视为外部环境的一部分，并允许LLM以编程方式检查、分解并在提示词片段上递归调用自身。我们发现，RLMs不仅能够成功处理超出模型上下文窗口两个数量级的输入，而且即使对于较短的提示词，其性能也显著优于普通的尖端LLMs以及常见的长上下文和编码框架（例如，在四个不同的长上下文任务上，与压缩法相比，在GPT-5上评估基准的中位数提升了26%，与带有子调用的CodeAct相比提升了130%，与Claude Code相比提升了13%），同时成本相当。在小规模范围内，我们围绕RLM进行了首个模型的后训练。我们的模型RLM-Qwen3-8B在三个长上下文任务上的表现平均比基础模型Qwen3-8B提升了28.3%，甚至接近了普通GPT-5的质量。代码可在https://github.com/alexzhang13/rlm获取。"
         },
         {
           "id": "2611.09382",
@@ -7310,7 +7322,9 @@
         {
           "id": "2612.09198",
           "title": "2612.09198",
-          "url": "https://arxiv.org/abs/2612.09198"
+          "url": "https://arxiv.org/abs/2612.09198",
+          "abstract": "This paper is an expository account of the Alpöge-Claude proof, formalized in Lean, of the Riemann hypothesis for Dirichlet L-functions.",
+          "abstract_zh": "本文是对Alpöge-Claude证明的说明性陈述，该证明已在Lean中完成形式化，旨在证明Dirichlet L-函数的黎曼猜想。"
         }
       ]
     },
@@ -7323,7 +7337,9 @@
         {
           "id": "2603.19312",
           "title": "LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels (Mar 2026)",
-          "url": "https://arxiv.org/abs/2603.19312"
+          "url": "https://arxiv.org/abs/2603.19312",
+          "abstract": "Joint Embedding Predictive Architectures (JEPAs) offer a compelling framework for learning world models in compact latent spaces, yet existing methods remain fragile, relying on complex multi-term losses, exponential moving averages, pre-trained encoders, or auxiliary supervision to avoid representation collapse. In this work, we introduce LeWorldModel (LeWM), the first JEPA that trains stably end-to-end from raw pixels using only two loss terms: a next-embedding prediction loss and a regularizer enforcing Gaussian-distributed latent embeddings. This reduces tunable loss hyperparameters from six to one compared to the only existing end-to-end alternative. With ~15M parameters trainable on a single GPU in a few hours, LeWM plans up to 48x faster than foundation-model-based world models while remaining competitive across diverse 2D and 3D control tasks. Beyond control, we show that LeWM's latent space encodes meaningful physical structure through probing of physical quantities. Surprise evaluation confirms that the model reliably detects physically implausible events.",
+          "abstract_zh": "联合嵌入预测架构 (JEPAs) 为在紧凑潜空间中学习世界模型提供了一个引人注目的框架，但现有方法仍然脆弱，依赖于复杂的多项损失、指数移动平均、预训练编码器或辅助监督来避免表征坍缩。在这项工作中，我们引入了 LeWorldModel (LeWM)，这是第一个仅使用两项损失函数——下一嵌入预测损失和强制潜嵌入呈高斯分布的正则化项——就能从原始像素端到端稳定训练的 JEPA。与目前唯一的端到端替代方案相比，这将其可调损失超参数的数量从六个减少到了一个。LeWM 的参数量约为 15M，可在单张 GPU 上于数小时内完成训练，其规划速度比基于基础模型的世界模型快达 48 倍，同时在多种 2D 和 3D 控制任务中保持了竞争力。在控制任务之外，我们通过对物理量的探测证明了 LeWM 的潜空间编码了有意义的物理结构。惊喜度评估证实，该模型能可靠地检测到物理上不可能发生的事件。"
         }
       ]
     },
@@ -7336,7 +7352,9 @@
         {
           "id": "2612.40127",
           "title": "When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains (Dec 2026)",
-          "url": "https://arxiv.org/abs/2612.40127"
+          "url": "https://arxiv.org/abs/2612.40127",
+          "abstract": "AI systems increasingly use frontier language models both to improve an answer and to judge whether it improved. This couples the optimizer to an evaluator that may share its blind spots. We introduce SlopBench, a stress test for this failure mode in open-ended conceptual domains, where no binary verifier can determine whether a revision improved the answer. SlopBench follows 50 answers written by Opus 4.8 through sixteen rounds of recursive revision and evaluates them with five Claude-family and three GPT-family judges. After sixteen rounds, Claude judges choose the deeply revised endpoint over the initial essay in 98-100% of comparisons, while GPT judges do so in 69-86%. By contrast, humans choose the deeply revised endpoint in only 8.0% of judgments -- an overwhelming divergence from frontier model preferences. SlopBench shows that whole-essay critique-revision can create a powerful improvement signal for frontier model judges even as blinded humans overwhelmingly judge the resulting writing far worse and less useful. This reversal exposes a consequential blind spot in frontier model evaluation and a concrete target for calibration. We release the code and dataset publicly.",
+          "abstract_zh": "AI系统正日益利用前沿语言模型来改进答案，并评估改进是否有效。这使得优化器与评估器耦合，而两者可能拥有共同的盲点。我们引入了SlopBench，这是一个针对开放式概念领域中这种失效模式的压力测试，在该领域中，没有二进制验证器可以确定修订是否改进了答案。SlopBench追踪了由Opus 4.8撰写的50个答案，经过十六轮递归修订，并由五个Claude系列和三个GPT系列评估器进行评估。在十六轮之后，Claude评估器在98-100%的比较中选择了深度修订后的终点而非初始文章，而GPT评估器在69-86%的比较中做出了同样的选择。相比之下，人类仅在8.0%的判断中选择深度修订后的终点——这与前沿模型的偏好存在巨大分歧。SlopBench表明，全文批判性修订即使在盲测人类认为最终写作结果变得更糟且无用得多的情况下，也能为前沿模型评估器产生强大的改进信号。这种反转揭示了前沿模型评估中一个重要的盲点，并为校准提供了一个具体的切入点。我们已公开代码和数据集。"
         }
       ]
     }

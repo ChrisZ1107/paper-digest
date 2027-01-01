@@ -1,0 +1,17 @@
+{
+  "overview": "针对电脑使用智能体在执行动作前因生成推理过程导致延迟的问题，本文提出了SkyCUA框架。该框架采用双速设计，在共享冻结骨干网络的基础上，通过学习直接动作预测来缩短响应时间。它利用思考槽和结构化头实现快速动作预测，通过蒸馏慢速模型特征减少对显式推理的依赖，并根据任务难度进行快慢策略调度。实验表明，该方法在桌面、网页及移动端任务中有效降低了推理时间，并在多步基准测试中表现出优于原生推理的性能。",
+  "highlights": [
+    {
+      "text": "SkyCUA通过双速框架，实现了在不生成显式推理过程的情况下进行直接动作预测，从而显著降低了响应延迟。",
+      "evidence": "SkyCUA reduces response times on reactive tasks and in real-time games. Across desktop, web, and mobile web tasks, it consistently reduces inference time and outperforms native reasoning on most multi-step benchmarks."
+    },
+    {
+      "text": "该框架利用快慢协作机制，将复杂步骤路由至冻结模型进行推理，并为后续快速动作生成提供简要计划。",
+      "evidence": "Third, fast-slow collaboration routes difficult steps to the frozen model to act and leave a short plan for subsequent fast steps."
+    }
+  ],
+  "tags": [
+    "视觉语言动作",
+    "推理"
+  ]
+}

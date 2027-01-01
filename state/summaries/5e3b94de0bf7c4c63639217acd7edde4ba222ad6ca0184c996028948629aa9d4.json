@@ -1,0 +1,17 @@
+{
+  "overview": "针对实时交互式世界建模中智能规划与连续生成的脱节问题，该研究提出了GWM-Elysium-v1模型。该模型结合了Omni Planner和Omni Streaming Renderer，通过统一的控制协议连接高层意图与细粒度生成，并在多任务中实现了实时全方位流式渲染。作者声称该模型在多个基准测试中优于现有的双向基础模型及专业渲染器，在提升交互连贯性和响应速度方面表现出显著效果。",
+  "highlights": [
+    {
+      "text": "提出了一种将智能体规划与实时视听生成相结合的统一世界模型架构，通过状态多模态参考序列实现了交互过程中的世界状态持久化。",
+      "evidence": "At its core, we co-design the Omni Planner and Omni Streaming Renderer around a stateful multimodal reference sequence, a unified control protocol that connects high-level intentions with fine-grained generation while preserving persistent world state across interactions."
+    },
+    {
+      "text": "通过引入分段对齐评分与预切换帧上下文机制，显著降低了交互过程中的接缝中断率。",
+      "evidence": "Furthermore, to ensure coherent and responsive interactions, we introduce segment-aligned scoring with pre-switch frame context, reducing the seam break rate from 17.5% to 0.6% across 238 multi-turn sessions"
+    }
+  ],
+  "tags": [
+    "世界模型",
+    "推理"
+  ]
+}

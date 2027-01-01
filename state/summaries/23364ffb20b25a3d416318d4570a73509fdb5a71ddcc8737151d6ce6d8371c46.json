@@ -1,0 +1,18 @@
+{
+  "overview": "针对多模态大语言模型（MLLMs）在物理理解上存在的交互缺失与泛化局限问题，本文提出了“代码即生成器”（Code as Generator）范式。该方法通过让模型将视频中的交互式3D对象重建为可执行的仿真代码，并在物理引擎中进行验证，从而增强对空间及物理行为的理解。作者通过自举监督微调和智能体强化学习训练了VisionCoder模型，实验表明其在零样本跨域任务、空间问答及机器人操作任务中均表现出性能提升。",
+  "highlights": [
+    {
+      "text": "通过引入可执行的代码生成与物理引擎仿真，无需人工标注即可利用大规模3D资产进行训练，显著增强了模型的物理理解能力。",
+      "evidence": "Executing it in a physics engine verifies feasibility, appearance, and dynamics, strengthening the model's understanding of physical space and how real-world objects behave under interaction. This scales with 3D assets alone, without human labels, reference code, or robot trajectories."
+    },
+    {
+      "text": "VisionCoder在未见过的领域展现出优异的零样本迁移能力，在3D重建、空间问答及机器人操作任务上均有显著性能提升。",
+      "evidence": "Trained solely on single-object reconstruction, VisionCoder transfers zero-shot across three unseen domains: cutting 3DHarnessBench Chamfer distance by 37% and raising SigLIP2 to 0.922; lifting spatial QA on VSI-Bench and MMSI-Bench by 3.4 and 2.5 percentage points; and improving robotic manipulation on RoboTwin 2.0, RoboDojo, and RoboCasa365 by up to 5.2 points, with up to 43% fewer reasoning tokens."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "大模型后训练",
+    "推理"
+  ]
+}

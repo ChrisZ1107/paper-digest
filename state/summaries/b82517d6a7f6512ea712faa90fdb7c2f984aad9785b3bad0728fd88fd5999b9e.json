@@ -1,0 +1,19 @@
+{
+  "overview": "针对通用服务机器人在复杂任务中面临的长周期决策失误及感知适应性不足问题，本文提出了RoGeTA分层AI框架。该框架整合了任务提取、场景虚拟化与任务执行模块，通过LLM/VLM进行高层规划，并结合传统机器人学方法与强化学习/模仿学习技能库实现执行。作者声称该方法在模拟和真实环境下均表现出更高的成功率与执行效率。",
+  "highlights": [
+    {
+      "text": "RoGeTA框架通过结合高层语言视觉模型与多源机器人技能库，有效提升了执行的可靠性与效率。",
+      "evidence": "Rather than relying on a single end-to-end policy for every decision, RoGeTA combines large language and vision-language models (LLMs/VLMs) for high-level recognition, planning, and monitoring with a hybrid primitive skill library integrating conventional robotics (navigation, kinematics, motion planning) and vision-language-action, imitation, and reinforcement learning (VLA/IL/RL) policies, guarded by an agentic physical harness."
+    },
+    {
+      "text": "在真实物理环境的复杂多阶段任务中，该集成系统实现了超过90%的成功率。",
+      "evidence": "On a physical mobile bimanual manipulator in the Living Lab, the integrated system achieves over 90% success across table clearing and multi-stage long-horizon recycling and fetch-and-deliver tasks."
+    }
+  ],
+  "tags": [
+    "强化学习",
+    "模仿学习",
+    "机器人操作",
+    "Sim-to-Real"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "overview": "针对视觉语言动作模型在精细操作中缺乏三维几何感知的局限性，本文提出了PointmapVLA。该方法引入以机器人为中心的点图，通过联合预训练三维空间视觉问答与机器人演示数据，实现三维空间理解与动作控制。实验结果表明，该模型在LIBERO、LIBERO-Plus及RoboCasa基准测试以及真实物理世界操作任务中，均优于现有的先进视觉语言动作模型与世界模型基准。",
+  "highlights": [
+    {
+      "text": "PointmapVLA通过整合机器人中心点图，实现了三维空间理解与机器人动作控制的联合预训练。",
+      "evidence": "We introduce PointmapVLA, the first VLA pretrained at scale with robot-centric pointmaps for joint 3D spatial understanding and robot control."
+    },
+    {
+      "text": "该模型在LIBERO、LIBERO-Plus和RoboCasa等多个主流基准测试中展现出超越当前先进水平的性能。",
+      "evidence": "PointmapVLA achieves 99.0% on LIBERO, 92.4% on LIBERO-Plus, and 78.2% on RoboCasa, outperforming recent state-of-the-art VLAs and WAMs on LIBERO-Plus and RoboCasa."
+    },
+    {
+      "text": "在面对未知目标高度、照明条件及视角变化等复杂场景的真实世界操作任务中，该模型优于所有对比基准。",
+      "evidence": "In real-world manipulation, it outperforms all compared baselines on every task, including under unseen target heights, lighting, and camera viewpoints."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "视觉语言动作"
+  ]
+}

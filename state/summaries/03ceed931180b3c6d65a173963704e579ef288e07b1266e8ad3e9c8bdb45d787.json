@@ -1,0 +1,16 @@
+{
+  "overview": "针对现有联合嵌入预测架构（JEPA）在规划任务中容易过度关注静态场景特征的问题，本文提出了ChangeJEPA。该模型通过在几何变化空间而非完整状态空间中进行学习与规划，仅预测目标相关的位姿、角度及尺度变化。理论分析表明该方法足以实现最优决策，实验证明其在多个几何规划任务中实现了高成功率，且具备较高的数据效率。",
+  "highlights": [
+    {
+      "text": "ChangeJEPA通过预测几何变化空间中的累积位姿、角度和尺度变化进行学习与规划，有效提升了规划效率与任务相关性。",
+      "evidence": "During training, ChangeJEPA uses visual observations and action sequences to predict only cumulative changes in position, angle, and apparent scale measured directly from RGB trajectories."
+    },
+    {
+      "text": "该方法在多种几何规划任务中表现优异，仅使用极少量的标量预测即可达到97.81%的平均规划成功率。",
+      "evidence": "With only two to six predicted scalars per horizon, ChangeJEPA achieves 97.81% mean planning success across TwoRoom, PushT, Reacher, and Cube."
+    }
+  ],
+  "tags": [
+    "世界模型"
+  ]
+}
