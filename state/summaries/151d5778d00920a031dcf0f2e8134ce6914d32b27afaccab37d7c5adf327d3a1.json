@@ -1,0 +1,18 @@
+{
+  "overview": "针对通用机器人动作模型（WAM）对大规模远程操作数据依赖的问题，本文提出了WeaveWAM模型。该模型利用大规模公开的人类、手持及机器人视频数据进行预训练与中间训练。通过引入非对称块因果注意力机制，将自生成视觉目标与动作条件下的未来动态解耦，实现了无需预设任务时长的稀疏目标重用。实验表明，该模型在RoboTwin 2.0及真实物理环境中均取得了较高的成功率，验证了其无需专用机器人数据即可实现通用操作能力的潜力。",
+  "highlights": [
+    {
+      "text": "提出了包含约310亿参数的因果世界动作模型WeaveWAM，该模型仅基于公开数据训练，并通过非对称块因果注意力机制分离视觉目标与未来动作动态。",
+      "evidence": "We present WeaveWAM, a ~31B causal WAM pre-trained and mid-trained exclusively on publicly available open-source and open-access data, coupling a sparse video backbone with a compact action expert under asymmetric block-causal attention that separates self-generated visual goals from action-conditioned future dynamics for sparse goal reuse and video-free closed-loop updates."
+    },
+    {
+      "text": "设计了一套包含摄像头跳转过滤、3D手部-摄像机重构及VLM审计标注的数据引擎，有效整合了超过6万小时的人类及机器人视频数据。",
+      "evidence": "Across four stages, a curated data engine processes 60,000+ hours of egocentric video via camera-jump filtering, 3D hand-camera reconstruction, and VLM-audited anti-hindsight captions with radial tanh PRoPE, then bridges low-motion hands to grippers and unifies filtered robot logs into observed end-effector trajectories."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "世界模型",
+    "推理"
+  ]
+}

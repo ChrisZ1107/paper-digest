@@ -1,0 +1,21 @@
+{
+  "overview": "针对现有机器人基准测试中短时间跨度、弱动作耦合的局限，本论文提出了TOWER基准，专注于接触丰富且需长期决策的双臂操作任务。TOWER基于积木叠放结构，包含六类任务族，涵盖双臂协调与工具使用。研究团队构建了Real2Sim管线以实现真实与仿真场景对齐，并评估了四种策略架构，通过进度与干扰指标揭示了任务执行中的细微表现，为研究交互导致的结构变化提供了可复现的统一测试环境。",
+  "highlights": [
+    {
+      "text": "TOWER提供了涵盖双臂协调与工具使用任务，支持针对接触丰富且长期决策的机器人操作进行系统化基准评估。",
+      "evidence": "We introduce TOWER, a physically grounded benchmark for contact-rich, long-horizon bimanual manipulation, in which actions alter object contacts, structural stability, and the feasibility of subsequent interactions."
+    },
+    {
+      "text": "通过Real2Sim对齐管线，该研究实现了真实与仿真环境的一致性，经评估显示两者在任务表现上具有极高的相关性。",
+      "evidence": "A measurement-grounded Real2Sim pipeline calibrates scene geometry, camera views, robot dynamics, and contact friction to construct aligned simulated counterparts for scalable evaluation."
+    },
+    {
+      "text": "引入了进度与干扰指标，能够更精准地评估策略在复杂物理交互中的表现，弥补了单一二进制任务成功率的局限。",
+      "evidence": "our progress and disturbance metrics uncover substantial partial completion (11.9%-77.5%) hidden by zero binary task success"
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "Sim-to-Real"
+  ]
+}

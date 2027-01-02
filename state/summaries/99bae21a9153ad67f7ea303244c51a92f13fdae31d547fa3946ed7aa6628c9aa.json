@@ -1,0 +1,22 @@
+{
+  "overview": "针对人形机器人在复杂地形（如山路）行走时因摆动轨迹选择不当导致后续无法触及支撑点的问题，本文提出了一种基于学习的运动规划框架。该框架根据对后续支撑点的预测效果，动态选择最优的运动策略。通过条件可行运动族和坐标条件监督，机器人能够根据身体状态、地形和指令调整摆动轨迹。实验证明，该方法使Unitree G1机器人在泰山阶梯及不平整路面上实现了稳定行走。",
+  "highlights": [
+    {
+      "text": "提出一种基于预测后续支撑点影响的运动选择框架，能够有效提升人形机器人在复杂地形上的行走能力。",
+      "evidence": "We present a learning-based framework for all-terrain humanoid locomotion that selects motions according to their predicted effects on successive supports."
+    },
+    {
+      "text": "通过坐标条件监督保持了策略迁移过程中摆动轨迹的多样性，并利用深度和本体感知历史预测成功跨越障碍的路径。",
+      "evidence": "Coordinate-conditioned supervision preserves distinct swings during policy transfer. Trained on paired executions, our selectors use depth and proprioceptive histories to predict which swing or expert will sustain walking beyond the obstacle."
+    },
+    {
+      "text": "在泰山实地测试中，Unitree G1机器人成功完成了阶梯攀爬、下坡及不平整路面的导航任务。",
+      "evidence": "In outdoor trials with online swing selection and scheduled expert handoff, a Unitree G1 climbed and descended stairways on Mount Tai, negotiated uneven stone steps, and traversed paved slopes."
+    }
+  ],
+  "tags": [
+    "人形机器人",
+    "足式运动",
+    "Sim-to-Real"
+  ]
+}

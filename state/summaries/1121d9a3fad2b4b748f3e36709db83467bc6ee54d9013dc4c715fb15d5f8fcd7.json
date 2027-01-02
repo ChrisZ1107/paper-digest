@@ -1,0 +1,22 @@
+{
+  "overview": "针对人形机器人在复杂环境下的跨越障碍任务，现有基于动作追踪的方法在面对障碍几何变化时往往失效且数据采集困难。本文提出了DOTS方法，仅利用少量单障碍物人类动作片段作为引导，无需额外数据采集或增强，通过离线强化学习训练单一策略。实验表明，该方法能有效适应新几何形状的障碍并实现动作序列连接，在模拟十障碍课程中达到91.57%的成功率。",
+  "highlights": [
+    {
+      "text": "DOTS能够仅利用少量人类动作片段，实现不同障碍物环境下的全身动作适应与连接，无需额外的数据收集或增强。",
+      "evidence": "We present DOTS, which learns to adapt and connect whole-body movements from a small set of human motion clips without additional data collection or augmentation."
+    },
+    {
+      "text": "通过离线强化学习训练单一策略，利用动作片段引导探索并促进拟人运动，无需追踪固定轨迹。",
+      "evidence": "To learn these transitions and adapt each maneuver to new geometries, DOTS trains a single policy via off-policy reinforcement learning, using the clips to guide exploration and encourage humanlike motion without requiring the policy to track a fixed trajectory."
+    },
+    {
+      "text": "在模拟的十障碍课程中，DOTS在未见过的障碍几何和排列条件下实现了91.57%的成功率，显著优于现有基准方法。",
+      "evidence": "On simulated ten-obstacle courses with geometries and arrangements not covered by these clips, DOTS achieves a success rate of 91.57%, compared with near-zero success rates for the baselines."
+    }
+  ],
+  "tags": [
+    "人形机器人",
+    "离线强化学习",
+    "模仿学习"
+  ]
+}

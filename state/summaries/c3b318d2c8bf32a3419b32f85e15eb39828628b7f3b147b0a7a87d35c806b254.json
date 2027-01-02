@@ -1,0 +1,18 @@
+{
+  "overview": "针对机器人操作中仿生学习存在的几何引导不足及分布偏移鲁棒性差的问题，本文提出了一种姿态条件下的视觉运动策略框架PoseAdapt。该方法通过显式估计物体6DoF姿态作为几何引导注入策略，并结合测试时在线优化（Test-Time Adaptation）技术，旨在提升机器人对未知配置及环境变化的适应能力与操作精度。",
+  "highlights": [
+    {
+      "text": "通过引入物体中心6DoF姿态作为显式几何条件，增强了视觉运动策略对操作任务的几何感知能力。",
+      "evidence": "Our framework first estimates object-centric 6DoF poses as a sparse yet critical geometric representation, which are then injected into the visuomotor policy as explicit conditions, providing task-relevant guidance on where to manipulate and promoting geometry-aware action generation."
+    },
+    {
+      "text": "利用测试时在线优化机制，提升了策略在面对分布外配置和环境变化时的鲁棒性。",
+      "evidence": "During deployment, we further adapt the policy online through test-time optimization, enabling it to accommodate unseen robot-object configurations and environmental variations."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "模仿学习",
+    "Sim-to-Real"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "overview": "针对机器人使用代理在视觉语言模型控制中面临的延迟高、成本昂贵及指令不匹配等问题，本文提出Reflex-RUA框架。该方法采用分层设计，通过结合快速动作模型与慢速视觉语言模型，利用轻量级封装器进行任务路由与判断，并引入离线递归协同进化机制优化系统。实验结果显示，该方法在保持较高任务成功率的同时，显著降低了API调用成本与运行时长。",
+  "highlights": [
+    {
+      "text": "Reflex-RUA通过轻量级封装器管理任务路由与执行监控，有效减少了大型视觉语言模型的调用频率与系统开销。",
+      "evidence": "Second, a learnable wrapper of two lightweight VLMs reduces VLM overhead during execution: an advisor supplies in-distribution subtask phrasing to prevent costly retries, while a fast judge monitors execution on the fly and wakes System 2 only when needed."
+    },
+    {
+      "text": "在RoboDojo基准测试中，Reflex-RUA在提升任务成功率的同时，大幅降低了计算成本与推理时间。",
+      "evidence": "On RoboDojo, Reflex-RUA-Turbo achieves 80.1% success and an 83.5 progress score across all five dimensions, cutting API cost by 86.9% over RoboProbe and by 31.9% over HexaShell."
+    }
+  ],
+  "tags": [
+    "机器人操作",
+    "视觉语言动作",
+    "推理"
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "date": "2027-01-02",
+  "timestamp": "2027-01-02T09:02:04.658221+08:00",
+  "title": "2027-01-02 每日新论文 5",
+  "slug": "2027-01-02-new",
+  "papers": [
+    {
+      "id": "2612.50214",
+      "title": "Beyond Task Routing: Conditional Feasible Motion Families for Humanoid Locomotion",
+      "abstract": "Humanoid locomotion on mountain trails remains challenging because a swing that clears one step can leave the robot unable to reach the next foothold. We present a learning-based framework for all-terrain humanoid locomotion that selects motions according to their predicted effects on successive supports. A conditional feasible motion family captures which closed-loop trajectories complete a route for a given body state, terrain geometry, and command. Coordinate-conditioned supervision preserves distinct swings during policy transfer. Trained on paired executions, our selectors use depth and proprioceptive histories to predict which swing or expert will sustain walking beyond the obstacle. In simulation, changing the approach velocity can reverse which swing succeeds on the same terrain. Lateral foot placement also recovers routes missed by varying swing amplitude alone. In outdoor trials with online swing selection and scheduled expert handoff, a Unitree G1 climbed and descended stairways on Mount Tai, negotiated uneven stone steps, and traversed paved slopes. These results highlight the importance of anticipating stability after touchdown when selecting a motion for uneven terrain.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2027-01-01",
+      "date_label": "公告",
+      "age_days": 0.8347761368171297,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.54917,
+      "growth": null,
+      "score": 3.57,
+      "rule_tags": [
+        "人形机器人",
+        "足式运动"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对人形机器人在复杂地形（如山路）行走时因摆动轨迹选择不当导致后续无法触及支撑点的问题，本文提出了一种基于学习的运动规划框架。该框架根据对后续支撑点的预测效果，动态选择最优的运动策略。通过条件可行运动族和坐标条件监督，机器人能够根据身体状态、地形和指令调整摆动轨迹。实验证明，该方法使Unitree G1机器人在泰山阶梯及不平整路面上实现了稳定行走。",
+        "highlights": [
+          {
+            "text": "提出一种基于预测后续支撑点影响的运动选择框架，能够有效提升人形机器人在复杂地形上的行走能力。",
+            "evidence": "We present a learning-based framework for all-terrain humanoid locomotion that selects motions according to their predicted effects on successive supports."
+          },
+          {
+            "text": "通过坐标条件监督保持了策略迁移过程中摆动轨迹的多样性，并利用深度和本体感知历史预测成功跨越障碍的路径。",
+            "evidence": "Coordinate-conditioned supervision preserves distinct swings during policy transfer. Trained on paired executions, our selectors use depth and proprioceptive histories to predict which swing or expert will sustain walking beyond the obstacle."
+          },
+          {
+            "text": "在泰山实地测试中，Unitree G1机器人成功完成了阶梯攀爬、下坡及不平整路面的导航任务。",
+            "evidence": "In outdoor trials with online swing selection and scheduled expert handoff, a Unitree G1 climbed and descended stairways on Mount Tai, negotiated uneven stone steps, and traversed paved slopes."
+          }
+        ],
+        "tags": [
+          "人形机器人",
+          "足式运动",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.50682",
+      "title": "PoseAdapt: Pose-Conditioned Action Policy Learning with Test-Time Adaptation for Robotic Manipulation",
+      "abstract": "Imitation learning has shown strong potential for robotic manipulation, yet its deployment remains limited by insufficient geometric guidance and poor robustness to distribution shifts. Existing 3D visuomotor policies typically generate action chunks directly from the current scene point cloud, without an explicit manipulation-relevant condition that captures the global geometric relationship between the robot and target objects. Consequently, locally plausible predictions may lead to globally unstable action trajectories. Moreover, collecting real-world demonstrations is costly, and the resulting training data often cover only a narrow range of robot-object configurations, causing substantial performance degradation under out-of-distribution evaluation. To address these limitations, we propose a pose-conditioned visuomotor policy with test-time adaptation. Our framework first estimates object-centric 6DoF poses as a sparse yet critical geometric representation, which are then injected into the visuomotor policy as explicit conditions, providing task-relevant guidance on where to manipulate and promoting geometry-aware action generation. During deployment, we further adapt the policy online through test-time optimization, enabling it to accommodate unseen robot-object configurations and environmental variations. Extensive benchmark tests and real-world robotic manipulation demonstrate improved accuracy and robustness during action generation. Project Page: https://cnjianliu.github.io/PoseAdapt/.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2027-01-01",
+      "date_label": "公告",
+      "age_days": 0.8347761368171297,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.50035,
+      "growth": null,
+      "score": 3.252,
+      "rule_tags": [
+        "机器人操作",
+        "模仿学习"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对机器人操作中仿生学习存在的几何引导不足及分布偏移鲁棒性差的问题，本文提出了一种姿态条件下的视觉运动策略框架PoseAdapt。该方法通过显式估计物体6DoF姿态作为几何引导注入策略，并结合测试时在线优化（Test-Time Adaptation）技术，旨在提升机器人对未知配置及环境变化的适应能力与操作精度。",
+        "highlights": [
+          {
+            "text": "通过引入物体中心6DoF姿态作为显式几何条件，增强了视觉运动策略对操作任务的几何感知能力。",
+            "evidence": "Our framework first estimates object-centric 6DoF poses as a sparse yet critical geometric representation, which are then injected into the visuomotor policy as explicit conditions, providing task-relevant guidance on where to manipulate and promoting geometry-aware action generation."
+          },
+          {
+            "text": "利用测试时在线优化机制，提升了策略在面对分布外配置和环境变化时的鲁棒性。",
+            "evidence": "During deployment, we further adapt the policy online through test-time optimization, enabling it to accommodate unseen robot-object configurations and environmental variations."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "模仿学习",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.50021",
+      "title": "StickRUA: From Mind to Humanoid Motion with Stick Figures",
+      "abstract": "Robot-use agents bring pretrained reasoning to embodied tasks, yet directing the whole body of a humanoid remains challenging. Task-level commands leave the coordination of body parts underspecified, while joint control requires responses to balance and contact disturbances at rates beyond current reasoning models. We present StickRUA, a framework that lets a reasoning agent (System~2) program whole-body motion directly from language and onboard observations. The agent queries scene geometry, writes synchronized trajectories for the head, pelvis, wrists, and ankles of a stick figure, and uses the observed outcome of each stage to generate the next motion. A unified policy, StickMimic (System~0), learns to execute these programs by preserving all six trajectories while adapting tracking feedback to the physical demands of precise interaction, highly dynamic motion, and terrain traversal. Across six task categories, StickRUA achieves 91.9\\% success in simulation compared with 56.8\\% for the strongest baseline, and 83.1\\% on a physical humanoid. Project~page: stickrua.github.io.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2027-01-01",
+      "date_label": "公告",
+      "age_days": 0.8347761368171297,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.48983,
+      "growth": null,
+      "score": 3.184,
+      "rule_tags": [
+        "人形机器人",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对人形机器人全身运动规划难题，StickRUA框架提出了一种将推理智能体与底层执行策略相结合的方法。智能体（System 2）根据语言指令和环境观测生成火柴人骨架的关键轨迹，随后由StickMimic策略（System 0）执行这些轨迹，以适应物理交互、动态运动及复杂地形。实验表明，该方法显著提升了机器人在模拟环境和物理本体上的任务成功率。",
+        "highlights": [
+          {
+            "text": "StickRUA通过推理智能体直接利用语言指令和环境感知生成火柴人形式的全身动作轨迹，解决了全身协调控制的难题。",
+            "evidence": "We present StickRUA, a framework that lets a reasoning agent (System~2) program whole-body motion directly from language and onboard observations."
+          },
+          {
+            "text": "StickMimic统一策略负责执行这些轨迹，并能够实时调整反馈以适应物理交互、高动态运动及地形穿越的需求。",
+            "evidence": "A unified policy, StickMimic (System~0), learns to execute these programs by preserving all six trajectories while adapting tracking feedback to the physical demands of precise interaction, highly dynamic motion, and terrain traversal."
+          }
+        ],
+        "tags": [
+          "人形机器人",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.49972",
+      "title": "DOTS: Demonstration-Guided Humanoid Obstacle Course Traversal from Single-Obstacle Motions",
+      "abstract": "Humanoid robots need to adapt and connect whole-body movements to traverse a sequence of obstacles in environments designed for humans. To learn these movements, existing methods use reinforcement learning to track human reference motions. However, the demonstrated movements may no longer be appropriate when obstacle geometries or arrangements change. In such cases, tracking-based methods often require additional motion data that are difficult to generate or labor-intensive to collect. We present DOTS, which learns to adapt and connect whole-body movements from a small set of human motion clips without additional data collection or augmentation. The clips demonstrate each maneuver at a single obstacle geometry and contain no examples of transitions between obstacles. To learn these transitions and adapt each maneuver to new geometries, DOTS trains a single policy via off-policy reinforcement learning, using the clips to guide exploration and encourage humanlike motion without requiring the policy to track a fixed trajectory. We compare DOTS with three state-of-the-art baselines, all using the same five human motion clips retargeted to the Unitree G1 as source data. On simulated ten-obstacle courses with geometries and arrangements not covered by these clips, DOTS achieves a success rate of 91.57%, compared with near-zero success rates for the baselines. This result shows that DOTS can reliably adapt maneuvers to new geometries and connect them in sequence even when each maneuver is demonstrated separately.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2027-01-01",
+      "date_label": "公告",
+      "age_days": 0.8347761368171297,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.48107,
+      "growth": null,
+      "score": 3.127,
+      "rule_tags": [
+        "强化学习",
+        "人形机器人"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对人形机器人在复杂环境下的跨越障碍任务，现有基于动作追踪的方法在面对障碍几何变化时往往失效且数据采集困难。本文提出了DOTS方法，仅利用少量单障碍物人类动作片段作为引导，无需额外数据采集或增强，通过离线强化学习训练单一策略。实验表明，该方法能有效适应新几何形状的障碍并实现动作序列连接，在模拟十障碍课程中达到91.57%的成功率。",
+        "highlights": [
+          {
+            "text": "DOTS能够仅利用少量人类动作片段，实现不同障碍物环境下的全身动作适应与连接，无需额外的数据收集或增强。",
+            "evidence": "We present DOTS, which learns to adapt and connect whole-body movements from a small set of human motion clips without additional data collection or augmentation."
+          },
+          {
+            "text": "通过离线强化学习训练单一策略，利用动作片段引导探索并促进拟人运动，无需追踪固定轨迹。",
+            "evidence": "To learn these transitions and adapt each maneuver to new geometries, DOTS trains a single policy via off-policy reinforcement learning, using the clips to guide exploration and encourage humanlike motion without requiring the policy to track a fixed trajectory."
+          },
+          {
+            "text": "在模拟的十障碍课程中，DOTS在未见过的障碍几何和排列条件下实现了91.57%的成功率，显著优于现有基准方法。",
+            "evidence": "On simulated ten-obstacle courses with geometries and arrangements not covered by these clips, DOTS achieves a success rate of 91.57%, compared with near-zero success rates for the baselines."
+          }
+        ],
+        "tags": [
+          "人形机器人",
+          "离线强化学习",
+          "模仿学习"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.49425",
+      "title": "Generalization Across Reference Sequences in Transformer-Based Quadrotor Motor Control",
+      "abstract": "Vision-language-action (VLA) models are gaining increasing attention in aerial robotics. In existing approaches, these models can interpret visual observations and natural language instructions to generate reference waypoints, while a separate autopilot handles stabilization and trajectory tracking. In this letter, we investigate the capability of a lightweight Transformer, a fundamental building block of VLA models, to perform low-level quadrotor control as a first step toward a unified navigation and flight control architecture. Through imitation learning, the Transformer learns from a Koopman-based model predictive controller (KQ-LMPC) to directly generate individual motor thrust commands. Closed-loop simulations demonstrate that the proposed controller achieves centimeter-level tracking accuracy on previously unseen trajectories while producing smoother motor commands than the expert. Furthermore, the Transformer exhibits superior generalization capabilities compared with a similarly sized multilayer perceptron when the number and temporal distribution of reference waypoints differ from those encountered during training. Finally, a controlled ablation study highlights the contribution of learned cross-attention to trajectory tracking accuracy.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2027-01-01",
+      "date_label": "公告",
+      "age_days": 0.8347761368171297,
+      "upvotes": 0,
+      "comments": 0,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "arXiv"
+      ],
+      "relevance": 0.47924,
+      "growth": null,
+      "score": 3.115,
+      "rule_tags": [
+        "导航",
+        "模仿学习",
+        "视觉语言动作"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "本文研究了轻量级Transformer在四足无人机底层电机控制中的应用，旨在探索通往统一导航与飞行控制架构的途径。作者通过模仿学习，利用Koopman模型预测控制器作为专家训练Transformer直接生成电机推力指令。仿真结果显示，该方法在未见过的轨迹上实现了厘米级跟踪精度，产生的电机指令比专家模型更平滑，且相比多层感知机具备更强的参考序列泛化能力。",
+        "highlights": [
+          {
+            "text": "基于Transformer的控制器在未知轨迹上实现了厘米级跟踪精度，且产生的电机控制指令比专家模型更加平滑。",
+            "evidence": "Closed-loop simulations demonstrate that the proposed controller achieves centimeter-level tracking accuracy on previously unseen trajectories while producing smoother motor commands than the expert."
+          },
+          {
+            "text": "与同等规模的多层感知机相比，该Transformer模型在处理不同参考航点数量及时间分布的轨迹时，表现出更强的泛化能力。",
+            "evidence": "Furthermore, the Transformer exhibits superior generalization capabilities compared with a similarly sized multilayer perceptron when the number and temporal distribution of reference waypoints differ from those encountered during training."
+          }
+        ],
+        "tags": [
+          "模仿学习"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    }
+  ],
+  "candidate_count": 651,
+  "personalization_note": "已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。",
+  "html": "<h1>2027-01-02 每日新论文 5</h1>\n<p>机器人 · 强化学习 · 通用 AI</p>\n<p>生成时间：2027-01-02 09:02 CST。从 651 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>\n<p>本栏优先收录最近发布且未出现在近期日报的 arXiv 论文，不按热度排序；相关性分用于结合你的 Zotero 收藏偏好。</p>\n<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>\n<p>本次合格候选不足 10 篇，实际收录 5 篇。</p>\n<h2>1. Beyond Task Routing: Conditional Feasible Motion Families for Humanoid Locomotion</h2>\n<p><strong>机器人</strong> · 公告 2027-01-01 · 综合分 3.57</p>\n<p>Zotero 摘要相关性：0.549（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>人形机器人 · 足式运动</p>\n<p><strong>中文概述：</strong>针对人形机器人在复杂地形（如山路）行走时因摆动轨迹选择不当导致后续无法触及支撑点的问题，本文提出了一种基于学习的运动规划框架。该框架根据对后续支撑点的预测效果，动态选择最优的运动策略。通过条件可行运动族和坐标条件监督，机器人能够根据身体状态、地形和指令调整摆动轨迹。实验证明，该方法使Unitree G1机器人在泰山阶梯及不平整路面上实现了稳定行走。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出一种基于预测后续支撑点影响的运动选择框架，能够有效提升人形机器人在复杂地形上的行走能力。<br><small>摘要依据：We present a learning-based framework for all-terrain humanoid locomotion that selects motions according to their predicted effects on successive supports.</small></li>\n<li>通过坐标条件监督保持了策略迁移过程中摆动轨迹的多样性，并利用深度和本体感知历史预测成功跨越障碍的路径。<br><small>摘要依据：Coordinate-conditioned supervision preserves distinct swings during policy transfer. Trained on paired executions, our selectors use depth and proprioceptive histories to predict which swing or expert will sustain walking beyond the obstacle.</small></li>\n<li>在泰山实地测试中，Unitree G1机器人成功完成了阶梯攀爬、下坡及不平整路面的导航任务。<br><small>摘要依据：In outdoor trials with online swing selection and scheduled expert handoff, a Unitree G1 climbed and descended stairways on Mount Tai, negotiated uneven stone steps, and traversed paved slopes.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>人形机器人 · 足式运动 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>Humanoid locomotion on mountain trails remains challenging because a swing that clears one step can leave the robot unable to reach the next foothold. We present a learning-based framework for all-terrain humanoid locomotion that selects motions according to their predicted effects on successive supports. A conditional feasible motion family captures which closed-loop trajectories complete a route for a given body state, terrain geometry, and command. Coordinate-conditioned supervision preserves distinct swings during policy transfer. Trained on paired executions, our selectors use depth and proprioceptive histories to predict which swing or expert will sustain walking beyond the obstacle. In simulation, changing the approach velocity can reverse which swing succeeds on the same terrain.…</p>\n<p><a href=\"https://arxiv.org/abs/2612.50214\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.50214\">PDF</a></p><hr>\n<h2>2. PoseAdapt: Pose-Conditioned Action Policy Learning with Test-Time Adaptation for Robotic Manipulation</h2>\n<p><strong>机器人</strong> · 公告 2027-01-01 · 综合分 3.25</p>\n<p>Zotero 摘要相关性：0.500（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>机器人操作 · 模仿学习</p>\n<p><strong>中文概述：</strong>针对机器人操作中仿生学习存在的几何引导不足及分布偏移鲁棒性差的问题，本文提出了一种姿态条件下的视觉运动策略框架PoseAdapt。该方法通过显式估计物体6DoF姿态作为几何引导注入策略，并结合测试时在线优化（Test-Time Adaptation）技术，旨在提升机器人对未知配置及环境变化的适应能力与操作精度。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>通过引入物体中心6DoF姿态作为显式几何条件，增强了视觉运动策略对操作任务的几何感知能力。<br><small>摘要依据：Our framework first estimates object-centric 6DoF poses as a sparse yet critical geometric representation, which are then injected into the visuomotor policy as explicit conditions, providing task-relevant guidance on where to manipulate and promoting geometry-aware action generation.</small></li>\n<li>利用测试时在线优化机制，提升了策略在面对分布外配置和环境变化时的鲁棒性。<br><small>摘要依据：During deployment, we further adapt the policy online through test-time optimization, enabling it to accommodate unseen robot-object configurations and environmental variations.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 模仿学习 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>Imitation learning has shown strong potential for robotic manipulation, yet its deployment remains limited by insufficient geometric guidance and poor robustness to distribution shifts. Existing 3D visuomotor policies typically generate action chunks directly from the current scene point cloud, without an explicit manipulation-relevant condition that captures the global geometric relationship between the robot and target objects. Consequently, locally plausible predictions may lead to globally unstable action trajectories. Moreover, collecting real-world demonstrations is costly, and the resulting training data often cover only a narrow range of robot-object configurations, causing substantial performance degradation under out-of-distribution evaluation. To address these limitations, we…</p>\n<p><a href=\"https://arxiv.org/abs/2612.50682\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.50682\">PDF</a></p><hr>\n<h2>3. StickRUA: From Mind to Humanoid Motion with Stick Figures</h2>\n<p><strong>机器人</strong> · 公告 2027-01-01 · 综合分 3.18</p>\n<p>Zotero 摘要相关性：0.490（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>人形机器人 · 推理</p>\n<p><strong>中文概述：</strong>针对人形机器人全身运动规划难题，StickRUA框架提出了一种将推理智能体与底层执行策略相结合的方法。智能体（System 2）根据语言指令和环境观测生成火柴人骨架的关键轨迹，随后由StickMimic策略（System 0）执行这些轨迹，以适应物理交互、动态运动及复杂地形。实验表明，该方法显著提升了机器人在模拟环境和物理本体上的任务成功率。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>StickRUA通过推理智能体直接利用语言指令和环境感知生成火柴人形式的全身动作轨迹，解决了全身协调控制的难题。<br><small>摘要依据：We present StickRUA, a framework that lets a reasoning agent (System~2) program whole-body motion directly from language and onboard observations.</small></li>\n<li>StickMimic统一策略负责执行这些轨迹，并能够实时调整反馈以适应物理交互、高动态运动及地形穿越的需求。<br><small>摘要依据：A unified policy, StickMimic (System~0), learns to execute these programs by preserving all six trajectories while adapting tracking feedback to the physical demands of precise interaction, highly dynamic motion, and terrain traversal.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>人形机器人 · 推理</p>\n<p><strong>原文摘要节选：</strong>Robot-use agents bring pretrained reasoning to embodied tasks, yet directing the whole body of a humanoid remains challenging. Task-level commands leave the coordination of body parts underspecified, while joint control requires responses to balance and contact disturbances at rates beyond current reasoning models. We present StickRUA, a framework that lets a reasoning agent (System~2) program whole-body motion directly from language and onboard observations. The agent queries scene geometry, writes synchronized trajectories for the head, pelvis, wrists, and ankles of a stick figure, and uses the observed outcome of each stage to generate the next motion. A unified policy, StickMimic (System~0), learns to execute these programs by preserving all six trajectories while adapting tracking…</p>\n<p><a href=\"https://arxiv.org/abs/2612.50021\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.50021\">PDF</a></p><hr>\n<h2>4. DOTS: Demonstration-Guided Humanoid Obstacle Course Traversal from Single-Obstacle Motions</h2>\n<p><strong>机器人 / 强化学习</strong> · 公告 2027-01-01 · 综合分 3.13</p>\n<p>Zotero 摘要相关性：0.481（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>强化学习 · 人形机器人</p>\n<p><strong>中文概述：</strong>针对人形机器人在复杂环境下的跨越障碍任务，现有基于动作追踪的方法在面对障碍几何变化时往往失效且数据采集困难。本文提出了DOTS方法，仅利用少量单障碍物人类动作片段作为引导，无需额外数据采集或增强，通过离线强化学习训练单一策略。实验表明，该方法能有效适应新几何形状的障碍并实现动作序列连接，在模拟十障碍课程中达到91.57%的成功率。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>DOTS能够仅利用少量人类动作片段，实现不同障碍物环境下的全身动作适应与连接，无需额外的数据收集或增强。<br><small>摘要依据：We present DOTS, which learns to adapt and connect whole-body movements from a small set of human motion clips without additional data collection or augmentation.</small></li>\n<li>通过离线强化学习训练单一策略，利用动作片段引导探索并促进拟人运动，无需追踪固定轨迹。<br><small>摘要依据：To learn these transitions and adapt each maneuver to new geometries, DOTS trains a single policy via off-policy reinforcement learning, using the clips to guide exploration and encourage humanlike motion without requiring the policy to track a fixed trajectory.</small></li>\n<li>在模拟的十障碍课程中，DOTS在未见过的障碍几何和排列条件下实现了91.57%的成功率，显著优于现有基准方法。<br><small>摘要依据：On simulated ten-obstacle courses with geometries and arrangements not covered by these clips, DOTS achieves a success rate of 91.57%, compared with near-zero success rates for the baselines.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>人形机器人 · 离线强化学习 · 模仿学习</p>\n<p><strong>原文摘要节选：</strong>Humanoid robots need to adapt and connect whole-body movements to traverse a sequence of obstacles in environments designed for humans. To learn these movements, existing methods use reinforcement learning to track human reference motions. However, the demonstrated movements may no longer be appropriate when obstacle geometries or arrangements change. In such cases, tracking-based methods often require additional motion data that are difficult to generate or labor-intensive to collect. We present DOTS, which learns to adapt and connect whole-body movements from a small set of human motion clips without additional data collection or augmentation. The clips demonstrate each maneuver at a single obstacle geometry and contain no examples of transitions between obstacles. To learn these…</p>\n<p><a href=\"https://arxiv.org/abs/2612.49972\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.49972\">PDF</a></p><hr>\n<h2>5. Generalization Across Reference Sequences in Transformer-Based Quadrotor Motor Control</h2>\n<p><strong>机器人</strong> · 公告 2027-01-01 · 综合分 3.12</p>\n<p>Zotero 摘要相关性：0.479（相似度分数，不是概率）。</p>\n<p>arXiv 新论文；暂无 HF 热度数据，主要根据 Zotero 相关性推荐。</p>\n<p>暂无可比较的历史快照；本次根据当前热度和新鲜度排序，未使用增长分。</p>\n<p><strong>规则标签：</strong>导航 · 模仿学习 · 视觉语言动作</p>\n<p><strong>中文概述：</strong>本文研究了轻量级Transformer在四足无人机底层电机控制中的应用，旨在探索通往统一导航与飞行控制架构的途径。作者通过模仿学习，利用Koopman模型预测控制器作为专家训练Transformer直接生成电机推力指令。仿真结果显示，该方法在未见过的轨迹上实现了厘米级跟踪精度，产生的电机指令比专家模型更平滑，且相比多层感知机具备更强的参考序列泛化能力。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>基于Transformer的控制器在未知轨迹上实现了厘米级跟踪精度，且产生的电机控制指令比专家模型更加平滑。<br><small>摘要依据：Closed-loop simulations demonstrate that the proposed controller achieves centimeter-level tracking accuracy on previously unseen trajectories while producing smoother motor commands than the expert.</small></li>\n<li>与同等规模的多层感知机相比，该Transformer模型在处理不同参考航点数量及时间分布的轨迹时，表现出更强的泛化能力。<br><small>摘要依据：Furthermore, the Transformer exhibits superior generalization capabilities compared with a similarly sized multilayer perceptron when the number and temporal distribution of reference waypoints differ from those encountered during training.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>模仿学习</p>\n<p><strong>原文摘要节选：</strong>Vision-language-action (VLA) models are gaining increasing attention in aerial robotics. In existing approaches, these models can interpret visual observations and natural language instructions to generate reference waypoints, while a separate autopilot handles stabilization and trajectory tracking. In this letter, we investigate the capability of a lightweight Transformer, a fundamental building block of VLA models, to perform low-level quadrotor control as a first step toward a unified navigation and flight control architecture. Through imitation learning, the Transformer learns from a Koopman-based model predictive controller (KQ-LMPC) to directly generate individual motor thrust commands. Closed-loop simulations demonstrate that the proposed controller achieves centimeter-level…</p>\n<p><a href=\"https://arxiv.org/abs/2612.49425\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.49425\">PDF</a></p><hr>"
+}

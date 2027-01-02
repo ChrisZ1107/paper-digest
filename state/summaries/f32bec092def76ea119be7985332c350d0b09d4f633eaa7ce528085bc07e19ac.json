@@ -1,0 +1,16 @@
+{
+  "overview": "本文研究了轻量级Transformer在四足无人机底层电机控制中的应用，旨在探索通往统一导航与飞行控制架构的途径。作者通过模仿学习，利用Koopman模型预测控制器作为专家训练Transformer直接生成电机推力指令。仿真结果显示，该方法在未见过的轨迹上实现了厘米级跟踪精度，产生的电机指令比专家模型更平滑，且相比多层感知机具备更强的参考序列泛化能力。",
+  "highlights": [
+    {
+      "text": "基于Transformer的控制器在未知轨迹上实现了厘米级跟踪精度，且产生的电机控制指令比专家模型更加平滑。",
+      "evidence": "Closed-loop simulations demonstrate that the proposed controller achieves centimeter-level tracking accuracy on previously unseen trajectories while producing smoother motor commands than the expert."
+    },
+    {
+      "text": "与同等规模的多层感知机相比，该Transformer模型在处理不同参考航点数量及时间分布的轨迹时，表现出更强的泛化能力。",
+      "evidence": "Furthermore, the Transformer exhibits superior generalization capabilities compared with a similarly sized multilayer perceptron when the number and temporal distribution of reference waypoints differ from those encountered during training."
+    }
+  ],
+  "tags": [
+    "模仿学习"
+  ]
+}

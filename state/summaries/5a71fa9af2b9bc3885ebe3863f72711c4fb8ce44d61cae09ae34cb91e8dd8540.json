@@ -1,0 +1,17 @@
+{
+  "overview": "针对人形机器人全身运动规划难题，StickRUA框架提出了一种将推理智能体与底层执行策略相结合的方法。智能体（System 2）根据语言指令和环境观测生成火柴人骨架的关键轨迹，随后由StickMimic策略（System 0）执行这些轨迹，以适应物理交互、动态运动及复杂地形。实验表明，该方法显著提升了机器人在模拟环境和物理本体上的任务成功率。",
+  "highlights": [
+    {
+      "text": "StickRUA通过推理智能体直接利用语言指令和环境感知生成火柴人形式的全身动作轨迹，解决了全身协调控制的难题。",
+      "evidence": "We present StickRUA, a framework that lets a reasoning agent (System~2) program whole-body motion directly from language and onboard observations."
+    },
+    {
+      "text": "StickMimic统一策略负责执行这些轨迹，并能够实时调整反馈以适应物理交互、高动态运动及地形穿越的需求。",
+      "evidence": "A unified policy, StickMimic (System~0), learns to execute these programs by preserving all six trajectories while adapting tracking feedback to the physical demands of precise interaction, highly dynamic motion, and terrain traversal."
+    }
+  ],
+  "tags": [
+    "人形机器人",
+    "推理"
+  ]
+}

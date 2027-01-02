@@ -1,0 +1,511 @@
+{
+  "date": "2027-01-02",
+  "timestamp": "2027-01-02T09:02:04.658221+08:00",
+  "title": "2027-01-02 热门论文 Top 10｜机器人·强化学习·AI",
+  "slug": "2027-01-02",
+  "papers": [
+    {
+      "id": "2612.47935",
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "abstract": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing hierarchical RUAs still face instruction mismatch, frequent and costly VLM verification, and poor failure recovery in novel scenes. To address these issues, we present Reflex-RUA, an efficient hierarchical RUA built on three core designs. First, a fast-slow mixture-of-policies routes routine manipulation to ReflexWAM, a world-action model trained on 1.56M fine-grained subtasks, and switches to a slow VLM-driven 3D-grounded branch for error recovery, stalls, and precision-critical steps. Second, a learnable wrapper of two lightweight VLMs reduces VLM overhead during execution: an advisor supplies in-distribution subtask phrasing to prevent costly retries, while a fast judge monitors execution on the fly and wakes System 2 only when needed. Third, offline recursive co-evolution improves the system iteratively: an external agent diagnoses failures to refine harness strategies and its own diagnosis process, while data flywheels retrain both wrapper models from closed-loop rollouts. Our framework offers two modes: in Reflex-RUA-Turbo, System 2 decides when to use each branch for peak accuracy, whereas Reflex-RUA-Flash defaults to the fast branch and turns to the slow branch only upon execution errors, failures, or stalls. On RoboDojo, Reflex-RUA-Turbo achieves 80.1% success and an 83.5 progress score across all five dimensions, cutting API cost by 86.9% over RoboProbe and by 31.9% over HexaShell. Reflex-RUA-Flash reaches 71.5% success and a 77.6 progress score while cutting API cost by 69.7% and runtime by 31.6% compared to HexaShell.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-30",
+      "age_days": 3.043109470150463,
+      "upvotes": 13,
+      "comments": 1,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.49889,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 13,
+        "comments": 1
+      },
+      "score": 5.735,
+      "rule_tags": [],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对机器人使用代理在视觉语言模型控制中面临的延迟高、成本昂贵及指令不匹配等问题，本文提出Reflex-RUA框架。该方法采用分层设计，通过结合快速动作模型与慢速视觉语言模型，利用轻量级封装器进行任务路由与判断，并引入离线递归协同进化机制优化系统。实验结果显示，该方法在保持较高任务成功率的同时，显著降低了API调用成本与运行时长。",
+        "highlights": [
+          {
+            "text": "Reflex-RUA通过轻量级封装器管理任务路由与执行监控，有效减少了大型视觉语言模型的调用频率与系统开销。",
+            "evidence": "Second, a learnable wrapper of two lightweight VLMs reduces VLM overhead during execution: an advisor supplies in-distribution subtask phrasing to prevent costly retries, while a fast judge monitors execution on the fly and wakes System 2 only when needed."
+          },
+          {
+            "text": "在RoboDojo基准测试中，Reflex-RUA在提升任务成功率的同时，大幅降低了计算成本与推理时间。",
+            "evidence": "On RoboDojo, Reflex-RUA-Turbo achieves 80.1% success and an 83.5 progress score across all five dimensions, cutting API cost by 86.9% over RoboProbe and by 31.9% over HexaShell."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "视觉语言动作",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.47164",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "abstract": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback. Our data engine provides supervision for all three abilities by recording what an expert observes, remembers and decides throughout each demonstration. After just 401 H200 GPU-hours of supervised robot training on 26K simulated demonstrations, a single checkpoint achieves 93.1% success on RoboMME, scores 33.8 on the Mind2Act World Clean validation split and reaches 71.5% success on LIBERO-PRO. WoRV-0 uses about 1/82 of the robot training GPU-hours and 1/84 of the model time per LIBERO-PRO episode reported for PEAR. Our model weights, code, and data are available at https://worv-ai.github.io/worv-0",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-29",
+      "age_days": 4.043109470150463,
+      "upvotes": 119,
+      "comments": 3,
+      "stars": 11,
+      "repo": "https://github.com/worv-ai/WoRV-0",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.47362,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 11,
+        "comments": 1,
+        "stars": 2
+      },
+      "score": 5.717,
+      "rule_tags": [
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对现有开源视觉语言模型在机器人任务中记忆与推理能力不足的问题，作者提出了WoRV-0模型。该模型通过模拟训练，利用自适应关键姿态作为文本动作表示，具备记忆已消失信息、从动作结果推理规则并控制机器人的能力。实验结果显示，该模型在RoboMME、Mind2Act及LIBERO-PRO等基准测试中表现优异，并显著降低了训练所需的算力成本。",
+        "highlights": [
+          {
+            "text": "WoRV-0模型能够有效记忆不可见信息并从动作结果中进行推理，通过自适应关键姿态控制机器人。",
+            "evidence": "It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback."
+          },
+          {
+            "text": "该模型在经过少量模拟演示数据训练后，在多项机器人控制基准任务中实现了高成功率，且训练成本远低于现有方法。",
+            "evidence": "After just 401 H200 GPU-hours of supervised robot training on 26K simulated demonstrations, a single checkpoint achieves 93.1% success on RoboMME, scores 33.8 on the Mind2Act World Clean validation split and reaches 71.5% success on LIBERO-PRO."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.48821",
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "abstract": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast policy can act without generating a rationale. Third, fast-slow collaboration routes difficult steps to the frozen model to act and leave a short plan for subsequent fast steps. SkyCUA reduces response times on reactive tasks and in real-time games. Across desktop, web, and mobile web tasks, it consistently reduces inference time and outperforms native reasoning on most multi-step benchmarks.",
+      "topics": [
+        "通用 AI"
+      ],
+      "published": "2026-12-30",
+      "age_days": 3.043109470150463,
+      "upvotes": 82,
+      "comments": 3,
+      "stars": 846,
+      "repo": "https://github.com/Accio-org/SkyCUA",
+      "trending_rank": 3,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.38912,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 32,
+        "comments": 2,
+        "stars": 768
+      },
+      "score": 5.457,
+      "rule_tags": [
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对电脑使用智能体在执行动作前因生成推理过程导致延迟的问题，本文提出了SkyCUA框架。该框架采用双速设计，在共享冻结骨干网络的基础上，通过学习直接动作预测来缩短响应时间。它利用思考槽和结构化头实现快速动作预测，通过蒸馏慢速模型特征减少对显式推理的依赖，并根据任务难度进行快慢策略调度。实验表明，该方法在桌面、网页及移动端任务中有效降低了推理时间，并在多步基准测试中表现出优于原生推理的性能。",
+        "highlights": [
+          {
+            "text": "SkyCUA通过双速框架，实现了在不生成显式推理过程的情况下进行直接动作预测，从而显著降低了响应延迟。",
+            "evidence": "SkyCUA reduces response times on reactive tasks and in real-time games. Across desktop, web, and mobile web tasks, it consistently reduces inference time and outperforms native reasoning on most multi-step benchmarks."
+          },
+          {
+            "text": "该框架利用快慢协作机制，将复杂步骤路由至冻结模型进行推理，并为后续快速动作生成提供简要计划。",
+            "evidence": "Third, fast-slow collaboration routes difficult steps to the frozen model to act and leave a short plan for subsequent fast steps."
+          }
+        ],
+        "tags": [
+          "视觉语言动作",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.44628",
+      "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+      "abstract": "Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges. Under binary terminal rewards, group relative policy optimization (GRPO) suffers from two sources of inefficiency: all-success rollout groups waste computational resources on already-mastered layouts, while all-failure groups provide no learning signal, causing exploration to stall on challenging tasks. In this work, we systematically explore practical strategies to address these challenges and establish GoodRUA, a strong and efficient baseline for RUA post-training. Specifically, we dynamically allocate rollout budgets toward layouts that are likely to yield informative learning signals. To address the exploration cold-start problem on challenging tasks, we employ corrective on-policy distillation, in which a teacher provides corrections at intermediate states of unsuccessful student-generated trajectories to bootstrap autonomous exploration. We further incorporate group-consistent visual augmentation to improve generalization. Compared with Fast-RUA under the same model initialization and number of RL updates, GoodRUA increases the proportion of informative rollout groups from 17.9% to 51.0%, achieving a 3.37times speedup in rollout collection and a 2.42times speedup in overall online training. Meanwhile, GoodRUA achieves success rates of 98.50%, 88.12%, and 86.79% on LIBERO, LIBERO-PRO, and LIBERO-Plus, outperforming Fast-RUA by 6.50, 3.75, and 2.86 percentage points, respectively, while reaching 92% on LIBERO 5.0times faster. We hope that GoodRUA and our empirical findings will provide a strong foundation for future research on robot-use agents.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-28",
+      "age_days": 5.043109470150463,
+      "upvotes": 11,
+      "comments": 2,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.52531,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 1,
+        "comments": 1
+      },
+      "score": 5.38,
+      "rule_tags": [
+        "强化学习",
+        "机器人操作",
+        "大模型后训练",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对机器人使用代理（RUA）在强化学习训练中存在的学习效率低和泛化能力不足的问题，本文提出了GoodRUA。该方法通过动态分配训练预算以获取更具信息量的学习信号，引入纠正性在线策略蒸馏以克服复杂任务中的冷启动问题，并结合组一致视觉增强技术提升泛化性。实验表明，GoodRUA显著提高了训练效率，并在多个LIBERO测试基准中超越了现有基线。",
+        "highlights": [
+          {
+            "text": "提出一种动态预算分配与纠正性在线策略蒸馏方案，有效解决机器人代理训练中的效率与探索冷启动难题。",
+            "evidence": "Specifically, we dynamically allocate rollout budgets toward layouts that are likely to yield informative learning signals. To address the exploration cold-start problem on challenging tasks, we employ corrective on-policy distillation, in which a teacher provides corrections at intermediate states of unsuccessful student-generated trajectories to bootstrap autonomous exploration."
+          },
+          {
+            "text": "GoodRUA显著提升了学习效率，在相同更新次数下实现了对基准模型大幅的训练加速。",
+            "evidence": "Compared with Fast-RUA under the same model initialization and number of RL updates, GoodRUA increases the proportion of informative rollout groups from 17.9% to 51.0%, achieving a 3.37times speedup in rollout collection and a 2.42times speedup in overall online training."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "强化学习"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.48731",
+      "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+      "abstract": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical interaction, yet couples supervision to specific embodiments, scenes, and tasks, limiting generalization and scalability. We bridge this gap with Code as Generator, a paradigm in which an MLLM reconstructs an interactive 3D object from video as an executable simulation program. Executing it in a physics engine verifies feasibility, appearance, and dynamics, strengthening the model's understanding of physical space and how real-world objects behave under interaction. This scales with 3D assets alone, without human labels, reference code, or robot trajectories. We build VisionCoder-Sim (6,311 interactive objects across 1,309 categories) and train VisionCoder from Qwen4-35B-A3B via self-bootstrapped supervised fine-tuning (SFT) and agentic reinforcement learning (RL), keeping the vision encoder and projector frozen. Trained solely on single-object reconstruction, VisionCoder transfers zero-shot across three unseen domains: cutting 3DHarnessBench Chamfer distance by 37% and raising SigLIP2 to 0.922; lifting spatial QA on VSI-Bench and MMSI-Bench by 3.4 and 2.5 percentage points; and improving robotic manipulation on RoboTwin 2.0, RoboDojo, and RoboCasa365 by up to 5.2 points, with up to 43% fewer reasoning tokens. Ablations over training stages and rewards confirm that physics-grounded interaction drives scalable physical understanding.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-30",
+      "age_days": 3.043109470150463,
+      "upvotes": 15,
+      "comments": 2,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.46828,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 1,
+        "comments": 1
+      },
+      "score": 5.149,
+      "rule_tags": [
+        "强化学习",
+        "机器人操作",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对多模态大语言模型（MLLMs）在物理理解上存在的交互缺失与泛化局限问题，本文提出了“代码即生成器”（Code as Generator）范式。该方法通过让模型将视频中的交互式3D对象重建为可执行的仿真代码，并在物理引擎中进行验证，从而增强对空间及物理行为的理解。作者通过自举监督微调和智能体强化学习训练了VisionCoder模型，实验表明其在零样本跨域任务、空间问答及机器人操作任务中均表现出性能提升。",
+        "highlights": [
+          {
+            "text": "通过引入可执行的代码生成与物理引擎仿真，无需人工标注即可利用大规模3D资产进行训练，显著增强了模型的物理理解能力。",
+            "evidence": "Executing it in a physics engine verifies feasibility, appearance, and dynamics, strengthening the model's understanding of physical space and how real-world objects behave under interaction. This scales with 3D assets alone, without human labels, reference code, or robot trajectories."
+          },
+          {
+            "text": "VisionCoder在未见过的领域展现出优异的零样本迁移能力，在3D重建、空间问答及机器人操作任务上均有显著性能提升。",
+            "evidence": "Trained solely on single-object reconstruction, VisionCoder transfers zero-shot across three unseen domains: cutting 3DHarnessBench Chamfer distance by 37% and raising SigLIP2 to 0.922; lifting spatial QA on VSI-Bench and MMSI-Bench by 3.4 and 2.5 percentage points; and improving robotic manipulation on RoboTwin 2.0, RoboDojo, and RoboCasa365 by up to 5.2 points, with up to 43% fewer reasoning tokens."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "大模型后训练",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.47800",
+      "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+      "abstract": "Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly coupled. We introduce TOWER, a physically grounded benchmark for contact-rich, long-horizon bimanual manipulation, in which actions alter object contacts, structural stability, and the feasibility of subsequent interactions. Built on repeatable Jenga structures, TOWER defines six configurable task families spanning bimanual coordination and tool use across twelve two- and three-layer configurations, with 6,000 teleoperated real and 6,000 scripted simulated demonstrations. A measurement-grounded Real2Sim pipeline calibrates scene geometry, camera views, robot dynamics, and contact friction to construct aligned simulated counterparts for scalable evaluation. Evaluating four policy architectures across 48 paired real-sim settings (960 human-scored rollouts), our progress and disturbance metrics uncover substantial partial completion (11.9%-77.5%) hidden by zero binary task success, lower progress in five of six tasks at greater height, and strong real-sim correspondence (Pearson r = 0.880, normalized MMRV 0.1217). TOWER provides a unified, reproducible testbed for studying how policies respond to interaction-induced structural change and supports systematic policy evaluation across reality and simulation. Project materials are available at https://tower-benchmark.com.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-30",
+      "age_days": 3.043109470150463,
+      "upvotes": 6,
+      "comments": 3,
+      "stars": 5,
+      "repo": "https://github.com/tower-benchmark/TOWER",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.46384,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 1,
+        "comments": 1,
+        "stars": 0
+      },
+      "score": 5.013,
+      "rule_tags": [
+        "机器人操作",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对现有机器人基准测试中短时间跨度、弱动作耦合的局限，本论文提出了TOWER基准，专注于接触丰富且需长期决策的双臂操作任务。TOWER基于积木叠放结构，包含六类任务族，涵盖双臂协调与工具使用。研究团队构建了Real2Sim管线以实现真实与仿真场景对齐，并评估了四种策略架构，通过进度与干扰指标揭示了任务执行中的细微表现，为研究交互导致的结构变化提供了可复现的统一测试环境。",
+        "highlights": [
+          {
+            "text": "TOWER提供了涵盖双臂协调与工具使用任务，支持针对接触丰富且长期决策的机器人操作进行系统化基准评估。",
+            "evidence": "We introduce TOWER, a physically grounded benchmark for contact-rich, long-horizon bimanual manipulation, in which actions alter object contacts, structural stability, and the feasibility of subsequent interactions."
+          },
+          {
+            "text": "通过Real2Sim对齐管线，该研究实现了真实与仿真环境的一致性，经评估显示两者在任务表现上具有极高的相关性。",
+            "evidence": "A measurement-grounded Real2Sim pipeline calibrates scene geometry, camera views, robot dynamics, and contact friction to construct aligned simulated counterparts for scalable evaluation."
+          },
+          {
+            "text": "引入了进度与干扰指标，能够更精准地评估策略在复杂物理交互中的表现，弥补了单一二进制任务成功率的局限。",
+            "evidence": "our progress and disturbance metrics uncover substantial partial completion (11.9%-77.5%) hidden by zero binary task success"
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "Sim-to-Real"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.48633",
+      "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+      "abstract": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questions but to operate computers, and existing efforts follow two routes: CLI-oriented agents act through shells, scripts, and command-line tools, whereas GUI-oriented agents perceive the screen and act with a mouse and keyboard. We pursue the GUI route because it requires nothing beyond the interface software already offers to humans, while placing the agent on a shared screen that the user can watch, interrupt, and correct. Open models, however, still trail closed systems under GUI-only control, and their strongest published results often rely on shells or application APIs, which leaves open how far the screen alone can take an open model. We build tasks whose outcome a program can check, and apply supervised fine-tuning to selected turns of verified demonstrations, progressing from short to long contexts. We train on live desktops with reinforcement learning and use prefix trees to assign credit to individual turns. One harness drives data collection, training, and evaluation through the same interaction loop. Under GUI-only evaluation, Youtu-VL-GUI delivers competitive performance across all three desktop platforms while activating a small fraction of the parameters used by the strongest open-source agents. On macOS, it leads the open-source models in our comparison with scores of 75.0% on MacAgentBench and 89.6% on MacArena. On Ubuntu, it records the strongest GUI-only score in that comparison on the long-horizon workflows of OSWorld2.1 (56.1%), and on Windows it reaches 67.5% on Windows Agent Arena, remaining competitive with open-source models an order of magnitude larger.",
+      "topics": [
+        "强化学习"
+      ],
+      "published": "2026-12-30",
+      "age_days": 3.043109470150463,
+      "upvotes": 46,
+      "comments": 4,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.39512,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 3,
+        "comments": 1
+      },
+      "score": 4.997,
+      "rule_tags": [
+        "强化学习"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对现有开源模型在纯图形用户界面（GUI）计算机操作任务中表现不足的问题，本文提出了Youtu-VL-GUI智能体。该模型采用紧凑架构，通过屏幕截图、鼠标和键盘操作macOS、Windows及Ubuntu系统。作者利用程序校验任务结果，通过监督微调及强化学习进行训练，实现了在桌面平台上的高效交互。评估结果显示，该模型在保持较小参数规模的同时，在多个主流基准测试中展现出与大型开源模型相当甚至更优的性能。",
+        "highlights": [
+          {
+            "text": "Youtu-VL-GUI在仅使用GUI控制的条件下，在三个桌面平台上均展现出具有竞争力的性能，且模型参数量显著少于同类顶级开源智能体。",
+            "evidence": "Under GUI-only evaluation, Youtu-VL-GUI delivers competitive performance across all three desktop platforms while activating a small fraction of the parameters used by the strongest open-source agents."
+          },
+          {
+            "text": "该模型在MacAgentBench和MacArena测试中处于开源模型领先地位，并在Ubuntu系统的OSWorld2.1长跨度工作流中取得了最高得分。",
+            "evidence": "On macOS, it leads the open-source models in our comparison with scores of 75.0% on MacAgentBench and 89.6% on MacArena. On Ubuntu, it records the strongest GUI-only score in that comparison on the long-horizon workflows of OSWorld2.1 (56.1%)"
+          }
+        ],
+        "tags": [
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.48085",
+      "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
+      "abstract": "Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation. Yet weaving them faces moving head versus fixed robot cameras, unstructured narrations and articulated hands versus grippers and heterogeneous actions, and future-video latency before acting. We present WeaveWAM, a ~31B causal WAM pre-trained and mid-trained exclusively on publicly available open-source and open-access data, coupling a sparse video backbone with a compact action expert under asymmetric block-causal attention that separates self-generated visual goals from action-conditioned future dynamics for sparse goal reuse and video-free closed-loop updates. Anchored at the sequence origin without task duration upfront, this self-generated goal decouples horizon from refresh rate, unifying episode-terminal and periodic local guidance while staying robust to imperfect goals via noisy and dropout training. Across four stages, a curated data engine processes 60,000+ hours of egocentric video via camera-jump filtering, 3D hand-camera reconstruction, and VLM-audited anti-hindsight captions with radial tanh PRoPE, then bridges low-motion hands to grippers and unifies filtered robot logs into observed end-effector trajectories. Downstream, WeaveWAM reaches 96.37% on RoboTwin 2.0 (highest overall among baselines), 28.53% bare (31.48% with low-touch harnesses) in exploratory RoboDojo evaluation, and 90.0% / 80.0% real-world dual-arm success on one RTX 5090 under W4A16 (37.8 to 50.0 actions/s). Together, weaving public human and robotic data builds a scalable foundation for generalist manipulation without proprietary teleoperation fleets.",
+      "topics": [
+        "机器人"
+      ],
+      "published": "2026-12-30",
+      "age_days": 3.043109470150463,
+      "upvotes": 12,
+      "comments": 2,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.43127,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 1,
+        "comments": 1
+      },
+      "score": 4.876,
+      "rule_tags": [],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对通用机器人动作模型（WAM）对大规模远程操作数据依赖的问题，本文提出了WeaveWAM模型。该模型利用大规模公开的人类、手持及机器人视频数据进行预训练与中间训练。通过引入非对称块因果注意力机制，将自生成视觉目标与动作条件下的未来动态解耦，实现了无需预设任务时长的稀疏目标重用。实验表明，该模型在RoboTwin 2.0及真实物理环境中均取得了较高的成功率，验证了其无需专用机器人数据即可实现通用操作能力的潜力。",
+        "highlights": [
+          {
+            "text": "提出了包含约310亿参数的因果世界动作模型WeaveWAM，该模型仅基于公开数据训练，并通过非对称块因果注意力机制分离视觉目标与未来动作动态。",
+            "evidence": "We present WeaveWAM, a ~31B causal WAM pre-trained and mid-trained exclusively on publicly available open-source and open-access data, coupling a sparse video backbone with a compact action expert under asymmetric block-causal attention that separates self-generated visual goals from action-conditioned future dynamics for sparse goal reuse and video-free closed-loop updates."
+          },
+          {
+            "text": "设计了一套包含摄像头跳转过滤、3D手部-摄像机重构及VLM审计标注的数据引擎，有效整合了超过6万小时的人类及机器人视频数据。",
+            "evidence": "Across four stages, a curated data engine processes 60,000+ hours of egocentric video via camera-jump filtering, 3D hand-camera reconstruction, and VLM-audited anti-hindsight captions with radial tanh PRoPE, then bridges low-motion hands to grippers and unifies filtered robot logs into observed end-effector trajectories."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "世界模型",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
+      "topics": [
+        "通用 AI"
+      ],
+      "published": "2026-12-24",
+      "age_days": 9.043109470150464,
+      "upvotes": 206,
+      "comments": 14,
+      "stars": 148,
+      "repo": "https://github.com/AgentExams/RSIBench",
+      "trending_rank": 75,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.34878,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 2,
+        "comments": 1,
+        "stars": 20
+      },
+      "score": 4.747,
+      "rule_tags": [],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "论文提出了RSIBench基准，用于评估AI智能体通过递归自我改进（RSI）修改其自身控制框架（Harness）的能力。该研究在保持模型权重不变的情况下，让智能体利用任务轨迹修改Pi框架，并重点考察这些改进在未见任务上的泛化能力。实验对七种模型在四个领域的100项任务上进行了测试，结果显示不同模型在RSI提升表现上存在显著差异，强调了评估泛化性能的重要性。",
+        "highlights": [
+          {
+            "text": "提出RSIBench基准，用于评估智能体在保持模型权重不变的前提下，通过递归修改其控制框架以提升性能并实现泛化。",
+            "evidence": "To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed."
+          },
+          {
+            "text": "实验结果显示模型在自我改进能力上表现不一，Claude Opus 5在未见任务上取得了显著的正向提升，而其他模型则表现出泛化能力不足或性能下降。",
+            "evidence": "Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks"
+          }
+        ],
+        "tags": [
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "id": "2612.46308",
+      "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+      "abstract": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and a frozen teacher from the same VLM family start from the same state. The teacher holds a privilege, either higher reasoning effort or simulator ground truth, and influences the student only through rewards and advantages. Robota-PD-Fast shortens the reasoning of an existing agent: low-effort success rises from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn. Robota-PD-Lite trains a new agent through an explicit perception harness. From RGB alone, it reaches 72.7% on LIBERO three-suite in 4k+ GPU-hours, compared with 73.6% in 13k+ for the RL-trained agent PEAR. On all four suites, it reaches 71.3% in 6k+, compared with 74.4% in 20k+. It also lowers PEAR's 3D localization error on real images from 3.30 to 2.85 cm and preserves the general capabilities of the base model.",
+      "topics": [
+        "机器人",
+        "强化学习"
+      ],
+      "published": "2026-12-29",
+      "age_days": 4.043109470150463,
+      "upvotes": 7,
+      "comments": 2,
+      "stars": null,
+      "repo": "",
+      "trending_rank": null,
+      "sources": [
+        "Hugging Face"
+      ],
+      "date_label": "发表",
+      "relevance": 0.44775,
+      "growth": {
+        "days": 1.0,
+        "upvotes": 1,
+        "comments": 0
+      },
+      "score": 4.717,
+      "rule_tags": [
+        "强化学习",
+        "推理"
+      ],
+      "summary_status": "基于摘要 · Gemini 生成，未经全文核验。",
+      "ai_summary": {
+        "overview": "针对机器人视觉语言模型控制回路中推理耗时长及强化学习训练成本高的问题，本文提出了Robota-PD特权蒸馏方法。该方法通过在相同状态下利用拥有特权（高推理能力或模拟器基准数据）的冻结教师模型，通过奖励和优势函数引导学生模型。Robota-PD-Fast缩短了现有智能体的推理过程，而Robota-PD-Lite则通过感知辅助实现了训练加速，并提升了定位准确性。",
+        "highlights": [
+          {
+            "text": "Robota-PD-Fast显著降低了推理成本，提升了智能体在低推理资源下的任务成功率。",
+            "evidence": "low-effort success rises from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn."
+          },
+          {
+            "text": "Robota-PD-Lite利用感知辅助优化，在大幅减少GPU训练时长的情况下保持了与现有强化学习智能体相当的性能。",
+            "evidence": "From RGB alone, it reaches 72.7% on LIBERO three-suite in 4k+ GPU-hours, compared with 73.6% in 13k+ for the RL-trained agent PEAR."
+          },
+          {
+            "text": "该方法在保持基础模型通用能力的同时，提升了机器人模型在真实场景下的定位精度。",
+            "evidence": "It also lowers PEAR's 3D localization error on real images from 3.30 to 2.85 cm and preserves the general capabilities of the base model."
+          }
+        ],
+        "tags": [
+          "机器人操作",
+          "强化学习",
+          "视觉语言动作",
+          "Sim-to-Real",
+          "推理"
+        ],
+        "model": "gemini-3.1-flash-lite"
+      }
+    }
+  ],
+  "candidate_count": 651,
+  "personalization_note": "已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。",
+  "html": "<h1>2027-01-02 热门论文 Top 10</h1>\n<p>机器人 · 强化学习 · 通用 AI</p>\n<p>生成时间：2027-01-02 09:02 CST。从 651 篇近 30 天的候选论文中筛选。优先保留机器人与强化学习各最多 3 篇，再按分数补齐；最终按分数排列。领域由标题、摘要和关键词自动识别，可能有误差。</p>\n<p>候选来源：<a href=\"https://huggingface.co/papers\">Hugging Face Papers</a> 和启用个性化时的 arXiv 新论文。热度分结合热榜位置、点赞、讨论、时间衰减及已观测到的增长；不代表学术质量，也不覆盖全部 arXiv 论文。</p>\n<p>已启用 Zotero-arXiv-Daily 加权摘要相似度：相关性 65%，热度与新鲜度 35%；近期收藏权重更高。</p>\n<h2>1. Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies</h2>\n<p><strong>机器人</strong> · 发表 2026-12-30 · 综合分 5.74</p>\n<p>Zotero 摘要相关性：0.499（相似度分数，不是概率）。</p>\n<p>HF 点赞 13 · 讨论 1</p>\n<p>较上次观测（1.0 天前）：点赞 +13 · 讨论 +1。</p>\n<p><strong>中文概述：</strong>针对机器人使用代理在视觉语言模型控制中面临的延迟高、成本昂贵及指令不匹配等问题，本文提出Reflex-RUA框架。该方法采用分层设计，通过结合快速动作模型与慢速视觉语言模型，利用轻量级封装器进行任务路由与判断，并引入离线递归协同进化机制优化系统。实验结果显示，该方法在保持较高任务成功率的同时，显著降低了API调用成本与运行时长。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>Reflex-RUA通过轻量级封装器管理任务路由与执行监控，有效减少了大型视觉语言模型的调用频率与系统开销。<br><small>摘要依据：Second, a learnable wrapper of two lightweight VLMs reduces VLM overhead during execution: an advisor supplies in-distribution subtask phrasing to prevent costly retries, while a fast judge monitors execution on the fly and wakes System 2 only when needed.</small></li>\n<li>在RoboDojo基准测试中，Reflex-RUA在提升任务成功率的同时，大幅降低了计算成本与推理时间。<br><small>摘要依据：On RoboDojo, Reflex-RUA-Turbo achieves 80.1% success and an 83.5 progress score across all five dimensions, cutting API cost by 86.9% over RoboProbe and by 31.9% over HexaShell.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 视觉语言动作 · 推理</p>\n<p><strong>原文摘要节选：</strong>Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing hierarchical RUAs still face instruction mismatch, frequent and costly VLM verification, and poor failure recovery in novel scenes. To address these issues, we present Reflex-RUA, an efficient hierarchical RUA built on three core designs. First, a fast-slow mixture-of-policies routes routine manipulation to ReflexWAM, a world-action model trained on 1.56M fine-grained subtasks, and switches to a slow VLM-driven 3D-grounded branch for error recovery, stalls, and…</p>\n<p><a href=\"https://arxiv.org/abs/2612.47935\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.47935\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.47935\">讨论与热度</a></p><hr>\n<h2>2. WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations</h2>\n<p><strong>机器人</strong> · 发表 2026-12-29 · 综合分 5.72</p>\n<p>Zotero 摘要相关性：0.474（相似度分数，不是概率）。</p>\n<p>HF 点赞 119 · 讨论 3 · 仓库累计 Star 11（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +11 · 讨论 +1 · Star +2。</p>\n<p><strong>规则标签：</strong>推理</p>\n<p><strong>中文概述：</strong>针对现有开源视觉语言模型在机器人任务中记忆与推理能力不足的问题，作者提出了WoRV-0模型。该模型通过模拟训练，利用自适应关键姿态作为文本动作表示，具备记忆已消失信息、从动作结果推理规则并控制机器人的能力。实验结果显示，该模型在RoboMME、Mind2Act及LIBERO-PRO等基准测试中表现优异，并显著降低了训练所需的算力成本。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>WoRV-0模型能够有效记忆不可见信息并从动作结果中进行推理，通过自适应关键姿态控制机器人。<br><small>摘要依据：It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback.</small></li>\n<li>该模型在经过少量模拟演示数据训练后，在多项机器人控制基准任务中实现了高成功率，且训练成本远低于现有方法。<br><small>摘要依据：After just 401 H200 GPU-hours of supervised robot training on 26K simulated demonstrations, a single checkpoint achieves 93.1% success on RoboMME, scores 33.8 on the Mind2Act World Clean validation split and reaches 71.5% success on LIBERO-PRO.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 推理</p>\n<p><strong>原文摘要节选：</strong>Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback. Our data engine provides supervision for all three abilities by recording what an expert observes, remembers and decides throughout each demonstration. After just 401 H200 GPU-hours of…</p>\n<p><a href=\"https://arxiv.org/abs/2612.47164\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.47164\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.47164\">讨论与热度</a> · <a href=\"https://github.com/worv-ai/WoRV-0\">代码</a></p><hr>\n<h2>3. SkyCUA: Towards Real-Time Computer-Use Agents</h2>\n<p><strong>通用 AI</strong> · 发表 2026-12-30 · 综合分 5.46</p>\n<p>Zotero 摘要相关性：0.389（相似度分数，不是概率）。</p>\n<p>HF 点赞 82 · 讨论 3 · 本次 HF 热榜第 3 位 · 仓库累计 Star 846（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +32 · 讨论 +2 · Star +768。</p>\n<p><strong>规则标签：</strong>推理</p>\n<p><strong>中文概述：</strong>针对电脑使用智能体在执行动作前因生成推理过程导致延迟的问题，本文提出了SkyCUA框架。该框架采用双速设计，在共享冻结骨干网络的基础上，通过学习直接动作预测来缩短响应时间。它利用思考槽和结构化头实现快速动作预测，通过蒸馏慢速模型特征减少对显式推理的依赖，并根据任务难度进行快慢策略调度。实验表明，该方法在桌面、网页及移动端任务中有效降低了推理时间，并在多步基准测试中表现出优于原生推理的性能。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>SkyCUA通过双速框架，实现了在不生成显式推理过程的情况下进行直接动作预测，从而显著降低了响应延迟。<br><small>摘要依据：SkyCUA reduces response times on reactive tasks and in real-time games. Across desktop, web, and mobile web tasks, it consistently reduces inference time and outperforms native reasoning on most multi-step benchmarks.</small></li>\n<li>该框架利用快慢协作机制，将复杂步骤路由至冻结模型进行推理，并为后续快速动作生成提供简要计划。<br><small>摘要依据：Third, fast-slow collaboration routes difficult steps to the frozen model to act and leave a short plan for subsequent fast steps.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>视觉语言动作 · 推理</p>\n<p><strong>原文摘要节选：</strong>Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher&#x27;s pre-action hidden state into the fast action slot so the fast policy can act without generating a rationale. Third, fast-slow collaboration routes difficult steps to the frozen model to act and leave a short plan for subsequent fast steps. SkyCUA reduces response times on reactive tasks and in real-time games. Across desktop, web, and mobile web tasks, it…</p>\n<p><a href=\"https://arxiv.org/abs/2612.48821\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.48821\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.48821\">讨论与热度</a> · <a href=\"https://github.com/Accio-org/SkyCUA\">代码</a></p><hr>\n<h2>4. GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-28 · 综合分 5.38</p>\n<p>Zotero 摘要相关性：0.525（相似度分数，不是概率）。</p>\n<p>HF 点赞 11 · 讨论 2</p>\n<p>较上次观测（1.0 天前）：点赞 +1 · 讨论 +1。</p>\n<p><strong>规则标签：</strong>强化学习 · 机器人操作 · 大模型后训练 · 推理</p>\n<p><strong>中文概述：</strong>针对机器人使用代理（RUA）在强化学习训练中存在的学习效率低和泛化能力不足的问题，本文提出了GoodRUA。该方法通过动态分配训练预算以获取更具信息量的学习信号，引入纠正性在线策略蒸馏以克服复杂任务中的冷启动问题，并结合组一致视觉增强技术提升泛化性。实验表明，GoodRUA显著提高了训练效率，并在多个LIBERO测试基准中超越了现有基线。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出一种动态预算分配与纠正性在线策略蒸馏方案，有效解决机器人代理训练中的效率与探索冷启动难题。<br><small>摘要依据：Specifically, we dynamically allocate rollout budgets toward layouts that are likely to yield informative learning signals. To address the exploration cold-start problem on challenging tasks, we employ corrective on-policy distillation, in which a teacher provides corrections at intermediate states of unsuccessful student-generated trajectories to bootstrap autonomous exploration.</small></li>\n<li>GoodRUA显著提升了学习效率，在相同更新次数下实现了对基准模型大幅的训练加速。<br><small>摘要依据：Compared with Fast-RUA under the same model initialization and number of RL updates, GoodRUA increases the proportion of informative rollout groups from 17.9% to 51.0%, achieving a 3.37times speedup in rollout collection and a 2.42times speedup in overall online training.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 强化学习</p>\n<p><strong>原文摘要节选：</strong>Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges. Under binary terminal rewards, group relative policy optimization (GRPO) suffers from two sources of inefficiency: all-success rollout groups waste computational resources on already-mastered layouts, while all-failure groups provide no learning signal, causing exploration to stall on challenging tasks. In this work, we systematically explore practical strategies to address these challenges and establish GoodRUA, a strong and efficient baseline for RUA post-training.…</p>\n<p><a href=\"https://arxiv.org/abs/2612.44628\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.44628\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.44628\">讨论与热度</a></p><hr>\n<h2>5. VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-30 · 综合分 5.15</p>\n<p>Zotero 摘要相关性：0.468（相似度分数，不是概率）。</p>\n<p>HF 点赞 15 · 讨论 2</p>\n<p>较上次观测（1.0 天前）：点赞 +1 · 讨论 +1。</p>\n<p><strong>规则标签：</strong>强化学习 · 机器人操作 · 推理</p>\n<p><strong>中文概述：</strong>针对多模态大语言模型（MLLMs）在物理理解上存在的交互缺失与泛化局限问题，本文提出了“代码即生成器”（Code as Generator）范式。该方法通过让模型将视频中的交互式3D对象重建为可执行的仿真代码，并在物理引擎中进行验证，从而增强对空间及物理行为的理解。作者通过自举监督微调和智能体强化学习训练了VisionCoder模型，实验表明其在零样本跨域任务、空间问答及机器人操作任务中均表现出性能提升。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>通过引入可执行的代码生成与物理引擎仿真，无需人工标注即可利用大规模3D资产进行训练，显著增强了模型的物理理解能力。<br><small>摘要依据：Executing it in a physics engine verifies feasibility, appearance, and dynamics, strengthening the model&#x27;s understanding of physical space and how real-world objects behave under interaction. This scales with 3D assets alone, without human labels, reference code, or robot trajectories.</small></li>\n<li>VisionCoder在未见过的领域展现出优异的零样本迁移能力，在3D重建、空间问答及机器人操作任务上均有显著性能提升。<br><small>摘要依据：Trained solely on single-object reconstruction, VisionCoder transfers zero-shot across three unseen domains: cutting 3DHarnessBench Chamfer distance by 37% and raising SigLIP2 to 0.922; lifting spatial QA on VSI-Bench and MMSI-Bench by 3.4 and 2.5 percentage points; and improving robotic manipulation on RoboTwin 2.0, RoboDojo, and RoboCasa365 by up to 5.2 points, with up to 43% fewer reasoning tokens.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 大模型后训练 · 推理</p>\n<p><strong>原文摘要节选：</strong>Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical interaction, yet couples supervision to specific embodiments, scenes, and tasks, limiting generalization and scalability. We bridge this gap with Code as Generator, a paradigm in which an MLLM reconstructs an interactive 3D object from video as an executable simulation program. Executing it in a physics engine verifies feasibility, appearance, and dynamics, strengthening the model&#x27;s understanding of physical space and how real-world objects behave under interaction. This scales with 3D assets alone, without human…</p>\n<p><a href=\"https://arxiv.org/abs/2612.48731\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.48731\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.48731\">讨论与热度</a></p><hr>\n<h2>6. TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation</h2>\n<p><strong>机器人</strong> · 发表 2026-12-30 · 综合分 5.01</p>\n<p>Zotero 摘要相关性：0.464（相似度分数，不是概率）。</p>\n<p>HF 点赞 6 · 讨论 3 · 仓库累计 Star 5（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +1 · 讨论 +1 · Star +0。</p>\n<p><strong>规则标签：</strong>机器人操作 · 推理</p>\n<p><strong>中文概述：</strong>针对现有机器人基准测试中短时间跨度、弱动作耦合的局限，本论文提出了TOWER基准，专注于接触丰富且需长期决策的双臂操作任务。TOWER基于积木叠放结构，包含六类任务族，涵盖双臂协调与工具使用。研究团队构建了Real2Sim管线以实现真实与仿真场景对齐，并评估了四种策略架构，通过进度与干扰指标揭示了任务执行中的细微表现，为研究交互导致的结构变化提供了可复现的统一测试环境。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>TOWER提供了涵盖双臂协调与工具使用任务，支持针对接触丰富且长期决策的机器人操作进行系统化基准评估。<br><small>摘要依据：We introduce TOWER, a physically grounded benchmark for contact-rich, long-horizon bimanual manipulation, in which actions alter object contacts, structural stability, and the feasibility of subsequent interactions.</small></li>\n<li>通过Real2Sim对齐管线，该研究实现了真实与仿真环境的一致性，经评估显示两者在任务表现上具有极高的相关性。<br><small>摘要依据：A measurement-grounded Real2Sim pipeline calibrates scene geometry, camera views, robot dynamics, and contact friction to construct aligned simulated counterparts for scalable evaluation.</small></li>\n<li>引入了进度与干扰指标，能够更精准地评估策略在复杂物理交互中的表现，弥补了单一二进制任务成功率的局限。<br><small>摘要依据：our progress and disturbance metrics uncover substantial partial completion (11.9%-77.5%) hidden by zero binary task success</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · Sim-to-Real</p>\n<p><strong>原文摘要节选：</strong>Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly coupled. We introduce TOWER, a physically grounded benchmark for contact-rich, long-horizon bimanual manipulation, in which actions alter object contacts, structural stability, and the feasibility of subsequent interactions. Built on repeatable Jenga structures, TOWER defines six configurable task families spanning bimanual coordination and tool use across twelve two- and three-layer configurations, with 6,000 teleoperated real and 6,000 scripted simulated demonstrations. A measurement-grounded Real2Sim pipeline calibrates scene geometry, camera views,…</p>\n<p><a href=\"https://arxiv.org/abs/2612.47800\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.47800\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.47800\">讨论与热度</a> · <a href=\"https://github.com/tower-benchmark/TOWER\">代码</a></p><hr>\n<h2>7. Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use</h2>\n<p><strong>强化学习</strong> · 发表 2026-12-30 · 综合分 5.00</p>\n<p>Zotero 摘要相关性：0.395（相似度分数，不是概率）。</p>\n<p>HF 点赞 46 · 讨论 4</p>\n<p>较上次观测（1.0 天前）：点赞 +3 · 讨论 +1。</p>\n<p><strong>规则标签：</strong>强化学习</p>\n<p><strong>中文概述：</strong>针对现有开源模型在纯图形用户界面（GUI）计算机操作任务中表现不足的问题，本文提出了Youtu-VL-GUI智能体。该模型采用紧凑架构，通过屏幕截图、鼠标和键盘操作macOS、Windows及Ubuntu系统。作者利用程序校验任务结果，通过监督微调及强化学习进行训练，实现了在桌面平台上的高效交互。评估结果显示，该模型在保持较小参数规模的同时，在多个主流基准测试中展现出与大型开源模型相当甚至更优的性能。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>Youtu-VL-GUI在仅使用GUI控制的条件下，在三个桌面平台上均展现出具有竞争力的性能，且模型参数量显著少于同类顶级开源智能体。<br><small>摘要依据：Under GUI-only evaluation, Youtu-VL-GUI delivers competitive performance across all three desktop platforms while activating a small fraction of the parameters used by the strongest open-source agents.</small></li>\n<li>该模型在MacAgentBench和MacArena测试中处于开源模型领先地位，并在Ubuntu系统的OSWorld2.1长跨度工作流中取得了最高得分。<br><small>摘要依据：On macOS, it leads the open-source models in our comparison with scores of 75.0% on MacAgentBench and 89.6% on MacArena. On Ubuntu, it records the strongest GUI-only score in that comparison on the long-horizon workflows of OSWorld2.1 (56.1%)</small></li>\n</ul>\n<p><strong>AI 主题：</strong>推理</p>\n<p><strong>原文摘要节选：</strong>We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questions but to operate computers, and existing efforts follow two routes: CLI-oriented agents act through shells, scripts, and command-line tools, whereas GUI-oriented agents perceive the screen and act with a mouse and keyboard. We pursue the GUI route because it requires nothing beyond the interface software already offers to humans, while placing the agent on a shared screen that the user can watch, interrupt, and correct. Open models, however, still trail closed systems under GUI-only control, and their strongest published results often rely on…</p>\n<p><a href=\"https://arxiv.org/abs/2612.48633\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.48633\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.48633\">讨论与热度</a></p><hr>\n<h2>8. WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model</h2>\n<p><strong>机器人</strong> · 发表 2026-12-30 · 综合分 4.88</p>\n<p>Zotero 摘要相关性：0.431（相似度分数，不是概率）。</p>\n<p>HF 点赞 12 · 讨论 2</p>\n<p>较上次观测（1.0 天前）：点赞 +1 · 讨论 +1。</p>\n<p><strong>中文概述：</strong>针对通用机器人动作模型（WAM）对大规模远程操作数据依赖的问题，本文提出了WeaveWAM模型。该模型利用大规模公开的人类、手持及机器人视频数据进行预训练与中间训练。通过引入非对称块因果注意力机制，将自生成视觉目标与动作条件下的未来动态解耦，实现了无需预设任务时长的稀疏目标重用。实验表明，该模型在RoboTwin 2.0及真实物理环境中均取得了较高的成功率，验证了其无需专用机器人数据即可实现通用操作能力的潜力。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出了包含约310亿参数的因果世界动作模型WeaveWAM，该模型仅基于公开数据训练，并通过非对称块因果注意力机制分离视觉目标与未来动作动态。<br><small>摘要依据：We present WeaveWAM, a ~31B causal WAM pre-trained and mid-trained exclusively on publicly available open-source and open-access data, coupling a sparse video backbone with a compact action expert under asymmetric block-causal attention that separates self-generated visual goals from action-conditioned future dynamics for sparse goal reuse and video-free closed-loop updates.</small></li>\n<li>设计了一套包含摄像头跳转过滤、3D手部-摄像机重构及VLM审计标注的数据引擎，有效整合了超过6万小时的人类及机器人视频数据。<br><small>摘要依据：Across four stages, a curated data engine processes 60,000+ hours of egocentric video via camera-jump filtering, 3D hand-camera reconstruction, and VLM-audited anti-hindsight captions with radial tanh PRoPE, then bridges low-motion hands to grippers and unifies filtered robot logs into observed end-effector trajectories.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 世界模型 · 推理</p>\n<p><strong>原文摘要节选：</strong>Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation. Yet weaving them faces moving head versus fixed robot cameras, unstructured narrations and articulated hands versus grippers and heterogeneous actions, and future-video latency before acting. We present WeaveWAM, a ~31B causal WAM pre-trained and mid-trained exclusively on publicly available open-source and open-access data, coupling a sparse video backbone with a compact action expert under asymmetric block-causal attention that separates self-generated visual goals from action-conditioned future dynamics for sparse goal reuse and video-free closed-loop updates. Anchored at the sequence origin without task duration upfront, this…</p>\n<p><a href=\"https://arxiv.org/abs/2612.48085\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.48085\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.48085\">讨论与热度</a></p><hr>\n<h2>9. RSIBench: Can AI Agents Improve Their Own Harnesses?</h2>\n<p><strong>通用 AI</strong> · 发表 2026-12-24 · 综合分 4.75</p>\n<p>Zotero 摘要相关性：0.349（相似度分数，不是概率）。</p>\n<p>HF 点赞 206 · 讨论 14 · 本次 HF 热榜第 75 位 · 仓库累计 Star 148（仓库可能包含多篇论文）</p>\n<p>较上次观测（1.0 天前）：点赞 +2 · 讨论 +1 · Star +20。</p>\n<p><strong>中文概述：</strong>论文提出了RSIBench基准，用于评估AI智能体通过递归自我改进（RSI）修改其自身控制框架（Harness）的能力。该研究在保持模型权重不变的情况下，让智能体利用任务轨迹修改Pi框架，并重点考察这些改进在未见任务上的泛化能力。实验对七种模型在四个领域的100项任务上进行了测试，结果显示不同模型在RSI提升表现上存在显著差异，强调了评估泛化性能的重要性。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>提出RSIBench基准，用于评估智能体在保持模型权重不变的前提下，通过递归修改其控制框架以提升性能并实现泛化。<br><small>摘要依据：To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed.</small></li>\n<li>实验结果显示模型在自我改进能力上表现不一，Claude Opus 5在未见任务上取得了显著的正向提升，而其他模型则表现出泛化能力不足或性能下降。<br><small>摘要依据：Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks</small></li>\n</ul>\n<p><strong>AI 主题：</strong>推理</p>\n<p><strong>原文摘要节选：</strong>Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today&#x27;s agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised…</p>\n<p><a href=\"https://arxiv.org/abs/2612.41450\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.41450\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.41450\">讨论与热度</a> · <a href=\"https://github.com/AgentExams/RSIBench\">代码</a></p><hr>\n<h2>10. Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation</h2>\n<p><strong>机器人 / 强化学习</strong> · 发表 2026-12-29 · 综合分 4.72</p>\n<p>Zotero 摘要相关性：0.448（相似度分数，不是概率）。</p>\n<p>HF 点赞 7 · 讨论 2</p>\n<p>较上次观测（1.0 天前）：点赞 +1 · 讨论 +0。</p>\n<p><strong>规则标签：</strong>强化学习 · 推理</p>\n<p><strong>中文概述：</strong>针对机器人视觉语言模型控制回路中推理耗时长及强化学习训练成本高的问题，本文提出了Robota-PD特权蒸馏方法。该方法通过在相同状态下利用拥有特权（高推理能力或模拟器基准数据）的冻结教师模型，通过奖励和优势函数引导学生模型。Robota-PD-Fast缩短了现有智能体的推理过程，而Robota-PD-Lite则通过感知辅助实现了训练加速，并提升了定位准确性。</p>\n<p>基于摘要 · Gemini 生成，未经全文核验。</p><ul>\n<li>Robota-PD-Fast显著降低了推理成本，提升了智能体在低推理资源下的任务成功率。<br><small>摘要依据：low-effort success rises from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn.</small></li>\n<li>Robota-PD-Lite利用感知辅助优化，在大幅减少GPU训练时长的情况下保持了与现有强化学习智能体相当的性能。<br><small>摘要依据：From RGB alone, it reaches 72.7% on LIBERO three-suite in 4k+ GPU-hours, compared with 73.6% in 13k+ for the RL-trained agent PEAR.</small></li>\n<li>该方法在保持基础模型通用能力的同时，提升了机器人模型在真实场景下的定位精度。<br><small>摘要依据：It also lowers PEAR&#x27;s 3D localization error on real images from 3.30 to 2.85 cm and preserves the general capabilities of the base model.</small></li>\n</ul>\n<p><strong>AI 主题：</strong>机器人操作 · 强化学习 · 视觉语言动作 · Sim-to-Real · 推理</p>\n<p><strong>原文摘要节选：</strong>Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and a frozen teacher from the same VLM family start from the same state. The teacher holds a privilege, either higher reasoning effort or simulator ground truth, and influences the student only through rewards and advantages. Robota-PD-Fast shortens the reasoning of an existing agent: low-effort success rises from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn. Robota-PD-Lite trains a new agent through an explicit perception harness. From RGB alone,…</p>\n<p><a href=\"https://arxiv.org/abs/2612.46308\">论文原文</a> · <a href=\"https://arxiv.org/pdf/2612.46308\">PDF</a> · <a href=\"https://huggingface.co/papers/2612.46308\">讨论与热度</a></p><hr>"
+}

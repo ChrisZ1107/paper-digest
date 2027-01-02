@@ -1,0 +1,16 @@
+{
+  "overview": "针对现有开源模型在纯图形用户界面（GUI）计算机操作任务中表现不足的问题，本文提出了Youtu-VL-GUI智能体。该模型采用紧凑架构，通过屏幕截图、鼠标和键盘操作macOS、Windows及Ubuntu系统。作者利用程序校验任务结果，通过监督微调及强化学习进行训练，实现了在桌面平台上的高效交互。评估结果显示，该模型在保持较小参数规模的同时，在多个主流基准测试中展现出与大型开源模型相当甚至更优的性能。",
+  "highlights": [
+    {
+      "text": "Youtu-VL-GUI在仅使用GUI控制的条件下，在三个桌面平台上均展现出具有竞争力的性能，且模型参数量显著少于同类顶级开源智能体。",
+      "evidence": "Under GUI-only evaluation, Youtu-VL-GUI delivers competitive performance across all three desktop platforms while activating a small fraction of the parameters used by the strongest open-source agents."
+    },
+    {
+      "text": "该模型在MacAgentBench和MacArena测试中处于开源模型领先地位，并在Ubuntu系统的OSWorld2.1长跨度工作流中取得了最高得分。",
+      "evidence": "On macOS, it leads the open-source models in our comparison with scores of 75.0% on MacAgentBench and 89.6% on MacArena. On Ubuntu, it records the strongest GUI-only score in that comparison on the long-horizon workflows of OSWorld2.1 (56.1%)"
+    }
+  ],
+  "tags": [
+    "推理"
+  ]
+}
