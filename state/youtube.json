@@ -7363,6 +7363,36 @@
           "abstract_zh": "AI系统正日益利用前沿语言模型来改进答案，并评估改进是否有效。这使得优化器与评估器耦合，而两者可能拥有共同的盲点。我们引入了SlopBench，这是一个针对开放式概念领域中这种失效模式的压力测试，在该领域中，没有二进制验证器可以确定修订是否改进了答案。SlopBench追踪了由Opus 4.8撰写的50个答案，经过十六轮递归修订，并由五个Claude系列和三个GPT系列评估器进行评估。在十六轮之后，Claude评估器在98-100%的比较中选择了深度修订后的终点而非初始文章，而GPT评估器在69-86%的比较中做出了同样的选择。相比之下，人类仅在8.0%的判断中选择深度修订后的终点——这与前沿模型的偏好存在巨大分歧。SlopBench表明，全文批判性修订即使在盲测人类认为最终写作结果变得更糟且无用得多的情况下，也能为前沿模型评估器产生强大的改进信号。这种反转揭示了前沿模型评估中一个重要的盲点，并为校准提供了一个具体的切入点。我们已公开代码和数据集。"
         }
       ]
+    },
+    "agw6a-WD_gw": {
+      "video_id": "agw6a-WD_gw",
+      "papers": []
+    },
+    "bgKAduLsPLo": {
+      "video_id": "bgKAduLsPLo",
+      "video_title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models (Dec 2026)",
+      "published": "2027-01-02",
+      "video_url": "https://www.youtube.com/watch?v=bgKAduLsPLo",
+      "papers": [
+        {
+          "id": "2612.44397",
+          "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.44397"
+        }
+      ]
+    },
+    "RsG6JlfSCKM": {
+      "video_id": "RsG6JlfSCKM",
+      "video_title": "Automating Planning Research with AI Agents (Dec 2026)",
+      "published": "2027-01-02",
+      "video_url": "https://www.youtube.com/watch?v=RsG6JlfSCKM",
+      "papers": [
+        {
+          "id": "2612.48240",
+          "title": "Automating Planning Research with AI Agents (Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.48240"
+        }
+      ]
     }
   }
 }
